@@ -9,6 +9,15 @@ import type { EventSummary, HistoryEvent } from "../src/engine/types";
 const dir = join(import.meta.dirname, "..", "data", "events");
 const files = readdirSync(dir).filter((f) => f.endsWith(".json") && f !== "index.json");
 
+/** The chat-list preview line: the second key moment (or first highlight) with its sender's first name. */
+function previewOf(e: HistoryEvent): EventSummary["preview"] {
+  const byId = new Map(e.messages.map((m) => [m.id, m]));
+  const m = (e.keyMoments ?? []).map((id) => byId.get(id))[1] ?? e.messages.find((x) => x.highlight && x.text);
+  if (!m?.text) return undefined;
+  const name = e.members.find((x) => x.id === m.from)?.name.split(" ")[0] ?? "Narrator";
+  return { from: name, text: m.text };
+}
+
 let failed = false;
 const summaries: (EventSummary & { order: number })[] = [];
 
@@ -40,6 +49,8 @@ for (const file of files) {
     memberCount: e.members.length,
     messageCount: e.messages.length,
     historySpanMinutes: Math.round((last - first) / 60_000),
+    iconSrc: e.icon?.src,
+    preview: previewOf(e),
   });
   console.log(`✓ ${file} (${e.messages.length} messages)`);
 }

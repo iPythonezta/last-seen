@@ -19,8 +19,10 @@ export interface Member {
   id: string;
   name: string;
   role?: string;
-  /** Short label for the avatar, e.g. "JL". */
+  /** Short label for the avatar, e.g. "JL". Shown when there is no photo. */
   initials?: string;
+  /** Profile photo (public domain or licensed), with credit. */
+  avatar?: Media;
 }
 
 export interface Source {
@@ -32,6 +34,8 @@ export interface Source {
 
 export interface Media {
   src: string;
+  /** Shown under the image in the chat, written by us (not a quote). */
+  caption?: string;
   alt: string;
   credit: string;
   license: string;
@@ -86,6 +90,15 @@ export interface HistoryEvent {
   suggestedQuestions?: SuggestedQuestion[];
   /** Message ids for the share image, in order. Falls back to the first highlights. */
   keyMoments?: string[];
+  /** Group photo. */
+  icon?: Media;
+  /**
+   * Whose phone the reader is looking at: these members' messages show as "sent"
+   * (right side, with read ticks). Explained in the group info.
+   */
+  pov?: string[];
+  /** One line explaining the point of view, e.g. "Mission Control's side of the radio". */
+  povLabel?: string;
 }
 
 /** Library card data, generated into data/events/index.json by the validator. */
@@ -98,6 +111,9 @@ export interface EventSummary {
   memberCount: number;
   messageCount: number;
   historySpanMinutes: number;
+  iconSrc?: string;
+  /** Chat-list preview: a key line from the event. */
+  preview?: { from: string; text: string };
 }
 
 export const NARRATOR = "narrator";

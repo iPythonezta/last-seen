@@ -69,6 +69,12 @@ export function validateEvent(e: HistoryEvent, fileSlug?: string): string[] {
   if (errs.length) return errs;
 
   const memberIds = new Set(e.members.map((m) => m.id));
+  for (const m of e.members) {
+    if (m.avatar && (!m.avatar.src || !m.avatar.credit || !m.avatar.license || !m.avatar.sourceUrl)) {
+      errs.push(`member ${m.id}: avatar needs src, credit, license and sourceUrl`);
+    }
+  }
+  for (const id of e.pov ?? []) if (!memberIds.has(id)) errs.push(`pov names unknown member ${id}`);
   const seen = new Set<string>();
   let prev = -Infinity;
   for (const m of e.messages) {
