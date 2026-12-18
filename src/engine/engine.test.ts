@@ -1,0 +1,79 @@
+import { describe, expect, it } from "vitest";
+import { buildSchedule, highlightIndices, MIN_READ_MS, CATCHUP_MAX_GAP_MS } from "./timeline";
+import { isFaithful, validateEvent } from "./validate";
+import type { HistoryEvent, Message } from "./types";
+
+const src = { title: "Log", ref: "p. 1", url: "https://example.org" };
+const msg = (id: string, t: string, extra: Partial<Message> = {}): Message => ({
+  id, t, approx: false, from: "a", type: "text", text: "Short line.", source: src, ...extra,
+});
+
+describe("buildSchedule", () => {
+  const msgs = [
+    msg("1", "1970-04-13T21:00:00"),
+    msg("2", "1970-04-13T21:00:00"),
+    msg("3", "1970-04-13T21:05:00"),
+    msg("4", "1970-04-13T23:10:00", { highlight: true }),
+  ];
+
+  it("live mode keeps the original gaps", () => {
+    const s = buildSchedule(msgs, "live");
+    expect(s[1].waitMs).toBe(MIN_READ_MS); // same timestamp: reading floor only
+    // pinned to real time: message 3 lands 5 min after message 1
+    expect(s[1].waitMs + s[2].waitMs).toBe(5 * 60_000);
+  });
+
+  it("catch up compresses 1 hour to 1 minute and clamps long gaps", () => {
+    const s = buildSchedule(msgs, "catchup");
+    expect(s[2].waitMs).toBe(5000); // 5 min of history = 5 s
+    expect(s[3].waitMs).toBe(CATCHUP_MAX_GAP_MS);
+  });
+
+  it("highlights keeps highlights and the narrator line before each", () => {
+    const m = [msg("1", "1970-01-01T00:00:00"), msg("n", "1970-01-01T00:01:00", { from: "narrator", source: undefined }), msg("h", "1970-01-01T00:02:00", { highlight: true })];
+    expect(highlightIndices(m)).toEqual([1, 2]);
+    expect(buildSchedule(m, "highlights").map((x) => x.msg.id)).toEqual(["n", "h"]);
+  });
+
+  it("narrator lines get no typing dots", () => {
+    const m = [msg("1", "1970-01-01T00:00:00"), msg("n", "1970-01-01T00:01:00", { from: "narrator" })];
+    expect(buildSchedule(m, "catchup")[1].typingMs).toBe(0);
+  });
+});
+
+describe("isFaithful", () => {
+  it("allows cuts, case and punctuation changes", () => {
+    expect(isFaithful("Houston, we've had a problem…", "HOUSTON, WE'VE HAD A PROBLEM. We've had a MAIN B BUS UNDERVOLT.")).toBe(true);
+  });
+  it("rejects added or reordered words", () => {
+    expect(isFaithful("Houston, we have a big problem", "Houston, we've had a problem.")).toBe(false);
+    expect(isFaithful("problem Houston", "Houston, we've had a problem.")).toBe(false);
+  });
+  it("allows listed OCR fixes", () => {
+    expect(isFaithful("We're trying", "We're tryinp", [["tryinp", "trying"]])).toBe(true);
+    expect(isFaithful("We're trying", "We're tryinp")).toBe(false);
+  });
+});
+
+describe("validateEvent", () => {
+  const base: HistoryEvent = {
+    slug: "x", title: "X", subtitle: "s", dateLabel: "d", tone: "tense", whatHappenedNext: "w",
+    clocks: [{ id: "c", label: "C" }], members: [{ id: "a", name: "A" }], sources: [src],
+    messages: [msg("1", "1970-01-01T00:00:00")],
+  };
+  it("passes a good event", () => expect(validateEvent(base)).toEqual([]));
+  it("fails a person message with no source", () => {
+    const e = { ...base, messages: [msg("1", "1970-01-01T00:00:00", { source: undefined })] };
+    expect(validateEvent(e).join()).toMatch(/source/);
+  });
+  it("fails invented words", () => {
+    const e = { ...base, messages: [msg("1", "1970-01-01T00:00:00", { text: "We are doomed", original: "We are fine" })] };
+    expect(validateEvent(e).join()).toMatch(/not in the original/);
+  });
+  it("fails reactions and emojis in a tragic event", () => {
+    const e = { ...base, tone: "tragic" as const, messages: [msg("1", "1970-01-01T00:00:00", { reactions: ["😢"], text: "Sinking 😢" })] };
+    const errs = validateEvent(e).join();
+    expect(errs).toMatch(/reactions/);
+    expect(errs).toMatch(/emojis/);
+  });
+});

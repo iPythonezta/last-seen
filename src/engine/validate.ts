@@ -1,0 +1,86 @@
+import { NARRATOR, type HistoryEvent, type Message } from "./types";
+
+/** Lowercased words with surrounding punctuation stripped. Cut markers and dashes are dropped. */
+export function words(s: string): string[] {
+  return s
+    .split(/\s+/)
+    .map((w) => w.toLowerCase().replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, ""))
+    .filter((w) => w.length > 0);
+}
+
+/** True if every word of `text` appears in `original`, in order (words may only be removed). */
+export function isFaithful(text: string, original: string, fixes: [string, string][] = []): boolean {
+  const fixMap = new Map(fixes.map(([from, to]) => [words(from).join(" "), words(to).join(" ")]));
+  const orig = words(original).flatMap((w) => (fixMap.get(w) ?? w).split(" "));
+  let i = 0;
+  for (const w of words(text)) {
+    while (i < orig.length && orig[i] !== w) i++;
+    if (i === orig.length) return false;
+    i++;
+  }
+  return true;
+}
+
+const EMOJI = /\p{Extended_Pictographic}/u;
+
+function checkMessage(e: HistoryEvent, m: Message, memberIds: Set<string>): string[] {
+  const errs: string[] = [];
+  const at = `message ${m.id}`;
+  if (!m.id) errs.push(`message at ${m.t} has no id`);
+  if (Number.isNaN(Date.parse(m.t + "Z"))) errs.push(`${at}: bad time "${m.t}"`);
+  if (typeof m.approx !== "boolean") errs.push(`${at}: approx must be true or false`);
+  if (m.from !== NARRATOR && !memberIds.has(m.from)) errs.push(`${at}: unknown member "${m.from}"`);
+
+  const isPerson = m.from !== NARRATOR;
+  if (isPerson) {
+    // The non-negotiable rule: every word from a real person must trace to a record.
+    if (!m.source?.title || !m.source.ref || !m.source.url) errs.push(`${at}: needs source title, ref and url`);
+    if ((m.type === "text" || m.type === "audio") && !m.text) errs.push(`${at}: needs text`);
+    if (m.text && m.original && !isFaithful(m.text, m.original, m.fixes)) {
+      errs.push(`${at}: text has words that are not in the original record`);
+    }
+    if (m.fixes && !m.original) errs.push(`${at}: fixes need an original`);
+  }
+  if (m.type === "image" || m.type === "audio") {
+    if (!m.media?.src || !m.media.credit || !m.media.license || !m.media.sourceUrl) {
+      errs.push(`${at}: media needs src, credit, license and sourceUrl`);
+    }
+  }
+  if (e.tone === "tragic") {
+    if (m.reactions?.length) errs.push(`${at}: no reactions in a tragic event`);
+    if (m.text && EMOJI.test(m.text)) errs.push(`${at}: no emojis in a tragic event`);
+    if ((m.type === "join" || m.type === "leave") && isPerson) {
+      errs.push(`${at}: in a tragic event only the narrator announces arrivals and departures`);
+    }
+  }
+  return errs;
+}
+
+export function validateEvent(e: HistoryEvent, fileSlug?: string): string[] {
+  const errs: string[] = [];
+  for (const k of ["slug", "title", "subtitle", "dateLabel", "tone", "whatHappenedNext"] as const) {
+    if (!e[k]) errs.push(`missing ${k}`);
+  }
+  if (fileSlug && e.slug !== fileSlug) errs.push(`slug "${e.slug}" does not match file name "${fileSlug}"`);
+  if (!e.clocks?.length) errs.push("needs at least one clock");
+  if (!e.members?.length) errs.push("needs members");
+  if (!e.messages?.length) errs.push("needs messages");
+  if (!e.sources?.length) errs.push("needs a sources list");
+  if (errs.length) return errs;
+
+  const memberIds = new Set(e.members.map((m) => m.id));
+  const seen = new Set<string>();
+  let prev = -Infinity;
+  for (const m of e.messages) {
+    if (seen.has(m.id)) errs.push(`duplicate message id ${m.id}`);
+    seen.add(m.id);
+    const t = Date.parse(m.t + "Z");
+    if (t < prev) errs.push(`message ${m.id} is out of time order`);
+    prev = t;
+    errs.push(...checkMessage(e, m, memberIds));
+  }
+  for (const sq of e.suggestedQuestions ?? []) {
+    for (const id of sq.messageIds) if (!seen.has(id)) errs.push(`suggested question "${sq.q}" points at unknown message ${id}`);
+  }
+  return errs;
+}

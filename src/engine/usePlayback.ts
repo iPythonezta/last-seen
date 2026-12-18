@@ -1,0 +1,114 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { buildSchedule, type Mode, type Step } from "./timeline";
+import type { Message } from "./types";
+
+export interface Playback {
+  steps: Step[];
+  /** Number of steps already shown. */
+  shown: number;
+  /** Member id currently "typing", if any. */
+  typing: string | null;
+  playing: boolean;
+  speed: number;
+  done: boolean;
+  /** Real ms (at current speed) until the next message, when waiting. */
+  remainingMs: number;
+  /** Real timestamp when the last message appeared (for ticking clocks). */
+  lastShownAt: number;
+  play: () => void;
+  pause: () => void;
+  next: () => void;
+  setSpeed: (s: number) => void;
+  restart: () => void;
+}
+
+/**
+ * Plays a schedule step by step. Changing mode keeps the reader's place:
+ * playback resumes at the first step of the new schedule not already read.
+ */
+export function usePlayback(messages: Message[], mode: Mode): Playback {
+  const steps = useMemo(() => buildSchedule(messages, mode), [messages, mode]);
+  const [shown, setShown] = useState(0);
+  const [typing, setTyping] = useState<string | null>(null);
+  const [playing, setPlaying] = useState(true);
+  const [speed, setSpeed] = useState(1);
+  const [lastShownAt, setLastShownAt] = useState(() => Date.now());
+  const [remainingMs, setRemainingMs] = useState(0);
+
+  // What is left (in 1x ms) of the wait for a given step, kept across pause and speed changes.
+  const waitLeft = useRef<{ steps: Step[]; shown: number; ms: number } | null>(null);
+  const lastIndexRead = useRef(-1);
+
+  // Keep the reader's place across mode switches.
+  const prevSteps = useRef(steps);
+  if (prevSteps.current !== steps) {
+    const readUpTo = lastIndexRead.current;
+    prevSteps.current = steps;
+    const resumeAt = steps.findIndex((s) => s.index > readUpTo);
+    const nextShown = resumeAt === -1 ? steps.length : resumeAt;
+    if (nextShown !== shown) setShown(nextShown);
+    waitLeft.current = null;
+  }
+
+  const done = shown >= steps.length;
+
+  useEffect(() => {
+    if (done || !playing) {
+      setTyping(null);
+      return;
+    }
+    const step = steps[shown];
+    const saved = waitLeft.current;
+    const base = saved && saved.steps === steps && saved.shown === shown ? saved.ms : step.waitMs;
+    const total = base / speed;
+    const typingMs = step.typingMs / speed;
+    const start = Date.now();
+    setRemainingMs(total);
+
+    const showTyping = () => setTyping(step.typingMs > 0 ? step.msg.from : null);
+    const typingTimer = total - typingMs > 0 ? window.setTimeout(showTyping, total - typingMs) : (showTyping(), 0);
+    const tick = window.setInterval(() => setRemainingMs(Math.max(0, total - (Date.now() - start))), 500);
+    let fired = false;
+    const showTimer = window.setTimeout(() => {
+      fired = true;
+      waitLeft.current = null;
+      lastIndexRead.current = step.index;
+      setTyping(null);
+      setLastShownAt(Date.now());
+      setShown((n) => n + 1);
+    }, total);
+
+    return () => {
+      // Remember what is left of this wait (in 1x ms) in case we are pausing.
+      if (!fired) waitLeft.current = { steps, shown, ms: Math.max(0, (total - (Date.now() - start)) * speed) };
+      window.clearTimeout(typingTimer);
+      window.clearTimeout(showTimer);
+      window.clearInterval(tick);
+    };
+  }, [steps, shown, playing, speed, done]);
+
+  const next = useCallback(() => {
+    if (shown >= steps.length) return;
+    waitLeft.current = null;
+    lastIndexRead.current = steps[shown].index;
+    setTyping(null);
+    setLastShownAt(Date.now());
+    setShown(shown + 1);
+  }, [shown, steps]);
+
+  const restart = useCallback(() => {
+    waitLeft.current = null;
+    lastIndexRead.current = -1;
+    setShown(0);
+    setPlaying(true);
+  }, []);
+
+  return {
+    steps, shown, typing, playing, speed, done, remainingMs, lastShownAt,
+    play: () => setPlaying(true),
+    pause: () => setPlaying(false),
+    next,
+    setSpeed,
+    restart,
+  };
+}
