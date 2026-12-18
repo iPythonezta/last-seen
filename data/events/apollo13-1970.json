@@ -1,10 +1,24 @@
 {
   "order": 3,
   "slug": "apollo13-1970",
-  "title": "Apollo 13: “We've had a problem”",
-  "subtitle": "Three astronauts, one bang, and Mission Control trying to understand what just happened, 200,000 miles away.",
-  "dateLabel": "13 April 1970",
+  "title": "Apollo 13",
+  "subtitle": "Three astronauts, one bang, and four days to get home. Told from Mission Control's side of the radio.",
+  "dateLabel": "13–17 April 1970",
   "tone": "tense",
+  "icon": {
+    "src": "/media/apollo13/patch.png",
+    "alt": "Apollo 13 mission patch",
+    "credit": "NASA, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13-insignia.png"
+  },
+  "pov": [
+    "lousma",
+    "brand",
+    "kerwin",
+    "houston"
+  ],
+  "povLabel": "You're reading Mission Control's side of the radio. CAPCOM's messages appear as sent.",
   "clocks": [
     {
       "id": "cst",
@@ -21,35 +35,116 @@
       "id": "lovell",
       "name": "Jim Lovell",
       "role": "Commander",
-      "initials": "JL"
+      "initials": "JL",
+      "avatar": {
+        "src": "/media/apollo13/lovell-avatar.jpg",
+        "alt": "Official NASA portrait of Jim Lovell",
+        "credit": "NASA, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Lovell.jpg"
+      }
     },
     {
       "id": "swigert",
       "name": "Jack Swigert",
       "role": "Command module pilot",
-      "initials": "JS"
+      "initials": "JS",
+      "avatar": {
+        "src": "/media/apollo13/swigert-avatar.jpg",
+        "alt": "Official NASA portrait of Jack Swigert",
+        "credit": "NASA, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Swigert.jpg"
+      }
     },
     {
       "id": "haise",
       "name": "Fred Haise",
       "role": "Lunar module pilot",
-      "initials": "FH"
+      "initials": "FH",
+      "avatar": {
+        "src": "/media/apollo13/haise-avatar.jpg",
+        "alt": "Official NASA portrait of Fred Haise",
+        "credit": "NASA, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fred_Haise.jpg"
+      }
+    },
+    {
+      "id": "lousma",
+      "name": "Jack Lousma",
+      "role": "CAPCOM, Houston",
+      "initials": "JL",
+      "avatar": {
+        "src": "/media/apollo13/lousma-avatar.jpg",
+        "alt": "Official NASA portrait of Jack Lousma",
+        "credit": "NASA, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lousma.jpg"
+      }
+    },
+    {
+      "id": "brand",
+      "name": "Vance Brand",
+      "role": "CAPCOM, Houston",
+      "initials": "VB",
+      "avatar": {
+        "src": "/media/apollo13/brand-avatar.jpg",
+        "alt": "Official NASA portrait of Vance Brand",
+        "credit": "NASA, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:VanceDBrand.jpg"
+      }
+    },
+    {
+      "id": "kerwin",
+      "name": "Joe Kerwin",
+      "role": "CAPCOM, Houston",
+      "initials": "JK",
+      "avatar": {
+        "src": "/media/apollo13/kerwin-avatar.jpg",
+        "alt": "Official NASA portrait of Joe Kerwin",
+        "credit": "NASA, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astronaut_Joseph_Kerwin_portrait.jpg"
+      }
     },
     {
       "id": "houston",
       "name": "Houston",
-      "role": "CAPCOM Jack Lousma",
-      "initials": "HO"
+      "role": "CAPCOM on duty (not named in this part of the record)",
+      "initials": "MC",
+      "avatar": {
+        "src": "/media/apollo13/houston-avatar.jpg",
+        "alt": "Mission Control in Houston",
+        "credit": "NASA, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1970_Mission_Control_Apollo_13.jpg"
+      }
+    },
+    {
+      "id": "recovery",
+      "name": "Recovery",
+      "role": "Helicopter, USS Iwo Jima",
+      "initials": "RC"
     }
   ],
   "messages": [
     {
-      "id": "055-45-50-n",
-      "t": "1970-04-13T20:58:50",
+      "id": "055-45-40-n",
+      "t": "1970-04-13T20:58:40",
       "approx": false,
       "from": "narrator",
-      "type": "text",
-      "text": "Monday 13 April 1970, evening in Houston. Apollo 13 is 55 hours and nearly 200,000 miles into its trip to the Moon. The crew has just finished a TV broadcast from the spacecraft."
+      "type": "image",
+      "text": "Monday 13 April 1970, evening in Houston. Apollo 13 is 55 hours and nearly 200,000 miles into its trip to the Moon. The crew has just finished a TV broadcast, watched here in Mission Control.",
+      "media": {
+        "src": "/media/apollo13/mocr-tv.jpg",
+        "alt": "Mission Control in Houston, with the crew's TV broadcast on the big screen",
+        "caption": "Mission Control during the broadcast, 13 April 1970",
+        "credit": "NASA, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1970_Mission_Control_Apollo_13.jpg"
+      }
     },
     {
       "id": "055-45-55-n",
@@ -57,13 +152,13 @@
       "approx": false,
       "from": "narrator",
       "type": "text",
-      "text": "In this chat: Jim Lovell, Jack Swigert and Fred Haise aboard the command module Odyssey, docked to the lunar module Aquarius. “Houston” is the CAPCOM in Mission Control, astronaut Jack Lousma: the one person on the ground who talks to the crew."
+      "text": "You're reading Mission Control's side of the radio. Jim Lovell, Jack Swigert and Fred Haise are in the spacecraft Odyssey, docked to the lunar module Aquarius. Jack Lousma is CAPCOM: the one person on the ground who talks to the crew. Over the next days other astronauts take turns at that desk."
     },
     {
       "id": "055-46-01-cc",
       "t": "1970-04-13T20:59:01",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "Okay, Jim. It's been a real good TV show. We think we ought to conclude it from here now. What do you think?",
       "source": {
@@ -90,7 +185,7 @@
       "id": "055-46-30-cc",
       "t": "1970-04-13T20:59:30",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "Thank you, 13.",
       "source": {
@@ -103,7 +198,7 @@
       "id": "055-48-40-cc",
       "t": "1970-04-13T21:01:40",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "Apollo 13, Houston. The next thing we'd like you to do is to - -",
       "source": {
@@ -129,7 +224,7 @@
       "id": "055-48-46-cc",
       "t": "1970-04-13T21:01:46",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "- - we'd like you to roll right to 060 and null your rates for photography of the Comet Bennett…",
       "source": {
@@ -156,7 +251,7 @@
       "id": "055-50-05-cc",
       "t": "1970-04-13T21:03:05",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "Roger. We copy, and the TV show was great.",
       "source": {
@@ -182,7 +277,7 @@
       "id": "055-51-56-cc",
       "t": "1970-04-13T21:04:56",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "Thank you.",
       "source": {
@@ -195,7 +290,7 @@
       "id": "055-52-58-cc",
       "t": "1970-04-13T21:05:58",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "13, we've got one more item for you, when you get a chance. We'd like you to stir up your cryo tanks. In addition, I have shaft and trunnion - -",
       "source": {
@@ -230,7 +325,7 @@
       "id": "055-53-07-cc",
       "t": "1970-04-13T21:06:07",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "- - for looking at the Comet Bennett, if you need it.",
       "source": {
@@ -293,7 +388,7 @@
       "id": "055-55-28-cc",
       "t": "1970-04-13T21:08:28",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "This is Houston. Say again, please.",
       "source": {
@@ -308,14 +403,23 @@
       "t": "1970-04-13T21:08:35",
       "approx": false,
       "from": "lovell",
-      "type": "text",
+      "type": "audio",
       "text": "Houston, we've had a problem. We've had a MAIN B BUS UNDERVOLT.",
       "source": {
         "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
         "ref": "GET 055:55:35, speaker CDR",
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       },
-      "highlight": true
+      "highlight": true,
+      "media": {
+        "src": "/media/apollo13/houston-problem.mp3",
+        "alt": "NASA recording of the exchange",
+        "caption": "NASA air-to-ground recording of this exchange (several voices)",
+        "durationSec": 11.5,
+        "credit": "National Aeronautics and Space Administration (NASA), via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Houston_problem.ogg"
+      }
     },
     {
       "id": "055-55-40-n",
@@ -334,7 +438,7 @@
       "id": "055-55-42-cc",
       "t": "1970-04-13T21:08:42",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "Roger. MAIN B UNDERVOLT.",
       "source": {
@@ -347,7 +451,7 @@
       "id": "055-55-58-cc",
       "t": "1970-04-13T21:08:58",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "Okay, stand by, 13. We're looking at it.",
       "source": {
@@ -375,7 +479,7 @@
       "id": "055-56-40-cc",
       "t": "1970-04-13T21:09:40",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "Roger, Fred.",
       "source": {
@@ -451,7 +555,7 @@
       "id": "055-58-29-cc",
       "t": "1970-04-13T21:11:29",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "MAIN A UNDERVOLT.",
       "source": {
@@ -490,7 +594,7 @@
       "id": "055-59-38-cc",
       "t": "1970-04-13T21:12:38",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "Stand by 1, Jim.",
       "source": {
@@ -505,13 +609,13 @@
       "approx": false,
       "from": "narrator",
       "type": "text",
-      "text": "In Mission Control, flight director Gene Kranz's team is trying to work out whether the readings are a real failure or a fault in the instruments."
+      "text": "Around Lousma, flight director Gene Kranz's team is trying to work out whether the readings are a real failure or a fault in the instruments."
     },
     {
       "id": "056-00-35-cc",
       "t": "1970-04-13T21:13:35",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "13, Houston. We'd like you to attempt to reconnect fuel cell 1 to MAIN A and fuel cell 3 to MAIN B. Verify that quad Delta is open.",
       "source": {
@@ -537,7 +641,7 @@
       "id": "056-01-08-cc",
       "t": "1970-04-13T21:14:08",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "We copy.",
       "source": {
@@ -563,7 +667,7 @@
       "id": "056-03-20-cc",
       "t": "1970-04-13T21:16:20",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "That's affirmative. We're reading you. We're trying to come up with some good ideas for you.",
       "source": {
@@ -610,7 +714,7 @@
       "id": "056-09-04-cc",
       "t": "1970-04-13T21:22:04",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "O2 QUANTITY number 2 is zero.",
       "source": {
@@ -644,7 +748,7 @@
       "id": "056-09-22-cc",
       "t": "1970-04-13T21:22:22",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "Roger. We copy your venting.",
       "source": {
@@ -680,7 +784,7 @@
       "id": "056-13-22-cc",
       "t": "1970-04-13T21:26:22",
       "approx": false,
-      "from": "houston",
+      "from": "lousma",
       "type": "text",
       "text": "Okay. Can you tell us anything about the venting, where it is coming from, what window you see it at.",
       "source": {
@@ -702,26 +806,1090 @@
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       },
       "original": "It's coming out of window 1, right now, Jack, and could you give me the thrusters again?"
+    },
+    {
+      "id": "057-24-12-cc",
+      "t": "1970-04-13T22:37:12",
+      "approx": false,
+      "from": "lousma",
+      "type": "text",
+      "text": "It's slowly going to zero, and we're starting to think about the LM lifeboat.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 057:24:12, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "057-40-00-n",
+      "t": "1970-04-13T22:53:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Lovell and Haise float down into Aquarius and power it up. Swigert shuts Odyssey down to save its batteries for the fall back to Earth. The lunar module is now a lifeboat."
+    },
+    {
+      "id": "061-25-00-n",
+      "t": "1970-04-14T02:38:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Using Aquarius's engine, the crew puts Apollo 13 back on a path that will swing around the Moon and fall back towards Earth."
+    },
+    {
+      "id": "061-28-53-cc",
+      "t": "1970-04-14T02:41:53",
+      "approx": false,
+      "from": "lousma",
+      "type": "text",
+      "text": "Roger, Aquarius. You're GO for the burn.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 061:28:53, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "076-40-00-n",
+      "t": "1970-04-14T17:53:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Tuesday 14 April. Apollo 13 swings around the far side of the Moon."
+    },
+    {
+      "id": "076-42-45-cdr",
+      "t": "1970-04-14T17:55:45",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "Roger. We are in the shadow of the Moon now. The Sun is just about set as far as I can see and the stars are all coming out.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 076:42:45, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "077-41-44-cdr",
+      "t": "1970-04-14T18:54:44",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "Hey, if you want to use the 250? There's a beautiful shot of Tsiolkovsky which we very seldom have.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 077:41:44, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "original": "Hey, if you want to use the 250? There's a beautiful shot of Tsiojkovsky which we very seldom have.",
+      "fixes": [
+        [
+          "Tsiojkovsky",
+          "Tsiolkovsky"
+        ]
+      ]
+    },
+    {
+      "id": "078-02-25-cc",
+      "t": "1970-04-14T19:15:25",
+      "approx": false,
+      "from": "brand",
+      "type": "text",
+      "text": "By the way, Aquarius, we see the results now from 12's seismometer. Looks like your booster just hit the Moon, and it's rocking it a little bit. Over.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 078:02:25, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "079-25-00-n",
+      "t": "1970-04-14T20:38:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Two hours after rounding the Moon, the crew fires Aquarius's engine again, for about four and a half minutes, to speed up the trip home."
+    },
+    {
+      "id": "079-30-43-cc",
+      "t": "1970-04-14T20:43:43",
+      "approx": false,
+      "from": "houston",
+      "type": "text",
+      "text": "Aquarius, you're GO at 3 minutes.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 079:30:43, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "079-33-07-cc",
+      "t": "1970-04-14T20:46:07",
+      "approx": false,
+      "from": "houston",
+      "type": "text",
+      "text": "Good burn, Aquarius.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 079:33:07, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "080-20-00-n",
+      "t": "1970-04-14T21:33:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "New danger: the crew is breathing out carbon dioxide faster than Aquarius's filters can remove it. Odyssey has spare filters, but they are square and Aquarius's sockets are round."
+    },
+    {
+      "id": "080-22-13-cc",
+      "t": "1970-04-14T21:35:13",
+      "approx": false,
+      "from": "houston",
+      "type": "text",
+      "text": "We wish we could send you a kit and it would be kind of like putting a model airplane together or something. As it turns out, this contraption will look like a mailbox when you get it all put together.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 080:22:13, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "original": "Yes. Me wish we could send you a kit and it would be kind of like putting a model airplane together or something. As it turns cut, this contraption will look like a mailbox when you get it all put together.",
+      "fixes": [
+        [
+          "Me",
+          "We"
+        ],
+        [
+          "cut",
+          "out"
+        ]
+      ],
+      "highlight": true
+    },
+    {
+      "id": "080-30-28-cdr",
+      "t": "1970-04-14T21:43:28",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "We've got to rig up a method of using those lithium hydroxide canisters.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 080:30:28, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "080-36-25-lmp",
+      "t": "1970-04-14T21:49:25",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "There she goes, gang. The Moon.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 080:36:25, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "original": "No. He didn't want it. There she goes, gang. The Moon.",
+      "highlight": true
+    },
+    {
+      "id": "080-37-33-lmp",
+      "t": "1970-04-14T21:50:33",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "Okay. You guys just tell me what sort of material you had in mind to build this mailbox out of, and Jack and I will go to work on trying to construct that thing. Assume we'll use the space-age baling wire or the gray tape?",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 080:37:33, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "081-52-00-n",
+      "t": "1970-04-14T23:05:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Deke is Deke Slayton, the head of the astronaut office, who is in Mission Control."
+    },
+    {
+      "id": "081-53-02-cc",
+      "t": "1970-04-14T23:06:02",
+      "approx": false,
+      "from": "houston",
+      "type": "text",
+      "text": "Deke says get a night's sleep. He says you've been working hard, and you ought to relax a little bit and be ready for tomorrow.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 081:53:02, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "081-56-39-cc",
+      "t": "1970-04-14T23:09:39",
+      "approx": false,
+      "from": "houston",
+      "type": "text",
+      "text": "We think you guys are in great shape all the way around. Why don't you quit worrying and go to sleep.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 081:56:39, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "original": "That's affirm. We think it is, but. we want to check it out anyway. We think you guys are in great shape all the way around. Why don't you quit worrying and go to sleep."
+    },
+    {
+      "id": "082-38-12-cmp",
+      "t": "1970-04-14T23:51:12",
+      "approx": false,
+      "from": "swigert",
+      "type": "text",
+      "text": "Jack, I thought you were going to get the sleep shift where there wasn't any excitement?",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 082:38:12, speaker CMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "082-38-18-cc",
+      "t": "1970-04-14T23:51:18",
+      "approx": false,
+      "from": "lousma",
+      "type": "text",
+      "text": "Well, I tried, but I didn't make it. I thought you were supposed to be sleeping now.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 082:38:18, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "082-49-32-lmp",
+      "t": "1970-04-15T00:02:32",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "Yes, sure enough the Moon is getting smaller.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 082:49:32, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "082-52-41-cc",
+      "t": "1970-04-15T00:05:41",
+      "approx": false,
+      "from": "lousma",
+      "type": "text",
+      "text": "And everybody's fine at home El Lago.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 082:52:41, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "083-31-00-n",
+      "t": "1970-04-15T00:44:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Fra Mauro, a hilly region of the Moon, is where Lovell and Haise were supposed to land."
+    },
+    {
+      "id": "083-31-11-lmp",
+      "t": "1970-04-15T00:44:11",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "I can just barely, on the left corner of the Moon now, make out the foothills of Fra Mauro formation. We never did get to see it when we were in close, there.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 083:31:11, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "original": "I can just barely, on the left corner of the Moon now, make out the foothills of Era Mauro formation. We never did get to see it when we were in close, there.",
+      "fixes": [
+        [
+          "Era",
+          "Fra"
+        ]
+      ],
+      "highlight": true
+    },
+    {
+      "id": "084-22-52-cc",
+      "t": "1970-04-15T01:35:52",
+      "approx": false,
+      "from": "lousma",
+      "type": "text",
+      "text": "And, Fred, we're doing a little better on our water than we had anticipated. Our numbers were designed for 3.5 pounds per hour; we're using about 3.0, and expect to go a little bit less.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 084:22:52, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "084-23-11-lmp",
+      "t": "1970-04-15T01:36:11",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "Beautiful.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 084:23:11, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "084-24-09-lmp",
+      "t": "1970-04-15T01:37:09",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "If it had a heat shield, I'd say bring it home.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 084:24:09, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "089-00-00-n",
+      "t": "1970-04-15T06:13:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Wednesday 15 April. Time to build the mailbox. Joe Kerwin is CAPCOM, reading the instructions up step by step."
+    },
+    {
+      "id": "089-08-15-cdr",
+      "t": "1970-04-15T06:21:15",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "Okay. We'll make that the project, getting the lithium hydroxide canister squared away.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 089:08:15, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "090-10-28-cdr",
+      "t": "1970-04-15T07:23:28",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "Okay. That's two lithium hydroxide canisters, one roll of that special gray tape, two LCGs which we're going to use the bags from, one LM cue card…",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 090:10:28, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "original": "Okay. That's two lithium hydroxide canisters, one roll of that special gray tape, two LCGs which we're going to use the bags from, one LM cue card and ..."
+    },
+    {
+      "id": "090-34-46-cmp",
+      "t": "1970-04-15T07:47:46",
+      "approx": false,
+      "from": "swigert",
+      "type": "text",
+      "text": "Joe, just to clarify that, sticky end down. Right? On the tape that I am putting on now?",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 090:34:46, speaker CMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "090-38-56-cmp",
+      "t": "1970-04-15T07:51:56",
+      "approx": false,
+      "from": "swigert",
+      "type": "text",
+      "text": "Okay. It worked.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 090:38:56, speaker CMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "090-52-38-cmp",
+      "t": "1970-04-15T08:05:38",
+      "approx": false,
+      "from": "swigert",
+      "type": "text",
+      "text": "Okay, Joe. We've got the canister inside the bag, two strips around the sides of the bag, real tight, and both sealed.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 090:52:38, speaker CMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "091-15-00-n",
+      "t": "1970-04-15T08:28:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "image",
+      "text": "The finished mailbox: Odyssey's square filter, wired into Aquarius with hoses, plastic bags, cardboard and tape.",
+      "highlight": true,
+      "media": {
+        "src": "/media/apollo13/lm-apparatus.jpg",
+        "alt": "Inside the lunar module: hoses and a makeshift filter rigged by the crew",
+        "caption": "Inside Aquarius: the improvised filter hoses (NASA AS13-62-9004)",
+        "credit": "Kim Dismukes, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo13_apparatus.jpg"
+      }
+    },
+    {
+      "id": "092-41-10-cc",
+      "t": "1970-04-15T09:54:10",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "Okay. See you later. And tell Jim that Deke wants him to go to bed.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 092:41:10, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "092-41-48-cmp",
+      "t": "1970-04-15T09:54:48",
+      "approx": false,
+      "from": "swigert",
+      "type": "text",
+      "text": "Deke wants you to go to bed.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 092:41:48, speaker CMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "092-45-00-cmp",
+      "t": "1970-04-15T09:58:00",
+      "approx": false,
+      "from": "swigert",
+      "type": "text",
+      "text": "Jim thinks Deke sounds like Frank Borman on Apollo 8.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 092:45:00, speaker CMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "092-50-51-cc",
+      "t": "1970-04-15T10:03:51",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "Roger, Fred. Copy that. Is it a little chilly up there?",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 092:50:51, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "092-50-58-lmp",
+      "t": "1970-04-15T10:03:58",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "Yes. We made the mistake of putting up the window shades, which we won't do again; and with this powered-down mode, we're not generating much internally, and it really did get chilly.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 092:50:58, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "094-33-11-lmp",
+      "t": "1970-04-15T11:46:11",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "Okay. I'd just like to how's - how's our lith-o cartridge setup ... appear to be working down there.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 094:33:11, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "094-33-21-cc",
+      "t": "1970-04-15T11:46:21",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "We are reading 0.2 on our CO2 sets here, and we're all delighted. It seems to be working fine.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 094:33:21, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "original": "We are reading 0.2 on our C02 sets here, and we're all delighted. It seems to be working fine.",
+      "fixes": [
+        [
+          "C02",
+          "CO2"
+        ]
+      ],
+      "highlight": true
+    },
+    {
+      "id": "094-34-25-lmp",
+      "t": "1970-04-15T11:47:25",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "Okay, okay, Joe. That's good. Sounds good.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 094:34:25, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "105-00-00-n",
+      "t": "1970-04-15T22:13:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Thursday 16 April passes in the cold, with one more short engine burn to fine-tune the path home."
+    },
+    {
+      "id": "137-40-00-photo",
+      "t": "1970-04-17T06:53:00",
+      "approx": true,
+      "from": "swigert",
+      "type": "image",
+      "media": {
+        "src": "/media/apollo13/lovell-onboard.jpg",
+        "alt": "Jim Lovell in his white flight suit inside the spacecraft",
+        "credit": "Jack Swigert / NASA, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13_Hasselblad_image_from_film_magazine_62-JJ_(cropped).jpg"
+      },
+      "source": {
+        "title": "Apollo 13 Hasselblad image from film magazine 62-JJ (cropped).jpg",
+        "ref": "Hasselblad film magazine 62/JJ, photographed on board by Jack Swigert during the return; exact time unknown",
+        "url": "https://commons.wikimedia.org/wiki/File:Apollo_13_Hasselblad_image_from_film_magazine_62-JJ_(cropped).jpg"
+      }
+    },
+    {
+      "id": "137-46-00-n",
+      "t": "1970-04-17T06:59:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Friday 17 April. A few hours from Earth. Before re-entry the crew casts off the damaged service module. It will be the first time anyone sees what the explosion did."
+    },
+    {
+      "id": "138-02-06-cdr",
+      "t": "1970-04-17T07:15:06",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "SM SEP.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 138:02:06, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "138-02-09-cc",
+      "t": "1970-04-17T07:15:09",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "Copy that.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 138:02:09, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "138-03-53-cdr",
+      "t": "1970-04-17T07:16:53",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "Do you see it. Jack?",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 138:03:53, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "138-04-46-cdr",
+      "t": "1970-04-17T07:17:46",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "And there's one whole side of that spacecraft missing.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 138:04:46, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "138-04-50-cc",
+      "t": "1970-04-17T07:17:50",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "Is that right?",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 138:04:50, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "138-04-57-cdr",
+      "t": "1970-04-17T07:17:57",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "Right by the - Look out there, will you? Right by the high gain antenna, the whole panel is blown out, almost from the base to the engine.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 138:04:57, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "138-05-22-lmp",
+      "t": "1970-04-17T07:18:22",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "Yes, it looks like it got to the SPS bell, too, Houston.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 138:05:22, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "138-05-31-lmp",
+      "t": "1970-04-17T07:18:31",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "That's the way it looks; unless that's just a dark brown streak. It's really a mess.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 138:05:31, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "138-05-51-cc",
+      "t": "1970-04-17T07:18:51",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "Okay, Jim. We'd like you to get some pictures…",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 138:05:51, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "original": "Okay, Jim. We'd like you to get some pictures, but we want you to conserve RCS. Don't make unnecessary maneuvers."
+    },
+    {
+      "id": "138-06-30-n",
+      "t": "1970-04-17T07:19:30",
+      "approx": false,
+      "from": "narrator",
+      "type": "image",
+      "text": "One of the crew's photographs of the service module, taken minutes after it was cast off.",
+      "highlight": true,
+      "media": {
+        "src": "/media/apollo13/service-module.jpg",
+        "alt": "The service module drifting away with one whole panel blown off",
+        "caption": "The service module after separation, 17 April 1970",
+        "credit": "NASAScan by Kipp Teague, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13_Service_Module_(lossless_crop).jpg"
+      }
+    },
+    {
+      "id": "138-09-09-lmp",
+      "t": "1970-04-17T07:22:09",
+      "approx": false,
+      "from": "haise",
+      "type": "text",
+      "text": "Man, that's unbelievable!",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 138:09:09, speaker LMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "138-09-38-cdr",
+      "t": "1970-04-17T07:22:38",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "And, Joe, looks like a lot of - a lot of debris is just hanging out the side near the S-band antenna.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 138:09:38, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "141-28-00-n",
+      "t": "1970-04-17T10:41:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Next, the crew climbs back into Odyssey and lets go of Aquarius, the lunar module that kept them alive."
+    },
+    {
+      "id": "141-29-56-cdr",
+      "t": "1970-04-17T10:42:56",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "Five. LM jettison.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 141:29:56, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "141-30-05-cc",
+      "t": "1970-04-17T10:43:05",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "Okay, copy that. Farewell, Aquarius, and we thank you.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 141:30:05, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "141-31-00-n",
+      "t": "1970-04-17T10:44:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "image",
+      "text": "The crew photographs Aquarius as it drifts away.",
+      "media": {
+        "src": "/media/apollo13/aquarius-farewell.jpg",
+        "alt": "The lunar module Aquarius floating away against black space",
+        "caption": "Aquarius after undocking (NASA AS13-59-8566)",
+        "credit": "Project Apollo Archive, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13_LM_undocking_(AS13-59-8566)_(cropped).jpg"
+      }
+    },
+    {
+      "id": "142-22-28-cmp",
+      "t": "1970-04-17T11:35:28",
+      "approx": false,
+      "from": "swigert",
+      "type": "text",
+      "text": "I know all of us here want to thank all you guys down there for the very fine job you did.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:22:28, speaker CMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "142-22-36-cdr",
+      "t": "1970-04-17T11:35:36",
+      "approx": false,
+      "from": "lovell",
+      "type": "text",
+      "text": "That's affirm, Joe.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:22:36, speaker CDR",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "142-22-38-cc",
+      "t": "1970-04-17T11:35:38",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "I'll tell you - We all had a good time doing it.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:22:38, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "142-33-18-cmp",
+      "t": "1970-04-17T11:46:18",
+      "approx": false,
+      "from": "swigert",
+      "type": "text",
+      "text": "You have a good bedside manner, Joe.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:33:18, speaker CMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "142-33-31-cc",
+      "t": "1970-04-17T11:46:31",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "(Laughter) That's the nicest thing anybody's ever said! How about that?",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:33:31, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "142-36-18-cc",
+      "t": "1970-04-17T11:49:18",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "Okay; We just had one last time around the room and everybody says you're looking great.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:36:18, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "142-38-36-cc",
+      "t": "1970-04-17T11:51:36",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "LOS in about a minute or minute and a half… and welcome home.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:38:36, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "original": "Okay. LOS in about a minute or minute and a half; in entry attitude, we'd like OMNI Charlie, and welcome hime. Over",
+      "fixes": [
+        [
+          "hime",
+          "home"
+        ]
+      ]
+    },
+    {
+      "id": "142-39-30-n",
+      "t": "1970-04-17T11:52:30",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Re-entry. The heat of the fall through the atmosphere cuts off every radio signal for several minutes. Mission Control can only wait.",
+      "highlight": true
+    },
+    {
+      "id": "142-46-03-cc",
+      "t": "1970-04-17T11:59:03",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "Odyssey, Houston standing by. Over.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:46:03, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "142-46-08-cmp",
+      "t": "1970-04-17T11:59:08",
+      "approx": false,
+      "from": "swigert",
+      "type": "text",
+      "text": "Okay, Joe.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:46:08, speaker CMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "142-49-17-cmp",
+      "t": "1970-04-17T12:02:17",
+      "approx": false,
+      "from": "swigert",
+      "type": "text",
+      "text": "We got two good drogues.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:49:17, speaker CMP",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "142-50-06-cc",
+      "t": "1970-04-17T12:03:06",
+      "approx": false,
+      "from": "kerwin",
+      "type": "text",
+      "text": "Odyssey, Houston. We show you on the mains. It really looks great.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:50:06, speaker CC",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      },
+      "highlight": true
+    },
+    {
+      "id": "142-50-30-s",
+      "t": "1970-04-17T12:03:30",
+      "approx": false,
+      "from": "narrator",
+      "type": "join",
+      "text": "Recovery, a helicopter from USS Iwo Jima, joined"
+    },
+    {
+      "id": "142-51-59-r",
+      "t": "1970-04-17T12:04:59",
+      "approx": false,
+      "from": "recovery",
+      "type": "text",
+      "text": "Roger, Apollo 13. This is Recovery and chutes look good.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:51:59, speaker R",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "142-53-38-r",
+      "t": "1970-04-17T12:06:38",
+      "approx": false,
+      "from": "recovery",
+      "type": "text",
+      "text": "This is Recovery. Apollo 13 is descending through 2000 feet.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:53:38, speaker R",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "142-54-09-r",
+      "t": "1970-04-17T12:07:09",
+      "approx": false,
+      "from": "recovery",
+      "type": "text",
+      "text": "Apollo 13 and Recovery passing through 1000 feet.",
+      "source": {
+        "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
+        "ref": "GET 142:54:09, speaker R",
+        "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
+      }
+    },
+    {
+      "id": "142-54-41-n",
+      "t": "1970-04-17T12:07:41",
+      "approx": false,
+      "from": "narrator",
+      "type": "image",
+      "text": "Splashdown in the South Pacific, 142 hours, 54 minutes and 41 seconds after launch.",
+      "highlight": true,
+      "media": {
+        "src": "/media/apollo13/splashdown.jpg",
+        "alt": "The Apollo 13 capsule floating in the ocean after splashdown",
+        "caption": "Odyssey in the water, 17 April 1970",
+        "credit": "NASA, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo13_splashdown.jpg"
+      }
+    },
+    {
+      "id": "142-56-00-n",
+      "t": "1970-04-17T12:09:00",
+      "approx": false,
+      "from": "narrator",
+      "type": "image",
+      "text": "In Houston, the flight directors applaud.",
+      "media": {
+        "src": "/media/apollo13/mocr-celebrates.jpg",
+        "alt": "Flight directors in Mission Control applauding and lighting cigars",
+        "caption": "Mission Control after splashdown",
+        "credit": "NASA, via Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mission_Control_Celebrates_-_GPN-2000-001313.jpg"
+      }
     }
   ],
-  "whatHappenedNext": "The Moon landing was called off. With Odyssey losing power, the crew powered up Aquarius, the lunar module, and used it as a lifeboat to swing around the Moon and head home. They lived with cold, little water and rising carbon dioxide, which Mission Control helped them fix with a filter adapter built from spare parts on board. On 17 April 1970 Odyssey splashed down in the Pacific. All three men came home alive.",
+  "whatHappenedNext": "The crew was flown to the USS Iwo Jima within the hour. NASA's review board traced the explosion to oxygen tank 2, whose wiring had been damaged by a heater fault before launch; the tanks were redesigned for Apollo 14. Lovell, Swigert and Haise received the Presidential Medal of Freedom. None of them walked on the Moon.",
   "sources": [
     {
       "title": "Apollo 13 Technical Air-to-Ground Voice Transcription, NASA MSC, April 1970",
-      "ref": "GET 055:46:01–056:13:30 (plain text, no copyright asserted by NASA)",
+      "ref": "GET 055:46:01–142:54:09, selected lines (plain text, no copyright asserted by NASA)",
       "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
     },
     {
-      "title": "Apollo 13 Flight Journal, Day 3 part 2 (for context only)",
+      "title": "Apollo 13 Flight Journal (for context only)",
       "ref": "Corrected transcript and commentary",
       "url": "https://apollojournals.org/afj/ap13fj/08day3-problem.html"
+    },
+    {
+      "title": "NASA photographs and audio via Wikimedia Commons (public domain)",
+      "ref": "See each photo's source",
+      "url": "https://commons.wikimedia.org/wiki/Category:Apollo_13"
     }
   ],
   "keyMoments": [
-    "055-52-58-cc",
     "055-55-35-cdr",
-    "056-09-07-cdr",
-    "056-09-29-cdr"
+    "080-36-25-lmp",
+    "138-04-46-cdr",
+    "141-30-05-cc"
   ],
   "suggestedQuestions": [
     {
@@ -739,6 +1907,23 @@
         "056-09-07-cdr",
         "056-09-29-cdr",
         "056-13-30-lmp"
+      ]
+    },
+    {
+      "q": "How did they fix the carbon dioxide problem?",
+      "messageIds": [
+        "080-22-13-cc",
+        "080-37-33-lmp",
+        "090-10-28-cdr",
+        "094-33-21-cc"
+      ]
+    },
+    {
+      "q": "What did the explosion do to the spacecraft?",
+      "messageIds": [
+        "138-04-46-cdr",
+        "138-04-57-cdr",
+        "138-05-31-lmp"
       ]
     }
   ]

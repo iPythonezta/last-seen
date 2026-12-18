@@ -1,12 +1,17 @@
 [
   {
     "slug": "apollo13-1970",
-    "title": "Apollo 13: “We've had a problem”",
-    "subtitle": "Three astronauts, one bang, and Mission Control trying to understand what just happened, 200,000 miles away.",
-    "dateLabel": "13 April 1970",
+    "title": "Apollo 13",
+    "subtitle": "Three astronauts, one bang, and four days to get home. Told from Mission Control's side of the radio.",
+    "dateLabel": "13–17 April 1970",
     "tone": "tense",
-    "memberCount": 4,
-    "messageCount": 50,
-    "historySpanMinutes": 28
+    "memberCount": 8,
+    "messageCount": 130,
+    "historySpanMinutes": 5230,
+    "iconSrc": "/media/apollo13/patch.png",
+    "preview": {
+      "from": "Fred",
+      "text": "There she goes, gang. The Moon."
+    }
   }
 ]
