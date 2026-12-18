@@ -84,6 +84,8 @@ export interface HistoryEvent {
   whatHappenedNext: string;
   sources: Source[];
   suggestedQuestions?: SuggestedQuestion[];
+  /** Message ids for the share image, in order. Falls back to the first highlights. */
+  keyMoments?: string[];
 }
 
 /** Library card data, generated into data/events/index.json by the validator. */

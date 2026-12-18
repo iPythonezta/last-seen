@@ -82,5 +82,6 @@ export function validateEvent(e: HistoryEvent, fileSlug?: string): string[] {
   for (const sq of e.suggestedQuestions ?? []) {
     for (const id of sq.messageIds) if (!seen.has(id)) errs.push(`suggested question "${sq.q}" points at unknown message ${id}`);
   }
+  for (const id of e.keyMoments ?? []) if (!seen.has(id)) errs.push(`keyMoments points at unknown message ${id}`);
   return errs;
 }

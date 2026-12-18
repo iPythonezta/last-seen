@@ -46,7 +46,9 @@ export async function renderShareImage(event: HistoryEvent): Promise<Blob> {
   y += 80;
 
   const members = new Map(event.members.map((m) => [m.id, m]));
-  const moments = event.messages.filter((m) => m.highlight && m.from !== NARRATOR && m.text).slice(0, 4);
+  const byId = new Map(event.messages.map((m) => [m.id, m]));
+  const moments = (event.keyMoments?.map((id) => byId.get(id)).filter((m) => m !== undefined) ??
+    event.messages.filter((m) => m.highlight && m.from !== NARRATOR && m.text)).slice(0, 4);
   for (const m of moments) {
     if (y > H - 260) break;
     ctx.font = `500 40px ${serif}`;

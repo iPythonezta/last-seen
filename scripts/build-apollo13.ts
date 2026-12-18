@@ -132,6 +132,7 @@ const event: HistoryEvent & { order: number } = {
     { title: TEC_SOURCE, ref: "GET 055:46:01–056:13:30 (plain text, no copyright asserted by NASA)", url: TEC_URL },
     { title: "Apollo 13 Flight Journal, Day 3 part 2 (for context only)", ref: "Corrected transcript and commentary", url: AFJ_URL },
   ],
+  keyMoments: ["055-52-58-cc", "055-55-35-cdr", "056-09-07-cdr", "056-09-29-cdr"],
   suggestedQuestions: [
     { q: "What was the first sign something was wrong?", messageIds: ["055-54-53-n", "055-55-20-cdr", "055-55-35-cdr", "055-56-10-lmp"] },
     { q: "What did the crew see out of the window?", messageIds: ["056-09-07-cdr", "056-09-29-cdr", "056-13-30-lmp"] },
