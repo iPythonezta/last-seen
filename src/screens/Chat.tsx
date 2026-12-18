@@ -6,15 +6,14 @@ import { usePlayback } from "../engine/usePlayback";
 import { dayKey, formatDate, formatOnClock } from "../engine/clocks";
 import { loadEvent } from "../lib/events";
 import { navigate } from "../lib/router";
+import { pop, setSoundOn, soundOn } from "../lib/sound";
 import { Bubble, TypingBubble } from "../components/Bubble";
 import { SourceSheet } from "../components/SourceSheet";
+import { Lightbox } from "../components/Lightbox";
+import { GroupInfo } from "../components/GroupInfo";
+import { ModeSheet, modeLabel } from "../components/ModeSheet";
 import { EndCard } from "./EndCard";
 
-const MODES: { id: Mode; label: string }[] = [
-  { id: "live", label: "Live" },
-  { id: "catchup", label: "Catch up" },
-  { id: "highlights", label: "Highlights" },
-];
 const SPEEDS = [1, 2, 4];
 
 function initialMode(): Mode {
@@ -32,8 +31,8 @@ export function Chat({ slug }: { slug: string }) {
   if (event === null)
     return (
       <div className="chat-loading">
-        <p>We couldn't find that story.</p>
-        <button type="button" className="btn" onClick={() => navigate("/")}>See all stories</button>
+        <p>We couldn't find that chat.</p>
+        <button type="button" className="btn btn-primary" onClick={() => navigate("/")}>See all chats</button>
       </div>
     );
   return <ChatRoom event={event} />;
@@ -49,17 +48,26 @@ function useNow(active: boolean, ms = 1000) {
   return now;
 }
 
+const firstName = (name: string) => name.split(" ")[0];
+
 function ChatRoom({ event }: { event: HistoryEvent }) {
   const [mode, setModeState] = useState<Mode>(initialMode);
   const pb = usePlayback(event.messages, mode);
   const [sheet, setSheet] = useState<Message | null>(null);
+  const [photo, setPhoto] = useState<Message | null>(null);
+  const [info, setInfo] = useState(false);
+  const [modeMenu, setModeMenu] = useState(false);
+  const [sound, setSound] = useState(soundOn);
+
   const members = useMemo(() => new Map(event.members.map((m) => [m.id, m])), [event]);
-  const colorOf = (id: string) => Math.max(0, event.members.findIndex((m) => m.id === id)) % 6;
+  const colorOf = useCallback((id: string) => Math.max(0, event.members.findIndex((m) => m.id === id)) % 6, [event]);
+  const pov = useMemo(() => new Set(event.pov ?? []), [event]);
   const primary = event.clocks[0];
   const tragic = event.tone === "tragic";
 
   const setMode = (m: Mode) => {
     setModeState(m);
+    setModeMenu(false);
     const url = new URL(location.href);
     url.searchParams.set("mode", m);
     history.replaceState(null, "", url);
@@ -71,6 +79,16 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   const visible = event.messages
     .map((msg, index) => ({ msg, index }))
     .filter(({ index }) => index <= readUpTo && (mode !== "highlights" || inSchedule.has(index)));
+
+  // A soft pop for each new message, like a real chat (never in tragic events).
+  const lastPopped = useRef(readUpTo);
+  useEffect(() => {
+    if (readUpTo > lastPopped.current && !tragic) {
+      const m = event.messages[readUpTo];
+      if (m.from !== NARRATOR) pop(pov.has(m.from) ? "out" : "in");
+    }
+    lastPopped.current = readUpTo;
+  }, [readUpTo, event, pov, tragic]);
 
   // History clock: ticks forward from the last message, never past the next one.
   const now = useNow(pb.playing && !pb.done);
@@ -86,7 +104,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   const listRef = useRef<HTMLDivElement>(null);
   const stick = useRef(true);
   const lastTop = useRef(0);
-  const [unseen, setUnseen] = useState(false);
+  const [unseen, setUnseen] = useState(0);
   const onScroll = () => {
     const el = listRef.current;
     if (!el) return;
@@ -95,7 +113,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
     if (el.scrollTop < lastTop.current - 4 && !atBottom) stick.current = false;
     if (atBottom) {
       stick.current = true;
-      setUnseen(false);
+      setUnseen(0);
     }
     lastTop.current = el.scrollTop;
   };
@@ -105,28 +123,62 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     el.scrollTo({ top: el.scrollHeight, behavior: smooth && !reduce ? "smooth" : "auto" });
   }, []);
+  const prevCount = useRef(0);
   useLayoutEffect(() => {
+    const added = visible.length - prevCount.current;
+    prevCount.current = visible.length;
     if (stick.current) scrollToBottom();
-    else setUnseen(true);
+    else if (added > 0) setUnseen((n) => n + added);
   }, [visible.length, pb.typing, pb.done, scrollToBottom]);
 
-  const waitingLong = !pb.done && pb.playing && pb.remainingMs > 15_000;
   const typingMember = pb.typing ? members.get(pb.typing) : undefined;
+  const recording = !!pb.typing && nextMsg?.type === "audio";
+  const waitingLong = !pb.done && pb.playing && pb.remainingMs > 15_000;
+
+  let status: React.ReactNode;
+  if (typingMember) status = <em>{typingMember.name} is {recording ? "recording audio" : "typing"}…</em>;
+  else {
+    // Members appear in the header once they have spoken, so people visibly join the group.
+    const spoken = new Set(visible.map((v) => v.msg.from));
+    const present = event.members.filter((m) => spoken.has(m.id));
+    status = present.length ? present.map((m) => firstName(m.name)).join(", ") : "tap here for group info";
+  }
 
   return (
     <div className={`chat tone-${event.tone}`}>
       <header className="chat-head">
-        <button type="button" className="icon-btn" onClick={() => navigate("/")} aria-label="Back to all stories">
-          <svg viewBox="0 0 24 24" width="22" height="22"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+        <button type="button" className="icon-btn" onClick={() => navigate("/")} aria-label="Back to chats">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z" fill="currentColor" /></svg>
         </button>
-        <div className="chat-title">
-          <h1>{event.title}</h1>
-          <p className="chat-members">
-            {typingMember ? <em>{typingMember.name} is typing…</em> : event.members.map((m) => m.name.split(" ")[0]).join(", ")}
-          </p>
-        </div>
+        <button type="button" className="chat-id" onClick={() => setInfo(true)} aria-label="Group info">
+          {event.icon ? <img className="chat-icon" src={event.icon.src} alt="" /> : <span className="chat-icon" />}
+          <span className="chat-title">
+            <strong>{event.title}</strong>
+            <span className="chat-status">{status}</span>
+          </span>
+        </button>
+        {!tragic && (
+          <button
+            type="button"
+            className="icon-btn"
+            onClick={() => { setSoundOn(!sound); setSound(!sound); }}
+            aria-label={sound ? "Mute message sounds" : "Turn on message sounds"}
+            aria-pressed={sound}
+          >
+            {sound ? (
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 9v6h4l5 4V5L8 9zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z" fill="currentColor" /></svg>
+            ) : (
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 9v6h4l5 4V5L8 9zm12.6 3 2.4-2.4-1.1-1.1-2.4 2.4-2.4-2.4-1.1 1.1 2.4 2.4-2.4 2.4 1.1 1.1 2.4-2.4 2.4 2.4 1.1-1.1z" fill="currentColor" /></svg>
+            )}
+          </button>
+        )}
+        <button type="button" className="icon-btn" onClick={() => setInfo(true)} aria-label="Group info and sources">
+          <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="5" r="2" fill="currentColor" /><circle cx="12" cy="12" r="2" fill="currentColor" /><circle cx="12" cy="19" r="2" fill="currentColor" /></svg>
+        </button>
       </header>
-      <div className="chat-clocks" aria-label="Time in history">
+
+      <div className="pinned" aria-label="Time in history">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden><path d="M16 3l5 5-2 1-3 3 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 3-3z" fill="currentColor" /></svg>
         {event.clocks.map((c) => (
           <span key={c.id} className="clock">
             <span className="clock-label">{c.label}</span>
@@ -135,70 +187,100 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
         ))}
       </div>
 
-      <div className="chat-list" ref={listRef} onScroll={onScroll}>
-        <div className="chat-intro">
-          <p className="chat-intro-date">{event.dateLabel}</p>
-          <p>{event.subtitle}</p>
-          <p className="chat-intro-rule">Every message is from the original record. Tap one to see its source.</p>
-        </div>
-        {visible.map(({ msg }, i) => {
-          const prev = visible[i - 1]?.msg;
-          const newDay = !prev || dayKey(prev.t) !== dayKey(msg.t);
-          const showName = !prev || prev.from !== msg.from || prev.from === NARRATOR || newDay;
-          return (
-            <div key={msg.id} className="msg-wrap">
-              {newDay && <div className="day-pill">{formatDate(msg.t, primary)}</div>}
-              <Bubble msg={msg} member={members.get(msg.from)} colorIndex={colorOf(msg.from)} clock={primary} showName={showName} tragic={tragic} onOpenSource={setSheet} />
+      <div className="chat-body">
+        <div className="chat-list" ref={listRef} onScroll={onScroll}>
+          <div className="system-row">
+            <div className="notice">
+              <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden><path d="M12 2a5 5 0 0 0-5 5v3H6v12h12V10h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3z" fill="currentColor" /></svg>
+              Every message here comes from the original record. Tap any message to see its source. Context comes only from the Narrator.
             </div>
-          );
-        })}
-        {pb.typing && <TypingBubble member={typingMember} colorIndex={colorOf(pb.typing)} />}
-        {pb.done && <EndCard event={event} onRestart={pb.restart} />}
+          </div>
+          {visible.map(({ msg }, i) => {
+            const prev = visible[i - 1]?.msg;
+            const newDay = !prev || dayKey(prev.t) !== dayKey(msg.t);
+            const first = !prev || prev.from !== msg.from || prev.type === "join" || newDay;
+            const mine = pov.has(msg.from);
+            const read = mine && visible.slice(i + 1).some((v) => !pov.has(v.msg.from) && v.msg.from !== NARRATOR);
+            return (
+              <div key={msg.id} className="msg-wrap">
+                {newDay && <div className="system-row"><span className="day-pill">{formatDate(msg.t, primary)}</span></div>}
+                <Bubble
+                  msg={msg}
+                  member={members.get(msg.from)}
+                  colorIndex={colorOf(msg.from)}
+                  clock={primary}
+                  mine={mine}
+                  first={first}
+                  read={read}
+                  onOpen={setSheet}
+                  onImage={setPhoto}
+                />
+              </div>
+            );
+          })}
+          {pb.typing && (
+            <TypingBubble member={typingMember} colorIndex={colorOf(pb.typing)} mine={pov.has(pb.typing)} recording={recording} />
+          )}
+          {pb.done && <EndCard event={event} onRestart={pb.restart} />}
+        </div>
+
+        {unseen > 0 && !pb.done && (
+          <button type="button" className="fab-down" onClick={() => { stick.current = true; setUnseen(0); scrollToBottom(); }} aria-label={`${unseen} new messages`}>
+            <span className="fab-badge">{unseen}</span>
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          </button>
+        )}
+
+        {waitingLong && nextMsg && (
+          <div className="skip-chip" role="status">
+            <span>Next message at {formatOnClock(toMs(nextMsg.t), primary)} · in {formatWait(pb.remainingMs)}</span>
+            <button type="button" onClick={pb.next}>Skip ahead</button>
+          </div>
+        )}
       </div>
 
-      {unseen && !pb.done && (
-        <button type="button" className="unseen-pill" onClick={() => { stick.current = true; setUnseen(false); scrollToBottom(); }}>
-          New messages ↓
-        </button>
-      )}
-
-      {waitingLong && nextMsg && (
-        <div className="skip-chip" role="status">
-          <span>
-            Next message at {formatOnClock(toMs(nextMsg.t), primary)} · in {formatWait(pb.remainingMs)}
-          </span>
-          <button type="button" onClick={pb.next}>Skip ahead</button>
-        </div>
-      )}
-
-      <footer className="controls">
-        <div className="modes" role="radiogroup" aria-label="Playback mode">
-          {MODES.map((m) => (
-            <button key={m.id} type="button" role="radio" aria-checked={mode === m.id} className={mode === m.id ? "on" : ""} onClick={() => setMode(m.id)}>
-              {m.label}
-            </button>
-          ))}
-        </div>
-        <div className="transport">
-          <button type="button" className="icon-btn" onClick={pb.playing ? pb.pause : pb.play} disabled={pb.done} aria-label={pb.playing ? "Pause" : "Play"}>
-            {pb.playing ? (
-              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14M16 5v14" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
-            ) : (
-              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M7 4.5v15l13-7.5z" fill="currentColor" /></svg>
-            )}
+      <footer className="dock">
+        <div className="dock-field">
+          <button type="button" className="dock-btn" onClick={() => setModeMenu(true)} aria-label={`Playback mode: ${modeLabel(mode)}. Change`} aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 6h16M4 12h10M4 18h6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /><circle cx="18" cy="16" r="3.2" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
           </button>
-          <button type="button" className="icon-btn" onClick={pb.next} disabled={pb.done} aria-label="Next message">
-            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 5l9 7-9 7zM18 5v14" fill="currentColor" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" /></svg>
+          <button type="button" className="dock-mode" onClick={() => setModeMenu(true)}>
+            <strong>{modeLabel(mode)}</strong>
+            <span>{pb.done ? "The end" : `${pb.shown} of ${pb.steps.length} · you can only read`}</span>
           </button>
-          <button type="button" className="speed" onClick={() => pb.setSpeed(SPEEDS[(SPEEDS.indexOf(pb.speed) + 1) % SPEEDS.length])} aria-label={`Speed ${pb.speed}x`}>
+          <button
+            type="button"
+            className="dock-btn dock-speed"
+            onClick={() => pb.setSpeed(SPEEDS[(SPEEDS.indexOf(pb.speed) + 1) % SPEEDS.length])}
+            aria-label={`Speed ${pb.speed}x`}
+          >
             {pb.speed}×
           </button>
+          <button type="button" className="dock-btn" onClick={pb.next} disabled={pb.done} aria-label="Next message">
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M5 5.5v13l9-6.5zM16 5.5h2.5v13H16z" fill="currentColor" /></svg>
+          </button>
         </div>
-        <div className="progress" aria-hidden>
-          <span style={{ width: `${(pb.shown / Math.max(1, pb.steps.length)) * 100}%` }} />
-        </div>
+        <button
+          type="button"
+          className="dock-play"
+          onClick={pb.done ? pb.restart : pb.playing ? pb.pause : pb.play}
+          aria-label={pb.done ? "Read again" : pb.playing ? "Pause" : "Play"}
+        >
+          {pb.done ? (
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z" fill="currentColor" /></svg>
+          ) : pb.playing ? (
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor" /></svg>
+          ) : (
+            <svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.1v13.8L19 12z" fill="currentColor" /></svg>
+          )}
+        </button>
       </footer>
 
+      {modeMenu && <ModeSheet mode={mode} onPick={setMode} onClose={() => setModeMenu(false)} />}
+      {info && <GroupInfo event={event} colorOf={colorOf} onClose={() => setInfo(false)} />}
+      {photo && (
+        <Lightbox msg={photo} member={members.get(photo.from)} clock={primary} onClose={() => setPhoto(null)} onInfo={() => { setSheet(photo); setPhoto(null); }} />
+      )}
       {sheet && <SourceSheet msg={sheet} member={members.get(sheet.from)} clocks={event.clocks} onClose={() => setSheet(null)} />}
     </div>
   );
@@ -206,5 +288,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
 
 function formatWait(ms: number) {
   const s = Math.ceil(ms / 1000);
+  if (s >= 86_400) return `${Math.floor(s / 86_400)} d ${Math.floor((s % 86_400) / 3600)} h`;
+  if (s >= 3600) return `${Math.floor(s / 3600)} h ${Math.floor((s % 3600) / 60)} min`;
   return s >= 60 ? `${Math.floor(s / 60)} min ${s % 60} s` : `${s} s`;
 }
