@@ -1,72 +1,123 @@
 import type { Clock, Member, Message } from "../engine/types";
 import { formatTime } from "../engine/clocks";
+import { Avatar } from "./Avatar";
 import { VoiceNote } from "./VoiceNote";
 
 interface Props {
   msg: Message;
   member?: Member;
-  /** Member's position in the event, used to pick a distinct colour. */
   colorIndex: number;
   clock: Clock;
-  /** First bubble in a run from the same sender: show the name. */
-  showName: boolean;
-  tragic: boolean;
-  onOpenSource: (m: Message) => void;
+  /** Sent from the phone we're reading (right side, with ticks). */
+  mine: boolean;
+  /** First in a run from the same sender: tail, name and avatar. */
+  first: boolean;
+  /** For sent messages: someone else has replied since (blue ticks). */
+  read: boolean;
+  onOpen: (m: Message) => void;
+  onImage: (m: Message) => void;
 }
 
-export function Bubble({ msg, member, colorIndex, clock, showName, tragic, onOpenSource }: Props) {
-  const time = formatTime(msg.t, clock, msg.approx);
+function Ticks({ read }: { read: boolean }) {
+  return (
+    <svg className={`ticks${read ? " is-read" : ""}`} viewBox="0 0 16 11" aria-label={read ? "Read" : "Delivered"}>
+      <path d="M11.1 1.1 4.6 7.6 1.9 4.9 1 5.8l3.6 3.6 7.4-7.4z M15 1.1 8.5 7.6l-.9-.9-.9.9 1.8 1.8 7.4-7.4z" fill="currentColor" />
+    </svg>
+  );
+}
 
-  if (msg.from === "narrator") {
+function Meta({ msg, clock, mine, read, overlay = false }: { msg: Message; clock: Clock; mine: boolean; read: boolean; overlay?: boolean }) {
+  return (
+    <span className={`meta${overlay ? " meta-overlay" : ""}`}>
+      {formatTime(msg.t, clock, msg.approx)}
+      {mine && <Ticks read={read} />}
+    </span>
+  );
+}
+
+export function Bubble({ msg, member, colorIndex, clock, mine, first, read, onOpen, onImage }: Props) {
+  if (msg.type === "join" || msg.type === "leave") {
     return (
-      <button type="button" className="narrator" onClick={() => onOpenSource(msg)} aria-label={`Narrator: ${msg.text}`}>
-        <span className="narrator-label">Narrator</span>
-        <span className="narrator-text">{msg.text}</span>
-      </button>
+      <div className="system-row">
+        <button type="button" className="system-pill" onClick={() => onOpen(msg)}>{msg.text}</button>
+      </div>
     );
   }
 
-  if (msg.type === "join" || msg.type === "leave") {
-    return <div className="system-line">{msg.text}</div>;
+  if (msg.from === "narrator") {
+    return (
+      <div className="system-row">
+        <button type="button" className="narrator" onClick={() => (msg.type === "image" ? onImage(msg) : onOpen(msg))}>
+          <span className="narrator-label">Narrator</span>
+          {msg.type === "image" && msg.media && (
+            <img className="narrator-img" src={msg.media.src} alt={msg.media.alt} loading="lazy" />
+          )}
+          <span className="narrator-text">{msg.text}</span>
+        </button>
+      </div>
+    );
   }
 
+  const side = mine ? "out" : "in";
+  const nameColor = `c${colorIndex}`;
+  const isImage = msg.type === "image" && msg.media;
+  const isAudio = msg.type === "audio" && msg.media;
+
   return (
-    <div className={`row${showName ? " row-first" : ""}`}>
-      <div className={`avatar c${colorIndex}`} aria-hidden={!showName} style={{ visibility: showName ? "visible" : "hidden" }}>
-        {member?.initials ?? member?.name.slice(0, 2)}
-      </div>
-      <button type="button" className={`bubble${msg.highlight ? " is-highlight" : ""}`} onClick={() => onOpenSource(msg)}>
-        {showName && (
-          <span className={`sender c${colorIndex}`}>
+    <div className={`row row-${side}${first ? " row-first" : ""}`}>
+      {!mine && <div className="row-avatar">{first && <Avatar member={member} colorIndex={colorIndex} />}</div>}
+      <div
+        role="button"
+        tabIndex={0}
+        className={`bubble bubble-${side}${first ? " has-tail" : ""}${isImage ? " bubble-image" : ""}${isAudio ? " bubble-audio" : ""}`}
+        onClick={() => (isImage ? onImage(msg) : onOpen(msg))}
+        onKeyDown={(e) => e.key === "Enter" && (isImage ? onImage(msg) : onOpen(msg))}
+        aria-label={`${member?.name ?? ""}: ${msg.text ?? msg.media?.alt ?? ""}. Tap for source.`}
+      >
+        {first && !mine && (
+          <span className={`sender ${nameColor}`}>
             {member?.name}
-            {member?.role && <span className="sender-role"> · {member.role}</span>}
+            {member?.role && <span className="sender-role">{member.role}</span>}
           </span>
         )}
-        {msg.type === "image" && msg.media && (
-          <img className="bubble-img" src={msg.media.src} alt={msg.media.alt} loading="lazy" />
+        {isImage && (
+          <span className="img-wrap">
+            <img src={msg.media!.src} alt={msg.media!.alt} loading="lazy" />
+            {!msg.text && <Meta msg={msg} clock={clock} mine={mine} read={read} overlay />}
+          </span>
         )}
-        {msg.type === "audio" && msg.media && <VoiceNote media={msg.media} />}
-        {msg.text && <span className="bubble-text">{msg.text}</span>}
-        <span className="meta">
-          {time}
-          <svg className="ticks" viewBox="0 0 18 12" aria-label="read">
-            <path d="M1 6.5l3.2 3.2L11 2.8M7 9.7l.8.8L15 3" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-          </svg>
-        </span>
-        {!tragic && msg.reactions?.length ? <span className="reactions">{msg.reactions.join(" ")}</span> : null}
-      </button>
+        {isAudio && <VoiceNote media={msg.media!} member={member} colorIndex={colorIndex} />}
+        {msg.text && (
+          <span className={`text${isAudio ? " transcript" : ""}`}>
+            {isAudio && <span className="transcript-label">Transcript · </span>}
+            {msg.text}
+            <span className="meta-spacer" aria-hidden />
+          </span>
+        )}
+        {(msg.text || !isImage) && <Meta msg={msg} clock={clock} mine={mine} read={read} />}
+      </div>
     </div>
   );
 }
 
-export function TypingBubble({ member, colorIndex }: { member?: Member; colorIndex: number }) {
+export function TypingBubble({ member, colorIndex, mine, recording }: { member?: Member; colorIndex: number; mine: boolean; recording: boolean }) {
+  const side = mine ? "out" : "in";
   return (
-    <div className="row row-first typing-row" aria-live="polite">
-      <div className={`avatar c${colorIndex}`} aria-hidden>{member?.initials}</div>
-      <div className="bubble typing" aria-label={`${member?.name ?? "Someone"} is typing`}>
-        <span className="dot" />
-        <span className="dot" />
-        <span className="dot" />
+    <div className={`row row-${side} row-first typing-row`} aria-live="polite">
+      {!mine && <div className="row-avatar"><Avatar member={member} colorIndex={colorIndex} /></div>}
+      <div className={`bubble bubble-${side} has-tail typing`} aria-label={`${member?.name ?? "Someone"} is ${recording ? "recording audio" : "typing"}`}>
+        {recording ? (
+          <span className="recording">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-2.1a7 7 0 0 0 6-6.9z" fill="currentColor" /></svg>
+            recording…
+          </span>
+        ) : (
+          <>
+            <span className="dot" />
+            <span className="dot" />
+            <span className="dot" />
+          </>
+        )}
       </div>
     </div>
   );

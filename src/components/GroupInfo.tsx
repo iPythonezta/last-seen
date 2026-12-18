@@ -1,0 +1,55 @@
+import type { HistoryEvent } from "../engine/types";
+import { Avatar } from "./Avatar";
+
+/** Group info screen: who is in the chat, whose phone we're reading, and the sources. */
+export function GroupInfo({ event, colorOf, onClose }: { event: HistoryEvent; colorOf: (id: string) => number; onClose: () => void }) {
+  return (
+    <div className="sheet-backdrop" onClick={onClose}>
+      <div className="sheet group-info" role="dialog" aria-modal="true" aria-label="Group info" onClick={(e) => e.stopPropagation()}>
+        <div className="sheet-handle" aria-hidden />
+        <div className="gi-head">
+          {event.icon && <img className="gi-icon" src={event.icon.src} alt={event.icon.alt} />}
+          <h2>{event.title}</h2>
+          <p>Group · {event.members.length} members · {event.dateLabel}</p>
+        </div>
+        <p className="gi-desc">{event.subtitle}</p>
+        {event.povLabel && <p className="gi-pov">{event.povLabel}</p>}
+        <h3 className="sheet-h">{event.members.length} members</h3>
+        <ul className="gi-members">
+          {event.members.map((m) => (
+            <li key={m.id}>
+              <Avatar member={m} colorIndex={colorOf(m.id)} size={42} />
+              <span>
+                <strong>{m.name}{event.pov?.includes(m.id) && <em className="gi-you"> · phone we're reading</em>}</strong>
+                <small>{m.role}</small>
+              </span>
+            </li>
+          ))}
+          <li>
+            <span className="avatar avatar-initials narrator-avatar" style={{ width: 42, height: 42 }} aria-hidden>N</span>
+            <span>
+              <strong>Narrator</strong>
+              <small>Context written by the Last Seen team. Never put in anyone's mouth.</small>
+            </span>
+          </li>
+        </ul>
+        <h3 className="sheet-h">How this chat was made</h3>
+        <p className="gi-rule">
+          Every message from a real person is taken from the original record and links back to it. We may shorten a
+          line (marked “…”) or fix an obvious scanning error, but we never add or change words. Times we had to
+          estimate are marked with ~. Profile photos are period portraits, credited in each source.
+        </p>
+        <h3 className="sheet-h">Sources</h3>
+        <ul className="gi-sources">
+          {event.sources.map((s) => (
+            <li key={s.url}>
+              <a href={s.url} target="_blank" rel="noreferrer">{s.title}</a>
+              <small>{s.ref}</small>
+            </li>
+          ))}
+        </ul>
+        <button type="button" className="sheet-close" onClick={onClose}>Close</button>
+      </div>
+    </div>
+  );
+}
