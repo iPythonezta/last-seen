@@ -103,7 +103,7 @@ a { color: var(--accent); }
 .chat {
   height: 100dvh;
   display: grid;
-  grid-template-rows: auto 1fr auto;
+  grid-template-rows: auto auto 1fr auto;
   max-width: 720px;
   margin: 0 auto;
   background: var(--bg);
@@ -119,7 +119,7 @@ a { color: var(--accent); }
 }
 .chat-head {
   display: grid;
-  grid-template-columns: 44px 1fr auto;
+  grid-template-columns: 44px 1fr;
   align-items: center;
   gap: 8px;
   padding: calc(8px + var(--safe-t)) 12px 8px 6px;
@@ -147,8 +147,15 @@ a { color: var(--accent); }
   text-overflow: ellipsis;
 }
 .chat-members em { color: var(--accent); font-style: normal; }
-.chat-clocks { display: grid; gap: 2px; text-align: right; }
-.clock { display: grid; line-height: 1.1; }
+.chat-clocks {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  padding: 6px 12px;
+  background: var(--bg-2);
+  border-bottom: 1px solid var(--line-2);
+}
+.clock { display: inline-flex; align-items: baseline; gap: 6px; line-height: 1.2; }
 .clock-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-3); }
 .clock-time { font-family: var(--font-mono); font-size: 13px; color: var(--ink); font-variant-numeric: tabular-nums; }
 
@@ -478,5 +485,4 @@ a { color: var(--accent); }
 
 @media (max-width: 380px) {
   .modes button { font-size: 13px; }
-  .chat-clocks .clock:nth-child(n + 2) { display: none; }
 }

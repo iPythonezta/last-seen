@@ -14,7 +14,7 @@ export interface Step {
 
 export const FIRST_WAIT_MS = 700;
 export const MIN_READ_MS = 1200;
-export const MAX_READ_MS = 7000;
+export const MAX_READ_MS = 6000;
 export const CATCHUP_MAX_GAP_MS = 6000;
 /** Catch up: 1 minute of reading = 1 hour of history. */
 export const CATCHUP_RATE = 60;
@@ -26,7 +26,7 @@ export function readMs(m: Message): number {
   if (m.type === "image") return 2800;
   if (m.type === "audio") return Math.min(MAX_READ_MS, Math.max(MIN_READ_MS, (m.media?.durationSec ?? 3) * 1000));
   const n = (m.text ?? "").split(/\s+/).filter(Boolean).length;
-  return Math.min(MAX_READ_MS, Math.max(MIN_READ_MS, (n / 4) * 1000));
+  return Math.min(MAX_READ_MS, Math.max(MIN_READ_MS, (n / 5) * 1000)); // ~300 words a minute
 }
 
 function typingFor(m: Message, waitMs: number): number {

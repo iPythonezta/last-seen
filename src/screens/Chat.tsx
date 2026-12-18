@@ -54,6 +54,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   const pb = usePlayback(event.messages, mode);
   const [sheet, setSheet] = useState<Message | null>(null);
   const members = useMemo(() => new Map(event.members.map((m) => [m.id, m])), [event]);
+  const colorOf = (id: string) => Math.max(0, event.members.findIndex((m) => m.id === id)) % 6;
   const primary = event.clocks[0];
   const tragic = event.tone === "tragic";
 
@@ -84,12 +85,19 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   // Stick to the bottom unless the reader scrolled up.
   const listRef = useRef<HTMLDivElement>(null);
   const stick = useRef(true);
+  const lastTop = useRef(0);
   const [unseen, setUnseen] = useState(false);
   const onScroll = () => {
     const el = listRef.current;
     if (!el) return;
-    stick.current = el.scrollHeight - el.scrollTop - el.clientHeight < 80;
-    if (stick.current) setUnseen(false);
+    const atBottom = el.scrollHeight - el.scrollTop - el.clientHeight < 80;
+    // Programmatic scrolls only go down; an upward scroll means the reader is looking back.
+    if (el.scrollTop < lastTop.current - 4 && !atBottom) stick.current = false;
+    if (atBottom) {
+      stick.current = true;
+      setUnseen(false);
+    }
+    lastTop.current = el.scrollTop;
   };
   const scrollToBottom = useCallback((smooth = true) => {
     const el = listRef.current;
@@ -117,15 +125,15 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
             {typingMember ? <em>{typingMember.name} is typing…</em> : event.members.map((m) => m.name.split(" ")[0]).join(", ")}
           </p>
         </div>
-        <div className="chat-clocks" aria-label="Time in history">
-          {event.clocks.map((c) => (
-            <span key={c.id} className="clock">
-              <span className="clock-label">{c.label}</span>
-              <span className="clock-time">{formatOnClock(historyMs, c, true)}</span>
-            </span>
-          ))}
-        </div>
       </header>
+      <div className="chat-clocks" aria-label="Time in history">
+        {event.clocks.map((c) => (
+          <span key={c.id} className="clock">
+            <span className="clock-label">{c.label}</span>
+            <span className="clock-time">{formatOnClock(historyMs, c, true)}</span>
+          </span>
+        ))}
+      </div>
 
       <div className="chat-list" ref={listRef} onScroll={onScroll}>
         <div className="chat-intro">
@@ -140,11 +148,11 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
           return (
             <div key={msg.id} className="msg-wrap">
               {newDay && <div className="day-pill">{formatDate(msg.t, primary)}</div>}
-              <Bubble msg={msg} member={members.get(msg.from)} clock={primary} showName={showName} tragic={tragic} onOpenSource={setSheet} />
+              <Bubble msg={msg} member={members.get(msg.from)} colorIndex={colorOf(msg.from)} clock={primary} showName={showName} tragic={tragic} onOpenSource={setSheet} />
             </div>
           );
         })}
-        {pb.typing && <TypingBubble member={typingMember} />}
+        {pb.typing && <TypingBubble member={typingMember} colorIndex={colorOf(pb.typing)} />}
         {pb.done && <EndCard event={event} onRestart={pb.restart} />}
       </div>
 

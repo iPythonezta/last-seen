@@ -5,6 +5,8 @@ import { VoiceNote } from "./VoiceNote";
 interface Props {
   msg: Message;
   member?: Member;
+  /** Member's position in the event, used to pick a distinct colour. */
+  colorIndex: number;
   clock: Clock;
   /** First bubble in a run from the same sender: show the name. */
   showName: boolean;
@@ -12,9 +14,8 @@ interface Props {
   onOpenSource: (m: Message) => void;
 }
 
-export function Bubble({ msg, member, clock, showName, tragic, onOpenSource }: Props) {
+export function Bubble({ msg, member, colorIndex, clock, showName, tragic, onOpenSource }: Props) {
   const time = formatTime(msg.t, clock, msg.approx);
-  const colorIndex = member ? hash(member.id) % 6 : 0;
 
   if (msg.from === "narrator") {
     return (
@@ -58,16 +59,10 @@ export function Bubble({ msg, member, clock, showName, tragic, onOpenSource }: P
   );
 }
 
-function hash(s: string) {
-  let h = 0;
-  for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  return h;
-}
-
-export function TypingBubble({ member }: { member?: Member }) {
+export function TypingBubble({ member, colorIndex }: { member?: Member; colorIndex: number }) {
   return (
     <div className="row row-first typing-row" aria-live="polite">
-      <div className="avatar ghost" aria-hidden>{member?.initials}</div>
+      <div className={`avatar c${colorIndex}`} aria-hidden>{member?.initials}</div>
       <div className="bubble typing" aria-label={`${member?.name ?? "Someone"} is typing`}>
         <span className="dot" />
         <span className="dot" />
