@@ -20,7 +20,7 @@ export function GroupInfo({ event, colorOf, onClose }: { event: HistoryEvent; co
             <li key={m.id}>
               <Avatar member={m} colorIndex={colorOf(m.id)} size={42} />
               <span>
-                <strong>{m.name}{event.pov?.includes(m.id) && <em className="gi-you"> · phone we're reading</em>}</strong>
+                <strong>{m.name}{event.pov?.includes(m.id) && <em className="gi-you"> · shown as sent</em>}</strong>
                 <small>{m.role}</small>
               </span>
             </li>

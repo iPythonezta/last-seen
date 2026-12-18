@@ -38,7 +38,8 @@ function media(file: string, alt: string, caption?: string, durationSec?: number
   if (!c) throw new Error(`No credit for ${file}`);
   return {
     src: `/media/apollo13/${file}`, alt, caption, durationSec,
-    credit: `${c.artist || "NASA"}, via Wikimedia Commons`, license: c.license, sourceUrl: c.page,
+    // Commons' "artist" field often names the uploader; the photographer is NASA (or a named crew member).
+    credit: `${/Swigert/.test(c.artist) ? "Jack Swigert / NASA" : "NASA"}, via Wikimedia Commons`, license: c.license, sourceUrl: c.page,
   };
 }
 const photoSource = (file: string, ref: string): Source => ({ title: credits[file].title.replace(/^File:/, ""), ref, url: credits[file].page });

@@ -141,7 +141,11 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
     // Members appear in the header once they have spoken, so people visibly join the group.
     const spoken = new Set(visible.map((v) => v.msg.from));
     const present = event.members.filter((m) => spoken.has(m.id));
-    status = present.length ? present.map((m) => firstName(m.name)).join(", ") : "tap here for group info";
+    const firsts = present.map((m) => firstName(m.name));
+    // Two people with the same first name (Jack Swigert, Jack Lousma) get a last initial.
+    const label = (name: string, i: number) =>
+      firsts.filter((f) => f === firsts[i]).length > 1 ? `${firsts[i]} ${name.split(" ").at(-1)?.[0] ?? ""}.` : firsts[i];
+    status = present.length ? present.map((m, i) => label(m.name, i)).join(", ") : "tap here for group info";
   }
 
   return (
