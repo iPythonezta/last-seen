@@ -1,7 +1,7 @@
 import { useRoute, navigate } from "./lib/router";
 import { useWide } from "./lib/useWide";
 import { library } from "./lib/events";
-import { useFinished } from "./lib/progress";
+import { unreadOf, useProgress } from "./lib/progress";
 import { Library } from "./screens/Library";
 import { Chat } from "./screens/Chat";
 import { ThemeToggle } from "./components/ThemeToggle";
@@ -15,8 +15,8 @@ function share() {
 }
 
 function WebEmpty() {
-  const finished = useFinished();
-  const next = library.find((e) => !finished.includes(e.slug)) ?? library[0];
+  const progress = useProgress();
+  const next = library.find((e) => unreadOf(e.slug, e.messageCount, progress) > 0) ?? library[0];
   return (
     <div className="web-empty">
       <div className="web-actions">
@@ -25,7 +25,7 @@ function WebEmpty() {
             <span className="web-action-icon">
               <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M8 5.1v13.8L19 12z" fill="currentColor" /></svg>
             </span>
-            Start reading
+            {next && progress[next.slug] ? "Continue reading" : "Start reading"}
           </button>
         )}
         <button type="button" className="web-action" onClick={share}>
@@ -50,8 +50,8 @@ function WebEmpty() {
 }
 
 function Rail() {
-  const finished = useFinished();
-  const unread = library.filter((e) => !finished.includes(e.slug)).length;
+  const progress = useProgress();
+  const unread = library.filter((e) => unreadOf(e.slug, e.messageCount, progress) > 0).length;
   return (
     <nav className="rail" aria-label="App">
       <button type="button" className="rail-btn is-on" onClick={() => navigate("/")} aria-label={`Chats, ${unread} unread`} title="Chats">

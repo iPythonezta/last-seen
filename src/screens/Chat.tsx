@@ -14,14 +14,15 @@ import { GroupInfo } from "../components/GroupInfo";
 import { ModeSheet, modeLabel } from "../components/ModeSheet";
 import { EndCard } from "./EndCard";
 import { ThemeToggle } from "../components/ThemeToggle";
-import { markFinished } from "../lib/progress";
+import { clearProgress, getProgress, saveProgress } from "../lib/progress";
+import { ContactInfo } from "../components/ContactInfo";
 
 // Cycle order when tapping the speed button.
 const SPEEDS = [1, 2, 4, 0.5];
 
-function initialMode(): Mode {
+function initialMode(saved?: Mode): Mode {
   const m = new URLSearchParams(location.search).get("mode");
-  return m === "live" || m === "highlights" ? m : "catchup";
+  return m === "live" || m === "highlights" || m === "catchup" ? m : saved ?? "catchup";
 }
 
 export function Chat({ slug }: { slug: string }) {
@@ -54,8 +55,12 @@ function useNow(active: boolean, ms = 1000) {
 const firstName = (name: string) => name.split(" ")[0];
 
 function ChatRoom({ event }: { event: HistoryEvent }) {
-  const [mode, setModeState] = useState<Mode>(initialMode);
-  const pb = usePlayback(event.messages, mode);
+  // Pick up where the reader left off on this device.
+  const [saved] = useState(() => getProgress(event.slug));
+  const [resumeIndex] = useState(() => (saved?.lastId ? event.messages.findIndex((m) => m.id === saved.lastId) : -1));
+  const [mode, setModeState] = useState<Mode>(() => initialMode(saved?.mode));
+  const pb = usePlayback(event.messages, mode, resumeIndex);
+  const [profile, setProfile] = useState<string | null>(null);
   const [sheet, setSheet] = useState<Message | null>(null);
   const [photo, setPhoto] = useState<Message | null>(null);
   const [info, setInfo] = useState(false);
@@ -95,8 +100,20 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
 
   // History clock: ticks forward from the last message, never past the next one.
   useEffect(() => {
-    if (pb.done) markFinished(event.slug);
-  }, [pb.done, event.slug]);
+    saveProgress(event.slug, {
+      lastId: pb.readIndex >= 0 ? event.messages[pb.readIndex].id : null,
+      read: pb.readIndex + 1,
+      finished: pb.done,
+      mode,
+    });
+  }, [pb.readIndex, pb.done, mode, event]);
+
+  const restart = () => {
+    clearProgress(event.slug);
+    pb.restart();
+  };
+  // Mark where the reader left off when we resumed part-way through.
+  const resumedMid = resumeIndex >= 0 && !saved?.finished;
 
   const now = useNow(pb.playing && !pb.done);
   const lastMsg = visible[visible.length - 1]?.msg ?? event.messages[0];
@@ -207,7 +224,15 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
               Every message here comes from the original record. Tap any message to see its source. Context comes only from the Narrator.
             </div>
           </div>
-          {visible.map(({ msg }, i) => {
+          {event.viewer && (
+            <div className="system-row">
+              <button type="button" className="viewer-pill" onClick={() => setInfo(true)}>
+                {event.viewer.avatar && <img src={event.viewer.avatar.src} alt="" width={20} height={20} />}
+                <span>You're reading as <strong>{event.viewer.name}</strong>. Their messages appear on the right, as sent.</span>
+              </button>
+            </div>
+          )}
+          {visible.map(({ msg, index }, i) => {
             const prev = visible[i - 1]?.msg;
             const newDay = !prev || dayKey(prev.t) !== dayKey(msg.t);
             const first = !prev || prev.from !== msg.from || prev.type === "join" || newDay;
@@ -215,6 +240,9 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
             const read = mine && visible.slice(i + 1).some((v) => !pov.has(v.msg.from) && v.msg.from !== NARRATOR);
             return (
               <div key={msg.id} className="msg-wrap">
+                {resumedMid && index > resumeIndex && (visible[i - 1]?.index ?? -1) <= resumeIndex && (
+                  <div className="system-row"><span className="unread-divider">You left off here</span></div>
+                )}
                 {newDay && <div className="system-row"><span className="day-pill">{formatDate(msg.t, primary)}</span></div>}
                 <Bubble
                   msg={msg}
@@ -226,6 +254,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
                   read={read}
                   onOpen={setSheet}
                   onImage={setPhoto}
+                  onProfile={setProfile}
                 />
               </div>
             );
@@ -233,7 +262,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
           {pb.typing && (
             <TypingBubble member={typingMember} colorIndex={colorOf(pb.typing)} mine={pov.has(pb.typing)} recording={recording} />
           )}
-          {pb.done && <EndCard event={event} onRestart={pb.restart} />}
+          {pb.done && <EndCard event={event} onRestart={restart} />}
         </div>
 
         {unseen > 0 && !pb.done && (
@@ -258,7 +287,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
           </button>
           <button type="button" className="dock-mode" onClick={() => setModeMenu(true)}>
             <strong>{modeLabel(mode)}</strong>
-            <span>{pb.done ? "The end" : `${pb.shown} of ${pb.steps.length} · you can only read`}</span>
+            <span>{pb.done ? "The end" : `${event.viewer ? `Reading as ${event.viewer.name}` : "Read only"} · ${pb.shown} of ${pb.steps.length}`}</span>
           </button>
           <button
             type="button"
@@ -275,7 +304,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
         <button
           type="button"
           className="dock-play"
-          onClick={pb.done ? pb.restart : pb.playing ? pb.pause : pb.play}
+          onClick={pb.done ? restart : pb.playing ? pb.pause : pb.play}
           aria-label={pb.done ? "Read again" : pb.playing ? "Pause" : "Play"}
         >
           {pb.done ? (
@@ -289,7 +318,16 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
       </footer>
 
       {modeMenu && <ModeSheet mode={mode} onPick={setMode} onClose={() => setModeMenu(false)} />}
-      {info && <GroupInfo event={event} colorOf={colorOf} onClose={() => setInfo(false)} />}
+      {info && <GroupInfo event={event} colorOf={colorOf} onClose={() => setInfo(false)} onProfile={(id) => { setInfo(false); setProfile(id); }} />}
+      {profile && members.get(profile) && (
+        <ContactInfo
+          member={members.get(profile)!}
+          colorIndex={colorOf(profile)}
+          messageCount={event.messages.filter((m) => m.from === profile).length}
+          sentByViewer={pov.has(profile)}
+          onClose={() => setProfile(null)}
+        />
+      )}
       {photo && (
         <Lightbox msg={photo} member={members.get(photo.from)} clock={primary} onClose={() => setPhoto(null)} onInfo={() => { setSheet(photo); setPhoto(null); }} />
       )}

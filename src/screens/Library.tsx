@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { library } from "../lib/events";
 import { navigate } from "../lib/router";
-import { useFinished } from "../lib/progress";
+import { unreadOf, useProgress } from "../lib/progress";
 import type { EventSummary } from "../engine/types";
 import { ThemeToggle } from "../components/ThemeToggle";
 
@@ -12,11 +12,11 @@ function open(slug: string) {
   navigate(`/e/${slug}`);
 }
 
-function ChatRow({ e, active, unread }: { e: EventSummary; active: boolean; unread: boolean }) {
+function ChatRow({ e, active, unread }: { e: EventSummary; active: boolean; unread: number }) {
   return (
     <li>
       <a
-        className={`chat-row${active ? " is-active" : ""}${unread ? " is-unread" : ""}`}
+        className={`chat-row${active ? " is-active" : ""}${unread > 0 ? " is-unread" : ""}`}
         aria-current={active ? "page" : undefined}
         href={`/e/${e.slug}`}
         onClick={(ev) => {
@@ -41,7 +41,7 @@ function ChatRow({ e, active, unread }: { e: EventSummary; active: boolean; unre
                 e.subtitle
               )}
             </span>
-            {unread && <span className="row-badge" aria-label={`${e.messageCount} unread messages`}>{e.messageCount}</span>}
+            {unread > 0 && <span className="row-badge" aria-label={`${unread} unread messages`}>{unread}</span>}
           </span>
         </span>
       </a>
@@ -50,7 +50,8 @@ function ChatRow({ e, active, unread }: { e: EventSummary; active: boolean; unre
 }
 
 export function Library({ activeSlug }: { activeSlug?: string }) {
-  const finished = useFinished();
+  const progress = useProgress();
+  const unread = (e: EventSummary) => unreadOf(e.slug, e.messageCount, progress);
   const [q, setQ] = useState("");
   const [filter, setFilter] = useState<Filter>("all");
   const [banner, setBanner] = useState(() => {
@@ -69,11 +70,11 @@ export function Library({ activeSlug }: { activeSlug?: string }) {
     }
   };
 
-  const unreadCount = library.filter((e) => !finished.includes(e.slug)).length;
+  const unreadCount = library.filter((e) => unread(e) > 0).length;
   const needle = q.trim().toLowerCase();
   const rows = library.filter((e) => {
-    if (filter === "unread" && finished.includes(e.slug)) return false;
-    if (filter === "read" && !finished.includes(e.slug)) return false;
+    if (filter === "unread" && unread(e) === 0) return false;
+    if (filter === "read" && unread(e) > 0) return false;
     return !needle || `${e.title} ${e.subtitle} ${e.dateLabel}`.toLowerCase().includes(needle);
   });
 
@@ -127,7 +128,7 @@ export function Library({ activeSlug }: { activeSlug?: string }) {
           </p>
         ) : (
           <ul className="chat-rows">
-            {rows.map((e) => <ChatRow key={e.slug} e={e} active={e.slug === activeSlug} unread={!finished.includes(e.slug)} />)}
+            {rows.map((e) => <ChatRow key={e.slug} e={e} active={e.slug === activeSlug} unread={unread(e)} />)}
           </ul>
         )}
         <p className="lib-lock">
