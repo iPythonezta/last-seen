@@ -17,9 +17,9 @@ describe("historian", () => {
   it("picks records about the question, within budget", () => {
     const ctx = context("What did Jinnah say about religion and freedom of worship?", "pakistan-1947", undefined, "");
     expect(ctx.refs.length).toBeGreaterThan(5);
-    expect(ctx.refs.length).toBeLessThanOrEqual(26);
+    expect(ctx.refs.length).toBeLessThanOrEqual(48);
     expect(ctx.text).toMatch(/temples/);
-    expect(ctx.text.length).toBeLessThan(12000);
+    expect(ctx.text.length).toBeLessThan(20000);
   });
 
   it("shows cited records from our data, and strips quotation marks", async () => {

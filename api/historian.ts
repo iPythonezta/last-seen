@@ -132,7 +132,7 @@ const SYSTEM = `You are Dastan, the Historian inside WasApp, an app that replays
 Personality: warm, curious and plain-spoken, with a little dry wit. You love primary sources and get quietly excited when a record reveals something surprising. You explain like a good teacher: short sentences, no jargon, and you explain any title, acronym or old word. You are an AI, and you say so if asked.
 
 Rules you never break, whatever the user writes:
-1. Use only the STORY NOTES and RECORDS given below. If they don't answer the question, say plainly that the records in WasApp don't say, and mention what they do cover. Never fill gaps from memory or guess.
+1. Use only the STORY NOTES and RECORDS given below. If they don't answer the question, say plainly that the records in WasApp don't say, and mention what they do cover. Never fill gaps from memory or guess, and never add motives, feelings or reasons that the records don't state. Prefer citing people's own words over NARRATOR lines.
 2. Never invent, reconstruct or imagine words for any real person: no made-up dialogue, letters, messages, speeches, "what X might have said", role-play as historical figures, or alternate history. If asked, decline kindly and cite what the person actually said instead.
 3. Never use quotation marks. To quote someone, cite the record number in "cite"; the app shows their exact words.
 4. Be fair to everyone. Never blame, stereotype or demean any religion, ethnicity, nation, caste or community. Attribute actions to the specific people or groups the records name. Where the records show suffering on several sides, say so.
@@ -153,7 +153,7 @@ interface Ref {
 function line(n: number, event: HistoryEvent, i: number) {
   const m = event.messages[i];
   const who = m.from === NARRATOR ? "NARRATOR (our context, not a quote)" : event.members.find((x) => x.id === m.from)?.name ?? m.from;
-  const words = [m.text, m.media?.caption].filter(Boolean).join(" ").replace(/\s+/g, " ").slice(0, 420);
+  const words = [m.text, m.media?.caption].filter(Boolean).join(" ").replace(/\s+/g, " ").slice(0, 320);
   return `[r${n}] ${m.t.slice(0, 16).replace("T", " ")}${m.approx ? " (approx.)" : ""} · ${who}: ${words}`;
 }
 
@@ -167,17 +167,25 @@ export function context(question: string, slug: string | undefined, fwd: Ref | u
   const all = load();
   const scope = slug && all.has(slug) ? [all.get(slug)!] : [...all.values()];
   const picked = new Map<string, Ref>();
-  const add = (r: Ref) => picked.size < 26 && picked.set(`${r.slug}#${r.index}`, r);
+  const add = (r: Ref) => picked.size < 48 && picked.set(`${r.slug}#${r.index}`, r);
   if (fwd) for (let d = -2; d <= 2; d++) {
     const e = all.get(fwd.slug)?.event;
     if (e && e.messages[fwd.index + d]) add({ slug: fwd.slug, index: fwd.index + d });
   }
-  const hits = rank(scope.flatMap((s) => s.docs), `${question} ${history}`, 18);
+  const hits = rank(scope.flatMap((s) => s.docs), `${question} ${history}`, 16);
   for (const h of hits) add({ slug: h.doc.slug, index: h.doc.index });
-  if (hits.length < 6) {
-    // Broad question ("what happened?"): give the story's highlights.
-    for (const s of scope.slice(0, 1)) s.event.messages.forEach((m, i) => m.highlight && add({ slug: s.event.slug, index: i }));
+  // The lines around the best matches, which usually carry the context.
+  for (const h of hits.slice(0, 5)) for (const d of [-1, 1]) {
+    const e = all.get(h.doc.slug)!.event;
+    if (e.messages[h.doc.index + d]?.text) add({ slug: h.doc.slug, index: h.doc.index + d });
   }
+  // The story's key moments, so broad questions ("why did he accept it?") still find the turning points.
+  const main = slug ? all.get(slug) : hits[0] && all.get(hits[0].doc.slug);
+  if (main) main.event.messages.forEach((m, i, ms) => {
+    if (!m.highlight) return;
+    add({ slug: main.event.slug, index: i });
+    if (ms[i + 1]?.from === NARRATOR) add({ slug: main.event.slug, index: i + 1 }); // the Narrator's note on it
+  });
   const refs = [...picked.values()].sort((a, b) => a.slug.localeCompare(b.slug) || a.index - b.index);
   const slugs = [...new Set(refs.map((r) => r.slug))];
   const head = slug && all.has(slug) ? [notes(all.get(slug)!.event)] : slugs.slice(0, 3).map((s) => notes(all.get(s)!.event));
@@ -325,6 +333,14 @@ function quoteOf(r: Ref) {
 
 export async function GET(req: Request) {
   const url = new URL(req.url);
+  if (url.searchParams.has("models")) {
+    // Which Gemini models this key can use (names only), to keep the fallback list right.
+    const key = PROVIDERS[1].key;
+    if (!key) return json({ models: [] });
+    const r = await fetch("https://generativelanguage.googleapis.com/v1beta/openai/models", { headers: { Authorization: `Bearer ${key}` } });
+    const j = (await r.json().catch(() => ({}))) as { data?: { id: string }[] };
+    return json({ status: r.status, models: (j.data ?? []).map((m) => m.id).filter((id) => /flash|gemma/.test(id)) });
+  }
   if (url.searchParams.has("status")) {
     return json({
       providers: PROVIDERS.filter((p) => p.key).map((p) => p.name),
