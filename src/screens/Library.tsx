@@ -1,25 +1,33 @@
+import { useState } from "react";
 import { library } from "../lib/events";
 import { navigate } from "../lib/router";
-import { useState } from "react";
+import { useFinished } from "../lib/progress";
 import type { EventSummary } from "../engine/types";
 import { ThemeToggle } from "../components/ThemeToggle";
 
-function ChatRow({ e, active }: { e: EventSummary; active: boolean }) {
+type Filter = "all" | "unread" | "read";
+const BANNER_KEY = "lastseen-banner-closed";
+
+function open(slug: string) {
+  navigate(`/e/${slug}`);
+}
+
+function ChatRow({ e, active, unread }: { e: EventSummary; active: boolean; unread: boolean }) {
   return (
     <li>
       <a
-        className={`chat-row${active ? " is-active" : ""}`}
+        className={`chat-row${active ? " is-active" : ""}${unread ? " is-unread" : ""}`}
         aria-current={active ? "page" : undefined}
         href={`/e/${e.slug}`}
         onClick={(ev) => {
           ev.preventDefault();
-          navigate(`/e/${e.slug}`);
+          open(e.slug);
         }}
       >
         {e.iconSrc ? <img className="row-icon" src={e.iconSrc} alt="" /> : <span className="row-icon" aria-hidden />}
         <span className="row-main">
           <span className="row-top">
-            <strong className="row-title">{e.title}</strong>
+            <span className="row-title">{e.title}</span>
             <span className="row-date">{e.dateLabel}</span>
           </span>
           <span className="row-bottom">
@@ -33,7 +41,7 @@ function ChatRow({ e, active }: { e: EventSummary; active: boolean }) {
                 e.subtitle
               )}
             </span>
-            <span className="row-badge" aria-label={`${e.messageCount} messages`}>{e.messageCount}</span>
+            {unread && <span className="row-badge" aria-label={`${e.messageCount} unread messages`}>{e.messageCount}</span>}
           </span>
         </span>
       </a>
@@ -42,42 +50,89 @@ function ChatRow({ e, active }: { e: EventSummary; active: boolean }) {
 }
 
 export function Library({ activeSlug }: { activeSlug?: string }) {
+  const finished = useFinished();
   const [q, setQ] = useState("");
+  const [filter, setFilter] = useState<Filter>("all");
+  const [banner, setBanner] = useState(() => {
+    try {
+      return localStorage.getItem(BANNER_KEY) !== "1";
+    } catch {
+      return true;
+    }
+  });
+  const closeBanner = () => {
+    setBanner(false);
+    try {
+      localStorage.setItem(BANNER_KEY, "1");
+    } catch {
+      /* ignore */
+    }
+  };
+
+  const unreadCount = library.filter((e) => !finished.includes(e.slug)).length;
   const needle = q.trim().toLowerCase();
-  const rows = needle
-    ? library.filter((e) => `${e.title} ${e.subtitle} ${e.dateLabel}`.toLowerCase().includes(needle))
-    : library;
+  const rows = library.filter((e) => {
+    if (filter === "unread" && finished.includes(e.slug)) return false;
+    if (filter === "read" && !finished.includes(e.slug)) return false;
+    return !needle || `${e.title} ${e.subtitle} ${e.dateLabel}`.toLowerCase().includes(needle);
+  });
+
+  const chip = (f: Filter, label: string, count?: number) => (
+    <button type="button" className={`chip${filter === f ? " is-on" : ""}`} aria-pressed={filter === f} onClick={() => setFilter(f)}>
+      {label}
+      {count ? <span className="chip-count">{count}</span> : null}
+    </button>
+  );
+
   return (
     <div className="library">
       <header className="lib-bar">
-        <div className="lib-brand">
-          <h1>Last Seen</h1>
-          <p>History, replayed as a group chat</p>
-        </div>
+        <h1>Last Seen</h1>
         <ThemeToggle />
       </header>
+
       <div className="lib-search">
         <label className="search-field">
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden><path d="M10.5 4a6.5 6.5 0 0 1 5.2 10.4l4.4 4.4-1.4 1.4-4.4-4.4A6.5 6.5 0 1 1 10.5 4zm0 2a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9z" fill="currentColor" /></svg>
           <input type="search" value={q} onChange={(ev) => setQ(ev.target.value)} placeholder="Search chats" aria-label="Search chats" />
         </label>
-      </div>
-      <main className="lib-main">
-        <div className="lib-intro">
-          <p>
-            Join a group chat that happened decades ago. Messages arrive when they were really sent, in the words of
-            the people who were there. You can read along, but you can't change what happens.
-          </p>
+        <div className="chips" role="group" aria-label="Filter chats">
+          {chip("all", "All")}
+          {chip("unread", "Unread", unreadCount)}
+          {chip("read", "Read")}
         </div>
+      </div>
+
+      <main className="lib-main">
+        {banner && (
+          <div className="lib-banner">
+            <span className="lib-banner-icon" aria-hidden>
+              <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2a5 5 0 0 0-5 5v3H6v12h12V10h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3z" fill="currentColor" /></svg>
+            </span>
+            <div className="lib-banner-text">
+              <strong>Group chats from history</strong>
+              <p>
+                Messages arrive when they were really sent, in the words of the people who were there. We never invent
+                words for real people. Context comes only from the Narrator.
+              </p>
+            </div>
+            <button type="button" className="icon-btn lib-banner-close" onClick={closeBanner} aria-label="Dismiss">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path d="M6.4 5 5 6.4l5.6 5.6L5 17.6 6.4 19l5.6-5.6 5.6 5.6 1.4-1.4-5.6-5.6L19 6.4 17.6 5 12 10.6z" fill="currentColor" /></svg>
+            </button>
+          </div>
+        )}
         {rows.length === 0 ? (
-          <p className="lib-empty">{library.length ? `No chats match "${q}".` : "No chats yet."}</p>
+          <p className="lib-empty">
+            {needle ? `No chats match "${q}".` : filter === "read" ? "Chats you read to the end show up here." : "You've read every chat."}
+          </p>
         ) : (
-          <ul className="chat-rows">{rows.map((e) => <ChatRow key={e.slug} e={e} active={e.slug === activeSlug} />)}</ul>
+          <ul className="chat-rows">
+            {rows.map((e) => <ChatRow key={e.slug} e={e} active={e.slug === activeSlug} unread={!finished.includes(e.slug)} />)}
+          </ul>
         )}
         <p className="lib-lock">
           <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden><path d="M12 2a5 5 0 0 0-5 5v3H6v12h12V10h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3z" fill="currentColor" /></svg>
-          We never invent words for real people. Every message comes from a transcript, log, letter or diary and links
-          back to it. Context comes only from the Narrator. Estimated times are marked with ~.
+          Every message links back to its original record
         </p>
       </main>
     </div>

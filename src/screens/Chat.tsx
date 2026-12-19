@@ -14,6 +14,7 @@ import { GroupInfo } from "../components/GroupInfo";
 import { ModeSheet, modeLabel } from "../components/ModeSheet";
 import { EndCard } from "./EndCard";
 import { ThemeToggle } from "../components/ThemeToggle";
+import { markFinished } from "../lib/progress";
 
 // Cycle order when tapping the speed button.
 const SPEEDS = [1, 2, 4, 0.5];
@@ -93,6 +94,10 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   }, [readUpTo, event, pov, tragic]);
 
   // History clock: ticks forward from the last message, never past the next one.
+  useEffect(() => {
+    if (pb.done) markFinished(event.slug);
+  }, [pb.done, event.slug]);
+
   const now = useNow(pb.playing && !pb.done);
   const lastMsg = visible[visible.length - 1]?.msg ?? event.messages[0];
   const nextMsg = pb.steps[pb.shown]?.msg;
