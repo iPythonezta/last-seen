@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { buildSchedule, type Mode, type Step } from "./timeline";
+import { buildSchedule, FIRST_WAIT_MS, type Mode, type Step } from "./timeline";
 import type { Message } from "./types";
 
 export interface Playback {
@@ -48,18 +48,21 @@ export function usePlayback(messages: Message[], mode: Mode, resumeIndex = -1): 
   const waitLeft = useRef<{ steps: Step[]; shown: number; ms: number } | null>(null);
   const lastIndexRead = useRef(resumeIndex);
 
-  // Keep the reader's place across mode switches.
+  // Keep the reader's place across mode switches. The new position is used for this render too: the
+  // old one can point past the end of a shorter schedule (Catch up -> Highlights).
   const prevSteps = useRef(steps);
+  let shownNow = shown;
   if (prevSteps.current !== steps) {
     const readUpTo = lastIndexRead.current;
     prevSteps.current = steps;
     const resumeAt = steps.findIndex((s) => s.index > readUpTo);
-    const nextShown = resumeAt === -1 ? steps.length : resumeAt;
-    if (nextShown !== shown) setShown(nextShown);
-    waitLeft.current = null;
+    shownNow = resumeAt === -1 ? steps.length : resumeAt;
+    if (shownNow !== shown) setShown(shownNow);
+    // The next message of the new mode comes promptly, not after the full gap from the previous one.
+    waitLeft.current = { steps, shown: shownNow, ms: FIRST_WAIT_MS };
   }
 
-  const done = shown >= steps.length;
+  const done = shownNow >= steps.length;
 
   useEffect(() => {
     if (done || !playing) {
@@ -90,7 +93,8 @@ export function usePlayback(messages: Message[], mode: Mode, resumeIndex = -1): 
 
     return () => {
       // Remember what is left of this wait (in 1x ms) in case we are pausing.
-      if (!fired) waitLeft.current = { steps, shown, ms: Math.max(0, (total - (Date.now() - start)) * speed) };
+      // (Not after a mode switch: the new schedule has already set its own wait.)
+      if (!fired && prevSteps.current === steps) waitLeft.current = { steps, shown, ms: Math.max(0, (total - (Date.now() - start)) * speed) };
       window.clearTimeout(typingTimer);
       window.clearTimeout(showTimer);
       window.clearInterval(tick);
@@ -127,7 +131,7 @@ export function usePlayback(messages: Message[], mode: Mode, resumeIndex = -1): 
   }, [steps]);
 
   return {
-    steps, shown, typing, playing, speed, done, remainingMs, lastShownAt, readIndex, jumpTo,
+    steps, shown: shownNow, typing, playing, speed, done, remainingMs, lastShownAt, readIndex, jumpTo,
     play: () => setPlaying(true),
     pause: () => setPlaying(false),
     next,
