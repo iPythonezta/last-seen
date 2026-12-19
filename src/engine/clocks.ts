@@ -37,3 +37,15 @@ function dateLabel(d: Date): string {
 export function dayKey(t: string): string {
   return t.split("T")[0];
 }
+
+/** How much history a gap covers, in words: "3 hours later", "2 years later". */
+export function formatGap(ms: number): string {
+  const min = ms / 60_000;
+  const unit = (n: number, u: string) => `${n} ${u}${n === 1 ? "" : "s"} later`;
+  if (min < 1) return "moments later";
+  if (min < 60) return unit(Math.round(min), "minute");
+  if (min < 60 * 24) return unit(Math.round(min / 60), "hour");
+  if (min < 60 * 24 * 45) return unit(Math.round(min / 1440), "day");
+  if (min < 60 * 24 * 365) return unit(Math.round(min / 43_830), "month");
+  return unit(Math.round(min / 525_960), "year");
+}

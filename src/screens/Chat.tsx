@@ -3,7 +3,7 @@ import type { HistoryEvent, Message } from "../engine/types";
 import { NARRATOR } from "../engine/types";
 import { historyRate, toMs, type Mode } from "../engine/timeline";
 import { usePlayback } from "../engine/usePlayback";
-import { dayKey, formatDate, formatOnClock, formatTime } from "../engine/clocks";
+import { dayKey, formatDate, formatGap, formatOnClock, formatTime } from "../engine/clocks";
 import { loadEvent } from "../lib/events";
 import { navigate } from "../lib/router";
 import { pop, setSoundOn, soundOn } from "../lib/sound";
@@ -163,9 +163,35 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   // Messages on screen: everything read so far that belongs to this mode's schedule.
   const readUpTo = pb.shown > 0 ? pb.steps[pb.shown - 1].index : -1;
   const inSchedule = useMemo(() => new Set(pb.steps.map((s) => s.index)), [pb.steps]);
+  // Highlights skips messages. Each run of skipped messages is a gap, named by the highlight after it;
+  // the reader can open a gap to read what was skipped, in place.
+  const hl = mode === "highlights";
+  const gapOf = useMemo(() => {
+    const out = new Array<number>(event.messages.length).fill(-1);
+    let next = -1;
+    for (let i = event.messages.length - 1; i >= 0; i--) {
+      if (inSchedule.has(i)) next = i;
+      else out[i] = next;
+    }
+    return out;
+  }, [event, inSchedule]);
+  const [openGaps, setOpenGaps] = useState<Set<number>>(() => new Set());
   const visible = event.messages
     .map((msg, index) => ({ msg, index }))
-    .filter(({ index }) => index <= readUpTo && (mode !== "highlights" || inSchedule.has(index)));
+    .filter(({ index }) => index <= readUpTo && (!hl || inSchedule.has(index) || openGaps.has(gapOf[index])));
+  const gapSize = (key: number) => gapOf.reduce((n, g) => n + (g === key ? 1 : 0), 0);
+  // Opening or closing a gap changes the list above the reader, not at its end: don't jump or count it as new.
+  const toggleGap = (key: number) => {
+    const size = gapSize(key);
+    stick.current = false;
+    prevCount.current += openGaps.has(key) ? -size : size;
+    setOpenGaps((cur) => {
+      const next = new Set(cur);
+      if (next.has(key)) next.delete(key);
+      else next.add(key);
+      return next;
+    });
+  };
 
   // A soft pop for each new message, like a real chat (never in tragic events).
   const lastPopped = useRef(readUpTo);
@@ -390,8 +416,22 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
               </button>
             </div>
           )}
+          {hl && (
+            <div className="system-row">
+              <div className="hl-intro">
+                <p><strong>★ Highlights</strong> The {event.messages.filter((m) => m.highlight).length} key moments of the story, with the Narrator's context. The marks between them show what we skipped: tap one to read it.</p>
+                <button type="button" onClick={() => setMode("catchup")}>Read the whole story instead</button>
+              </div>
+            </div>
+          )}
           {visible.map(({ msg, index }, i) => {
             const prev = visible[i - 1]?.msg;
+            // Highlights: a closed gap just before this message, or the start of an opened one.
+            const gapKey = hl ? (inSchedule.has(index) ? index : gapOf[index]) : -1;
+            const prevGapKey = i > 0 ? (inSchedule.has(visible[i - 1].index) ? -2 : gapOf[visible[i - 1].index]) : -2;
+            const closedGap = hl && inSchedule.has(index) && !openGaps.has(index) && index > 0 && gapOf[index - 1] === index;
+            const openedGapStart = hl && !inSchedule.has(index) && gapKey !== prevGapKey;
+            const prevKept = closedGap ? pb.steps.slice().reverse().find((st) => st.index < index)?.msg : undefined;
             const newDay = !prev || dayKey(prev.t) !== dayKey(msg.t);
             const first = !prev || prev.from !== msg.from || prev.type === "join" || prev.type === "note" || newDay;
             const mine = pov.has(msg.from);
@@ -400,7 +440,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
               <div
                 key={msg.id}
                 data-mid={msg.id}
-                className={`msg-wrap${selected?.has(msg.id) ? " is-selected" : ""}${focusId === msg.id ? " is-found" : ""}`}
+                className={`msg-wrap${hl && !inSchedule.has(index) ? " is-skipped" : ""}${selected?.has(msg.id) ? " is-selected" : ""}${focusId === msg.id ? " is-found" : ""}`}
                 onClickCapture={(e) => {
                   if (press.current?.fired) { e.stopPropagation(); e.preventDefault(); press.current = null; return; }
                   if (selected) { e.stopPropagation(); e.preventDefault(); toggleSelect(msg.id); }
@@ -412,6 +452,22 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
                 onContextMenu={(e) => { if (press.current) e.preventDefault(); }}
               >
                 {resumeAt >= 0 && index > resumeAt && (visible[i - 1]?.index ?? -1) <= resumeAt && resumeMarker}
+                {closedGap && (
+                  <div className="system-row">
+                    <button type="button" className="gap-mark" onClick={() => toggleGap(index)} aria-expanded="false">
+                      <span>{gapSize(index)} messages skipped{prevKept && toMs(msg.t) - toMs(prevKept.t) >= 60_000 ? ` · ${formatGap(toMs(msg.t) - toMs(prevKept.t))}` : ""}</span>
+                      <small>Tap to read them</small>
+                    </button>
+                  </div>
+                )}
+                {openedGapStart && (
+                  <div className="system-row">
+                    <button type="button" className="gap-mark gap-open" onClick={() => toggleGap(gapKey)} aria-expanded="true">
+                      <span>{gapSize(gapKey)} skipped messages</span>
+                      <small>Hide them</small>
+                    </button>
+                  </div>
+                )}
                 {newDay && <div className="system-row"><span className="day-pill">{formatDate(msg.t, primary)}</span></div>}
                 <Bubble
                   msg={msg}

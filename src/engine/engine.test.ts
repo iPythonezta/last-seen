@@ -51,6 +51,18 @@ describe("buildSchedule", () => {
     expect(buildSchedule(m, "highlights").map((x) => x.msg.id)).toEqual(["n", "h"]);
   });
 
+  it("highlights keeps up to two narrator lines before a highlight and one after", () => {
+    const n = (id: string) => msg(id, "1970-01-01T00:00:00", { from: "narrator", source: undefined });
+    const m = [msg("x0", "1970-01-01T00:00:00"), n("n0"), n("n1"), n("n2"), msg("h", "1970-01-01T00:01:00", { highlight: true }), n("n3"), n("n4"), msg("x", "1970-01-01T00:02:00")];
+    expect(highlightIndices(m)).toEqual([2, 3, 4, 5]);
+  });
+
+  it("highlights keeps the story's opening narrator lines", () => {
+    const n = (id: string) => msg(id, "1970-01-01T00:00:00", { from: "narrator", source: undefined });
+    const m = [n("a"), n("b"), n("c"), n("d"), msg("x", "1970-01-01T00:01:00"), msg("h", "1970-01-01T00:02:00", { highlight: true })];
+    expect(highlightIndices(m)).toEqual([0, 1, 2, 5]);
+  });
+
   it("narrator lines get no typing dots", () => {
     const m = [msg("1", "1970-01-01T00:00:00"), msg("n", "1970-01-01T00:01:00", { from: "narrator" })];
     expect(buildSchedule(m, "catchup")[1].typingMs).toBe(0);

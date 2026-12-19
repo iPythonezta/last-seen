@@ -520,6 +520,30 @@ a { color: var(--accent); }
   font-size: 12.5px; line-height: 1.4; text-align: center; box-shadow: var(--shadow); margin: 0 0 6px;
 }
 .plain-notice p { margin: 0 0 6px; }
+/* Highlights: an intro card, and marks where messages were skipped (tap to read them in place). */
+.hl-intro {
+  max-width: 340px; background: var(--notice); color: var(--notice-ink); border-radius: 8px; padding: 8px 12px 4px;
+  font-size: 12.5px; line-height: 1.4; text-align: center; box-shadow: var(--shadow); margin: 0 0 6px;
+}
+.hl-intro p { margin: 0 0 4px; }
+.hl-intro strong { display: block; color: #b7791f; font-size: 13px; }
+.hl-intro button {
+  font: inherit; font-weight: 600; color: var(--brand); background: transparent; border: 0; padding: 6px 10px;
+  min-height: 36px; cursor: pointer; border-radius: 8px;
+}
+.hl-intro button:hover { background: color-mix(in srgb, var(--brand) 10%, transparent); }
+.gap-mark {
+  display: grid; justify-items: center; gap: 1px; margin: 10px 0 6px; padding: 6px 16px; min-height: 40px;
+  font: inherit; font-size: 12.5px; color: var(--ink-2); background: var(--pill);
+  border: 1.5px dashed color-mix(in srgb, var(--meta) 55%, transparent); border-radius: 18px; cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.gap-mark span::before { content: "⋯ "; }
+.gap-mark span::after { content: " ⋯"; }
+.gap-mark small { font-size: 11.5px; color: var(--brand); font-weight: 600; }
+.gap-mark:hover { border-color: var(--brand); }
+.gap-open { border-style: solid; }
+.msg-wrap.is-skipped { opacity: .82; }
 .plain-notice strong { display: block; color: var(--ink); }
 .plain-switch {
   font: inherit; font-weight: 600; color: var(--chip-on-ink); background: var(--chip-on); border: 0; padding: 6px 14px;

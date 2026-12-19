@@ -49,18 +49,26 @@ export function historyRate(mode: Mode): number {
   return mode === "live" ? 1 : mode === "catchup" ? CATCHUP_RATE : 0;
 }
 
+/** Narrator lines kept just before each highlight, to set the scene. */
+const CONTEXT_BEFORE = 2;
+/** Opening narrator lines always kept: they set up the whole story. */
+const OPENING = 3;
+
 /**
  * Which message indices Highlights mode plays: highlights, plus the narrator lines right around each
- * (the one before sets the scene, the one after explains what was just said).
+ * (up to two just before set the scene, the one after explains what was just said), and the story's
+ * opening narrator lines.
  */
 export function highlightIndices(messages: Message[]): number[] {
-  const out: number[] = [];
+  const keep = new Set<number>();
+  for (let i = 0; i < OPENING && messages[i]?.from === NARRATOR; i++) keep.add(i);
   messages.forEach((m, i) => {
-    const next = messages[i + 1];
-    const prev = messages[i - 1];
-    if (m.highlight || (m.from === NARRATOR && (next?.highlight || prev?.highlight))) out.push(i);
+    if (!m.highlight) return;
+    keep.add(i);
+    for (let j = i - 1; j >= 0 && j >= i - CONTEXT_BEFORE && messages[j].from === NARRATOR; j--) keep.add(j);
+    if (messages[i + 1]?.from === NARRATOR) keep.add(i + 1);
   });
-  return out;
+  return [...keep].sort((a, b) => a - b);
 }
 
 export function buildSchedule(messages: Message[], mode: Mode): Step[] {
