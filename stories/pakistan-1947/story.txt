@@ -33,6 +33,7 @@ fix: milion -> million
 from: jinnah
 src: q | No. 997, broadcast of 3 June 1947
 text: It is clear that the Plan does not meet, in some important respects, our point of view and we cannot say or feel that we are satisfied or that we agree with some of the matters dealt with by the plan.
+plain: Clearly the Plan doesn't give us what we wanted on some important points, and we can't say we are happy with, or agree with, parts of it.
 
 == 1947-06-03 19:34 ~
 from: narrator
@@ -112,6 +113,7 @@ src: q | No. 1022, address of 11 August 1947
 text: If you change your past and work together in a spirit that every one of you, no matter what relations he had with you in the past, no matter what is his colour, caste or creed, is first, second and last a citizen of this State with equal rights, privileges and obligations, there will be no end to the progress you will make.
 original: If you change your past and work together ina spirit that every one of you, no matter what relations he had with you in the past, no matter what is his colour, caste or creed, is first, second and last a citizen of this State with equal rights, privileges and obligations, there will be no end to the progress you will make.
 fix: ina -> in a
+plain: If you leave the past behind and work together, treating every person, whatever your history with them and whatever their colour, caste or religion, as first and foremost a citizen of this State with equal rights and duties, there will be no limit to the progress you make.
 
 == 1947-08-11 10:34 key
 from: jinnah
@@ -128,6 +130,7 @@ from: jinnah
 src: q | No. 1022, address of 11 August 1947
 text: You will find that in course of time Hindus would cease to be Hindus and Muslims would cease to be Muslims, not in the religious sense, because that is the personal faith of each individual, but in the political sense as citizens of the State.
 original: Now, I think we should keep that in front of us as our ideal and you will find that in course of time Hindus would cease to be Hindus and Muslims would cease to be Muslims, not in the religious sense, because that is the personal faith of each individual, but in the political sense as citizens of the State.
+plain: In time, Hindus would stop being Hindus and Muslims would stop being Muslims: not in religion, because faith is each person's own business, but in politics, as equal citizens of the State.
 
 == 1947-08-11 10:37
 from: narrator
@@ -150,6 +153,7 @@ src: top | Personal Report No. 17, para. 53
 text: Birnie told me that a plot had been unearthed to throw a bomb at Jinnah in the State procession on the following day, and that discussions had been going on as to whether to cancel the drive or alter the route, but that Jinnah had expressed the view that if I was prepared to go through with the drive, then so was he.
 original: Birnie told me that a plot had been unearthed to throw a bomb at Jinnah in the State procession on the following day (see also paragraph 33), and that discussions had been going on as to whether to cancel the drive or alter the route, but that jinnah had expressed the view that if I was prepared to go through with the drive, then so was he.
 fix: jinnah -> Jinnah
+plain: Birnie told me a plot had been discovered to throw a bomb at Jinnah during the procession the next day. They had discussed cancelling the drive or changing the route, but Jinnah said that if I was willing to go ahead with it, so was he.
 
 == 1947-08-13 16:32 ~
 from: narrator
@@ -175,6 +179,7 @@ fix: You -> you
 from: mountbatten
 src: top | Personal Report No. 17, para. 55
 text: Judge then of my horror when Jinnah stood up and pulled half a dozen closely typed sheets out of his pocket, and proceeded to deliver a speech, finally proposing the health of the King. I had to make an impromptu speech proposing the health of Pakistan.
+plain: Imagine my horror when Jinnah stood up, took out half a dozen closely typed pages, and gave a speech, ending with a toast to the King. I had to make up a speech on the spot, toasting Pakistan.
 
 == 1947-08-13 21:33 ~
 from: narrator
@@ -184,6 +189,7 @@ text: "Proposing the health of" means raising a toast to. Impromptu means made u
 from: mountbatten
 src: top | Personal Report No. 17, para. 56
 text: I sat between Miss Jinnah and Begum Liaquat Ali Khan. They both pulled my leg about the midnight ceremonies in Delhi saying that it was astounding that a responsible Government could be guided by astrologers in such an important matter.
+plain: I sat between Fatima Jinnah and Begum Liaquat Ali Khan. Both teased me about India's midnight ceremony in Delhi, saying it was amazing that a responsible government would let astrologers decide something so important.
 
 == 1947-08-13 22:31 ~
 from: narrator
@@ -218,6 +224,7 @@ from: mountbatten
 src: top | Address to the Pakistan Constituent Assembly, 14 August 1947
 text: The birth of Pakistan is an event in history. History seems sometimes to move with the infinite slowness of a glacier, and sometimes to rush forward in a torrent. There is no time to look back. There is time only to look forward.
 original: The birth of Pakistan is an event in history. We, who are part of history, and are helping to make it, are not well-placed, even if we wished, to moralise on the event, to look back and survey the sequence of the past that led to it. History seems sometimes to move with the infinite slowness of a glacier, and sometimes to rush forward in a torrent. Just now, in this part of the world our united efforts have melted the ice and moved some impediments in the stream, and we are carried onwards in the full flood. There is no time to look back. There is time only to look forward.
+plain: The birth of Pakistan is a historic event. Sometimes history moves as slowly as a glacier, and sometimes it rushes ahead like a flood. There is no time to look back, only to look forward.
 
 == 1947-08-14 09:14
 from: mountbatten
@@ -268,6 +275,7 @@ src: top | Personal Report No. 17, para. 58
 text: I retorted by pointing out how much more serious it would have been if he had been bumped off.
 original: I retorted by pointing out how much more serious it would have been if he had been bumped oft.
 fix: oft -> off
+plain: I replied that it would have been much more serious if he had been the one killed.
 
 == 1947-08-14 12:00 ~
 from: mountbatten
@@ -336,6 +344,7 @@ text: This is our first Eid immediately following in the heralding of free indep
 from: jinnah
 src: q | No. 1027, Eid message, 18 August 1947
 text: No doubt we have achieved Pakistan, but that is only yet the beginning of an end.
+plain: We have achieved Pakistan, but this is only the start of the work.
 
 == 1947-08-18 10:02
 from: jinnah
@@ -346,11 +355,13 @@ text: For many, Eid will be not an occasion of such great joy and rejoicing as i
 from: jinnah
 src: q | No. 1028, statement on the situation in East Punjab, Karachi, 24 August 1947 (The Dawn, 25 August)
 text: I have been watching with increasing grief and concern the orgies of violence in the Eastern Punjab, which have taken such a heavy toll of Muslim lives and inflicted indescribable tragedies on hundreds of thousands of Muslims.
+plain: With growing grief and worry I have watched the waves of violence in East Punjab, which have killed so many Muslims and brought terrible suffering to hundreds of thousands.
 
 == 1947-08-24 12:01
 from: jinnah
 src: q | No. 1028, statement of 24 August 1947
 text: It is because I realise this and my heart is also deeply grieved that I consider it my duty to call upon the Muslims to temper their sentiments with reason.
+plain: Because I understand this, and my own heart is grieving, I feel it is my duty to ask Muslims to keep their feelings under the control of reason.
 
 == 1947-08-24 12:02
 from: narrator
@@ -380,6 +391,7 @@ src: q | No. 1039, broadcast from Lahore, 30 October 1947
 text: We have, undoubtedly, achieved Pakistan and that too without bloody war and practically peacefully by moral and intellectual force and with the power of pen which is no less mighty than the sword and so our righteous cause has triumphed. Are we now going to besmear and tarnish this greatest achievement for which there is no parallel in the whole history of the world by resorting to frenzy, savagery and butchery?
 original: We have, undoubtedly, achieved Pakistan and that too without bloody war and practically peacefully by moral and intellectual force and with the power of pen which is no less mighty than the sword and so our righteous cause has triumphed. Are we now going to besmear and tarnish this greatest achievement for which there is no parallel in the whole history of the world by resorting to frenzy, savagely and butchery?
 fix: savagely -> savagery
+plain: We have won Pakistan, and without a bloody war: almost peacefully, through moral and intellectual strength and the power of the pen, which is as strong as the sword. Are we now going to stain this unmatched achievement with frenzy, savagery and butchery?
 
 == 1947-10-30 20:33
 from: jinnah

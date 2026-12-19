@@ -198,6 +198,7 @@
    "from": "jinnah",
    "type": "text",
    "text": "It is clear that the Plan does not meet, in some important respects, our point of view and we cannot say or feel that we are satisfied or that we agree with some of the matters dealt with by the plan.",
+   "plain": "Clearly the Plan doesn't give us what we wanted on some important points, and we can't say we are happy with, or agree with, parts of it.",
    "highlight": true,
    "source": {
     "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
@@ -385,6 +386,7 @@
      "in a"
     ]
    ],
+   "plain": "If you leave the past behind and work together, treating every person, whatever your history with them and whatever their colour, caste or religion, as first and foremost a citizen of this State with equal rights and duties, there will be no limit to the progress you make.",
    "source": {
     "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
     "ref": "No. 1022, address of 11 August 1947",
@@ -427,6 +429,7 @@
    "type": "text",
    "text": "You will find that in course of time Hindus would cease to be Hindus and Muslims would cease to be Muslims, not in the religious sense, because that is the personal faith of each individual, but in the political sense as citizens of the State.",
    "original": "Now, I think we should keep that in front of us as our ideal and you will find that in course of time Hindus would cease to be Hindus and Muslims would cease to be Muslims, not in the religious sense, because that is the personal faith of each individual, but in the political sense as citizens of the State.",
+   "plain": "In time, Hindus would stop being Hindus and Muslims would stop being Muslims: not in religion, because faith is each person's own business, but in politics, as equal citizens of the State.",
    "source": {
     "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
     "ref": "No. 1022, address of 11 August 1947",
@@ -483,6 +486,7 @@
      "Jinnah"
     ]
    ],
+   "plain": "Birnie told me a plot had been discovered to throw a bomb at Jinnah during the procession the next day. They had discussed cancelling the drive or changing the route, but Jinnah said that if I was willing to go ahead with it, so was he.",
    "source": {
     "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
     "ref": "Personal Report No. 17, para. 53",
@@ -545,6 +549,7 @@
    "from": "mountbatten",
    "type": "text",
    "text": "Judge then of my horror when Jinnah stood up and pulled half a dozen closely typed sheets out of his pocket, and proceeded to deliver a speech, finally proposing the health of the King. I had to make an impromptu speech proposing the health of Pakistan.",
+   "plain": "Imagine my horror when Jinnah stood up, took out half a dozen closely typed pages, and gave a speech, ending with a toast to the King. I had to make up a speech on the spot, toasting Pakistan.",
    "source": {
     "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
     "ref": "Personal Report No. 17, para. 55",
@@ -566,6 +571,7 @@
    "from": "mountbatten",
    "type": "text",
    "text": "I sat between Miss Jinnah and Begum Liaquat Ali Khan. They both pulled my leg about the midnight ceremonies in Delhi saying that it was astounding that a responsible Government could be guided by astrologers in such an important matter.",
+   "plain": "I sat between Fatima Jinnah and Begum Liaquat Ali Khan. Both teased me about India's midnight ceremony in Delhi, saying it was amazing that a responsible government would let astrologers decide something so important.",
    "source": {
     "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
     "ref": "Personal Report No. 17, para. 56",
@@ -652,6 +658,7 @@
    "type": "text",
    "text": "The birth of Pakistan is an event in history. History seems sometimes to move with the infinite slowness of a glacier, and sometimes to rush forward in a torrent. There is no time to look back. There is time only to look forward.",
    "original": "The birth of Pakistan is an event in history. We, who are part of history, and are helping to make it, are not well-placed, even if we wished, to moralise on the event, to look back and survey the sequence of the past that led to it. History seems sometimes to move with the infinite slowness of a glacier, and sometimes to rush forward in a torrent. Just now, in this part of the world our united efforts have melted the ice and moved some impediments in the stream, and we are carried onwards in the full flood. There is no time to look back. There is time only to look forward.",
+   "plain": "The birth of Pakistan is a historic event. Sometimes history moves as slowly as a glacier, and sometimes it rushes ahead like a flood. There is no time to look back, only to look forward.",
    "highlight": true,
    "source": {
     "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
@@ -779,6 +786,7 @@
      "off"
     ]
    ],
+   "plain": "I replied that it would have been much more serious if he had been the one killed.",
    "source": {
     "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
     "ref": "Personal Report No. 17, para. 58",
@@ -944,6 +952,7 @@
    "from": "jinnah",
    "type": "text",
    "text": "No doubt we have achieved Pakistan, but that is only yet the beginning of an end.",
+   "plain": "We have achieved Pakistan, but this is only the start of the work.",
    "source": {
     "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
     "ref": "No. 1027, Eid message, 18 August 1947",
@@ -970,6 +979,7 @@
    "from": "jinnah",
    "type": "text",
    "text": "I have been watching with increasing grief and concern the orgies of violence in the Eastern Punjab, which have taken such a heavy toll of Muslim lives and inflicted indescribable tragedies on hundreds of thousands of Muslims.",
+   "plain": "With growing grief and worry I have watched the waves of violence in East Punjab, which have killed so many Muslims and brought terrible suffering to hundreds of thousands.",
    "source": {
     "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
     "ref": "No. 1028, statement on the situation in East Punjab, Karachi, 24 August 1947 (The Dawn, 25 August)",
@@ -983,6 +993,7 @@
    "from": "jinnah",
    "type": "text",
    "text": "It is because I realise this and my heart is also deeply grieved that I consider it my duty to call upon the Muslims to temper their sentiments with reason.",
+   "plain": "Because I understand this, and my own heart is grieving, I feel it is my duty to ask Muslims to keep their feelings under the control of reason.",
    "source": {
     "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
     "ref": "No. 1028, statement of 24 August 1947",
@@ -1053,6 +1064,7 @@
      "savagery"
     ]
    ],
+   "plain": "We have won Pakistan, and without a bloody war: almost peacefully, through moral and intellectual strength and the power of the pen, which is as strong as the sword. Are we now going to stain this unmatched achievement with frenzy, savagery and butchery?",
    "highlight": true,
    "source": {
     "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",

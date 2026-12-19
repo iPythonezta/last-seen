@@ -84,7 +84,7 @@ export function compileStory(slug: string): HistoryEvent & { order?: number } {
 
     const get = (k: string) => b.fields.find(([key]) => key === k)?.[1];
     const all = (k: string) => b.fields.filter(([key]) => key === k).map(([, v]) => v);
-    const known = new Set(["from", "text", "original", "fix", "src", "type", "image", "audio", "caption"]);
+    const known = new Set(["from", "text", "original", "fix", "plain", "src", "type", "image", "audio", "caption"]);
     for (const [k] of b.fields) if (!known.has(k)) throw new StoryError(`${at}: unknown field "${k}"`);
 
     const from = get("from");
@@ -119,6 +119,8 @@ export function compileStory(slug: string): HistoryEvent & { order?: number } {
     const original = get("original");
     if (original) msg.original = original;
     if (fixes.length) msg.fixes = fixes;
+    const plain = get("plain");
+    if (plain) msg.plain = plain;
     if (flags.includes("*") || flags.includes("key")) msg.highlight = true;
     if (source) msg.source = source;
     if (image) msg.media = media(image, get("caption"));

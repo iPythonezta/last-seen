@@ -208,6 +208,7 @@
    "from": "arrian",
    "type": "text",
    "text": "For stupendous is this rock in this land, about which the current report is, that it was found impregnable even by Heracles, the son of Zeus.",
+   "plain": "This rock is enormous. People say even Heracles, son of Zeus, could not capture it.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book IV, ch. 28",
@@ -222,6 +223,7 @@
    "type": "text",
    "text": "I am rather inclined to think that he did not penetrate so far; for men are wont to magnify the difficulty of difficult enterprises to such a degree as to assert that they would have been impracticable even to Heracles.",
    "original": "I cannot affirm with confidence either way, whether the Theban, Tyrian, or Egyptian Heracles penetrated into India or not; but I am rather inclined to think that he did not penetrate so far; for men are wont to magnify the difficulty of difficult enterprises to such a degree as to assert that they would have been impracticable even to Heracles.",
+   "plain": "I don't think Heracles ever got this far. People exaggerate how hard a task is by saying even Heracles couldn't have done it.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book IV, ch. 28",
@@ -251,6 +253,7 @@
    "from": "arrian",
    "type": "text",
    "text": "Others retreating with panic terror perished by leaping down the precipices; and thus the rock which had been inexpugnable to Heracles was occupied by Alexander.",
+   "plain": "Others panicked and died jumping off the cliffs. So the rock that even Heracles couldn't take was captured by Alexander.",
    "highlight": true,
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
@@ -274,6 +277,7 @@
    "type": "text",
    "text": "He moreover found that 200 talents of silver, 3,000 oxen, above 10,000 sheep for sacrificial victims, and thirty elephants had arrived as gifts from Taxiles the Indian.",
    "original": "He moreover found that 200 talents of silver, 3,000 oxen, above 10,000 sheep for sacrificial victims, and thirty elephants had arrived as gifts from Taxiles the Indian; 700 Indian horsemen also arrived from Taxiles as a reinforcement",
+   "plain": "He also found gifts from Taxiles waiting for him: 200 talents of silver, 3,000 oxen, over 10,000 sheep for sacrifice, and 30 elephants.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 3",
@@ -312,6 +316,7 @@
    "type": "text",
    "text": "To what purpose should we make war upon one another, if the design of your coming into these parts be not to rob us of our water or our necessary food, which are the only things that wise men are indispensably obliged to fight for?",
    "original": "\"To what purpose,\" said he, \"should we make war upon one another, if the design of your coming into these parts be not to rob us of our water or our necessary food, which are the only things that wise men are indispensably obliged to fight for?",
+   "plain": "Why should we fight each other? You haven't come to take our water or our food, and those are the only things wise men really have to fight for.",
    "highlight": true,
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
@@ -326,6 +331,7 @@
    "from": "taxiles",
    "type": "text",
    "text": "As for other riches and possessions, as they are accounted in the eye of the world, if I am better provided of them than you, I am ready to let you share with me; but if fortune has been more liberal to you than me, I have no objection to be obliged to you.",
+   "plain": "As for other kinds of wealth: if I have more than you, I'm happy to share it. If you have more than me, I'm happy to accept your generosity.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 59",
@@ -340,6 +346,7 @@
    "type": "text",
    "text": "Do you think your kind words and courteous behavior will bring you off in this interview without a contest? No, you shall not escape so. I shall contend and do battle with you so far, that how obliging soever you are, you shall not have the better of me.",
    "original": "\"Do you think,\" said he to him, \"your kind words and courteous behavior will bring you off in this interview without a contest? No, you shall not escape so. I shall contend and do battle with you so far, that how obliging soever you are, you shall not have the better of me.\"",
+   "plain": "Do you think being so kind and polite gets you out of a contest with me? Not a chance. I'll compete with you in generosity, and however generous you are, you won't beat me.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 59",
@@ -353,6 +360,7 @@
    "from": "plutarch",
    "type": "text",
    "text": "Then receiving some presents from him, he returned him others of greater value, and to complete his bounty, gave him in money ready coined one thousand talents; at which his old friends were much displeased, but it gained him the hearts of many of the barbarians.",
+   "plain": "He accepted Taxiles' gifts, gave back even more valuable ones, and added 1,000 talents in coin. His old friends were annoyed, but it won over many of the local people.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 59",
@@ -382,6 +390,7 @@
    "from": "sages",
    "type": "text",
    "text": "O king Alexander, every man possesses as much of the earth as this upon which we have stepped; but thou being only a man like the rest of us, except in being meddlesome and arrogant, art come over so great a part of the earth from thy own land, giving trouble both to thyself and others. And yet thou also wilt soon die, and possess only as much of the earth as is sufficient for thy body to be buried in.",
+   "plain": "King Alexander, each person really owns only the patch of ground they stand on. You are just a man like us, except that you are restless and arrogant, travelling so far from home and causing trouble for yourself and everyone else. Soon you will die too, and then you will own only enough earth to be buried in.",
    "highlight": true,
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
@@ -396,6 +405,7 @@
    "from": "arrian",
    "type": "text",
    "text": "On this occasion Alexander commended both the words and the men who spoke them; but nevertheless he did just the opposite to that which he commended.",
+   "plain": "Alexander praised what they said and the men who said it. Then he did the exact opposite.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book VII, ch. 2",
@@ -450,6 +460,7 @@
    "type": "text",
    "text": "If however Porus should take only a part of his army and march against me, and leave the other part with the elephants in his camp, in that case do thou also remain in thy present position. But if he leads all his elephants with him against me, and a part of the rest of his army is left behind in the camp, then do thou cross the river with all speed. For it is the elephants alone which render it impossible for the horses to land on the other bank. The rest of the army can easily cross.",
    "original": "\"If however,\" said he, \"Porus should take only a part of his army and march against me, and leave the other part with the elephants in his camp, in that case do thou also remain in thy present position. But if he leads all his elephants with him against me, and a part of the rest of his army is left behind in the camp, then do thou cross the river with all speed. For it is the elephants alone,\" said he, \"which render it impossible for the horses to land on the other bank. The rest of the army can easily cross.\"",
+   "plain": "If Porus brings only part of his army against me and leaves the elephants in his camp, stay where you are. But if he brings all the elephants against me and leaves some troops behind, cross the river as fast as you can. Only the elephants stop our horses landing; the rest of the army can cross easily.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 11 (orders to Craterus)",
@@ -463,6 +474,7 @@
    "from": "arrian",
    "type": "text",
    "text": "In the night a furious storm of rain occurred, by which his preparations and attempt to cross were rendered still more unobserved, since the noise of the thunder and the storm drowned with its din the clatter of the weapons and the noise which arose from the orders given by the officers.",
+   "plain": "That night a violent rainstorm hid his preparations even better: the thunder drowned out the clatter of weapons and the shouted orders.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 12",
@@ -484,6 +496,7 @@
    "from": "alexander",
    "type": "text",
    "text": "O ye Athenians, will ye believe what dangers I incur to merit your praise?",
+   "plain": "People of Athens, would you believe the dangers I go through just to win your praise?",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 60",
@@ -497,6 +510,7 @@
    "from": "plutarch",
    "type": "text",
    "text": "This, however, is Onesicritus's story.",
+   "plain": "But that story comes from Onesicritus.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 60",
@@ -526,6 +540,7 @@
    "from": "arrian",
    "type": "text",
    "text": "He then took all his cavalry to the number of 4,000 men, all his chariots to the number of 300, with 200 of his elephants and 30,000 choice infantry, and marched against Alexander.",
+   "plain": "He then marched against Alexander with all 4,000 of his cavalry, all 300 chariots, 200 elephants and 30,000 of his best infantry.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 15",
@@ -547,6 +562,7 @@
    "from": "arrian",
    "type": "text",
    "text": "The action was unlike any of the previous contests; for wherever the beasts could wheel round, they rushed forth against the ranks of infantry and demolished the phalanx of the Macedonians, dense as it was.",
+   "plain": "This battle was like no other. Wherever the elephants could turn, they charged the infantry and smashed through the Macedonian ranks, packed tight as they were.",
    "highlight": true,
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
@@ -569,6 +585,7 @@
    "from": "arrian",
    "type": "text",
    "text": "But when the beasts were tired out, and they were no longer able to charge with any vigour, they began to retire, facing the foe like ships backing water, merely uttering a shrill piping sound.",
+   "plain": "When the elephants were worn out and could no longer charge, they began to back away, still facing the enemy like ships rowing backwards, making only a high squealing sound.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 17",
@@ -582,6 +599,7 @@
    "from": "plutarch",
    "type": "text",
    "text": "This elephant, during the whole battle, gave many singular proofs of sagacity and of particular care of the king, whom as long as he was strong and in a condition to fight, he defended with great courage, repelling those who set upon him.",
+   "plain": "Throughout the battle, Porus's elephant showed great intelligence and care for the king, bravely fighting off attackers while Porus was still strong enough to fight.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 60",
@@ -596,6 +614,7 @@
    "type": "text",
    "text": "He did not depart as Darius the Great King did, setting an example of flight to his men; but as long as any body of Indians remained compact in the battle, he kept up the struggle.",
    "original": "he did not depart as Darius the Great King did, setting an example of flight to his men; but as long as any body of Indians remained compact in the battle, he kept up the struggle.",
+   "plain": "He didn't run away like the Persian emperor Darius, showing his men how to flee. He kept fighting as long as any group of his soldiers held together.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 18",
@@ -641,6 +660,7 @@
    "from": "porus",
    "type": "text",
    "text": "Treat me, O Alexander, in a kingly way!",
+   "plain": "Alexander, treat me like a king!",
    "highlight": true,
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
@@ -655,6 +675,7 @@
    "from": "alexander",
    "type": "text",
    "text": "For my own sake, O Porus, thou shalt be thus treated; but for thy own sake do thou demand what is pleasing to thee!",
+   "plain": "Porus, for my own sake I will treat you that way. But for your sake, ask me for whatever you want!",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 19",
@@ -676,6 +697,7 @@
    "from": "arrian",
    "type": "text",
    "text": "Alexander, being still more pleased at this remark, not only granted him the rule over his own Indians, but also added another country to that which he had before, of larger extent than the former. Thus he treated the brave man in a kingly way, and from that time found him faithful in all things.",
+   "plain": "Alexander liked this answer even more. He let Porus keep ruling his own people, and gave him an even larger territory as well. He treated the brave man like a king, and Porus was loyal to him from then on.",
    "highlight": true,
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
@@ -722,6 +744,7 @@
    "from": "arrian",
    "type": "text",
    "text": "Let so much honour be paid by me to this Bucephalas for the sake of his master.",
+   "plain": "This is my tribute to Bucephalas, for his master's sake.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 19",
@@ -743,6 +766,7 @@
    "from": "alexander",
    "type": "text",
    "text": "O Macedonians and Grecian allies, seeing that you no longer follow me into dangerous enterprises with a resolution equal to that which formerly animated you, I have collected you together into the same spot, so that I may either persuade you to march forward with me, or may be persuaded by you to return.",
+   "plain": "Macedonians and Greek allies: you no longer follow me into danger as eagerly as you used to. So I've called you together, either to persuade you to go on with me, or to let you persuade me to turn back.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 25",
@@ -756,6 +780,7 @@
    "from": "alexander",
    "type": "text",
    "text": "I, for my part, think, that to a brave man there is no end to labours except the labours themselves, provided they lead to glorious achievements.",
+   "plain": "For me, a brave man's hard work has no end except the work itself, as long as it leads to glorious things.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 26",
@@ -769,6 +794,7 @@
    "from": "alexander",
    "type": "text",
    "text": "But, O Macedonians and Grecian allies, stand firm! Glorious are the deeds of those who undergo labour and run the risk of danger; and it is delightful to live a life of valour and to die leaving behind immortal glory.",
+   "plain": "Macedonians and allies, stand firm! Great deeds belong to those who work hard and take risks. It is wonderful to live bravely and to die leaving behind glory that lasts forever.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 26",
@@ -782,6 +808,7 @@
    "from": "alexander",
    "type": "text",
    "text": "For the land is yours, and you act as its viceroys.",
+   "plain": "This land is yours, and you are the ones governing it.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 26",
@@ -812,6 +839,7 @@
    "type": "text",
    "text": "O king, I am going to speak on behalf of the bulk of the army.",
    "original": "O king, inasmuch as thou dost not wish to rule Macedonians by compulsion, but sayest thou wilt lead them by persuasion, or yielding to their persuasion wilt not use violence towards them, I am going to make a speech, not on my own behalf and that of my colleagues here present, who are held in greater honour than the other soldiers, and most of us have already carried off the rewards of our labours, and from our pre-eminence are more zealous than the rest to serve thee in all things; but I am going to speak on behalf of the bulk of the army.",
+   "plain": "My king, I am going to speak for the ordinary soldiers.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 27",
@@ -825,6 +853,7 @@
    "from": "coenus",
    "type": "text",
    "text": "For thou thyself seest how many Macedonians and Greeks started with thee, and how few of us have been left.",
+   "plain": "You can see for yourself how many Macedonians and Greeks set out with you, and how few of us are left.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 27",
@@ -839,6 +868,7 @@
    "type": "text",
    "text": "All those whose parents still survive, feel a great yearning to see them once more; they feel a yearning after their wives and children, and a yearning for their native land itself.",
    "original": "All those whose parents still survive, feel a great yearning to see them once more; they feel a yearning after their wives and children, and a yearning for their native land itself; which it is surely pardonable for them to yearn to see again with the honour and dignity they have acquired from thee",
+   "plain": "Those whose parents are still alive long to see them again. They long for their wives and children, and for their homeland.",
    "highlight": true,
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
@@ -853,6 +883,7 @@
    "from": "coenus",
    "type": "text",
    "text": "Do not lead us now against our will; for thou wilt no longer find us the same men in regard to dangers, since free-will will be wanting to us in the contests. But, rather, if it seem good to thee, return to thy own land, see thy mother.",
+   "plain": "Don't drag us on against our will. We won't be the same men in danger if we're not fighting willingly. If you agree, go home instead, and see your mother.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book V, ch. 27",
@@ -866,6 +897,7 @@
    "from": "coenus",
    "type": "text",
    "text": "Self-control in the midst of success is the noblest of all virtues, O king!",
+   "plain": "My king, knowing when to stop, even when you're winning, is the greatest virtue of all.",
    "highlight": true,
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
@@ -920,6 +952,7 @@
    "from": "arrian",
    "type": "text",
    "text": "Alexander, thinking that the men who carried the ladders were too slow, snatched one from a man who was carrying it, placed it against the wall, and began to mount it, crouching under his shield.",
+   "plain": "Thinking the ladder-carriers were too slow, Alexander grabbed a ladder from one of them, set it against the wall and started climbing, crouched behind his shield.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book VI, ch. 9",
@@ -949,6 +982,7 @@
    "from": "arrian",
    "type": "text",
    "text": "Alexander himself also was wounded with an arrow under the breast through his breastplate into the chest, so that Ptolemy says air was breathed out from the wound together with the blood.",
+   "plain": "Alexander was hit by an arrow that went through his breastplate into his chest, just below the breast. Ptolemy says air came out of the wound along with the blood.",
    "highlight": true,
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
@@ -987,6 +1021,7 @@
    "from": "boeotian",
    "type": "text",
    "text": "O Alexander, it is the part of heroes to perform great deeds!",
+   "plain": "Alexander, doing great deeds is what heroes are for!",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book VI, ch. 13 (from the memoir of Nearchus)",
@@ -1008,6 +1043,7 @@
    "from": "sages",
    "type": "text",
    "text": "The living, because those who are dead are not at all.",
+   "plain": "The living, because the dead don't exist any more.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 64 (asked: which are more numerous, the dead or the living?)",
@@ -1022,6 +1058,7 @@
    "type": "text",
    "text": "That which men have not yet found out.",
    "original": "\"That,\" said he, \"which men have not yet found out.\"",
+   "plain": "The one humans haven't discovered yet.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 64 (asked: which is the cunningest of beasts?)",
@@ -1036,6 +1073,7 @@
    "type": "text",
    "text": "No other than that he should either live or die nobly.",
    "original": "\"No other,\" said he, \"than that he should either live or die nobly.\"",
+   "plain": "Only that he should either live with honour or die with honour.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 64 (asked: why did you persuade Sabbas to revolt?)",
@@ -1049,6 +1087,7 @@
    "from": "sages",
    "type": "text",
    "text": "Day was eldest, by one day at least.",
+   "plain": "Day is older, by at least one day.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 64 (asked: which is eldest, night or day?)",
@@ -1062,6 +1101,7 @@
    "from": "sages",
    "type": "text",
    "text": "By doing that which was impossible for men to do.",
+   "plain": "By doing something no human can do.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 64 (asked: how can a man become a god?)",
@@ -1075,6 +1115,7 @@
    "from": "sages",
    "type": "text",
    "text": "Till death appeared more desirable than life.",
+   "plain": "Until death seems better than living.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 64 (asked: how long is it decent for a man to live?)",
@@ -1097,6 +1138,7 @@
    "type": "text",
    "text": "All that I can determine is, that they have every one answered worse than another.",
    "original": "\"All that I can determine,\" said he, \"is, that they have every one answered worse than another.\"",
+   "plain": "All I can say is that each of them answered worse than the one before.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 64 (the judge)",
@@ -1111,6 +1153,7 @@
    "type": "text",
    "text": "Nay, then you shall die first, for giving such a sentence.",
    "original": "\"Nay,\" said the king, \"then you shall die first, for giving such a sentence.\"",
+   "plain": "Then you'll die first, for giving a verdict like that.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 64",
@@ -1124,6 +1167,7 @@
    "from": "sages",
    "type": "text",
    "text": "Not so, O king, unless you said falsely that he should die first who made the worst answer.",
+   "plain": "Not so, my king, unless you lied when you said the man with the worst answer would die first.",
    "highlight": true,
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
@@ -1138,6 +1182,7 @@
    "from": "plutarch",
    "type": "text",
    "text": "In conclusion he gave them presents and dismissed them.",
+   "plain": "In the end he gave them gifts and let them go.",
    "source": {
     "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
     "ref": "Life of Alexander, ch. 64",
@@ -1159,6 +1204,7 @@
    "from": "arrian",
    "type": "text",
    "text": "While their vessels were moored here, the phenomenon of the ebb and flow of the tide in the great sea occurred, so that their ships were left upon dry ground. This caused Alexander and his companions no small alarm, inasmuch as they were previously quite unacquainted with it.",
+   "plain": "While their ships were anchored there, the tide went out and left them on dry ground. Alexander and his men were alarmed: they had never seen a tide before.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book VI, ch. 19",
@@ -1204,6 +1250,7 @@
    "from": "arrian",
    "type": "text",
    "text": "He took it, and commending the men who brought it, immediately poured it upon the ground in the sight of all. As a result of this action, the entire army was re-invigorated to so great a degree that any one would have imagined that the water poured away by Alexander had furnished a draught to every man.",
+   "plain": "He took the water, thanked the men, and poured it out on the ground in front of everyone. It lifted the whole army's spirits as much as if every man had had a drink.",
    "highlight": true,
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
@@ -1226,6 +1273,7 @@
    "from": "arrian",
    "type": "text",
    "text": "I verily believe that if he had found no one else to strive with, he would have striven with himself.",
+   "plain": "I truly believe that if there had been no one left to fight, he would have fought himself.",
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book VII, ch. 1",

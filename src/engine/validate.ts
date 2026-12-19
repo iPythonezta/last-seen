@@ -46,6 +46,7 @@ function checkMessage(e: HistoryEvent, m: Message, memberIds: Set<string>): stri
       errs.push(`${at}: text has words that are not in the original record`);
     }
     if (m.fixes && !m.original) errs.push(`${at}: fixes need an original`);
+    if (m.plain !== undefined && (!m.text || m.plain.trim() === m.text.trim())) errs.push(`${at}: plain must reword a text message`);
   }
   if (m.type === "image" || m.type === "audio") {
     if (!m.media?.src || !m.media.credit || !m.media.license || !m.media.sourceUrl) {

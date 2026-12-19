@@ -44,6 +44,12 @@ export function SourceSheet({ msg, member, clocks, onClose }: Props) {
             <h3 className="sheet-h">As recorded</h3>
             <blockquote className="sheet-quote">{recorded}</blockquote>
             {msg.original && <p className="sheet-note">The chat shows a shortened version. Cuts are marked “…”; no words were added.</p>}
+            {msg.plain && (
+              <p className="sheet-note">
+                The “In plain English” line under this message is our modern rewording, to help with old or translated
+                language. Only the words above are from the record.
+              </p>
+            )}
             {msg.fixes?.length ? (
               <p className="sheet-note">
                 Scan errors corrected: {msg.fixes.map(([a, b]) => `“${a}” → “${b}”`).join(", ")}

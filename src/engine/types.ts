@@ -74,6 +74,11 @@ export interface Message {
   original?: string;
   /** Obvious OCR/typo corrections applied to `text`: [asRecorded, corrected]. */
   fixes?: [string, string][];
+  /**
+   * A modern-English rendering of hard old wording, written by us. Shown under the
+   * quote and always labelled as ours: it is never presented as the person's words.
+   */
+  plain?: string;
   highlight?: boolean;
   source?: Source;
   media?: Media;

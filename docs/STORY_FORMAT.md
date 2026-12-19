@@ -48,6 +48,7 @@ original: Titanic sending C.Q.D. Answer him, but he replies: "Can not read you, 
 | `src` | `refkey \| where in the source` (page, log entry, question number). `refkey` is a key from `refs` in `meta.json`. |
 | `original` | The full passage `text` was cut from, word for word. |
 | `fix` | `wrong -> right`, for an obvious typo or OCR error in `original`. Repeat for each fix. |
+| `plain` | Optional modern-English rewording of hard old or translated language, written by us. Shown under the quote, labelled "In plain English (our words)". Keep the meaning, add nothing. |
 | `type` | `note` for a line from a log describing what happened (shown as a centred log line), or `join` / `leave`. The default is `text`, or `image` when `image` is set. |
 | `image` | `file.jpg \| alt text`, a file in the story's media folder. |
 | `caption` | Caption under the photo, written by us. |

@@ -94,7 +94,7 @@ export function Bubble({ msg, member, colorIndex, clock, mine, first, read, onOp
         className={`bubble bubble-${side}${first ? " has-tail" : ""}${isImage ? " bubble-image" : ""}${isAudio ? " bubble-audio" : ""}`}
         onClick={() => (isImage ? onImage(msg) : onOpen(msg))}
         onKeyDown={(e) => e.key === "Enter" && (isImage ? onImage(msg) : onOpen(msg))}
-        aria-label={`${member?.name ?? ""}: ${msg.text ?? msg.media?.alt ?? ""}. Tap for source.`}
+        aria-label={`${member?.name ?? ""}: ${msg.text ?? msg.media?.alt ?? ""}.${msg.plain ? ` In plain English: ${msg.plain}.` : ""} Tap for source.`}
       >
         {first && !mine && (
           <span className={`sender ${nameColor}`}>
@@ -121,6 +121,13 @@ export function Bubble({ msg, member, colorIndex, clock, mine, first, read, onOp
           <span className={`text${isAudio ? " transcript" : ""}`}>
             {isAudio && <span className="transcript-label">Transcript · </span>}
             {msg.text}
+            {!msg.plain && <span className="meta-spacer" aria-hidden />}
+          </span>
+        )}
+        {msg.plain && (
+          <span className="plain">
+            <span className="plain-label">In plain English (our words)</span>
+            {msg.plain}
             <span className="meta-spacer" aria-hidden />
           </span>
         )}
