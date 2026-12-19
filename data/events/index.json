@@ -1,17 +1,17 @@
 [
   {
-    "slug": "wright-1903",
-    "title": "The Wright Brothers",
-    "subtitle": "From a letter to the Smithsonian in 1899 to the first flights, the failures, the doubters and world fame, in the brothers' own letters and diaries.",
-    "dateLabel": "1899 – 1912",
-    "tone": "triumphant",
-    "memberCount": 7,
-    "messageCount": 141,
-    "historySpanMinutes": 6836776,
-    "iconSrc": "/media/wright1903/group.jpg",
+    "slug": "pakistan-1947",
+    "title": "The Birth of Pakistan",
+    "subtitle": "April 1947 to January 1948: Gandhi and Jinnah's joint appeal, the plan to divide India, Patel's fury at Jinnah's broadcast, the fight over who would be Governor-General, Nehru's 'tryst with destiny', midnight on the radio, and the hard months that followed. In the leaders' own words.",
+    "dateLabel": "Apr 1947 – Jan 1948",
+    "tone": "tense",
+    "memberCount": 8,
+    "messageCount": 146,
+    "historySpanMinutes": 741720,
+    "iconSrc": "/media/pakistan1947/group.jpg",
     "preview": {
-      "from": "Wilbur",
-      "text": "It is my belief that flight is possible and while I am taking up the investigation for pleasure rather than profit, I think there is a slight possibility of achieving fame and fortune from it."
+      "from": "Jinnah",
+      "text": "You are free; you are free to go to your temples, you are free to go to your Mosques or to any other places of worship in this State of Pakistan. You may belong to any religion or caste or creed—that has nothing to do with the business of the State."
     }
   },
   {
@@ -45,36 +45,6 @@
     }
   },
   {
-    "slug": "mohenjo-daro",
-    "title": "Finding Mohenjo-daro",
-    "subtitle": "How a forgotten civilisation was found under the plains of Punjab and Sindh: from a deserter's notes in 1829 to the 1924 announcement that stunned the world, in the explorers' and archaeologists' own words.",
-    "dateLabel": "1829 – 1931",
-    "tone": "triumphant",
-    "memberCount": 9,
-    "messageCount": 82,
-    "historySpanMinutes": 53503381,
-    "iconSrc": "/media/mohenjo/group.jpg",
-    "preview": {
-      "from": "Marshall",
-      "text": "That the finds from the two sites belonged to the same stage of culture and approximately to the same age, and that they were totally distinct from anything previously known to us in India was at once evident."
-    }
-  },
-  {
-    "slug": "pakistan-1947",
-    "title": "The Birth of Pakistan",
-    "subtitle": "April 1947 to January 1948: Gandhi and Jinnah's joint appeal, the plan to divide India, Patel's fury at Jinnah's broadcast, the fight over who would be Governor-General, Nehru's 'tryst with destiny', midnight on the radio, and the hard months that followed. In the leaders' own words.",
-    "dateLabel": "Apr 1947 – Jan 1948",
-    "tone": "tense",
-    "memberCount": 8,
-    "messageCount": 146,
-    "historySpanMinutes": 741720,
-    "iconSrc": "/media/pakistan1947/group.jpg",
-    "preview": {
-      "from": "Jinnah",
-      "text": "You are free; you are free to go to your temples, you are free to go to your Mosques or to any other places of worship in this State of Pakistan. You may belong to any religion or caste or creed—that has nothing to do with the business of the State."
-    }
-  },
-  {
     "slug": "alexander-porus",
     "title": "Alexander vs Porus",
     "subtitle": "327–323 BC: Alexander the Great fights his way through what is now Pakistan, from Massaga and the rock of Aornos in Swat to the Jhelum, where King Porus stands against him, to the Beas, where his own army refuses to go on, then down the Indus to the sea, across the Makran desert, and on to Babylon. In the words of the ancient historians.",
@@ -87,6 +57,36 @@
     "preview": {
       "from": "Porus",
       "text": "Treat me, O Alexander, in a kingly way!"
+    }
+  },
+  {
+    "slug": "wright-1903",
+    "title": "The Wright Brothers",
+    "subtitle": "From a letter to the Smithsonian in 1899 to the first flights, the failures, the doubters and world fame, in the brothers' own letters and diaries.",
+    "dateLabel": "1899 – 1912",
+    "tone": "triumphant",
+    "memberCount": 7,
+    "messageCount": 141,
+    "historySpanMinutes": 6836776,
+    "iconSrc": "/media/wright1903/group.jpg",
+    "preview": {
+      "from": "Wilbur",
+      "text": "It is my belief that flight is possible and while I am taking up the investigation for pleasure rather than profit, I think there is a slight possibility of achieving fame and fortune from it."
+    }
+  },
+  {
+    "slug": "mohenjo-daro",
+    "title": "Finding Mohenjo-daro",
+    "subtitle": "How a forgotten civilisation was found under the plains of Punjab and Sindh: from a deserter's notes in 1829 to the 1924 announcement that stunned the world, in the explorers' and archaeologists' own words.",
+    "dateLabel": "1829 – 1931",
+    "tone": "triumphant",
+    "memberCount": 9,
+    "messageCount": 82,
+    "historySpanMinutes": 53503381,
+    "iconSrc": "/media/mohenjo/group.jpg",
+    "preview": {
+      "from": "Marshall",
+      "text": "That the finds from the two sites belonged to the same stage of culture and approximately to the same age, and that they were totally distinct from anything previously known to us in India was at once evident."
     }
   }
 ]

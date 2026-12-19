@@ -6,7 +6,7 @@ import { Library } from "./screens/Library";
 import { Chat } from "./screens/Chat";
 import { ThemeToggle } from "./components/ThemeToggle";
 
-const REPO = "https://github.com/iPythonezta/last-seen";
+const REPO = "https://github.com/iPythonezta/wasapp";
 
 function share() {
   const data = { title: "WasApp", text: "History, replayed as a group chat", url: location.origin };
