@@ -3,8 +3,8 @@
   "slug": "alexander-porus",
   "mediaDir": "porus",
   "title": "Alexander vs Porus",
-  "subtitle": "327–325 BC: Alexander the Great fights his way through what is now Pakistan, from the rock of Aornos in Swat to the Jhelum, where King Porus stands against him, then down the Indus to the sea and across the Makran desert. In the words of the ancient historians.",
-  "dateLabel": "327–325 BC",
+  "subtitle": "327–323 BC: Alexander the Great fights his way through what is now Pakistan, from Massaga and the rock of Aornos in Swat to the Jhelum, where King Porus stands against him, to the Beas, where his own army refuses to go on, then down the Indus to the sea, across the Makran desert, and on to Babylon. In the words of the ancient historians.",
+  "dateLabel": "327–323 BC",
   "tone": "tense",
   "icon": "group.jpg | The coin's elephant side: a horseman attacks a war elephant and its riders",
   "wallpaper": "wall.jpg | Charles Le Brun's painting of Alexander and Porus",
@@ -91,6 +91,18 @@
       }
     },
     {
+      "id": "acuphis",
+      "name": "Acuphis",
+      "short": "Acuphis",
+      "role": "President of Nysa, a town between the Kabul river and the Indus",
+      "initials": "AC",
+      "about": "The leader of Nysa, a town whose people claimed it had been founded by the god Dionysus. Arrian reports the speeches he made when he came to Alexander's tent to ask for his town's freedom. Alexander made him governor of the district.",
+      "aboutSource": {
+        "title": "Arrian, Anabasis, Book V, ch. 1–2",
+        "url": "https://www.gutenberg.org/ebooks/46976"
+      }
+    },
+    {
       "id": "sages",
       "name": "The Indian sages",
       "short": "Sages",
@@ -134,7 +146,7 @@
       }
     }
   ],
-  "whatHappenedNext": "Alexander reached Babylon, and died there in June 323 BC, aged 32, without ever returning to India. His governors in the Indus lands lasted only a few years. Porus was murdered by one of Alexander's officers, Eudemus, in about 317 BC. By then a young Indian ruler, Chandragupta Maurya, who according to Plutarch had seen Alexander as a boy, was taking over the Punjab and Taxila. In about 303 BC Alexander's general Seleucus gave up the lands west of the Indus to Chandragupta in exchange for 500 war elephants. Taxila became one of the great centres of learning of the ancient world, and its ruins near Islamabad are now a UNESCO World Heritage Site. 'Sikandar', the Persian form of Alexander's name, is still a common name in Pakistan.",
+  "whatHappenedNext": "Alexander never returned to India. His governors in the Indus lands lasted only a few years. Porus was murdered by one of Alexander's officers, Eudemus, in about 317 BC. By then a young Indian ruler, Chandragupta Maurya, who according to Plutarch had seen Alexander as a boy, was taking over the Punjab and Taxila. In about 303 BC Alexander's general Seleucus gave up the lands west of the Indus to Chandragupta in exchange for 500 war elephants. Taxila became one of the great centres of learning of the ancient world, and its ruins near Islamabad are now a UNESCO World Heritage Site. 'Sikandar', the Persian form of Alexander's name, is still a common name in Pakistan.",
   "sources": [
     {
       "title": "Arrian, The Anabasis of Alexander, translated by E. J. Chinnock (1893)",

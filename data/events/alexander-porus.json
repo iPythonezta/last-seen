@@ -2,8 +2,8 @@
  "order": 5,
  "slug": "alexander-porus",
  "title": "Alexander vs Porus",
- "subtitle": "327–325 BC: Alexander the Great fights his way through what is now Pakistan, from the rock of Aornos in Swat to the Jhelum, where King Porus stands against him, then down the Indus to the sea and across the Makran desert. In the words of the ancient historians.",
- "dateLabel": "327–325 BC",
+ "subtitle": "327–323 BC: Alexander the Great fights his way through what is now Pakistan, from Massaga and the rock of Aornos in Swat to the Jhelum, where King Porus stands against him, to the Beas, where his own army refuses to go on, then down the Indus to the sea, across the Makran desert, and on to Babylon. In the words of the ancient historians.",
+ "dateLabel": "327–323 BC",
  "tone": "tense",
  "clocks": [
   {
@@ -13,7 +13,7 @@
   }
  ],
  "povLabel": "You're following the campaign as it crosses the land that is now Pakistan. Every date is approximate: the ancient writers give seasons, not days.",
- "whatHappenedNext": "Alexander reached Babylon, and died there in June 323 BC, aged 32, without ever returning to India. His governors in the Indus lands lasted only a few years. Porus was murdered by one of Alexander's officers, Eudemus, in about 317 BC. By then a young Indian ruler, Chandragupta Maurya, who according to Plutarch had seen Alexander as a boy, was taking over the Punjab and Taxila. In about 303 BC Alexander's general Seleucus gave up the lands west of the Indus to Chandragupta in exchange for 500 war elephants. Taxila became one of the great centres of learning of the ancient world, and its ruins near Islamabad are now a UNESCO World Heritage Site. 'Sikandar', the Persian form of Alexander's name, is still a common name in Pakistan.",
+ "whatHappenedNext": "Alexander never returned to India. His governors in the Indus lands lasted only a few years. Porus was murdered by one of Alexander's officers, Eudemus, in about 317 BC. By then a young Indian ruler, Chandragupta Maurya, who according to Plutarch had seen Alexander as a boy, was taking over the Punjab and Taxila. In about 303 BC Alexander's general Seleucus gave up the lands west of the Indus to Chandragupta in exchange for 500 war elephants. Taxila became one of the great centres of learning of the ancient world, and its ruins near Islamabad are now a UNESCO World Heritage Site. 'Sikandar', the Persian form of Alexander's name, is still a common name in Pakistan.",
  "sources": [
   {
    "title": "Arrian, The Anabasis of Alexander, translated by E. J. Chinnock (1893)",
@@ -123,6 +123,18 @@
    }
   },
   {
+   "id": "acuphis",
+   "name": "Acuphis",
+   "short": "Acuphis",
+   "role": "President of Nysa, a town between the Kabul river and the Indus",
+   "initials": "AC",
+   "about": "The leader of Nysa, a town whose people claimed it had been founded by the god Dionysus. Arrian reports the speeches he made when he came to Alexander's tent to ask for his town's freedom. Alexander made him governor of the district.",
+   "aboutSource": {
+    "title": "Arrian, Anabasis, Book V, ch. 1–2",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
    "id": "sages",
    "name": "The Indian sages",
    "short": "Sages",
@@ -173,7 +185,8 @@
  "keyMoments": [
   "bc32603251001-sages",
   "bc32605101501-porus",
-  "bc32607251045-coenus"
+  "bc32607251045-coenus",
+  "bc32306111000-narrator"
  ],
  "messages": [
   {
@@ -199,6 +212,73 @@
    "from": "narrator",
    "type": "text",
    "text": "A word on these messages. Nobody wrote these words down as they were spoken. They come from two later writers, Arrian (about AD 130) and Plutarch (about AD 100), who used memoirs by men who were there, now lost. Arrian and Plutarch are in this chat too, commenting from their own time. Every word is quoted exactly from their books, in Victorian English translations."
+  },
+  {
+   "id": "bc32710201000-narrator",
+   "t": "-000326-10-20T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Autumn 327 BC, the Swat valley. The Assacenians make their stand at Massaga, their largest city, and hire 7,000 mercenaries from further inside India to defend it."
+  },
+  {
+   "id": "bc32710211000-arrian",
+   "t": "-000326-10-21T10:00:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "Alexander then led his phalanx up to the wall, from which he was soon after slightly wounded in the ankle with an arrow.",
+   "plain": "Alexander led his infantry up to the wall, and was soon hit in the ankle by an arrow, a minor wound.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book IV, ch. 26",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32710241000-narrator",
+   "t": "-000326-10-24T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "For four days the Macedonians batter the walls. A siege bridge collapses under the weight of soldiers rushing across it. Then the city's ruler is killed by a missile from a catapult, and Massaga asks for terms. Alexander agrees that the mercenaries can join his own army."
+  },
+  {
+   "id": "bc32710241001-arrian",
+   "t": "-000326-10-24T10:01:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "They therefore came out of the city with their arms, and encamped by themselves upon a hill which was facing the camp of the Macedonians; but they resolved to arise by night and run away to their own abodes, because they were unwilling to take up arms against the other Indians.",
+   "plain": "The mercenaries came out with their weapons and camped on a hill facing the Macedonians. But they planned to slip away home that night, because they did not want to fight other Indians.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book IV, ch. 27",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32710241002-arrian",
+   "t": "-000326-10-24T10:02:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "When Alexander received intelligence of this, he placed the whole of his army round the hill in the night, and intercepting them in the midst of their flight, cut them to pieces.",
+   "plain": "When Alexander found out, he surrounded the hill with his whole army that night, caught them as they fled, and killed them all.",
+   "highlight": true,
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book IV, ch. 27",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32710241003-narrator",
+   "t": "-000326-10-24T10:03:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "It is the darkest episode of the campaign in India, and even writers who admired Alexander condemned it. He captures the queen mother of Massaga and her granddaughter; a later Roman writer, Curtius, calls the queen Cleophis."
   },
   {
    "id": "bc32711151000-narrator",
@@ -265,6 +345,103 @@
    "source": {
     "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
     "ref": "Book IV, ch. 30",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32602101000-narrator",
+   "t": "-000325-02-10T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Between the Kabul river and the Indus, Alexander reaches a town called Nysa. Its people say it was founded by the god Dionysus. They send their president, Acuphis, with 30 leading men. They find Alexander sitting in his tent in full armour, still dusty from the march, helmet on, spear in hand, and they fall to the ground in silence."
+  },
+  {
+   "id": "bc32602101001-acuphis",
+   "t": "-000325-02-10T10:01:00",
+   "approx": true,
+   "from": "acuphis",
+   "type": "text",
+   "text": "The Nysaeans beseech thee, O king, out of respect for Dionysus, to allow them to remain free and independent.",
+   "original": "“The Nysaeans beseech thee, O king, out of respect for Dionysus, to allow them to remain free and independent;",
+   "plain": "The people of Nysa beg you, King, out of respect for Dionysus, to let them stay free and independent.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book V, ch. 1",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32602101002-acuphis",
+   "t": "-000325-02-10T10:02:00",
+   "approx": true,
+   "from": "acuphis",
+   "type": "text",
+   "text": "And let this be to thee a proof that our city owes its foundation to Dionysus; for ivy, which does not grow in the rest of the country of India, grows among us.",
+   "original": "And let this be to thee a proof that our city owes its foundation to Dionysus; for ivy, which does not grow in the rest of the country of India, grows among us.”",
+   "plain": "Here is proof that Dionysus founded our city: ivy, which grows nowhere else in India, grows here.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book V, ch. 1",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32602101003-narrator",
+   "t": "-000325-02-10T10:03:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Alexander is delighted: if he has come as far as a god, his men may follow him further still. He leaves Nysa free, but asks for 300 horsemen and the 100 best men of its ruling council to come with him. Acuphis smiles, and Alexander asks him why."
+  },
+  {
+   "id": "bc32602101004-acuphis",
+   "t": "-000325-02-10T10:04:00",
+   "approx": true,
+   "from": "acuphis",
+   "type": "text",
+   "text": "How, O king, could a single city deprived of 100 of its good men be still well governed? But if thou carest for the welfare of the Nysaeans, lead with thee the 300 horsemen, and still more than that number if thou wishest: but instead of the hundred of the best men whom thou orderest me to select lead with thee double the number of the others who are bad, so that when thou comest here again the city may appear in the same good order in which it now is.",
+   "original": "“How, O king, could a single city deprived of 100 of its good men be still well governed? But if thou carest for the welfare of the Nysaeans, lead with thee the 300 horsemen, and still more than that number if thou wishest: but instead of the hundred of the best men whom thou orderest me to select lead with thee double the number of the others who are bad, so that when thou comest here again the city may appear[625] in the same good order in which it now is.”",
+   "fixes": [
+    [
+     "appear[625]",
+     "appear"
+    ]
+   ],
+   "plain": "King, how could a city still be well run if it lost 100 of its best men? Take the 300 horsemen, and more if you like. But instead of the 100 best men, take twice as many of our bad ones, so that when you come back the city is as well run as it is now.",
+   "highlight": true,
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book V, ch. 2",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32602101005-arrian",
+   "t": "-000325-02-10T10:05:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "By these remarks he persuaded Alexander; for he thought he was speaking with prudence.",
+   "plain": "Alexander was convinced, because he thought Acuphis was talking sense.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book V, ch. 2",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32602111000-arrian",
+   "t": "-000325-02-11T10:00:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "The Macedonians were delighted at seeing the ivy, as they had not seen any for a long time; for in the land of the Indians there was no ivy, even where they had vines. They eagerly made garlands of it, and crowned themselves with them, as they were, singing hymns in honour of Dionysus.",
+   "original": "The Macedonians were delighted at seeing the ivy, as they had not seen any for a long time; for in the land of the Indians there was no ivy, even where they had vines. They eagerly made garlands of it, and crowned themselves with them, as they were, singing hymns in honour of Dionysus, and invoking the deity by his various names.",
+   "plain": "The Macedonians were thrilled to see ivy, which they had not seen for a long time, since none grew in India. They made it into wreaths, put them on, and sang hymns to Dionysus.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book V, ch. 2",
     "url": "https://www.gutenberg.org/ebooks/46976"
    }
   },
@@ -759,6 +936,73 @@
    }
   },
   {
+   "id": "bc32606011000-narrator",
+   "t": "-000325-06-01T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "After the battle, Alexander makes peace between the two old rivals of the Punjab, Porus and Taxiles. Envoys arrive from Abisares, king of the hill country towards Kashmir, offering to surrender. Before the battle, Abisares had planned to join Porus."
+  },
+  {
+   "id": "bc32606011001-arrian",
+   "t": "-000325-06-01T10:01:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "Alexander ordered Abisares to come to him as soon as possible, threatening that unless he came he would see him arrive with his army at a place where he would not rejoice to see him.",
+   "plain": "Alexander told Abisares to come to him quickly, and warned that if he did not, Alexander would turn up with his army somewhere Abisares would not be happy to see him.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book V, ch. 20",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32606151000-narrator",
+   "t": "-000325-06-15T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The army crosses the Chenab (the Greeks call it the Acesines) when it is in flood, about three kilometres wide according to Ptolemy, one of Alexander's generals. Men on stuffed skins float across easily; many boats are smashed on the rocks and their crews drown."
+  },
+  {
+   "id": "bc32607101000-narrator",
+   "t": "-000325-07-10T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Between the Ravi and the Beas, the Cathaeans hold out in their city of Sangala. Porus now marches for Alexander, bringing his remaining elephants and 5,000 men. The Macedonians dig under the brick walls and storm the city."
+  },
+  {
+   "id": "bc32607101001-arrian",
+   "t": "-000325-07-10T10:01:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "In the capture 17,000 of the Indians were killed, and above 70,000 were captured, besides 300 chariots and 500 cavalry.",
+   "plain": "When the city fell, 17,000 Indians were killed and more than 70,000 captured, along with 300 chariots and 500 horsemen.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book V, ch. 24",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32607101002-arrian",
+   "t": "-000325-07-10T10:02:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "Nor did there seem to him any end of the war, so long as anything hostile to him remained.",
+   "plain": "As far as he was concerned, the war would never end as long as any enemy was left.",
+   "highlight": true,
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book V, ch. 24",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
    "id": "bc32607251000-narrator",
    "t": "-000325-07-25T10:00:00",
    "approx": true,
@@ -927,6 +1171,42 @@
    "from": "narrator",
    "type": "text",
    "text": "Plutarch adds that a boy called Androcottus saw Alexander in the Punjab. This was Chandragupta Maurya, who within a few years would rule almost all of northern India, including the Punjab."
+  },
+  {
+   "id": "bc32607281000-arrian",
+   "t": "-000325-07-28T10:00:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "Then they shouted as a mixed multitude would shout when rejoicing; and most of them shed tears of joy. Some of them even approached the royal tent, and prayed for many blessings upon Alexander; because by them alone he suffered himself to be conquered.",
+   "plain": "The soldiers cheered like a happy crowd, and most of them wept for joy. Some came to the king's tent and blessed him, because he had let himself be beaten by them alone.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book V, ch. 29",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32607281001-arrian",
+   "t": "-000325-07-28T10:01:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "Then he divided the army into brigades, and ordered twelve altars to be prepared, equal in height to very large towers, and in breadth much larger than towers, to serve as thank-offerings to the gods who had led him so far as a conqueror, and also to serve as monuments of his own labours.",
+   "plain": "He had the army build twelve altars, as tall as great towers and much wider, to thank the gods who had brought him this far as a conqueror, and to mark how far he had come.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book V, ch. 29",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32607281002-narrator",
+   "t": "-000325-07-28T10:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The twelve altars on the bank of the Beas have never been found. They marked the easternmost point Alexander ever reached."
   },
   {
    "id": "bc32609151000-narrator",
@@ -1266,16 +1546,178 @@
    }
   },
   {
-   "id": "bc32510301000-narrator",
-   "t": "-000324-10-30T10:00:00",
+   "id": "bc32509251000-arrian",
+   "t": "-000324-09-25T10:00:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "As they generally made the marches by night, some of the men were overcome by sleep on the road; afterwards rousing up again, those who still had strength followed upon the tracks of the army; but only a few out of many overtook the main body in safety. Most of them perished in the sand, like men shipwrecked on the sea.",
+   "original": "As they generally made the marches by night, some of the men were overcome by sleep on the road; afterwards rousing up again, those who still had strength followed upon the tracks of the army; but only a few out of many overtook the main body in safety. Most of them perished in the sand, like men shipwrecked on the sea.[800]",
+   "fixes": [
+    [
+     "sea.[800]",
+     "sea"
+    ]
+   ],
+   "plain": "They mostly marched at night, and some men fell asleep by the road. Those who woke and still had the strength followed the army's tracks, but few caught up. Most died in the sand, like shipwrecked sailors at sea.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book VI, ch. 25",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32509281000-narrator",
+   "t": "-000324-09-28T10:00:00",
    "approx": true,
    "from": "narrator",
    "type": "text",
-   "text": "The survivors struggle on into Persia. Calanus, the sage from Taxila, falls ill there in 324 BC. Rather than live as an invalid, he chooses to die on a funeral pyre in front of the whole army, singing in his own language, while the trumpets sound and the elephants trumpet in his honour."
+   "text": "Then, in the desert, a flood. The army camps by a dry stream bed for its water. Rain has fallen on the mountains, unseen."
   },
   {
-   "id": "bc32510301001-arrian",
-   "t": "-000324-10-30T10:01:00",
+   "id": "bc32509281001-arrian",
+   "t": "-000324-09-28T10:01:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "The torrent advanced with so great a flood as to destroy most of the wives and children of the men who followed the army, and to sweep away all the royal baggage as well as all the beasts of burden still remaining.",
+   "plain": "The flood was so great that it drowned most of the wives and children travelling with the army, and swept away all the king's baggage and every pack animal that was left.",
+   "highlight": true,
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book VI, ch. 25",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32510011000-narrator",
+   "t": "-000324-10-01T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Meanwhile the fleet, under Alexander's admiral Nearchus, waits on the coast for the winds to change before sailing west. Nearchus names a sheltered harbour, probably near today's Karachi, \"Alexander's Haven\". His voyage along the coast to the Persian Gulf takes months, and the fleet survives."
+  },
+  {
+   "id": "bc32402151000-narrator",
+   "t": "-000323-02-15T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "In Persia, Calanus, the sage who left Taxila with Alexander, falls ill for the first time in his life. Rather than live as an invalid, he asks for a funeral pyre. Alexander tries for a long time to talk him out of it, then gives way."
+  },
+  {
+   "id": "bc32402151001-arrian",
+   "t": "-000323-02-15T10:01:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "Then mounting the pyre he lay down upon it in a becoming manner, and was visible to the whole army.",
+   "plain": "He climbed onto the pyre and lay down calmly, where the whole army could see him.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book VII, ch. 3",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32402151002-arrian",
+   "t": "-000323-02-15T10:02:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "As soon as the men to whom the duty had been assigned set fire to the pyre, Nearchus says the trumpets sounded, in accordance with Alexander’s order, and the whole army raised the war-cry as it was in the habit of shouting when advancing to battle. The elephants also chimed in with their shrill and warlike cry, in honour of Calanus.",
+   "plain": "When the pyre was lit, Nearchus says, the trumpets sounded on Alexander's orders and the whole army roared its battle cry. The elephants joined in with their shrill trumpeting, in honour of Calanus.",
+   "highlight": true,
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book VII, ch. 3",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32402151003-arrian",
+   "t": "-000323-02-15T10:03:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "When he was going to the funeral pyre to die, he gave the parting salutation to all his other companions; but he refused to approach Alexander to give him the salutation, saying he would meet him at Babylon and there salute him.",
+   "plain": "On his way to the pyre he said goodbye to all his friends, but not to Alexander. He said he would greet him in Babylon.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book VII, ch. 18",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32306011000-narrator",
+   "t": "-000322-06-01T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Babylon, June 323 BC. Alexander is planning a new expedition, to Arabia. After a night of drinking at a friend's house he develops a fever. For days he keeps giving orders for the voyage from his bed, getting weaker, until he can no longer speak."
+  },
+  {
+   "id": "bc32306101000-arrian",
+   "t": "-000322-06-10T10:00:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "Most of them through grief and affection for their king forced their way in to see him. It is said that when his soldiers passed by him he was unable to speak; yet he greeted each of them with his right hand, raising his head with difficulty and making a sign with his eyes.",
+   "plain": "Out of grief and love for their king, most of the soldiers pushed their way in to see him. As they filed past he could not speak, but he greeted each one with his right hand, lifting his head with difficulty and signalling with his eyes.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book VII, ch. 26",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32306101001-arrian",
+   "t": "-000322-06-10T10:01:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "Some authors, however, have related that his Companions asked him to whom he left his kingdom; and that he replied: “To the best.”",
+   "original": "Some authors, however, have related that his Companions asked him to whom he left his kingdom; and that he replied: “To the best.”[969]",
+   "fixes": [
+    [
+     "best.”[969]",
+     "best"
+    ]
+   ],
+   "plain": "Some writers say his friends asked who should have his kingdom, and he answered: \"To the best one.\"",
+   "highlight": true,
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book VII, ch. 26",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32306111000-narrator",
+   "t": "-000322-06-11T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Alexander dies in Babylon, aged 32, three years after the battle on the Jhelum. Within months his generals are at war with each other over his empire. Calanus, people remembered, had said he would see him in Babylon.",
+   "highlight": true
+  },
+  {
+   "id": "bc32306111001-arrian",
+   "t": "-000322-06-11T10:01:00",
+   "approx": true,
+   "from": "arrian",
+   "type": "text",
+   "text": "In regard to the pleasures of the body, he had perfect self-control; and of those of the mind, praise was the only one of which he was insatiable.",
+   "plain": "He had complete control over bodily pleasures. Of the pleasures of the mind, praise was the only one he could never get enough of.",
+   "source": {
+    "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+    "ref": "Book VII, ch. 28",
+    "url": "https://www.gutenberg.org/ebooks/46976"
+   }
+  },
+  {
+   "id": "bc32306111002-arrian",
+   "t": "-000322-06-11T10:02:00",
    "approx": true,
    "from": "arrian",
    "type": "text",
