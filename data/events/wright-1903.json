@@ -2,8 +2,8 @@
  "order": 1,
  "slug": "wright-1903",
  "title": "The Wright Brothers",
- "subtitle": "The first powered flights, 17 December 1903, from Orville's camp diary, the telegram home and the family's letters.",
- "dateLabel": "14 Dec 1903 – 5 Jan 1904",
+ "subtitle": "From a letter to the Smithsonian in 1899 to the first flights, the failures, the doubters and world fame, in the brothers' own letters and diaries.",
+ "dateLabel": "1899 – 1912",
  "tone": "triumphant",
  "clocks": [
   {
@@ -15,12 +15,42 @@
   "milton"
  ],
  "povLabel": "You're reading as Bishop Milton Wright, the brothers' father, at home in Dayton, Ohio. His own words appear on the right.",
- "whatHappenedNext": "The 1903 Flyer never flew again. Back in Dayton, the brothers built new machines and learned to turn and circle over Huffman Prairie in 1904 and 1905. In 1908 Wilbur's public flights in France made them famous around the world, and in 1909 the US Army bought its first aeroplane from them. The 1903 Flyer has hung in the Smithsonian's National Air and Space Museum since 1948.",
+ "whatHappenedNext": "Orville sold the Wright Company in 1915 and spent the rest of his life in research and on aviation committees, living with Katharine and their father at Hawthorn Hill, the house the brothers had planned together. The Bishop died in 1917. After a long dispute with the Smithsonian over Langley's claims, the 1903 Flyer was displayed in London's Science Museum from 1928, and came home to the Smithsonian in December 1948, eleven months after Orville's death.",
  "sources": [
   {
    "title": "Orville Wright's diary, 1903 (transcription on Wikisource)",
    "ref": "Entries for 14–17 December 1903",
    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+  },
+  {
+   "title": "Wilbur Wright to the Smithsonian Institution, 30 May 1899 (Wikisource)",
+   "ref": "Full letter",
+   "url": "https://en.wikisource.org/wiki/Wilbur_Wright_letter_(May_30,_1899)"
+  },
+  {
+   "title": "Wright letters and diary, 1900–1901 (Smithsonian Education)",
+   "ref": "Excerpts",
+   "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/research.html"
+  },
+  {
+   "title": "Chanute–Wright correspondence, 1900–1908 (Library of Congress, transcribed at Mississippi State University)",
+   "ref": "Letters cited on each message",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Oct5-1904.html"
+  },
+  {
+   "title": "Amos I. Root, Gleanings in Bee Culture, 1 January 1905",
+   "ref": "Our Homes",
+   "url": "https://wright-brothers.org/History_Wing/Wright_Story/Inventing_the_Airplane/Little_More_Oomph/Gleanings_in_Bee_Culture.htm"
+  },
+  {
+   "title": "The New York Times, 18 September 1908 (Wikisource)",
+   "ref": "Fatal fall of Wright airship",
+   "url": "https://en.wikisource.org/wiki/Fatal_fall_of_Wright_airship"
+  },
+  {
+   "title": "Fred C. Kelly, The Wright Brothers (1943), Project Gutenberg",
+   "ref": "Newspaper quotes and background",
+   "url": "https://www.gutenberg.org/ebooks/67672"
   },
   {
    "title": "Telegram, Orville Wright to Bishop Milton Wright, 17 December 1903 (National Air and Space Museum)",
@@ -43,9 +73,9 @@
    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/first_flight.html"
   },
   {
-   "title": "Photographs: Library of Congress, via Wikimedia Commons (public domain)",
+   "title": "Photographs: Library of Congress and Bibliothèque nationale de France, via Wikimedia Commons (public domain)",
    "ref": "Credited on each photo",
-   "url": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+   "url": "https://commons.wikimedia.org/wiki/Category:Wright_brothers"
   }
  ],
  "suggestedQuestions": [],
@@ -60,7 +90,7 @@
   {
    "id": "orville",
    "name": "Orville Wright",
-   "role": "At camp, Kill Devil Hills, N.C.",
+   "role": "Younger brother · pilot of the first flight",
    "initials": "OW",
    "avatar": {
     "src": "/media/wright1903/orville-avatar.jpg",
@@ -92,7 +122,7 @@
   {
    "id": "wilbur",
    "name": "Wilbur Wright",
-   "role": "At camp, Kill Devil Hills, N.C.",
+   "role": "Elder brother · wrote most of their letters",
    "initials": "WW",
    "avatar": {
     "src": "/media/wright1903/wilbur-avatar.jpg",
@@ -161,6 +191,58 @@
     "title": "Milton Wright (bishop), Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Milton_Wright_(bishop)"
    }
+  },
+  {
+   "id": "root",
+   "name": "Amos Root",
+   "role": "Beekeeper and publisher, Medina, Ohio",
+   "initials": "AR",
+   "about": "An Ohio beekeeping-supply manufacturer and editor of the magazine Gleanings in Bee Culture. Fascinated by new machines, he drove to Dayton in 1904 to watch the Wrights and became the first person to publish an eyewitness account of an aeroplane flight.",
+   "facts": [
+    [
+     "Born",
+     "9 December 1839, Medina County, Ohio"
+    ],
+    [
+     "Died",
+     "30 April 1923"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Amos Root, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Amos_Root"
+   },
+   "avatar": {
+    "src": "/media/wright1903/root-avatar.jpg",
+    "alt": "Amos Root",
+    "credit": "Fifty Famous Farmers (1924), via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amos_Ives_Root_(1839%E2%80%931923).png"
+   }
+  },
+  {
+   "id": "press",
+   "name": "Paris press",
+   "short": "Paris press",
+   "role": "French newspapers, 1908",
+   "initials": "FR",
+   "about": "French newspapers and aviators, quoted as printed in 1908. Before Wilbur's first flight in France many called the Wrights bluffers; afterwards they led the praise.",
+   "aboutSource": {
+    "title": "Fred C. Kelly, The Wright Brothers (1943), Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/67672"
+   }
+  },
+  {
+   "id": "nyt",
+   "name": "The New York Times",
+   "short": "New York Times",
+   "role": "Newspaper report, 1908",
+   "initials": "NYT",
+   "about": "The New York Times' report from Fort Myer, Virginia, printed the morning after the crash of 17 September 1908.",
+   "aboutSource": {
+    "title": "Fatal fall of Wright airship, Wikisource",
+    "url": "https://en.wikisource.org/wiki/Fatal_fall_of_Wright_airship"
+   }
   }
  ],
  "viewer": {
@@ -175,22 +257,414 @@
   }
  },
  "keyMoments": [
+  "189905301003-wilbur",
+  "190009031001-wilbur",
+  "190209232002-orville",
   "190312171035-orville",
   "190312171037-orville",
   "190312171201-orville-2",
   "190312171730-orville",
   "190312221004-milton",
   "190312281003-wilbur",
-  "190401051002-brothers"
+  "190401051002-brothers",
+  "190406141000-wilbur",
+  "190410051002-wilbur",
+  "190501010802-root",
+  "190510191002-wilbur",
+  "190808081830-narrator",
+  "190809171718-nyt",
+  "190811101001-wilbur",
+  "191205300315-narrator"
  ],
  "messages": [
+  {
+   "id": "189905300900-narrator",
+   "t": "1899-05-30T09:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Dayton, Ohio, 1899. Wilbur Wright, 32, and his brother Orville, 27, run a bicycle shop: the Wright Cycle Company. Neither went to college. Both are obsessed with one question: can a person fly?"
+  },
+  {
+   "id": "189905300901-narrator",
+   "t": "1899-05-30T09:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "You're reading as their father, Bishop Milton Wright. Over the next 13 years you'll see their letters, Orville's diary, and what the newspapers said, in the order they were written."
+  },
+  {
+   "id": "189905301000-wilbur",
+   "t": "1899-05-30T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "I have been interested in the problem of mechanical and human flight ever since as a boy I constructed a number of bats of various sizes after the style of Cayley's and Penaud's machines.",
+   "highlight": true,
+   "source": {
+    "title": "Wilbur Wright to the Smithsonian Institution, 30 May 1899 (Wikisource)",
+    "ref": "Letter to the Smithsonian Institution, 30 May 1899",
+    "url": "https://en.wikisource.org/wiki/Wilbur_Wright_letter_(May_30,_1899)"
+   }
+  },
+  {
+   "id": "189905301001-narrator",
+   "t": "1899-05-30T10:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"Bats\" was the family word for small flying toys driven by twisted rubber bands. The Bishop brought one home for the boys in 1878. Cayley and Pénaud were early flight experimenters in England and France."
+  },
+  {
+   "id": "189905301002-wilbur",
+   "t": "1899-05-30T10:02:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "I believe that simple flight at least is possible to man and that the experiments and investigations of a large number of independent workers will result in the accumulation of information and knowledge and skill which will finally lead to accomplished flight.",
+   "source": {
+    "title": "Wilbur Wright to the Smithsonian Institution, 30 May 1899 (Wikisource)",
+    "ref": "Letter to the Smithsonian Institution, 30 May 1899",
+    "url": "https://en.wikisource.org/wiki/Wilbur_Wright_letter_(May_30,_1899)"
+   }
+  },
+  {
+   "id": "189905301003-wilbur",
+   "t": "1899-05-30T10:03:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "I am an enthusiast, but not a crank in the sense that I have some pet theories as to the proper construction of a flying machine. I wish to avail myself of all that is already known and then if possible add my mite to help on the future workers who will attain final success.",
+   "highlight": true,
+   "source": {
+    "title": "Wilbur Wright to the Smithsonian Institution, 30 May 1899 (Wikisource)",
+    "ref": "Letter to the Smithsonian Institution, 30 May 1899",
+    "url": "https://en.wikisource.org/wiki/Wilbur_Wright_letter_(May_30,_1899)"
+   }
+  },
+  {
+   "id": "189906021200-narrator",
+   "t": "1899-06-02T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The Smithsonian, the national museum and research institute in Washington, posts back a reading list and four pamphlets. The brothers read everything. They decide the real problem isn't wings or engines: it's keeping a flying machine balanced."
+  },
+  {
+   "id": "190009030900-narrator",
+   "t": "1900-09-03T09:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "September 1900. Wilbur has built a glider and chosen a test site: Kitty Hawk, a fishing village on a sandbar off North Carolina, picked because the Weather Bureau says it has steady strong winds and soft sand to land on."
+  },
+  {
+   "id": "190009031000-wilbur",
+   "t": "1900-09-03T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "I am intending to start in a few days for a trip to the coast of North Carolina in the vicinity of Roanoke Island, for the purpose of making some experiments with a flying machine.",
+   "source": {
+    "title": "Wright letters and diary, 1900–1901 (Smithsonian Education)",
+    "ref": "Wilbur to his father, 3 September 1900",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/research.html"
+   }
+  },
+  {
+   "id": "190009031001-wilbur",
+   "t": "1900-09-03T10:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "It is my belief that flight is possible and while I am taking up the investigation for pleasure rather than profit, I think there is a slight possibility of achieving fame and fortune from it.",
+   "highlight": true,
+   "source": {
+    "title": "Wright letters and diary, 1900–1901 (Smithsonian Education)",
+    "ref": "Wilbur to his father, 3 September 1900",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/research.html"
+   }
+  },
+  {
+   "id": "190009231000-wilbur",
+   "t": "1900-09-23T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "I have my machine nearly finished. It is not to have a motor and is not expected to fly in any true sense of the word. My idea is merely to experiment and practice with a view to solving the problem of equilibrium.",
+   "source": {
+    "title": "Wright letters and diary, 1900–1901 (Smithsonian Education)",
+    "ref": "Wilbur to his father, 23 September 1900",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/research.html"
+   }
+  },
+  {
+   "id": "190009231001-wilbur",
+   "t": "1900-09-23T10:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "I do not intend to take dangerous chances, both because I have no wish to get hurt and because a fall would stop my experimenting, which I would not like at all.",
+   "highlight": true,
+   "source": {
+    "title": "Wright letters and diary, 1900–1901 (Smithsonian Education)",
+    "ref": "Wilbur to his father, 23 September 1900",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/research.html"
+   }
+  },
+  {
+   "id": "190010151200-narrator",
+   "t": "1900-10-15T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "The glider needs far more wind than their calculations promised, so most of the time they fly it as a kite from the ground. Wilbur manages only about two minutes of free gliding in total.",
+   "media": {
+    "src": "/media/wright1903/glider-1900.jpg",
+    "alt": "A biplane glider flying unmanned on the end of ropes over sand dunes",
+    "caption": "The 1900 glider, flown as a kite with no one on board. Photo by the Wright brothers.",
+    "credit": "Wright brothers, 1900, Library of Congress via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WrightBrothers1900Glider.jpg"
+   }
+  },
+  {
+   "id": "190011161000-narrator",
+   "t": "1900-11-16T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Back home, Wilbur reports to Octave Chanute, a 68-year-old Chicago railroad engineer and glider pioneer, who will become their closest adviser."
+  },
+  {
+   "id": "190011161001-wilbur",
+   "t": "1900-11-16T10:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "My brother and myself spent a vacation of several weeks at Kitty Hawk, North Carolina, experimenting with a soaring machine.",
+   "source": {
+    "title": "Wright letters and diary, 1900–1901 (Smithsonian Education)",
+    "ref": "Wilbur to Octave Chanute, 16 November 1900",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/research.html"
+   }
+  },
+  {
+   "id": "190011161002-wilbur",
+   "t": "1900-11-16T10:02:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "The short time at our disposal for practice prevented as thorough tests of these features as we desired, but the results obtained were very favorable and experiments will be continued along the same line next year.",
+   "source": {
+    "title": "Wright letters and diary, 1900–1901 (Smithsonian Education)",
+    "ref": "Wilbur to Octave Chanute, 16 November 1900",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/research.html"
+   }
+  },
+  {
+   "id": "190107302000-narrator",
+   "t": "1901-07-30T20:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Summer 1901, a bigger glider, camped by the Kill Devil Hills, four miles south of Kitty Hawk. Wilbur keeps a diary of the trials.",
+   "media": {
+    "src": "/media/wright1903/glider-1901.jpg",
+    "alt": "Wilbur lying on a glider that has just landed on sand, skid marks behind it",
+    "caption": "Wilbur just after landing the 1901 glider at Kill Devil Hills. Photo by the Wright brothers.",
+    "credit": "Wright brothers, 1901, Library of Congress via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wright_1901_glider_landing.jpg"
+   }
+  },
+  {
+   "id": "190107302001-wilbur",
+   "t": "1901-07-30T20:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "With less than an hour's practice we succeeded in getting a free flight of over 300 feet at an angle of 1 in 6.",
+   "source": {
+    "title": "Wright letters and diary, 1900–1901 (Smithsonian Education)",
+    "ref": "Wilbur's diary, 30 July 1901",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/research.html"
+   }
+  },
+  {
+   "id": "190107302002-wilbur",
+   "t": "1901-07-30T20:02:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "It is true that we have found this machine less manageable than our smaller machine of last year, but we are not sure that the increased size is responsible for it. The trouble seems rather in the travel of the center of pressure.",
+   "highlight": true,
+   "source": {
+    "title": "Wright letters and diary, 1900–1901 (Smithsonian Education)",
+    "ref": "Wilbur's diary, 30 July 1901",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/research.html"
+   }
+  },
+  {
+   "id": "190107302003-narrator",
+   "t": "1901-07-30T20:03:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The glider lifts only a third of what the published tables of Otto Lilienthal, the German gliding pioneer, said it should. Either the brothers are wrong, or the most trusted data in the field is."
+  },
+  {
+   "id": "190108221200-narrator",
+   "t": "1901-08-22T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The season ends in disappointment. On the train home, Wilbur tells Orville that men will not fly in a thousand years.",
+   "highlight": true,
+   "source": {
+    "title": "Fred C. Kelly, The Wright Brothers (1943), authorised by Orville Wright (Project Gutenberg)",
+    "ref": "Chapter on 1901",
+    "url": "https://www.gutenberg.org/ebooks/67672"
+   }
+  },
+  {
+   "id": "190110241000-narrator",
+   "t": "1901-10-24T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Instead of giving up, they build a wind tunnel in the bicycle shop: a wooden box with a fan, where they measure the lift of more than 200 small wing shapes."
+  },
+  {
+   "id": "190110241001-wilbur",
+   "t": "1901-10-24T10:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "Mr. Chanute has several times kindly offered to help bear the expense of these experiments but we have refused to accept money because we would be led to neglect our regular business too much.",
+   "source": {
+    "title": "Wright letters and diary, 1900–1901 (Smithsonian Education)",
+    "ref": "Wilbur to his father, 24 October 1901",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/research.html"
+   }
+  },
+  {
+   "id": "190209232000-narrator",
+   "t": "1902-09-23T20:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "September 1902, Kill Devil Hills again, with a new glider designed from their own tunnel data. Orville is learning to fly it."
+  },
+  {
+   "id": "190209232001-orville",
+   "t": "1902-09-23T20:01:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "By this time I found suddenly that I was making a descent backwards toward the low wing, from a height of 25 or thirty feet",
+   "original": "By this time I found suddenly that I was making a descent backwards toward the low wing, from a height of 25 or thirty feet, which fact I had not noticed at all while occupied in the manipulation of the wing ends",
+   "highlight": true,
+   "source": {
+    "title": "Orville Wright's diary, 1902 (Wikisource transcription)",
+    "ref": "23 September",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1902"
+   }
+  },
+  {
+   "id": "190209232002-orville",
+   "t": "1902-09-23T20:02:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "The result was a heap of flying machine, cloth, and sticks in a heap, with me in the center without a bruise or a scratch.",
+   "highlight": true,
+   "source": {
+    "title": "Orville Wright's diary, 1902 (Wikisource transcription)",
+    "ref": "23 September",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1902"
+   }
+  },
+  {
+   "id": "190209232003-orville",
+   "t": "1902-09-23T20:03:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "In spite of this sad catastrophe we are tonight in a hilarious mood as a result of the encouraging performance of the machine both in control and angles of flight",
+   "original": "In spite of this sad catastrophe we are tonight in a hilarious mood as a result of the encouraging performance of the machine both in control and angles of flight, which we are convinced will be at least 3º better than any machine ever tried before.",
+   "source": {
+    "title": "Orville Wright's diary, 1902 (Wikisource transcription)",
+    "ref": "23 September",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1902"
+   }
+  },
+  {
+   "id": "190210201000-narrator",
+   "t": "1902-10-20T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "With a movable tail rudder added, the 1902 glider finally does what they want. They make around a thousand glides, some over 600 feet. They have solved control. Now they need an engine.",
+   "media": {
+    "src": "/media/wright1903/glider-1902.jpg",
+    "alt": "A glider banking into a right turn above a sand hill",
+    "caption": "Wilbur turning the 1902 glider. Photo by the Wright brothers.",
+    "credit": "Wright brothers, 24 October 1902, Library of Congress via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1902_Wright_glider_turns.jpeg"
+   }
+  },
+  {
+   "id": "190210201001-narrator",
+   "t": "1902-10-20T10:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Their rival is Samuel Langley, head of the Smithsonian, who is building a powered \"Aerodrome\" with $50,000 from the US Army. He sends a telegram asking to visit their camp."
+  },
+  {
+   "id": "190210201002-wilbur",
+   "t": "1902-10-20T10:02:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "Your telegram reached us today after being somewhat delayed by the fact that the telegraph office is nearly five miles from our camp.",
+   "source": {
+    "title": "Wilbur Wright to Samuel P. Langley, 20 October 1902 (Wikisource)",
+    "ref": "Letter to Samuel P. Langley, Kitty Hawk, 20 October 1902",
+    "url": "https://en.wikisource.org/wiki/Wilbur_Wright_letter_(October_20,_1902)"
+   }
+  },
+  {
+   "id": "190210201003-wilbur",
+   "t": "1902-10-20T10:03:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "As it would be exceedingly doubtful, owing to miserable transportation facilities, whether you could reach here before that time … we did not think it advisable to telegraph you to come on.",
+   "original": "As it would be exceedingly doubtful, owing to miserable transportation facilities, whether you could reach here before that time, and as there would be the additional risk of bad weather for the single day that you might possibly be with us, we did not think it advisable to telegraph you to come on.",
+   "source": {
+    "title": "Wilbur Wright to Samuel P. Langley, 20 October 1902 (Wikisource)",
+    "ref": "Letter to Samuel P. Langley, Kitty Hawk, 20 October 1902",
+    "url": "https://en.wikisource.org/wiki/Wilbur_Wright_letter_(October_20,_1902)"
+   }
+  },
+  {
+   "id": "190312081700-narrator",
+   "t": "1903-12-08T17:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "8 December 1903. Langley's Aerodrome is launched from a houseboat on the Potomac River for the second time. Like the first time in October, it plunges straight into the water. The newspapers mock it. Nine days later, it's the Wrights' turn."
+  },
   {
    "id": "190312141300-narrator",
    "t": "1903-12-14T13:00:00",
    "approx": true,
    "from": "narrator",
    "type": "text",
-   "text": "Kill Devil Hills, on the North Carolina coast. Wilbur and Orville Wright, bicycle makers from Dayton, Ohio, have spent three autumns here with their gliders. This year they've brought a machine with an engine."
+   "text": "Kill Devil Hills, December 1903. This year the brothers have brought a machine with an engine built in their bicycle shop with their mechanic, Charlie Taylor, and propellers they designed from scratch. They call it the Flyer."
   },
   {
    "id": "190312141301-narrator",
@@ -198,7 +672,7 @@
    "approx": true,
    "from": "narrator",
    "type": "text",
-   "text": "You're reading as their father, Bishop Milton Wright, at home in Dayton. Orville's messages are lines from the diary he kept at camp."
+   "text": "Orville's messages from here are lines from the diary he kept at camp, written up each evening."
   },
   {
    "id": "190312141410-orville",
@@ -762,7 +1236,7 @@
    "approx": true,
    "from": "narrator",
    "type": "text",
-   "text": "Tired of the false stories, the brothers send their own account to the Associated Press."
+   "text": "Tired of the false stories, the brothers send their own account to the Associated Press (AP), the news agency that supplies papers across the country."
   },
   {
    "id": "190401051001-brothers",
@@ -791,6 +1265,710 @@
     "ref": "Statement of 5 January 1904",
     "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/first_flight.html"
    }
+  },
+  {
+   "id": "190403291000-narrator",
+   "t": "1904-03-29T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "1904. Instead of going back to Kitty Hawk, the brothers build a new Flyer and test it close to home, at Huffman Prairie, a cow pasture eight miles east of Dayton lent by a local banker, Torrence Huffman."
+  },
+  {
+   "id": "190405231500-narrator",
+   "t": "1904-05-23T15:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "To be open about it, they invite every newspaper in Dayton. About a dozen reporters come. The wind dies, the engine misfires, and the Flyer slides off the end of its track without rising at all.",
+   "highlight": true,
+   "source": {
+    "title": "Orville and Wilbur Wright, The Wright Brothers' Aeroplane, Century Magazine, September 1908 (in The Early History of the Airplane, Project Gutenberg)",
+    "ref": "The Wright Brothers' Aeroplane, Century Magazine, September 1908",
+    "url": "https://www.gutenberg.org/ebooks/25420"
+   }
+  },
+  {
+   "id": "190405251500-narrator",
+   "t": "1904-05-25T15:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A few reporters come back for a second try. The engine runs badly again, and the machine glides just 60 feet before landing. The reporters write kind stories, and never come back.",
+   "source": {
+    "title": "Orville and Wilbur Wright, The Wright Brothers' Aeroplane, Century Magazine, September 1908 (in The Early History of the Airplane, Project Gutenberg)",
+    "ref": "The Wright Brothers' Aeroplane, Century Magazine, September 1908",
+    "url": "https://www.gutenberg.org/ebooks/25420"
+   }
+  },
+  {
+   "id": "190406051000-wilbur",
+   "t": "1904-06-05T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "The fact that we are experimenting at Dayton is now public, but so far we have not been disturbed by visitors. The newspapers are friendly and not disposed to arouse prying curiosity in the community.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 5 June 1904 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 5 June 1904",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Jun5-1904.html"
+   }
+  },
+  {
+   "id": "190406141000-wilbur",
+   "t": "1904-06-14T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "We certainly have been \"Jonahed\" this year, partly by bad weather, and partly by being compelled to use pine spars in our wings, which causes breakages difficult to repair quickly.",
+   "highlight": true,
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 14 June 1904 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 14 June 1904",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Jun14-1904.html"
+   }
+  },
+  {
+   "id": "190406141001-narrator",
+   "t": "1904-06-14T10:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"Jonahed\": old sailors' slang for being cursed with bad luck, after Jonah in the Bible. Spars are the long wooden beams that run along each wing."
+  },
+  {
+   "id": "190406141002-wilbur",
+   "t": "1904-06-14T10:02:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "We made a trial last week but made an awkward start and struck the ground after about 60 ft.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 14 June 1904 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 14 June 1904",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Jun14-1904.html"
+   }
+  },
+  {
+   "id": "190406211000-wilbur",
+   "t": "1904-06-21T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "Also the ground is an old swamp and is filled with grassy hummocks some six inches high so that it resembles a prairie dog town.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 21 June 1904 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 21 June 1904",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Jun21-1904.html"
+   }
+  },
+  {
+   "id": "190406211001-wilbur",
+   "t": "1904-06-21T10:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "While we are getting ready the favorable opportunities slip away, and we are usually up against a rainstorm, a dead calm, or a wind blowing at right angles to the track.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 21 June 1904 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 21 June 1904",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Jun21-1904.html"
+   }
+  },
+  {
+   "id": "190406211002-wilbur",
+   "t": "1904-06-21T10:02:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "It is true that the tortoise beat the hare in a great historic race, but if the hare can open its eyes a little sooner next time or keep from breaking its legs or neck, it might turn the tables on the tortoise next time in a rather surprising way.",
+   "highlight": true,
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 21 June 1904 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 21 June 1904",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Jun21-1904.html"
+   }
+  },
+  {
+   "id": "190408081000-wilbur",
+   "t": "1904-08-08T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "It is a pity we cannot trade a few of our calms to Prof. Langley for some of his windy days that used to trouble him so. It is evident that we will have to build a starting device that will render us independent of wind, and are now designing one.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 8 August 1904 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 8 August 1904",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Aug8-1904.html"
+   }
+  },
+  {
+   "id": "190409071200-narrator",
+   "t": "1904-09-07T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Their answer is a catapult: a tall wooden tower that drops a 1,600-pound weight on a rope, yanking the Flyer down its track to flying speed in any wind."
+  },
+  {
+   "id": "190409201600-narrator",
+   "t": "1904-09-20T16:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "20 September 1904. Wilbur flies the first complete circle ever made by an aeroplane. One of the few people watching is Amos Root, a beekeeper and magazine publisher who drove 175 miles from Medina, Ohio, to see it.",
+   "highlight": true
+  },
+  {
+   "id": "190410051000-wilbur",
+   "t": "1904-10-05T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "On the 20th of September we renewed the attempt and on the second trial succeeded.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 5 October 1904 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 5 October 1904",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Oct5-1904.html"
+   }
+  },
+  {
+   "id": "190410051001-wilbur",
+   "t": "1904-10-05T10:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "Since we have been making longer flights and getting more practice, the machine is becoming much more controllable and now seems very much like our gliders at Kitty Hawk.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 5 October 1904 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 5 October 1904",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Oct5-1904.html"
+   }
+  },
+  {
+   "id": "190410051002-wilbur",
+   "t": "1904-10-05T10:02:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "As we have decided to keep our experiments strictly secret for the present, we are becoming uneasy about continuing them much longer at our present location. In fact, it is a question whether we are not ready to begin considering what we will do with our baby now that we have it.",
+   "highlight": true,
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 5 October 1904 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 5 October 1904",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Oct5-1904.html"
+   }
+  },
+  {
+   "id": "190411151000-wilbur",
+   "t": "1904-11-15T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "On the 9th we went out to celebrate Roosevelt's election by a long flight and went around four times in 5 min. 4 sec.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 15 November 1904 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 15 November 1904",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1904/Nov15-1904.html"
+   }
+  },
+  {
+   "id": "190411151001-narrator",
+   "t": "1904-11-15T10:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Five minutes in the air, nearly three miles. The 1903 record was 59 seconds.",
+   "media": {
+    "src": "/media/wright1903/huffman-1904.jpg",
+    "alt": "The Wright Flyer high over a flat pasture lined with trees",
+    "caption": "Wilbur circling Huffman Prairie on 9 November 1904, the flight in his letter. Photo by the Wright brothers.",
+    "credit": "Wright brothers, 9 November 1904, Library of Congress via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WrightFlyer1904Circling.jpg"
+   }
+  },
+  {
+   "id": "190501010800-narrator",
+   "t": "1905-01-01T08:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Amos Root publishes the first eyewitness account of a flight, in his beekeeping magazine, Gleanings in Bee Culture. Almost nobody outside the bee world notices."
+  },
+  {
+   "id": "190501010801-root",
+   "t": "1905-01-01T08:01:00",
+   "approx": true,
+   "from": "root",
+   "type": "text",
+   "text": "God in his great mercy has permitted me to be, at least somewhat, instrumental in ushering in and introducing to the great wide world an invention that may outrank the electric cars, the automobiles, and all other methods of travel, and one which may fairly take a place beside the telephone and wireless telegraphy.",
+   "source": {
+    "title": "Amos I. Root, Our Homes, Gleanings in Bee Culture, 1 January 1905",
+    "ref": "Our Homes, Gleanings in Bee Culture, 1 January 1905",
+    "url": "https://wright-brothers.org/History_Wing/Wright_Story/Inventing_the_Airplane/Little_More_Oomph/Gleanings_in_Bee_Culture.htm"
+   }
+  },
+  {
+   "id": "190501010802-root",
+   "t": "1905-01-01T08:02:00",
+   "approx": true,
+   "from": "root",
+   "type": "text",
+   "text": "When it first turned that circle, and came near the starting-point, I was right in front it; and I said then, and I believe still, it was one of the grandest sights, if not the grandest sight, of my life.",
+   "highlight": true,
+   "source": {
+    "title": "Amos I. Root, Our Homes, Gleanings in Bee Culture, 1 January 1905",
+    "ref": "Our Homes, Gleanings in Bee Culture, 1 January 1905",
+    "url": "https://wright-brothers.org/History_Wing/Wright_Story/Inventing_the_Airplane/Little_More_Oomph/Gleanings_in_Bee_Culture.htm"
+   }
+  },
+  {
+   "id": "190501010803-root",
+   "t": "1905-01-01T08:03:00",
+   "approx": true,
+   "from": "root",
+   "type": "text",
+   "text": "Imagine a locomotive that has left its track, and is climbing up in the air right toward you ― a locomotive without any wheels, we will say, but with white wings instead",
+   "source": {
+    "title": "Amos I. Root, Our Homes, Gleanings in Bee Culture, 1 January 1905",
+    "ref": "Our Homes, Gleanings in Bee Culture, 1 January 1905",
+    "url": "https://wright-brothers.org/History_Wing/Wright_Story/Inventing_the_Airplane/Little_More_Oomph/Gleanings_in_Bee_Culture.htm"
+   }
+  },
+  {
+   "id": "190506011000-narrator",
+   "t": "1905-06-01T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The brothers offer their machine to the US War Department. The Army's Board of Ordnance replies with a form letter: it doesn't fund experiments. They never asked for funding. Britain shows more interest."
+  },
+  {
+   "id": "190506011001-wilbur",
+   "t": "1905-06-01T10:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "We would be ashamed of ourselves if we had offered our machine to a foreign government without giving our own country a chance at it, but our consciences are clear.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 1 June 1905 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 1 June 1905",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1905/Jun1-1905.html"
+   }
+  },
+  {
+   "id": "190506011002-wilbur",
+   "t": "1905-06-01T10:02:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "We have taken pains to see that \"Opportunity\" gave a good clear knock on the War Department door.",
+   "highlight": true,
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 1 June 1905 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 1 June 1905",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1905/Jun1-1905.html"
+   }
+  },
+  {
+   "id": "190510191000-narrator",
+   "t": "1905-10-19T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Autumn 1905, the third Flyer. They have fixed the last balance problems, and the flights get longer every week. Wilbur sends Chanute the log."
+  },
+  {
+   "id": "190510191001-wilbur",
+   "t": "1905-10-19T10:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "The wet grounds did not permit us to resume experiments till the last week of September, but the next two weeks were so fine that we did more flying than in all our previous flights of three years put together.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 19 October 1905 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 19 October 1905",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1905/Oct19-1905.html"
+   }
+  },
+  {
+   "id": "190510191002-wilbur",
+   "t": "1905-10-19T10:02:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "We fitted oil cups to the transmission bearings and on the 5th of October made a flight of 38,956 meters in 38 min. and 3 sec. Gasoline exhausted. We had neglected to fill the can full before starting.",
+   "highlight": true,
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 19 October 1905 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 19 October 1905",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1905/Oct19-1905.html"
+   }
+  },
+  {
+   "id": "190510191003-narrator",
+   "t": "1905-10-19T10:03:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "38,956 metres is just over 24 miles, circling the pasture about 30 times. It ended only because they forgot to fill the fuel can."
+  },
+  {
+   "id": "190510191004-wilbur",
+   "t": "1905-10-19T10:04:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "Some friends whom we unwisely permitted to witness some of the flights could not keep silent, and on the evening of the 5th the Daily News had an article reporting that we were making sensational flights every day.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 19 October 1905 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 19 October 1905",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1905/Oct19-1905.html"
+   }
+  },
+  {
+   "id": "190510201200-narrator",
+   "t": "1905-10-20T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "To protect the invention until it's sold, they stop flying. They won't fly again for two and a half years.",
+   "highlight": true
+  },
+  {
+   "id": "190512271000-wilbur",
+   "t": "1905-12-27T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "The idea of selling to a single government as a strict secret has some advantages but we are very much disinclined to assume the moral responsibility of choosing the proper one when we have no means of knowing how it will use the invention. And then it is very repugnant to think of hiding an invention of such intense human interest until it becomes stale and useless.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 27 December 1905 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 27 December 1905",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1905/Dec27-1905.html"
+   }
+  },
+  {
+   "id": "190601191000-wilbur",
+   "t": "1906-01-19T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "We prefer to sell to governments because we can thus secure a sure return, sufficient to satisfy us, without delay, and without burdening our future with business responsibilities and the tedious lawsuits which are always necessary to maintain a valuable invention by patent. We wish to be as free as possible for further scientific explorations.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 19 January 1906 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Dayton, 19 January 1906",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1906/Jan19-1906.html"
+   }
+  },
+  {
+   "id": "190605221200-narrator",
+   "t": "1906-05-22T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "1906–1907. The US patent for their control system is granted in May 1906. But without public flights, many don't believe them. In Paris, where aviators are now making hops of a few hundred metres, the Wrights are called \"bluffeurs\": bluffers."
+  },
+  {
+   "id": "190802101200-narrator",
+   "t": "1908-02-10T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Early 1908. Two contracts at last: the US Army will buy a Flyer if it passes trials near Washington, and a French company will pay for a machine demonstrated in France. Orville takes the Army; Wilbur sails for France."
+  },
+  {
+   "id": "190807101000-wilbur",
+   "t": "1908-07-10T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "I have been at Le Mans for some three weeks setting up one of our machines, but by mischance & insufficient carefulness I scalded my side and left arm pretty badly.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 10 July 1908 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Le Mans, 10 July 1908",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1908/Jul10-1908.html"
+   }
+  },
+  {
+   "id": "190807101001-wilbur",
+   "t": "1908-07-10T10:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "Le Mans is an old fashioned town of some 75,000 inhabitants, almost as much out of the world in some respects as Kitty Hawk.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 10 July 1908 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Le Mans, 10 July 1908",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1908/Jul10-1908.html"
+   }
+  },
+  {
+   "id": "190807150800-press",
+   "t": "1908-07-15T08:00:00",
+   "approx": true,
+   "from": "press",
+   "type": "text",
+   "text": "Le bluff continue.",
+   "source": {
+    "title": "Fred C. Kelly, The Wright Brothers (1943), authorised by Orville Wright (Project Gutenberg)",
+    "ref": "Quoted in Fred C. Kelly, The Wright Brothers (1943), on July 1908",
+    "url": "https://www.gutenberg.org/ebooks/67672"
+   }
+  },
+  {
+   "id": "190807150801-narrator",
+   "t": "1908-07-15T08:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"The bluff goes on.\" Each delay convinces the Paris papers they were right."
+  },
+  {
+   "id": "190808081800-narrator",
+   "t": "1908-08-08T18:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Saturday 8 August 1908, the Hunaudières horse-racing track outside Le Mans. A crowd, members of the Aéro-Club de France (the national flying club) and Paris reporters wait in the grandstand. Wilbur wears his usual grey suit, cap and starched collar.",
+   "media": {
+    "src": "/media/wright1903/wilbur-le-mans.jpg",
+    "alt": "Wilbur Wright in a cap and suit, seated at the controls of his aeroplane",
+    "caption": "Wilbur at Le Mans, August 1908. Photo by Jules Beau.",
+    "credit": "Jules Beau, August 1908, Bibliothèque nationale de France via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wilbur_Wright_en_ao%C3%BBt_1908.jpg"
+   }
+  },
+  {
+   "id": "190808081830-narrator",
+   "t": "1908-08-08T18:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "He flies for one minute and 45 seconds: two smooth banked circles over the track, then a gentle landing. No European machine can turn like that. The grandstand erupts: \"Il n'est pas bluffeur!\" He's no bluffer!",
+   "highlight": true,
+   "source": {
+    "title": "Fred C. Kelly, The Wright Brothers (1943), authorised by Orville Wright (Project Gutenberg)",
+    "ref": "The first flight in France, 8 August 1908",
+    "url": "https://www.gutenberg.org/ebooks/67672"
+   }
+  },
+  {
+   "id": "190808082100-wilbur",
+   "t": "1908-08-08T21:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "Not altogether. When in the air I made no less than ten mistakes owing to the fact that I have been laying off from flying so long; but I corrected them rapidly, so I don't suppose anyone watching really knew I had made any mistake at all.",
+   "source": {
+    "title": "Fred C. Kelly, The Wright Brothers (1943), authorised by Orville Wright (Project Gutenberg)",
+    "ref": "Quoting the Paris edition of the New York Herald, August 1908",
+    "url": "https://www.gutenberg.org/ebooks/67672"
+   }
+  },
+  {
+   "id": "190808082101-narrator",
+   "t": "1908-08-08T21:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "That's his answer when a reporter asks if he's satisfied. He turns down a celebration dinner in Paris and sleeps next to his machine."
+  },
+  {
+   "id": "190808090800-press",
+   "t": "1908-08-09T08:00:00",
+   "approx": true,
+   "from": "press",
+   "type": "text",
+   "text": "It was not merely a success but a triumph; a conclusive trial and a decisive victory for aviation, the news of which will revolutionize scientific circles throughout the world.",
+   "highlight": true,
+   "source": {
+    "title": "Fred C. Kelly, The Wright Brothers (1943), authorised by Orville Wright (Project Gutenberg)",
+    "ref": "Le Figaro, August 1908, as translated by Fred C. Kelly (1943)",
+    "url": "https://www.gutenberg.org/ebooks/67672"
+   }
+  },
+  {
+   "id": "190808090801-press",
+   "t": "1908-08-09T08:01:00",
+   "approx": true,
+   "from": "press",
+   "type": "text",
+   "text": "The Wright machine is indeed superior to our airplanes.",
+   "source": {
+    "title": "Fred C. Kelly, The Wright Brothers (1943), authorised by Orville Wright (Project Gutenberg)",
+    "ref": "Louis Blériot, quoted in Le Matin, August 1908, as translated by Fred C. Kelly (1943)",
+    "url": "https://www.gutenberg.org/ebooks/67672"
+   }
+  },
+  {
+   "id": "190809031200-narrator",
+   "t": "1908-09-03T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Meanwhile, at Fort Myer, an Army post outside Washington, Orville begins the Army trials. He sets records almost daily: over an hour in the air on 9 September.",
+   "media": {
+    "src": "/media/wright1903/fort-myer.jpg",
+    "alt": "A Wright biplane flying low over a parade ground with spectators",
+    "caption": "Orville flying the Army trials at Fort Myer, September 1908. US Army photo.",
+    "credit": "US Army, September 1908, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wright-Fort_Myer.jpg"
+   }
+  },
+  {
+   "id": "190809171705-narrator",
+   "t": "1908-09-17T17:05:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Thursday 17 September. Orville's passenger today is Lieutenant Thomas Selfridge, 26, an Army officer and aviator in his own right. About 2,000 people are watching."
+  },
+  {
+   "id": "190809171710-orville",
+   "t": "1908-09-17T17:10:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "You might as well get in. We'll start in a couple of minutes.",
+   "source": {
+    "title": "Fatal fall of Wright airship, The New York Times, 18 September 1908 (Wikisource)",
+    "ref": "Reported by the New York Times, 18 September 1908",
+    "url": "https://en.wikisource.org/wiki/Fatal_fall_of_Wright_airship"
+   }
+  },
+  {
+   "id": "190809171718-nyt",
+   "t": "1908-09-17T17:18:00",
+   "approx": true,
+   "from": "nyt",
+   "type": "text",
+   "text": "Falling from a height of 75 feet, Orville Wright and Lieut. Thomas E. Selfridge of the Signal Corps were buried in the wreckage of Wright's aeroplane shortly after 5 o'clock this afternoon. The young army officer died at 8:10 o'clock to-night.",
+   "highlight": true,
+   "source": {
+    "title": "Fatal fall of Wright airship, The New York Times, 18 September 1908 (Wikisource)",
+    "ref": "Fatal fall of Wright airship, 18 September 1908",
+    "url": "https://en.wikisource.org/wiki/Fatal_fall_of_Wright_airship"
+   }
+  },
+  {
+   "id": "190809171719-narrator",
+   "t": "1908-09-17T17:19:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A propeller blade cracked, cut a bracing wire, and the machine dived into the ground. Selfridge is the first person ever killed in a powered aeroplane. Orville has a broken leg and broken ribs. Their sister Katharine leaves her teaching job to nurse him."
+  },
+  {
+   "id": "190809180800-narrator",
+   "t": "1908-09-18T08:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "In France, Wilbur hears the news as he's about to fly, and cancels for the day. Once cables say Orville will live, he flies again: on 21 September, an hour and a half in the air, a world record. The news does Orville more good than his doctors.",
+   "source": {
+    "title": "Fred C. Kelly, The Wright Brothers (1943), authorised by Orville Wright (Project Gutenberg)",
+    "ref": "Le Mans, September 1908",
+    "url": "https://www.gutenberg.org/ebooks/67672"
+   }
+  },
+  {
+   "id": "190811101000-wilbur",
+   "t": "1908-11-10T10:00:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "I have never had such a time trying to attend to correspondence in my life. Three fourths of the letters that come cannot be answered.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 10 November 1908 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Le Mans, 10 November 1908",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1908/Nov10-1908.html"
+   }
+  },
+  {
+   "id": "190811101001-wilbur",
+   "t": "1908-11-10T10:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "For three months I have had scarcely a moment to myself except when I take my bicycle and ride off into the woods for a little rest. How I long for Kitty Hawk! Yet I have been received in France with a friendliness scarcely to be realized. I never hoped for such treatment.",
+   "highlight": true,
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 10 November 1908 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Le Mans, 10 November 1908",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1908/Nov10-1908.html"
+   }
+  },
+  {
+   "id": "190811101002-wilbur",
+   "t": "1908-11-10T10:02:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "I had hoped to be in America by Thanksgiving day. But now I only hope for Christmas.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 10 November 1908 (Chanute–Wright correspondence, Library of Congress)",
+    "ref": "Wilbur to Octave Chanute, Le Mans, 10 November 1908",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1908/Nov10-1908.html"
+   }
+  },
+  {
+   "id": "190906181200-narrator",
+   "t": "1909-06-18T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "1909. Kings and crowds watch Wilbur fly in France and Italy. In June, Dayton throws the brothers a two-day homecoming parade. In July, Orville, recovered, completes the Army trials, and the US Army buys its first aeroplane.",
+   "highlight": true,
+   "media": {
+    "src": "/media/wright1903/brothers-1909.jpg",
+    "alt": "Wilbur and Orville Wright sitting together on the porch steps of their home",
+    "caption": "Wilbur and Orville at home on Hawthorn Street, Dayton, June 1909.",
+    "credit": "Unknown photographer, June 1909, Library of Congress via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wright_Brothers_at_home,_1909.jpg"
+   }
+  },
+  {
+   "id": "190910041200-narrator",
+   "t": "1909-10-04T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "In New York, Wilbur flies around the Statue of Liberty and 21 miles up the Hudson River and back, watched by an enormous crowd along the waterfront. Ten years after his letter to the Smithsonian, everyone believes.",
+   "source": {
+    "title": "Fred C. Kelly, The Wright Brothers (1943), authorised by Orville Wright (Project Gutenberg)",
+    "ref": "The Hudson-Fulton Celebration, 1909",
+    "url": "https://www.gutenberg.org/ebooks/67672"
+   }
+  },
+  {
+   "id": "191005251200-narrator",
+   "t": "1910-05-25T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "1910–1912. The brothers now run the Wright Company, which builds aeroplanes, and spend more and more time in court defending their patent against rival builders. Wilbur carries most of the legal fight, and it wears him down."
+  },
+  {
+   "id": "191205300315-narrator",
+   "t": "1912-05-30T03:15:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Early on Thursday 30 May 1912, Wilbur Wright dies of typhoid fever at the family home in Dayton. He is 45.",
+   "highlight": true
+  },
+  {
+   "id": "191205300316-narrator",
+   "t": "1912-05-30T03:16:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "That day the Bishop, his father, wrote a short tribute to his son in his diary. Orville lived until 1948, and the brothers' 1903 Flyer now hangs in the Smithsonian, the institution Wilbur first wrote to in 1899."
   }
  ]
 }

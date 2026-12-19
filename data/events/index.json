@@ -2,16 +2,16 @@
   {
     "slug": "wright-1903",
     "title": "The Wright Brothers",
-    "subtitle": "The first powered flights, 17 December 1903, from Orville's camp diary, the telegram home and the family's letters.",
-    "dateLabel": "14 Dec 1903 – 5 Jan 1904",
+    "subtitle": "From a letter to the Smithsonian in 1899 to the first flights, the failures, the doubters and world fame, in the brothers' own letters and diaries.",
+    "dateLabel": "1899 – 1912",
     "tone": "triumphant",
-    "memberCount": 4,
-    "messageCount": 50,
-    "historySpanMinutes": 31502,
+    "memberCount": 7,
+    "messageCount": 141,
+    "historySpanMinutes": 6836776,
     "iconSrc": "/media/wright1903/icon.jpg",
     "preview": {
-      "from": "Orville",
-      "text": "A sudden dart when out about 100 feet from the end of the tracks ended the flight. Time about 12 seconds (not known exactly as watch was not promptly stopped)."
+      "from": "Wilbur",
+      "text": "It is my belief that flight is possible and while I am taking up the investigation for pleasure rather than profit, I think there is a slight possibility of achieving fame and fortune from it."
     }
   },
   {

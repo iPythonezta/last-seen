@@ -1,13 +1,169 @@
-# The Wright brothers, December 1903. Format: docs/STORY_FORMAT.md
+# The Wright brothers, 1899–1912. Format: docs/STORY_FORMAT.md
 # Orville wrote his diary up at the end of each day; his lines sit at the moments they describe, marked ~ unless he gives the time.
+# Letters are placed on the day they were written. Their unpublished writings were dedicated to the public by the Wright estate (Library of Congress).
+
+== 1899-05-30 09:00 ~
+from: narrator
+text: Dayton, Ohio, 1899. Wilbur Wright, 32, and his brother Orville, 27, run a bicycle shop: the Wright Cycle Company. Neither went to college. Both are obsessed with one question: can a person fly?
+
+== 1899-05-30 09:01 ~
+from: narrator
+text: You're reading as their father, Bishop Milton Wright. Over the next 13 years you'll see their letters, Orville's diary, and what the newspapers said, in the order they were written.
+
+== 1899-05-30 10:00 ~ *
+from: wilbur
+src: smithsonian | Letter to the Smithsonian Institution, 30 May 1899
+text: I have been interested in the problem of mechanical and human flight ever since as a boy I constructed a number of bats of various sizes after the style of Cayley's and Penaud's machines.
+
+== 1899-05-30 10:01 ~
+from: narrator
+text: "Bats" was the family word for small flying toys driven by twisted rubber bands. The Bishop brought one home for the boys in 1878. Cayley and Pénaud were early flight experimenters in England and France.
+
+== 1899-05-30 10:02 ~
+from: wilbur
+src: smithsonian | Letter to the Smithsonian Institution, 30 May 1899
+text: I believe that simple flight at least is possible to man and that the experiments and investigations of a large number of independent workers will result in the accumulation of information and knowledge and skill which will finally lead to accomplished flight.
+
+== 1899-05-30 10:03 ~ key
+from: wilbur
+src: smithsonian | Letter to the Smithsonian Institution, 30 May 1899
+text: I am an enthusiast, but not a crank in the sense that I have some pet theories as to the proper construction of a flying machine. I wish to avail myself of all that is already known and then if possible add my mite to help on the future workers who will attain final success.
+
+== 1899-06-02 12:00 ~
+from: narrator
+text: The Smithsonian, the national museum and research institute in Washington, posts back a reading list and four pamphlets. The brothers read everything. They decide the real problem isn't wings or engines: it's keeping a flying machine balanced.
+
+== 1900-09-03 09:00 ~
+from: narrator
+text: September 1900. Wilbur has built a glider and chosen a test site: Kitty Hawk, a fishing village on a sandbar off North Carolina, picked because the Weather Bureau says it has steady strong winds and soft sand to land on.
+
+== 1900-09-03 10:00 ~
+from: wilbur
+src: research | Wilbur to his father, 3 September 1900
+text: I am intending to start in a few days for a trip to the coast of North Carolina in the vicinity of Roanoke Island, for the purpose of making some experiments with a flying machine.
+
+== 1900-09-03 10:01 ~ key
+from: wilbur
+src: research | Wilbur to his father, 3 September 1900
+text: It is my belief that flight is possible and while I am taking up the investigation for pleasure rather than profit, I think there is a slight possibility of achieving fame and fortune from it.
+
+== 1900-09-23 10:00 ~
+from: wilbur
+src: research | Wilbur to his father, 23 September 1900
+text: I have my machine nearly finished. It is not to have a motor and is not expected to fly in any true sense of the word. My idea is merely to experiment and practice with a view to solving the problem of equilibrium.
+
+== 1900-09-23 10:01 ~ *
+from: wilbur
+src: research | Wilbur to his father, 23 September 1900
+text: I do not intend to take dangerous chances, both because I have no wish to get hurt and because a fall would stop my experimenting, which I would not like at all.
+
+== 1900-10-15 12:00 ~
+from: narrator
+image: glider-1900.jpg | A biplane glider flying unmanned on the end of ropes over sand dunes
+caption: The 1900 glider, flown as a kite with no one on board. Photo by the Wright brothers.
+text: The glider needs far more wind than their calculations promised, so most of the time they fly it as a kite from the ground. Wilbur manages only about two minutes of free gliding in total.
+
+== 1900-11-16 10:00 ~
+from: narrator
+text: Back home, Wilbur reports to Octave Chanute, a 68-year-old Chicago railroad engineer and glider pioneer, who will become their closest adviser.
+
+== 1900-11-16 10:01 ~
+from: wilbur
+src: research | Wilbur to Octave Chanute, 16 November 1900
+text: My brother and myself spent a vacation of several weeks at Kitty Hawk, North Carolina, experimenting with a soaring machine.
+
+== 1900-11-16 10:02 ~
+from: wilbur
+src: research | Wilbur to Octave Chanute, 16 November 1900
+text: The short time at our disposal for practice prevented as thorough tests of these features as we desired, but the results obtained were very favorable and experiments will be continued along the same line next year.
+
+== 1901-07-30 20:00 ~
+from: narrator
+image: glider-1901.jpg | Wilbur lying on a glider that has just landed on sand, skid marks behind it
+caption: Wilbur just after landing the 1901 glider at Kill Devil Hills. Photo by the Wright brothers.
+text: Summer 1901, a bigger glider, camped by the Kill Devil Hills, four miles south of Kitty Hawk. Wilbur keeps a diary of the trials.
+
+== 1901-07-30 20:01 ~
+from: wilbur
+src: research | Wilbur's diary, 30 July 1901
+text: With less than an hour's practice we succeeded in getting a free flight of over 300 feet at an angle of 1 in 6.
+
+== 1901-07-30 20:02 ~ *
+from: wilbur
+src: research | Wilbur's diary, 30 July 1901
+text: It is true that we have found this machine less manageable than our smaller machine of last year, but we are not sure that the increased size is responsible for it. The trouble seems rather in the travel of the center of pressure.
+
+== 1901-07-30 20:03 ~
+from: narrator
+text: The glider lifts only a third of what the published tables of Otto Lilienthal, the German gliding pioneer, said it should. Either the brothers are wrong, or the most trusted data in the field is.
+
+== 1901-08-22 12:00 ~ *
+from: narrator
+src: kelly | Chapter on 1901
+text: The season ends in disappointment. On the train home, Wilbur tells Orville that men will not fly in a thousand years.
+
+== 1901-10-24 10:00 ~
+from: narrator
+text: Instead of giving up, they build a wind tunnel in the bicycle shop: a wooden box with a fan, where they measure the lift of more than 200 small wing shapes.
+
+== 1901-10-24 10:01 ~
+from: wilbur
+src: research | Wilbur to his father, 24 October 1901
+text: Mr. Chanute has several times kindly offered to help bear the expense of these experiments but we have refused to accept money because we would be led to neglect our regular business too much.
+
+== 1902-09-23 20:00 ~
+from: narrator
+text: September 1902, Kill Devil Hills again, with a new glider designed from their own tunnel data. Orville is learning to fly it.
+
+== 1902-09-23 20:01 ~ *
+from: orville
+src: diary1902 | 23 September
+text: By this time I found suddenly that I was making a descent backwards toward the low wing, from a height of 25 or thirty feet
+original: By this time I found suddenly that I was making a descent backwards toward the low wing, from a height of 25 or thirty feet, which fact I had not noticed at all while occupied in the manipulation of the wing ends
+
+== 1902-09-23 20:02 ~ key
+from: orville
+src: diary1902 | 23 September
+text: The result was a heap of flying machine, cloth, and sticks in a heap, with me in the center without a bruise or a scratch.
+
+== 1902-09-23 20:03 ~
+from: orville
+src: diary1902 | 23 September
+text: In spite of this sad catastrophe we are tonight in a hilarious mood as a result of the encouraging performance of the machine both in control and angles of flight
+original: In spite of this sad catastrophe we are tonight in a hilarious mood as a result of the encouraging performance of the machine both in control and angles of flight, which we are convinced will be at least 3º better than any machine ever tried before.
+
+== 1902-10-20 10:00 ~
+from: narrator
+image: glider-1902.jpg | A glider banking into a right turn above a sand hill
+caption: Wilbur turning the 1902 glider. Photo by the Wright brothers.
+text: With a movable tail rudder added, the 1902 glider finally does what they want. They make around a thousand glides, some over 600 feet. They have solved control. Now they need an engine.
+
+== 1902-10-20 10:01 ~
+from: narrator
+text: Their rival is Samuel Langley, head of the Smithsonian, who is building a powered "Aerodrome" with $50,000 from the US Army. He sends a telegram asking to visit their camp.
+
+== 1902-10-20 10:02 ~
+from: wilbur
+src: langley | Letter to Samuel P. Langley, Kitty Hawk, 20 October 1902
+text: Your telegram reached us today after being somewhat delayed by the fact that the telegraph office is nearly five miles from our camp.
+
+== 1902-10-20 10:03 ~
+from: wilbur
+src: langley | Letter to Samuel P. Langley, Kitty Hawk, 20 October 1902
+text: As it would be exceedingly doubtful, owing to miserable transportation facilities, whether you could reach here before that time … we did not think it advisable to telegraph you to come on.
+original: As it would be exceedingly doubtful, owing to miserable transportation facilities, whether you could reach here before that time, and as there would be the additional risk of bad weather for the single day that you might possibly be with us, we did not think it advisable to telegraph you to come on.
+
+== 1903-12-08 17:00 ~
+from: narrator
+text: 8 December 1903. Langley's Aerodrome is launched from a houseboat on the Potomac River for the second time. Like the first time in October, it plunges straight into the water. The newspapers mock it. Nine days later, it's the Wrights' turn.
 
 == 1903-12-14 13:00 ~
 from: narrator
-text: Kill Devil Hills, on the North Carolina coast. Wilbur and Orville Wright, bicycle makers from Dayton, Ohio, have spent three autumns here with their gliders. This year they've brought a machine with an engine.
+text: Kill Devil Hills, December 1903. This year the brothers have brought a machine with an engine built in their bicycle shop with their mechanic, Charlie Taylor, and propellers they designed from scratch. They call it the Flyer.
 
 == 1903-12-14 13:01 ~
 from: narrator
-text: You're reading as their father, Bishop Milton Wright, at home in Dayton. Orville's messages are lines from the diary he kept at camp.
+text: Orville's messages from here are lines from the diary he kept at camp, written up each evening.
 
 == 1903-12-14 14:10 ~ *
 from: orville
@@ -234,7 +390,7 @@ text: Orville and I alternated in the flights according to our usual custom.
 
 == 1904-01-05 10:00 ~
 from: narrator
-text: Tired of the false stories, the brothers send their own account to the Associated Press.
+text: Tired of the false stories, the brothers send their own account to the Associated Press (AP), the news agency that supplies papers across the country.
 
 == 1904-01-05 10:01 ~
 from: brothers
@@ -246,3 +402,284 @@ original: It had not been our intention to make any detailed public statement co
 from: brothers
 src: ap | Statement of 5 January 1904
 text: Into the teeth of a December gale the “Flyer” made its way forward with a speed of ten miles an hour over the ground and thirty to thirty-five miles an hour through the air.
+
+== 1904-03-29 10:00 ~
+from: narrator
+text: 1904. Instead of going back to Kitty Hawk, the brothers build a new Flyer and test it close to home, at Huffman Prairie, a cow pasture eight miles east of Dayton lent by a local banker, Torrence Huffman.
+
+== 1904-05-23 15:00 ~ *
+from: narrator
+src: century | The Wright Brothers' Aeroplane, Century Magazine, September 1908
+text: To be open about it, they invite every newspaper in Dayton. About a dozen reporters come. The wind dies, the engine misfires, and the Flyer slides off the end of its track without rising at all.
+
+== 1904-05-25 15:00 ~
+from: narrator
+src: century | The Wright Brothers' Aeroplane, Century Magazine, September 1908
+text: A few reporters come back for a second try. The engine runs badly again, and the machine glides just 60 feet before landing. The reporters write kind stories, and never come back.
+
+== 1904-06-05 10:00 ~
+from: wilbur
+src: cw1904jun5 | Wilbur to Octave Chanute, Dayton, 5 June 1904
+text: The fact that we are experimenting at Dayton is now public, but so far we have not been disturbed by visitors. The newspapers are friendly and not disposed to arouse prying curiosity in the community.
+
+== 1904-06-14 10:00 ~ key
+from: wilbur
+src: cw1904jun14 | Wilbur to Octave Chanute, Dayton, 14 June 1904
+text: We certainly have been "Jonahed" this year, partly by bad weather, and partly by being compelled to use pine spars in our wings, which causes breakages difficult to repair quickly.
+
+== 1904-06-14 10:01 ~
+from: narrator
+text: "Jonahed": old sailors' slang for being cursed with bad luck, after Jonah in the Bible. Spars are the long wooden beams that run along each wing.
+
+== 1904-06-14 10:02 ~
+from: wilbur
+src: cw1904jun14 | Wilbur to Octave Chanute, Dayton, 14 June 1904
+text: We made a trial last week but made an awkward start and struck the ground after about 60 ft.
+
+== 1904-06-21 10:00 ~
+from: wilbur
+src: cw1904jun21 | Wilbur to Octave Chanute, Dayton, 21 June 1904
+text: Also the ground is an old swamp and is filled with grassy hummocks some six inches high so that it resembles a prairie dog town.
+
+== 1904-06-21 10:01 ~
+from: wilbur
+src: cw1904jun21 | Wilbur to Octave Chanute, Dayton, 21 June 1904
+text: While we are getting ready the favorable opportunities slip away, and we are usually up against a rainstorm, a dead calm, or a wind blowing at right angles to the track.
+
+== 1904-06-21 10:02 ~ *
+from: wilbur
+src: cw1904jun21 | Wilbur to Octave Chanute, Dayton, 21 June 1904
+text: It is true that the tortoise beat the hare in a great historic race, but if the hare can open its eyes a little sooner next time or keep from breaking its legs or neck, it might turn the tables on the tortoise next time in a rather surprising way.
+
+== 1904-08-08 10:00 ~
+from: wilbur
+src: cw1904aug8 | Wilbur to Octave Chanute, Dayton, 8 August 1904
+text: It is a pity we cannot trade a few of our calms to Prof. Langley for some of his windy days that used to trouble him so. It is evident that we will have to build a starting device that will render us independent of wind, and are now designing one.
+
+== 1904-09-07 12:00 ~
+from: narrator
+text: Their answer is a catapult: a tall wooden tower that drops a 1,600-pound weight on a rope, yanking the Flyer down its track to flying speed in any wind.
+
+== 1904-09-20 16:00 ~ *
+from: narrator
+text: 20 September 1904. Wilbur flies the first complete circle ever made by an aeroplane. One of the few people watching is Amos Root, a beekeeper and magazine publisher who drove 175 miles from Medina, Ohio, to see it.
+
+== 1904-10-05 10:00 ~
+from: wilbur
+src: cw1904oct5 | Wilbur to Octave Chanute, Dayton, 5 October 1904
+text: On the 20th of September we renewed the attempt and on the second trial succeeded.
+
+== 1904-10-05 10:01 ~
+from: wilbur
+src: cw1904oct5 | Wilbur to Octave Chanute, Dayton, 5 October 1904
+text: Since we have been making longer flights and getting more practice, the machine is becoming much more controllable and now seems very much like our gliders at Kitty Hawk.
+
+== 1904-10-05 10:02 ~ key
+from: wilbur
+src: cw1904oct5 | Wilbur to Octave Chanute, Dayton, 5 October 1904
+text: As we have decided to keep our experiments strictly secret for the present, we are becoming uneasy about continuing them much longer at our present location. In fact, it is a question whether we are not ready to begin considering what we will do with our baby now that we have it.
+
+== 1904-11-15 10:00 ~
+from: wilbur
+src: cw1904nov15 | Wilbur to Octave Chanute, Dayton, 15 November 1904
+text: On the 9th we went out to celebrate Roosevelt's election by a long flight and went around four times in 5 min. 4 sec.
+
+== 1904-11-15 10:01 ~
+from: narrator
+image: huffman-1904.jpg | The Wright Flyer high over a flat pasture lined with trees
+caption: Wilbur circling Huffman Prairie on 9 November 1904, the flight in his letter. Photo by the Wright brothers.
+text: Five minutes in the air, nearly three miles. The 1903 record was 59 seconds.
+
+== 1905-01-01 08:00 ~
+from: narrator
+text: Amos Root publishes the first eyewitness account of a flight, in his beekeeping magazine, Gleanings in Bee Culture. Almost nobody outside the bee world notices.
+
+== 1905-01-01 08:01 ~
+from: root
+src: root | Our Homes, Gleanings in Bee Culture, 1 January 1905
+text: God in his great mercy has permitted me to be, at least somewhat, instrumental in ushering in and introducing to the great wide world an invention that may outrank the electric cars, the automobiles, and all other methods of travel, and one which may fairly take a place beside the telephone and wireless telegraphy.
+
+== 1905-01-01 08:02 ~ key
+from: root
+src: root | Our Homes, Gleanings in Bee Culture, 1 January 1905
+text: When it first turned that circle, and came near the starting-point, I was right in front it; and I said then, and I believe still, it was one of the grandest sights, if not the grandest sight, of my life.
+
+== 1905-01-01 08:03 ~
+from: root
+src: root | Our Homes, Gleanings in Bee Culture, 1 January 1905
+text: Imagine a locomotive that has left its track, and is climbing up in the air right toward you ― a locomotive without any wheels, we will say, but with white wings instead
+
+== 1905-06-01 10:00 ~
+from: narrator
+text: The brothers offer their machine to the US War Department. The Army's Board of Ordnance replies with a form letter: it doesn't fund experiments. They never asked for funding. Britain shows more interest.
+
+== 1905-06-01 10:01 ~
+from: wilbur
+src: cw1905jun1 | Wilbur to Octave Chanute, Dayton, 1 June 1905
+text: We would be ashamed of ourselves if we had offered our machine to a foreign government without giving our own country a chance at it, but our consciences are clear.
+
+== 1905-06-01 10:02 ~ *
+from: wilbur
+src: cw1905jun1 | Wilbur to Octave Chanute, Dayton, 1 June 1905
+text: We have taken pains to see that "Opportunity" gave a good clear knock on the War Department door.
+
+== 1905-10-19 10:00 ~
+from: narrator
+text: Autumn 1905, the third Flyer. They have fixed the last balance problems, and the flights get longer every week. Wilbur sends Chanute the log.
+
+== 1905-10-19 10:01 ~
+from: wilbur
+src: cw1905oct19 | Wilbur to Octave Chanute, Dayton, 19 October 1905
+text: The wet grounds did not permit us to resume experiments till the last week of September, but the next two weeks were so fine that we did more flying than in all our previous flights of three years put together.
+
+== 1905-10-19 10:02 ~ key
+from: wilbur
+src: cw1905oct19 | Wilbur to Octave Chanute, Dayton, 19 October 1905
+text: We fitted oil cups to the transmission bearings and on the 5th of October made a flight of 38,956 meters in 38 min. and 3 sec. Gasoline exhausted. We had neglected to fill the can full before starting.
+
+== 1905-10-19 10:03 ~
+from: narrator
+text: 38,956 metres is just over 24 miles, circling the pasture about 30 times. It ended only because they forgot to fill the fuel can.
+
+== 1905-10-19 10:04 ~
+from: wilbur
+src: cw1905oct19 | Wilbur to Octave Chanute, Dayton, 19 October 1905
+text: Some friends whom we unwisely permitted to witness some of the flights could not keep silent, and on the evening of the 5th the Daily News had an article reporting that we were making sensational flights every day.
+
+== 1905-10-20 12:00 ~ *
+from: narrator
+text: To protect the invention until it's sold, they stop flying. They won't fly again for two and a half years.
+
+== 1905-12-27 10:00 ~
+from: wilbur
+src: cw1905dec27 | Wilbur to Octave Chanute, Dayton, 27 December 1905
+text: The idea of selling to a single government as a strict secret has some advantages but we are very much disinclined to assume the moral responsibility of choosing the proper one when we have no means of knowing how it will use the invention. And then it is very repugnant to think of hiding an invention of such intense human interest until it becomes stale and useless.
+
+== 1906-01-19 10:00 ~
+from: wilbur
+src: cw1906jan19 | Wilbur to Octave Chanute, Dayton, 19 January 1906
+text: We prefer to sell to governments because we can thus secure a sure return, sufficient to satisfy us, without delay, and without burdening our future with business responsibilities and the tedious lawsuits which are always necessary to maintain a valuable invention by patent. We wish to be as free as possible for further scientific explorations.
+
+== 1906-05-22 12:00 ~
+from: narrator
+text: 1906–1907. The US patent for their control system is granted in May 1906. But without public flights, many don't believe them. In Paris, where aviators are now making hops of a few hundred metres, the Wrights are called "bluffeurs": bluffers.
+
+== 1908-02-10 12:00 ~
+from: narrator
+text: Early 1908. Two contracts at last: the US Army will buy a Flyer if it passes trials near Washington, and a French company will pay for a machine demonstrated in France. Orville takes the Army; Wilbur sails for France.
+
+== 1908-07-10 10:00 ~
+from: wilbur
+src: cw1908jul10 | Wilbur to Octave Chanute, Le Mans, 10 July 1908
+text: I have been at Le Mans for some three weeks setting up one of our machines, but by mischance & insufficient carefulness I scalded my side and left arm pretty badly.
+
+== 1908-07-10 10:01 ~
+from: wilbur
+src: cw1908jul10 | Wilbur to Octave Chanute, Le Mans, 10 July 1908
+text: Le Mans is an old fashioned town of some 75,000 inhabitants, almost as much out of the world in some respects as Kitty Hawk.
+
+== 1908-07-15 08:00 ~
+from: press
+src: kelly | Quoted in Fred C. Kelly, The Wright Brothers (1943), on July 1908
+text: Le bluff continue.
+
+== 1908-07-15 08:01 ~
+from: narrator
+text: "The bluff goes on." Each delay convinces the Paris papers they were right.
+
+== 1908-08-08 18:00 ~
+from: narrator
+image: wilbur-le-mans.jpg | Wilbur Wright in a cap and suit, seated at the controls of his aeroplane
+caption: Wilbur at Le Mans, August 1908. Photo by Jules Beau.
+text: Saturday 8 August 1908, the Hunaudières horse-racing track outside Le Mans. A crowd, members of the Aéro-Club de France (the national flying club) and Paris reporters wait in the grandstand. Wilbur wears his usual grey suit, cap and starched collar.
+
+== 1908-08-08 18:30 ~ key
+from: narrator
+src: kelly | The first flight in France, 8 August 1908
+text: He flies for one minute and 45 seconds: two smooth banked circles over the track, then a gentle landing. No European machine can turn like that. The grandstand erupts: "Il n'est pas bluffeur!" He's no bluffer!
+
+== 1908-08-08 21:00 ~
+from: wilbur
+src: kelly | Quoting the Paris edition of the New York Herald, August 1908
+text: Not altogether. When in the air I made no less than ten mistakes owing to the fact that I have been laying off from flying so long; but I corrected them rapidly, so I don't suppose anyone watching really knew I had made any mistake at all.
+
+== 1908-08-08 21:01 ~
+from: narrator
+text: That's his answer when a reporter asks if he's satisfied. He turns down a celebration dinner in Paris and sleeps next to his machine.
+
+== 1908-08-09 08:00 ~ *
+from: press
+src: kelly | Le Figaro, August 1908, as translated by Fred C. Kelly (1943)
+text: It was not merely a success but a triumph; a conclusive trial and a decisive victory for aviation, the news of which will revolutionize scientific circles throughout the world.
+
+== 1908-08-09 08:01 ~
+from: press
+src: kelly | Louis Blériot, quoted in Le Matin, August 1908, as translated by Fred C. Kelly (1943)
+text: The Wright machine is indeed superior to our airplanes.
+
+== 1908-09-03 12:00 ~
+from: narrator
+image: fort-myer.jpg | A Wright biplane flying low over a parade ground with spectators
+caption: Orville flying the Army trials at Fort Myer, September 1908. US Army photo.
+text: Meanwhile, at Fort Myer, an Army post outside Washington, Orville begins the Army trials. He sets records almost daily: over an hour in the air on 9 September.
+
+== 1908-09-17 17:05 ~
+from: narrator
+text: Thursday 17 September. Orville's passenger today is Lieutenant Thomas Selfridge, 26, an Army officer and aviator in his own right. About 2,000 people are watching.
+
+== 1908-09-17 17:10 ~
+from: orville
+src: nyt | Reported by the New York Times, 18 September 1908
+text: You might as well get in. We'll start in a couple of minutes.
+
+== 1908-09-17 17:18 ~ key
+from: nyt
+src: nyt | Fatal fall of Wright airship, 18 September 1908
+text: Falling from a height of 75 feet, Orville Wright and Lieut. Thomas E. Selfridge of the Signal Corps were buried in the wreckage of Wright's aeroplane shortly after 5 o'clock this afternoon. The young army officer died at 8:10 o'clock to-night.
+
+== 1908-09-17 17:19 ~
+from: narrator
+text: A propeller blade cracked, cut a bracing wire, and the machine dived into the ground. Selfridge is the first person ever killed in a powered aeroplane. Orville has a broken leg and broken ribs. Their sister Katharine leaves her teaching job to nurse him.
+
+== 1908-09-18 08:00 ~
+from: narrator
+src: kelly | Le Mans, September 1908
+text: In France, Wilbur hears the news as he's about to fly, and cancels for the day. Once cables say Orville will live, he flies again: on 21 September, an hour and a half in the air, a world record. The news does Orville more good than his doctors.
+
+== 1908-11-10 10:00 ~
+from: wilbur
+src: cw1908nov10 | Wilbur to Octave Chanute, Le Mans, 10 November 1908
+text: I have never had such a time trying to attend to correspondence in my life. Three fourths of the letters that come cannot be answered.
+
+== 1908-11-10 10:01 ~ key
+from: wilbur
+src: cw1908nov10 | Wilbur to Octave Chanute, Le Mans, 10 November 1908
+text: For three months I have had scarcely a moment to myself except when I take my bicycle and ride off into the woods for a little rest. How I long for Kitty Hawk! Yet I have been received in France with a friendliness scarcely to be realized. I never hoped for such treatment.
+
+== 1908-11-10 10:02 ~
+from: wilbur
+src: cw1908nov10 | Wilbur to Octave Chanute, Le Mans, 10 November 1908
+text: I had hoped to be in America by Thanksgiving day. But now I only hope for Christmas.
+
+== 1909-06-18 12:00 ~ *
+from: narrator
+image: brothers-1909.jpg | Wilbur and Orville Wright sitting together on the porch steps of their home
+caption: Wilbur and Orville at home on Hawthorn Street, Dayton, June 1909.
+text: 1909. Kings and crowds watch Wilbur fly in France and Italy. In June, Dayton throws the brothers a two-day homecoming parade. In July, Orville, recovered, completes the Army trials, and the US Army buys its first aeroplane.
+
+== 1909-10-04 12:00 ~
+from: narrator
+src: kelly | The Hudson-Fulton Celebration, 1909
+text: In New York, Wilbur flies around the Statue of Liberty and 21 miles up the Hudson River and back, watched by an enormous crowd along the waterfront. Ten years after his letter to the Smithsonian, everyone believes.
+
+== 1910-05-25 12:00 ~
+from: narrator
+text: 1910–1912. The brothers now run the Wright Company, which builds aeroplanes, and spend more and more time in court defending their patent against rival builders. Wilbur carries most of the legal fight, and it wears him down.
+
+== 1912-05-30 03:15 ~ key
+from: narrator
+text: Early on Thursday 30 May 1912, Wilbur Wright dies of typhoid fever at the family home in Dayton. He is 45.
+
+== 1912-05-30 03:16 ~
+from: narrator
+text: That day the Bishop, his father, wrote a short tribute to his son in his diary. Orville lived until 1948, and the brothers' 1903 Flyer now hangs in the Smithsonian, the institution Wilbur first wrote to in 1899.
