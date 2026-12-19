@@ -4,11 +4,13 @@ import { PLAIN_WHY } from "../lib/plain";
 
 /** Group info screen: who is in the chat, whose phone we're reading, and the sources. */
 export function GroupInfo({
-  event, colorOf, onClose, onProfile, plain,
+  event, colorOf, onClose, onProfile, plain, wallpaper,
 }: {
   event: HistoryEvent; colorOf: (id: string) => number; onClose: () => void; onProfile: (id: string) => void;
   /** Present when this chat has plain-English lines the reader can switch off. */
   plain?: { on: boolean; set: (on: boolean) => void };
+  /** Present when this chat has its own wallpaper. The setting applies to every chat. */
+  wallpaper?: { on: boolean; set: (on: boolean) => void };
 }) {
   return (
     <div className="sheet-backdrop" onClick={onClose}>
@@ -64,6 +66,18 @@ export function GroupInfo({
             <label className="gi-toggle">
               <input type="checkbox" checked={plain.on} onChange={(e) => plain.set(e.target.checked)} />
               Show our plain-English wording
+            </label>
+          </>
+        )}
+        {wallpaper && (
+          <>
+            <h3 className="sheet-h">Chat wallpaper</h3>
+            <p className="gi-rule">
+              Each chat has its own background, made from a photo of the time{event.wallpaper?.alt ? `: ${event.wallpaper.alt}` : ""}.
+            </p>
+            <label className="gi-toggle">
+              <input type="checkbox" checked={wallpaper.on} onChange={(e) => wallpaper.set(e.target.checked)} />
+              Show chat wallpapers
             </label>
           </>
         )}

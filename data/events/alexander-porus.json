@@ -33,11 +33,18 @@
  ],
  "suggestedQuestions": [],
  "icon": {
-  "src": "/media/porus/coin.jpg",
-  "alt": "Silver coin of about 322 BC showing a horseman attacking an elephant and its riders",
-  "credit": "PHGCOM; via Wikimedia Commons",
+  "src": "/media/porus/group.jpg",
+  "alt": "The coin's elephant side: a horseman attacks a war elephant and its riders",
+  "credit": "PHGCOM; via Wikimedia Commons (cropped), via Wikimedia Commons",
   "license": "Public domain",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_victory_coin_Babylon_silver_c_322_BCE.jpg"
+ },
+ "wallpaper": {
+  "src": "/media/porus/wall.jpg",
+  "alt": "Charles Le Brun's painting of Alexander and Porus",
+  "credit": "Charles Le Brun, 1673; via Wikimedia Commons (softened for the chat background), via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Brun,_Alexander_and_Porus.jpg"
  },
  "members": [
   {

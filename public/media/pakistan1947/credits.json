@@ -94,5 +94,17 @@
   "license": "Public domain",
   "credit": "Unknown photographer, 1946, via Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Nehrujinnah.jpg"
+ },
+ "group.jpg": {
+  "title": "File:Mountbatten Jinnah.jpg",
+  "license": "Public domain",
+  "credit": "Imperial War Museum, 1947 (cropped), via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountbatten_Jinnah.jpg"
+ },
+ "wall.jpg": {
+  "title": "File:Lord Mountbatten meets Nehru, Jinnah and other Leaders to plan Partition of India.jpg",
+  "license": "Public domain",
+  "credit": "Unknown photographer, 1945–47 (softened for the chat background), via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Lord_Mountbatten_meets_Nehru,_Jinnah_and_other_Leaders_to_plan_Partition_of_India.jpg"
  }
 }

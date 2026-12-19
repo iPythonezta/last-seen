@@ -15,6 +15,7 @@
   --chip-on-ink: #15603e;
   --wall: #efeae2;
   --doodle: rgb(84 101 111 / 0.1);
+  --wall-veil: rgb(239 234 226 / 0.74);
   --in: #ffffff;
   --out: #d9fdd3;
   --ink: #111b21;
@@ -59,6 +60,7 @@
     --chip-on-ink: #d9fdd3;
     --wall: #0b141a;
     --doodle: rgb(255 255 255 / 0.045);
+    --wall-veil: rgb(11 20 26 / 0.8);
     --in: #202c33;
     --out: #005c4b;
     --ink: #e9edef;
@@ -275,6 +277,13 @@ a { color: var(--accent); }
   -webkit-mask: url("/wallpaper.svg") 0 0 / 240px 240px repeat;
   mask: url("/wallpaper.svg") 0 0 / 240px 240px repeat;
 }
+/* The chat's own wallpaper: a period photo under a veil of the wall colour, so bubbles stay readable. */
+.chat.has-wall::before {
+  background: linear-gradient(var(--wall-veil), var(--wall-veil)), var(--wall-img) center / cover no-repeat;
+  -webkit-mask: none;
+  mask: none;
+}
+.chat.tone-tragic.has-wall::before { filter: grayscale(1); }
 
 .chat-head {
   display: flex;

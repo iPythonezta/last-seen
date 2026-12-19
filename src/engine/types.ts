@@ -108,6 +108,8 @@ export interface HistoryEvent {
   keyMoments?: string[];
   /** Group photo. */
   icon?: Media;
+  /** Default chat background: a softened period photo. The reader can switch it off. */
+  wallpaper?: Media;
   /**
    * Whose phone the reader is looking at: these members' messages show as "sent"
    * (right side, with read ticks). Explained in the group info.

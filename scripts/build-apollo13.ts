@@ -358,6 +358,7 @@ const event: HistoryEvent & { order: number } = {
   dateLabel: "13–17 April 1970",
   tone: "tense",
   icon: media("patch.png", "Apollo 13 mission patch"),
+  wallpaper: media("wall.jpg", "Apollo 13 splashing down in the Pacific, 17 April 1970"),
   pov: ["lousma", "brand", "kerwin", "houston"],
   povLabel: "You're reading Mission Control's side of the radio. CAPCOM's messages appear as sent.",
   viewer: {

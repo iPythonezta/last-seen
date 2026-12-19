@@ -70,11 +70,18 @@
  ],
  "suggestedQuestions": [],
  "icon": {
-  "src": "/media/mohenjo/priest-king.jpg",
+  "src": "/media/mohenjo/group.jpg",
   "alt": "The 'Priest-King' statue from Mohenjo-daro",
-  "credit": "Mamoon Mengal, via Wikimedia Commons",
+  "credit": "Mamoon Mengal (cropped), via Wikimedia Commons",
   "license": "CC BY-SA 1.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro_Priesterk%C3%B6nig.jpeg"
+ },
+ "wallpaper": {
+  "src": "/media/mohenjo/wall.jpg",
+  "alt": "The Great Bath at Mohenjo-daro",
+  "credit": "Saqib Qayyum (softened for the chat background), via Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG"
  },
  "members": [
   {

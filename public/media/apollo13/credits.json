@@ -117,5 +117,13 @@
   "artist": "NASA",
   "page": "https://commons.wikimedia.org/wiki/File:1970_Mission_Control_Apollo_13.jpg",
   "date": "Taken on 13 April 1970"
+ },
+ "wall.jpg": {
+  "title": "File:Apollo13 splashdown.jpg",
+  "license": "Public domain",
+  "artist": "NASA",
+  "page": "https://commons.wikimedia.org/wiki/File:Apollo13_splashdown.jpg",
+  "date": "1970-04-17",
+  "note": "softened for the chat background"
  }
 }

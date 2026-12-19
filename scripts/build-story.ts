@@ -13,11 +13,13 @@ const STORIES = join(ROOT, "stories");
 interface Credit { title: string; license: string; credit: string; page: string }
 type MediaRef = string; // "file.jpg | alt text"
 interface MemberMeta extends Omit<Member, "avatar"> { avatar?: MediaRef }
-interface Meta extends Omit<HistoryEvent, "messages" | "members" | "icon" | "viewer" | "keyMoments"> {
+interface Meta extends Omit<HistoryEvent, "messages" | "members" | "icon" | "wallpaper" | "viewer" | "keyMoments"> {
   order?: number;
   /** Folder under public/media holding the files and their credits.json. Defaults to the slug. */
   mediaDir?: string;
   icon?: MediaRef;
+  /** Default chat background photo, softened behind the messages. */
+  wallpaper?: MediaRef;
   members: MemberMeta[];
   viewer?: { name: string; detail: string; avatar?: MediaRef };
   /** Short names for sources, used in story.txt as "src: key | where in the source". */
@@ -128,10 +130,11 @@ export function compileStory(slug: string): HistoryEvent & { order?: number } {
     messages.push(msg);
   }
 
-  const { refs: _refs, mediaDir: _md, icon, members, viewer, ...rest } = meta;
+  const { refs: _refs, mediaDir: _md, icon, wallpaper, members, viewer, ...rest } = meta;
   return {
     ...rest,
     icon: icon ? media(icon) : undefined,
+    wallpaper: wallpaper ? media(wallpaper) : undefined,
     members: members.map((m) => ({ ...m, avatar: m.avatar ? media(m.avatar) : undefined })),
     viewer: viewer ? { ...viewer, avatar: viewer.avatar ? media(viewer.avatar) : undefined } : undefined,
     keyMoments: keyMoments.length ? keyMoments : undefined,

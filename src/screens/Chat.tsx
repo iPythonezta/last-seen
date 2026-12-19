@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import type { HistoryEvent, Message } from "../engine/types";
 import { NARRATOR } from "../engine/types";
 import { historyRate, toMs, type Mode } from "../engine/timeline";
@@ -8,6 +8,7 @@ import { loadEvent } from "../lib/events";
 import { navigate } from "../lib/router";
 import { pop, setSoundOn, soundOn } from "../lib/sound";
 import { PLAIN_WHY, plainOn, setPlainOn } from "../lib/plain";
+import { setWallpaperOn, wallpaperOn } from "../lib/wallpaper";
 import { Bubble, TypingBubble } from "../components/Bubble";
 import { SourceSheet } from "../components/SourceSheet";
 import { Lightbox } from "../components/Lightbox";
@@ -73,6 +74,8 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   const hasPlain = useMemo(() => event.messages.some((m) => m.plain), [event]);
   const [plain, setPlainState] = useState(plainOn);
   const setPlain = (on: boolean) => { setPlainOn(on); setPlainState(on); };
+  const [wall, setWallState] = useState(wallpaperOn);
+  const setWall = (on: boolean) => { setWallpaperOn(on); setWallState(on); };
 
   const members = useMemo(() => new Map(event.members.map((m) => [m.id, m])), [event]);
   const colorOf = useCallback((id: string) => Math.max(0, event.members.findIndex((m) => m.id === id)) % 6, [event]);
@@ -203,7 +206,10 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   }
 
   return (
-    <div className={`chat tone-${event.tone}`}>
+    <div
+      className={`chat tone-${event.tone}${wall && event.wallpaper ? " has-wall" : ""}`}
+      style={wall && event.wallpaper ? ({ "--wall-img": `url("${event.wallpaper.src}")` } as CSSProperties) : undefined}
+    >
       <header className="chat-head">
         <button type="button" className="icon-btn chat-back" onClick={() => navigate("/")} aria-label="Back to chats">
           <svg viewBox="0 0 24 24" width="24" height="24"><path d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z" fill="currentColor" /></svg>
@@ -358,7 +364,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
       </footer>
 
       {modeMenu && <ModeSheet mode={mode} onPick={setMode} onClose={() => setModeMenu(false)} />}
-      {info && <GroupInfo event={event} colorOf={colorOf} plain={hasPlain ? { on: plain, set: setPlain } : undefined} onClose={() => setInfo(false)} onProfile={(id) => { setInfo(false); setProfile(id); }} />}
+      {info && <GroupInfo event={event} colorOf={colorOf} plain={hasPlain ? { on: plain, set: setPlain } : undefined} wallpaper={event.wallpaper ? { on: wall, set: setWall } : undefined} onClose={() => setInfo(false)} onProfile={(id) => { setInfo(false); setProfile(id); }} />}
       {profile === YOU && youMember && event.viewer && (
         <ContactInfo
           member={youMember}

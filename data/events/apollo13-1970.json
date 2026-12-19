@@ -12,6 +12,13 @@
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13-insignia.png"
   },
+  "wallpaper": {
+    "src": "/media/apollo13/wall.jpg",
+    "alt": "Apollo 13 splashing down in the Pacific, 17 April 1970",
+    "credit": "NASA, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo13_splashdown.jpg"
+  },
   "pov": [
     "lousma",
     "brand",

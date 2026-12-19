@@ -75,9 +75,16 @@
  ],
  "suggestedQuestions": [],
  "icon": {
-  "src": "/media/titanic1912/titanic-avatar.jpg",
+  "src": "/media/titanic1912/group.jpg",
   "alt": "RMS Titanic",
-  "credit": "F. G. O. Stuart, 1912, via Wikimedia Commons",
+  "credit": "F. G. O. Stuart, 1912 (cropped), via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg"
+ },
+ "wallpaper": {
+  "src": "/media/titanic1912/wall.jpg",
+  "alt": "RMS Titanic leaving Southampton, April 1912",
+  "credit": "F. G. O. Stuart, 1912 (softened for the chat background), via Wikimedia Commons",
   "license": "Public domain",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg"
  },

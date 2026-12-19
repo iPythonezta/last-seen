@@ -80,9 +80,16 @@
  ],
  "suggestedQuestions": [],
  "icon": {
-  "src": "/media/wright1903/icon.jpg",
+  "src": "/media/wright1903/group.jpg",
   "alt": "The Wright Flyer lifting off, 17 December 1903",
-  "credit": "John T. Daniels, 17 December 1903, via Wikimedia Commons",
+  "credit": "John T. Daniels, 17 December 1903 (cropped), via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+ },
+ "wallpaper": {
+  "src": "/media/wright1903/wall.jpg",
+  "alt": "The first flight at Kitty Hawk, 17 December 1903",
+  "credit": "John T. Daniels, 17 December 1903 (softened for the chat background), via Wikimedia Commons",
   "license": "Public domain",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
  },

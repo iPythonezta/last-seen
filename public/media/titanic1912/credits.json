@@ -112,5 +112,17 @@
   "license": "Public domain",
   "credit": "Unknown photographer, via Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Carpathia-54.jpg"
+ },
+ "group.jpg": {
+  "title": "File:RMS Titanic 3 (cropped to ship).jpg",
+  "license": "Public domain",
+  "credit": "F. G. O. Stuart, 1912 (cropped), via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg"
+ },
+ "wall.jpg": {
+  "title": "File:RMS Titanic 3 (cropped to ship).jpg",
+  "license": "Public domain",
+  "credit": "F. G. O. Stuart, 1912 (softened for the chat background), via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg"
  }
 }

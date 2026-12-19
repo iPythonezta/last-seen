@@ -76,5 +76,17 @@
   "license": "CC BY-SA 3.0",
   "credit": "Muhammad Bin Naveed, via Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:View_of_Granary_and_Great_Hall_on_Mound_F_-_Archaeological_site_of_Harappa.jpg"
+ },
+ "group.jpg": {
+  "title": "File:Mohenjo-daro Priesterkönig.jpeg",
+  "license": "CC BY-SA 1.0",
+  "credit": "Mamoon Mengal (cropped), via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro_Priesterk%C3%B6nig.jpeg"
+ },
+ "wall.jpg": {
+  "title": "File:Great bath view Mohenjodaro.JPG",
+  "license": "CC BY-SA 3.0",
+  "credit": "Saqib Qayyum (softened for the chat background), via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG"
  }
 }

@@ -42,11 +42,18 @@
  ],
  "suggestedQuestions": [],
  "icon": {
-  "src": "/media/pakistan1947/jinnah-gg.jpg",
-  "alt": "Jinnah speaking in the Constituent Assembly, 14 August 1947",
-  "credit": "Unknown photographer, 14 August 1947, via Wikimedia Commons",
+  "src": "/media/pakistan1947/group.jpg",
+  "alt": "Lord Mountbatten and Muhammad Ali Jinnah in New Delhi, 1947",
+  "credit": "Imperial War Museum, 1947 (cropped), via Wikimedia Commons",
   "license": "Public domain",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:GGJinnah.jpg"
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mountbatten_Jinnah.jpg"
+ },
+ "wallpaper": {
+  "src": "/media/pakistan1947/wall.jpg",
+  "alt": "Mountbatten meets Nehru, Jinnah and other leaders, June 1947",
+  "credit": "Unknown photographer, 1945–47 (softened for the chat background), via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lord_Mountbatten_meets_Nehru,_Jinnah_and_other_Leaders_to_plan_Partition_of_India.jpg"
  },
  "members": [
   {
