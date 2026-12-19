@@ -23,6 +23,10 @@ export function EndCard({ event, onRestart }: { event: HistoryEvent; onRestart: 
         <button type="button" className="btn btn-primary" onClick={share} disabled={status === "working"}>
           {status === "working" ? "Making image…" : "Share key moments"}
         </button>
+        <button type="button" className="btn btn-historian" onClick={() => navigate(`/historian?story=${event.slug}`)}>
+          <img src="/historian.svg" alt="" width={20} height={20} />
+          Ask Historian
+        </button>
         <button type="button" className="btn" onClick={onRestart}>Read again</button>
         <button type="button" className="btn" onClick={() => navigate("/")}>More stories</button>
       </div>

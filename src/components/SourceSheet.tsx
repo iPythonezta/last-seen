@@ -11,9 +11,11 @@ interface Props {
   onShare?: () => void;
   /** Start choosing several messages to share, beginning with this one. */
   onSelect?: () => void;
+  /** Forward this message to the Historian. */
+  onAsk?: () => void;
 }
 
-export function SourceSheet({ msg, member, clocks, onClose, onShare, onSelect }: Props) {
+export function SourceSheet({ msg, member, clocks, onClose, onShare, onSelect, onAsk }: Props) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", onKey);
@@ -79,6 +81,15 @@ export function SourceSheet({ msg, member, clocks, onClose, onShare, onSelect }:
               </>
             )}
           </>
+        )}
+        {onAsk && (
+          <button type="button" className="h-ask-sheet" onClick={onAsk}>
+            <img src="/historian.svg" alt="" width={36} height={36} />
+            <span>
+              <strong>Ask Historian about this</strong>
+              <small>Unsure about something, or want more detail? Dastan answers from the records.</small>
+            </span>
+          </button>
         )}
         {(onShare || onSelect) && (
           <div className="sheet-share">

@@ -16,6 +16,8 @@ import { Lightbox } from "../components/Lightbox";
 import { GroupInfo } from "../components/GroupInfo";
 import { ModeSheet, modeLabel } from "../components/ModeSheet";
 import { EndCard } from "./EndCard";
+import { HistorianFab } from "./Historian";
+import { forwardToHistorian, quoteFrom } from "../lib/historian";
 import { ThemeToggle } from "../components/ThemeToggle";
 import { clearProgress, getProgress, saveProgress } from "../lib/progress";
 import { ContactInfo } from "../components/ContactInfo";
@@ -285,6 +287,27 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
     stick.current = false;
     setFocusId(msg.id);
   };
+  // Opened from a Historian quote (/e/slug?m=id): go straight to that message.
+  useEffect(() => {
+    const url = new URL(location.href);
+    const id = url.searchParams.get("m");
+    if (!id) return;
+    url.searchParams.delete("m");
+    history.replaceState(null, "", url);
+    const index = event.messages.findIndex((m) => m.id === id);
+    if (index !== -1) goTo(index);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  // "Ask Historian" prompts under up to five key moments, spread through the story.
+  const keyMoments = useMemo(() => {
+    const all = event.keyMoments ?? [];
+    const n = Math.min(5, all.length);
+    return new Set(Array.from({ length: n }, (_, i) => all[n === 1 ? 0 : Math.round((i * (all.length - 1)) / (n - 1))]));
+  }, [event]);
+  const askAbout = (m: Message) => {
+    const q = quoteFrom(event, m.id);
+    if (q) { pb.pause(); forwardToHistorian(q); }
+  };
   const showAll = () => {
     pb.jumpTo(event.messages.length - 1);
     stick.current = true;
@@ -484,6 +507,14 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
                   onProfile={setProfile}
                   onForward={selected ? undefined : startSelect}
                 />
+                {keyMoments.has(msg.id) && !selected && (
+                  <div className="system-row">
+                    <button type="button" className="h-ask-pill" onClick={() => askAbout(msg)}>
+                      <img src="/historian.svg" alt="" width={22} height={22} />
+                      Unsure what this means? <strong>Ask Historian</strong>
+                    </button>
+                  </div>
+                )}
               </div>
             );
           })}
@@ -500,6 +531,8 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
             <svg viewBox="0 0 24 24" width="22" height="22"><path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
           </button>
         )}
+
+        {!selected && <HistorianFab story={event.slug} raised={unseen > 0 && !pb.done} />}
 
         {waitingLong && nextMsg && (
           <div className="skip-chip" role="status">
@@ -601,6 +634,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
           onClose={() => setSheet(null)}
           onShare={() => { const m = sheet; setSheet(null); shareChosen([m]); }}
           onSelect={() => startSelect(sheet)}
+          onAsk={() => { const m = sheet; setSheet(null); askAbout(m); }}
         />
       )}
     </div>

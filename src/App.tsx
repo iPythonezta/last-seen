@@ -4,6 +4,8 @@ import { library } from "./lib/events";
 import { unreadOf, useProgress } from "./lib/progress";
 import { Library } from "./screens/Library";
 import { Chat } from "./screens/Chat";
+import { Historian } from "./screens/Historian";
+import { HISTORIAN } from "./lib/historian";
 import { ThemeToggle } from "./components/ThemeToggle";
 
 const REPO = "https://github.com/iPythonezta/wasapp";
@@ -78,14 +80,23 @@ function WebEmpty() {
   );
 }
 
-function Rail() {
+function Rail({ active }: { active: "chats" | "historian" }) {
   const progress = useProgress();
   const unread = library.filter((e) => unreadOf(e.slug, e.messageCount, progress) > 0).length;
   return (
     <nav className="rail" aria-label="App">
-      <button type="button" className="rail-btn is-on" onClick={() => navigate("/")} aria-label={`Chats, ${unread} unread`} title="Chats">
+      <button type="button" className={`rail-btn${active === "chats" ? " is-on" : ""}`} onClick={() => navigate("/")} aria-label={`Chats, ${unread} unread`} title="Chats">
         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H8l-4 4V5a1 1 0 0 1 1-1zm3 5v2h10V9zm0 4v2h7v-2z" fill="currentColor" /></svg>
         {unread > 0 && <span className="rail-badge">{unread}</span>}
+      </button>
+      <button
+        type="button"
+        className={`rail-btn rail-historian${active === "historian" ? " is-on" : ""}`}
+        onClick={() => navigate("/historian")}
+        aria-label={`Ask ${HISTORIAN.role}`}
+        title={`Ask ${HISTORIAN.role}`}
+      >
+        <img src={HISTORIAN.avatar} alt="" width={30} height={30} />
       </button>
       <span className="rail-gap" />
       <ThemeToggle />
@@ -101,16 +112,17 @@ export function App() {
   const route = useRoute();
   const wide = useWide();
   const slug = route.name === "event" ? route.slug : undefined;
+  const historian = route.name === "historian" ? <Historian key={route.story ?? "all"} story={route.story} /> : null;
 
-  if (!wide) return slug ? <Chat key={slug} slug={slug} /> : <Library />;
+  if (!wide) return historian ?? (slug ? <Chat key={slug} slug={slug} /> : <Library />);
 
   return (
     <div className="web">
-      <Rail />
+      <Rail active={route.name === "historian" ? "historian" : "chats"} />
       <aside className="web-side">
-        <Library activeSlug={slug} />
+        <Library activeSlug={route.name === "historian" ? "historian" : slug} />
       </aside>
-      <section className="web-main">{slug ? <Chat key={slug} slug={slug} /> : <WebEmpty />}</section>
+      <section className="web-main">{historian ?? (slug ? <Chat key={slug} slug={slug} /> : <WebEmpty />)}</section>
     </div>
   );
 }

@@ -4,6 +4,43 @@ import { navigate } from "../lib/router";
 import { unreadOf, useProgress } from "../lib/progress";
 import type { EventSummary } from "../engine/types";
 import { ThemeToggle } from "../components/ThemeToggle";
+import { HISTORIAN, useHistorian } from "../lib/historian";
+import { HistorianFab } from "./Historian";
+import { useWide } from "../lib/useWide";
+
+function HistorianRow({ active }: { active: boolean }) {
+  const h = useHistorian();
+  const last = [...h.turns].reverse().find((t) => t.role === "historian");
+  return (
+    <li>
+      <a
+        className={`chat-row h-pinned${active ? " is-active" : ""}`}
+        aria-current={active ? "page" : undefined}
+        href="/historian"
+        onClick={(ev) => {
+          ev.preventDefault();
+          navigate("/historian");
+        }}
+      >
+        <img className="row-icon" src={HISTORIAN.avatar} alt="" />
+        <span className="row-main">
+          <span className="row-top">
+            <span className="row-title">{HISTORIAN.name} · {HISTORIAN.role}</span>
+            <span className="row-date h-pin">
+              <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden><path d="M16 3l5 5-2 1-3 3 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 3-3z" fill="currentColor" /></svg>
+              AI
+            </span>
+          </span>
+          <span className="row-bottom">
+            <span className="row-preview">
+              {last ? <><span className="row-from">{HISTORIAN.name}: </span>{last.text}</> : "Unsure about something? Ask me. I answer only from the records."}
+            </span>
+          </span>
+        </span>
+      </a>
+    </li>
+  );
+}
 
 type Filter = "all" | "unread" | "read";
 const BANNER_KEY = "lastseen-banner-closed";
@@ -51,6 +88,7 @@ function ChatRow({ e, active, unread }: { e: EventSummary; active: boolean; unre
 
 export function Library({ activeSlug }: { activeSlug?: string }) {
   const progress = useProgress();
+  const wide = useWide();
   const unread = (e: EventSummary) => unreadOf(e.slug, e.messageCount, progress);
   const [q, setQ] = useState("");
   const [filter, setFilter] = useState<Filter>("all");
@@ -122,12 +160,13 @@ export function Library({ activeSlug }: { activeSlug?: string }) {
             </button>
           </div>
         )}
-        {rows.length === 0 ? (
+        {rows.length === 0 && (needle || filter !== "all") ? (
           <p className="lib-empty">
             {needle ? `No chats match "${q}".` : filter === "read" ? "Chats you read to the end show up here." : "You've read every chat."}
           </p>
         ) : (
           <ul className="chat-rows">
+            {!needle && filter === "all" && <HistorianRow active={activeSlug === "historian"} />}
             {rows.map((e) => <ChatRow key={e.slug} e={e} active={e.slug === activeSlug} unread={unread(e)} />)}
           </ul>
         )}
@@ -136,6 +175,7 @@ export function Library({ activeSlug }: { activeSlug?: string }) {
           Every message links back to its original record
         </p>
       </main>
+      {!wide && <HistorianFab label />}
     </div>
   );
 }
