@@ -5,7 +5,7 @@ Thank you for helping bring history back as it happened. You can help in several
 - **Report a mistake**: a misquote, a wrong date, a broken source link, a typo in a transcript, or something in the app that doesn't work.
 - **Suggest a story**: a moment in history that was lived through messages, with records we can use.
 - **Write a story**: research the records and turn them into a chat.
-- **Improve the app**: code, design, accessibility, performance, translations.
+- **Write code**: fix bugs, build features, improve accessibility, performance, tests and the tools for story writers. See [Contributing code](#contributing-code).
 
 For anything bigger than a small fix, please [open an issue](https://github.com/iPythonezta/wasapp/issues) first so we can agree on it before you spend time on it.
 
@@ -138,14 +138,73 @@ If a bubble doesn't match its source:
 2. Correct `original:` so it matches the record exactly. For a scanning error, keep the original and add a `fix: wrong -> right` line.
 3. Run `npm test`, and include a link to the page or entry in your pull request.
 
-## Working on the app
+## Contributing code
 
-- The app is React and TypeScript, built with Vite. There is no server: the app plays the JSON files in `data/events/`.
-- Playback timing is in `src/engine/timeline.ts`, the player in `src/engine/usePlayback.ts`, and the rules in `src/engine/validate.ts`.
-- Keep it phone-first and fast on slow connections. Test at 390 px wide and on a real phone if you can.
-- Add a test in `src/engine/*.test.ts` for any change to timing, validation or the story format.
-- Don't add dependencies for small things. The app currently needs only React.
-- Never commit API keys or secrets. Anything secret goes in the host's environment variables.
+You don't need to write stories to help. The app, the build tools and the checks are all open to contributions.
+
+### Ideas for where to start
+
+- **Bugs**: anything that breaks on your phone or browser. Please include the device, the browser, the story and the steps.
+- **Accessibility**: screen-reader labels, keyboard navigation, focus handling, contrast, reduced motion.
+- **Performance**: faster first load on slow connections, smaller images, smoother scrolling in long chats.
+- **Reader features**: see [What's next](README.md#whats-next) in the README, such as Ask the Historian, translations and classroom mode.
+- **Tools for story writers**: better error messages from the compiler, a checker that compares quotes with a downloaded source, a draft-story generator for timestamped records.
+- **Tests**: more coverage for the playback engine, the validator and the story compiler.
+
+Issues labelled `good first issue` are small and well described. Comment on an issue before you start so two people don't build the same thing.
+
+### How the app fits together
+
+WasApp is a static React and TypeScript app built with Vite. There is no server and no database: every story is compiled ahead of time into a JSON file, and the app plays it.
+
+```
+stories/<slug>/  --npm run stories-->  data/events/<slug>.json  --npm run validate-->  index.json
+                 (scripts/build-story.ts)                       (scripts/validate-events.ts)
+                                                  |
+                                                  v
+                       the app loads each story only when it is opened
+```
+
+| Where | What it does |
+|---|---|
+| `src/engine/types.ts` | The event, member and message types: the single source of truth for the data |
+| `src/engine/timeline.ts` | Pure functions that turn a story and a mode (Live, Catch up, Highlights) into a schedule of messages and delays |
+| `src/engine/usePlayback.ts` | The React hook that plays the schedule: play, pause, skip, speed, resume |
+| `src/engine/clocks.ts` | Dates, times, multiple clocks (such as ship time and New York time) and "~" for approximate times |
+| `src/engine/validate.ts` | Every rule a story must pass, used by the build and the tests |
+| `src/screens/` | `Library.tsx` (the chat list), `Chat.tsx` (the chat), `EndCard.tsx` (what happened next and sources) |
+| `src/components/` | Message bubbles, the source sheet, search, contact and group info, voice notes, the photo viewer |
+| `src/lib/` | Story loading, the router, saved progress, the share image, theme, wallpaper, sound and plain-English settings |
+| `src/styles.css` | All styles. Colours are CSS variables at the top, with a light and a dark set |
+| `scripts/` | The story compiler, the validator and the Apollo 13 transcript parser |
+
+Reader settings and progress are kept in `localStorage` on the reader's device. There are no accounts and no analytics.
+
+### Code guidelines
+
+- **TypeScript is strict.** `npx tsc --noEmit -p .` must pass with no errors and no unused code.
+- **Keep the engine pure.** Timing and rules live in `src/engine/` as plain functions with tests. Components only display.
+- **Phone first.** Design for a 390 px wide screen, then check the desktop layout (wider than 900 px). Tap targets are at least 44 px.
+- **Fast on slow connections.** Load stories and images lazily, compress images, and don't add web fonts.
+- **Accessible.** Use real buttons and links, give icon buttons an `aria-label`, keep focus visible, and respect `prefers-reduced-motion`.
+- **Both themes.** Use the CSS variables in `src/styles.css` rather than fixed colours, and check light and dark mode.
+- **Few dependencies.** The app needs only React. Add a library only when it clearly beats a few lines of our own code, and say why in your pull request.
+- **Match the code around you**: small functions, clear names, and comments that explain *why*, not *what*.
+- **No secrets in the repo.** API keys go in the host's environment variables. Any server code (for example a future `api/` function) must keep the app working when it fails.
+- **Don't edit `data/events/` by hand.** Change the story in `stories/` or the compiler in `scripts/`, then run `npm run stories`.
+
+### Testing your change
+
+```bash
+npm test                      # unit tests, plus every story compiled and validated
+npx tsc --noEmit -p .         # type check
+npm run build                 # the same build Vercel runs
+```
+
+- Add or update tests in `src/engine/*.test.ts` or `src/lib/*.test.ts` for any change to timing, validation, the story format or saved progress.
+- Then try it in the browser with `npm run dev`: open a story in each mode, tap a message to see its source, use search, finish a story to see the end card, and switch between light and dark.
+- Check a phone-sized window (390 × 844) and a desktop window. A real phone is better if you have one: run `npm run dev` and open the network address it prints.
+- For visible changes, add before and after screenshots to your pull request.
 
 ## Pull requests
 
