@@ -7,10 +7,10 @@ import { wallpaperOn } from "./wallpaper";
 // in the app's light theme and brand green.
 const W = 1080;
 const H = 1350;
-const BRAND_LIGHT = "#4ADE80";
+const BRAND_LIGHT = "#D9FDD3";
 // The card follows the reader's theme, using the same colours as the app (src/styles.css).
 const LIGHT = {
-  frame: "#0F5E52", head: "#ffffff", line: "#e9edef", ink: "#111b21", meta: "#667781", wall: "#efeae2",
+  frame: "#128C7E", head: "#ffffff", line: "#e9edef", ink: "#111b21", meta: "#667781", wall: "#efeae2",
   doodle: "rgba(84,101,111,0.07)", veil: "rgba(239,234,226,0.74)", in: "#ffffff", out: "#d9fdd3",
   notice: "#ffeecd", noticeInk: "#54656f", pill: "#ffffff", tick: "#53bdeb",
   sender: ["#1b6ae0", "#c4357d", "#12866b", "#b5520f", "#7b3ec9", "#b8302a"],

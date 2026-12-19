@@ -24,7 +24,7 @@ import { ContactInfo } from "../components/ContactInfo";
 const YOU = "__you";
 
 // Cycle order when tapping the speed button.
-const SPEEDS = [1, 2, 4, 0.5];
+const SPEEDS = [1, 1.5, 2, 4, 0.5];
 
 function initialMode(saved?: Mode): Mode {
   const m = new URLSearchParams(location.search).get("mode");
