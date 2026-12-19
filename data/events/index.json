@@ -30,6 +30,21 @@
     }
   },
   {
+    "slug": "muslim-league-1906",
+    "title": "All-India Muslim League",
+    "subtitle": "1905 to 1932: Bengal split in two, 35 Muslim leaders at the Viceroy's summer palace, Naoroji's call for Swaraj, a new party founded in a Dacca garden, and the long fight over separate electorates. In the words of the people there.",
+    "dateLabel": "1905 – 1932",
+    "tone": "tense",
+    "memberCount": 10,
+    "messageCount": 90,
+    "historySpanMinutes": 14199844,
+    "iconSrc": "/media/league1906/group.jpg",
+    "preview": {
+      "from": "Minto",
+      "text": "I am entirely in accord with you; please do not misunderstand me. I make no attempt to indicate by what means the representation of communities can be obtained, but I am as firmly convinced as I believe you to be that any electoral representation in India would be doomed to mischievous failure which aimed at granting a personal enfranchisement regardless of the beliefs and traditions of the communities composing the population of this continent."
+    }
+  },
+  {
     "slug": "titanic-1912",
     "title": "Titanic",
     "subtitle": "Titanic's maiden voyage, her last night as the ships around her heard it over the wireless, and the four days until the survivors reached New York. From the Mount Temple's log and the 1912 inquiries.",
@@ -72,21 +87,6 @@
     "preview": {
       "from": "Porus",
       "text": "Treat me, O Alexander, in a kingly way!"
-    }
-  },
-  {
-    "slug": "muslim-league-1906",
-    "title": "How the Muslim League Was Born",
-    "subtitle": "1905 to 1932: Bengal split in two, 35 Muslim leaders at the Viceroy's summer palace, Naoroji's call for Swaraj, a new party founded in a Dacca garden, and the long fight over separate electorates. In the words of the people there.",
-    "dateLabel": "1905 – 1932",
-    "tone": "tense",
-    "memberCount": 10,
-    "messageCount": 90,
-    "historySpanMinutes": 14199844,
-    "iconSrc": "/media/league1906/group.jpg",
-    "preview": {
-      "from": "Minto",
-      "text": "I am entirely in accord with you; please do not misunderstand me. I make no attempt to indicate by what means the representation of communities can be obtained, but I am as firmly convinced as I believe you to be that any electoral representation in India would be doomed to mischievous failure which aimed at granting a personal enfranchisement regardless of the beliefs and traditions of the communities composing the population of this continent."
     }
   },
   {
