@@ -1,0 +1,106 @@
+{
+  "order": 5,
+  "slug": "muslim-league-1906",
+  "mediaDir": "league1906",
+  "title": "How the Muslim League Was Born",
+  "subtitle": "1905 to 1932: Bengal split in two, 35 Muslim leaders at the Viceroy's summer palace, Naoroji's call for Swaraj, a new party founded in a Dacca garden, and the long fight over separate electorates. In the words of the people there.",
+  "dateLabel": "1905 – 1932",
+  "tone": "tense",
+  "icon": "group.jpg | Ahsan Manzil, the palace of the Nawabs of Dacca, in 1888",
+  "wallpaper": "wall.jpg | Viceregal Lodge, Simla, on a postcard from 1905",
+  "clocks": [{ "id": "local", "label": "Local time" }],
+  "pov": ["deputation"],
+  "povLabel": "You're one of the Muslim leaders who travelled to Simla in 1906. The deputation's words appear on the right, as sent. Everything else comes from newspapers, letters and journals of the time.",
+  "viewer": { "name": "A delegate", "detail": "With the Muslim deputation, 1906" },
+  "members": [
+    {
+      "id": "deputation", "name": "The Simla Deputation", "short": "Deputation",
+      "role": "35 Muslim leaders · address read by the Aga Khan", "initials": "SD",
+      "avatar": "agakhan-avatar.jpg | The Aga Khan III, drawn by 'Spy' for Vanity Fair, 1904",
+      "about": "Thirty-five Muslim leaders from across British India: ministers of princely states, landowners, lawyers and merchants, led by Sir Sultan Muhammad Shah, Aga Khan III. Their address was drafted by Syed Husain Bilgrami with the help of Nawab Mohsin-ul-Mulk of Aligarh, and signed by more than a thousand Muslims.",
+      "facts": [
+        ["Met the Viceroy", "1 October 1906, Viceregal Lodge, Simla"],
+        ["Read by", "Aga Khan III (1877–1957)"],
+        ["From today's Pakistan", "Mian Muhammad Shafi and Mian Muhammad Shah Din (Lahore), Malik Umar Hayat Khan Tiwana (Shahpur), Syed Allahdad Shah (Khairpur, Sindh)"]
+      ],
+      "aboutSource": { "title": "Simla Deputation, Wikipedia; list of members from the Indian Daily Telegraph, 3 October 1906", "url": "https://en.wikipedia.org/wiki/Simla_Deputation" }
+    },
+    {
+      "id": "minto", "name": "Lord Minto", "short": "Minto", "role": "Viceroy of India, 1905–1910", "initials": "LM",
+      "avatar": "minto-avatar.jpg | Lord Minto, Viceroy of India, before 1909",
+      "about": "Gilbert Elliot, 4th Earl of Minto, a former soldier and Governor-General of Canada, ruled British India as Viceroy from November 1905 to November 1910. His great-grandfather had been Governor-General of India a century earlier.",
+      "facts": [["Born", "9 July 1845, London"], ["Died", "1 March 1914"], ["Viceroy", "18 November 1905 – 23 November 1910"]],
+      "aboutSource": { "title": "Gilbert Elliot-Murray-Kynynmound, 4th Earl of Minto, Wikipedia", "url": "https://en.wikipedia.org/wiki/Gilbert_Elliot-Murray-Kynynmound,_4th_Earl_of_Minto" }
+    },
+    {
+      "id": "ladyminto", "name": "Lady Minto", "short": "Lady Minto", "role": "The Viceroy's wife · kept a journal", "initials": "MM",
+      "avatar": "ladyminto-avatar.jpg | Lady Minto, before 1909",
+      "about": "Mary, Countess of Minto, kept a detailed journal of her years in India and later published it, with her husband's letters, as India, Minto and Morley 1905–1910 (1934).",
+      "facts": [["Born", "1858"], ["Died", "1940"], ["Book", "India, Minto and Morley 1905–1910 (1934)"]],
+      "aboutSource": { "title": "India, Minto and Morley 1905–1910, on the Internet Archive", "url": "https://archive.org/details/dli.ministry.03061" }
+    },
+    {
+      "id": "telegraph", "name": "The Indian Daily Telegraph", "short": "Indian Daily Telegraph",
+      "role": "Lucknow newspaper · its Simla correspondent", "initials": "IDT",
+      "about": "An English-language daily published in Lucknow, now long gone. Its report of 3 October 1906 is the only full printed record of the address and the Viceroy's reply; B. R. Ambedkar reprinted it in 1940 from a cutting kept by Sir Raza Ali.",
+      "facts": [["Report printed", "3 October 1906"]],
+      "aboutSource": { "title": "B. R. Ambedkar, Pakistan or the Partition of India, Appendix XII (Columbia University edition)", "url": "https://franpritchett.com/00ambedkar/ambedkar_partition/appendices/12app.html" }
+    },
+    {
+      "id": "official", "name": "An official at Simla", "short": "Official", "role": "Unnamed · letter to Lady Minto", "initials": "?"
+    },
+    {
+      "id": "spectator", "name": "The Spectator", "short": "Spectator", "role": "London weekly magazine", "initials": "SP",
+      "about": "A weekly magazine of news and opinion, published in London since 1828. In 1906 it was conservative and strongly supported British rule in India.",
+      "facts": [["Founded", "1828, London"]],
+      "aboutSource": { "title": "The Spectator Archive", "url": "https://archive.spectator.co.uk/" }
+    },
+    {
+      "id": "morley", "name": "John Morley", "short": "Morley", "role": "Secretary of State for India, 1905–1910", "initials": "JM",
+      "avatar": "morley-avatar.jpg | John Morley, photographed by Russell & Sons",
+      "about": "A Liberal politician, journalist and biographer of Gladstone, Morley was the British minister in charge of India from December 1905 to 1910. He and Minto wrote to each other every week; the reforms of 1909 carry both their names.",
+      "facts": [["Born", "24 December 1838, Blackburn"], ["Died", "23 September 1923"], ["Secretary of State for India", "1905–1910, and briefly in 1911"]],
+      "aboutSource": { "title": "John Morley, 1st Viscount Morley of Blackburn, Wikipedia", "url": "https://en.wikipedia.org/wiki/John_Morley,_1st_Viscount_Morley_of_Blackburn" }
+    },
+    {
+      "id": "naoroji", "name": "Dadabhai Naoroji", "short": "Naoroji", "role": "President of the Indian National Congress, 1906", "initials": "DN",
+      "avatar": "naoroji-avatar.jpg | Dadabhai Naoroji in 1892",
+      "about": "A Parsi teacher and businessman from Bombay, known as the Grand Old Man of India. In 1892 he became the first Indian elected to the British Parliament. He was president of the Congress three times, the last in 1906 at the age of 81.",
+      "facts": [["Born", "4 September 1825, Bombay"], ["Died", "30 June 1917"], ["MP for", "Finsbury Central, London, 1892–1895"]],
+      "aboutSource": { "title": "Dadabhai Naoroji, Wikipedia", "url": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji" }
+    },
+    {
+      "id": "salimullah", "name": "Nawab Salimullah", "short": "Salimullah", "role": "Nawab of Dacca · host of the conference", "initials": "NS",
+      "avatar": "salimullah-avatar.jpg | Nawab Sir Khwaja Salimullah, about 1904",
+      "about": "Khwaja Salimullah was the Nawab of Dacca, head of the city's richest Muslim family, and a strong supporter of the new province of Eastern Bengal and Assam. He paid for and hosted the 1906 conference at which the Muslim League was founded.",
+      "facts": [["Born", "7 June 1871, Dacca"], ["Died", "16 January 1915"], ["Home", "Ahsan Manzil, Dacca"]],
+      "aboutSource": { "title": "Khwaja Salimullah, Wikipedia", "url": "https://en.wikipedia.org/wiki/Khwaja_Salimullah" }
+    },
+    {
+      "id": "meeting", "name": "The Dacca meeting", "short": "Dacca meeting", "role": "Founding resolution of the All-India Muslim League", "initials": "ML",
+      "about": "The special meeting of Muslim delegates held at Shahbagh, Dacca, on 30 December 1906, with Nawab Viqar-ul-Mulk in the chair. Nawab Salimullah moved the resolution and Hakim Ajmal Khan seconded it.",
+      "facts": [["Date", "30 December 1906"], ["Place", "Shahbagh, Dacca (now Dhaka, Bangladesh)"]],
+      "aboutSource": { "title": "All-India Muslim League, Wikipedia", "url": "https://en.wikipedia.org/wiki/All-India_Muslim_League" }
+    }
+  ],
+  "refs": {
+    "simla": { "title": "Address of the Muslim deputation to Lord Minto and his reply, 1 October 1906, as printed in the Indian Daily Telegraph, Lucknow, 3 October 1906 (reprinted in B. R. Ambedkar, Pakistan or the Partition of India, Appendix XII)", "url": "https://franpritchett.com/00ambedkar/ambedkar_partition/appendices/12app.html" },
+    "lm": { "title": "Mary, Countess of Minto, India, Minto and Morley 1905–1910 (Macmillan, 1934)", "url": "https://archive.org/details/dli.ministry.03061" },
+    "rec": { "title": "John Morley, Recollections, vol. II (Macmillan, 1917): his letters to Lord Minto", "url": "https://archive.org/details/recollections00morlgoog" },
+    "spec06": { "title": "The Spectator, 6 October 1906, News of the Week", "url": "https://archive.spectator.co.uk/article/6th-october-1906/17/news-of-the-week" },
+    "spec07": { "title": "The Spectator, 5 January 1907", "url": "https://archive.spectator.co.uk/article/5th-january-1907/10/the-speech-of-mr-naoroji-at-the-indian-national-co" },
+    "nao": { "title": "Speeches and Writings of Dadabhai Naoroji (G. A. Natesan, Madras, 1910): presidential address, Calcutta Congress, 26 December 1906", "url": "https://archive.org/details/in.ernet.dli.2015.190396" },
+    "dacca": { "title": "Proceedings of the inaugural session of the All-India Muslim League, Dacca, 30 December 1906, as printed in S. S. Pirzada (ed.), Foundations of Pakistan, vol. I (1969), quoted in The Light & Islamic Review, 1992", "url": "https://muslim.org/light/92-6.htm" }
+  },
+  "sources": [
+    { "title": "The Simla address and Lord Minto's reply", "ref": "Indian Daily Telegraph, 3 October 1906, reprinted by B. R. Ambedkar (Appendix XII)", "url": "https://franpritchett.com/00ambedkar/ambedkar_partition/appendices/12app.html" },
+    { "title": "Lady Minto, India, Minto and Morley 1905–1910 (1934)", "ref": "Journal for 1 October 1906; letters between Minto and Morley", "url": "https://archive.org/details/dli.ministry.03061" },
+    { "title": "John Morley, Recollections, vol. II (1917)", "ref": "Letters to Minto, 1906–1909", "url": "https://archive.org/details/recollections00morlgoog" },
+    { "title": "Speeches and Writings of Dadabhai Naoroji (1910)", "ref": "Calcutta Congress presidential address, 1906, pp. 65–96", "url": "https://archive.org/details/in.ernet.dli.2015.190396" },
+    { "title": "Founding resolution and Nawab Salimullah's speech, Dacca, 30 December 1906", "ref": "From Foundations of Pakistan, vol. I, via The Light & Islamic Review", "url": "https://muslim.org/light/92-6.htm" },
+    { "title": "The Spectator, 6 October 1906 and 5 January 1907", "ref": "News of the Week", "url": "https://archive.spectator.co.uk/article/5th-january-1907/10/the-speech-of-mr-naoroji-at-the-indian-national-co" },
+    { "title": "Photographs", "ref": "Wikimedia Commons; see each photo's source", "url": "https://commons.wikimedia.org/wiki/File:All_India_Mohammedan_Educational_Conference_Dhaka_1906.jpg" }
+  ],
+  "whatHappenedNext": "Separate electorates lasted until independence, and spread to provincial councils and later to Sikhs and other groups. In 1913 Muhammad Ali Jinnah joined the League while still a Congress member, and in 1916 he brought the two parties together in the Lucknow Pact, in which Congress accepted separate electorates. The partnership did not last. On 23 March 1940, at Lahore, the League under Jinnah demanded independent states for the Muslim-majority regions, and on 14 August 1947 Pakistan was born. Whether the 1906 deputation was a Muslim initiative or a British plan to divide Indians is still argued about by historians. The Birth of Pakistan chat picks up the story in 1947.",
+  "suggestedQuestions": []
+}

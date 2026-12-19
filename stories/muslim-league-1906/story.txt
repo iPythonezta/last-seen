@@ -1,0 +1,451 @@
+# How the Muslim League Was Born, 1905 – 1932. Format: docs/STORY_FORMAT.md
+# Simla address and Minto's reply: Indian Daily Telegraph, 3 Oct 1906 (via Ambedkar, Appendix XII). Some reply passages use Lady Minto's cleaner 1934 printing.
+# Morley: his Recollections (1917). Minto's 1907 letter, the official's letter and Lady Minto's journal: India, Minto and Morley (1934).
+# Naoroji: Speeches and Writings (1910); OCR slips corrected with fix lines. Dacca: Foundations of Pakistan via The Light (1992).
+
+== 1905-10-16 10:00 ~
+from: narrator
+text: 16 October 1905. The British split Bengal, their biggest and richest province, in two. The new eastern half, Eastern Bengal and Assam, has its capital at Dacca (today Dhaka, in Bangladesh) and a Muslim majority.
+
+== 1905-10-16 10:01 ~
+from: narrator
+image: bengal-map.jpg | Map of Bengal and the new province of Eastern Bengal and Assam, 1905
+caption: The partition of 1905. The British said Bengal was too big to govern; many Bengalis believed the real aim was to weaken them.
+text: Many Bengali Hindus see the split as a plot to divide and weaken them. They boycott British cloth and hold huge protest marches: the Swadeshi movement ("our own country's goods"). Many Muslims in the east welcome the new province, which promises them more schools, jobs and a say.
+
+== 1905-12-11 10:00 ~
+from: narrator
+text: December 1905. In London a Liberal government takes office. John Morley, a writer and friend of the late Prime Minister Gladstone, becomes Secretary of State for India: the minister in charge of India. In Calcutta a new Viceroy, Lord Minto, has just arrived to rule in the King's name.
+
+== 1905-12-11 10:01 ~
+from: narrator
+text: The two men will write to each other every week for five years. Their letters, published later, let us read their private thoughts.
+
+== 1906-06-06 10:00 ~
+from: narrator
+text: June 1906. Morley tells Minto what everyone in London is saying about India.
+
+== 1906-06-06 10:01 ~ *
+from: morley
+src: rec | vol. II pp. 173–174, letter to Minto, 6 June 1906
+text: Everybody warns us that a new spirit is growing and spreading over India; Lawrence, Chirol, Sidney Low, all sing the same song: "You cannot go on governing in the same spirit; you have got to deal with the Congress party and Congress principles, whatever you may think of them: be sure that before long the Mahometans will throw in their lot with Congressmen against you," and so forth and so forth.
+original: Everybody warns us that a new spirit is growing and spreading over India; Lawrence, Chirol, Sidney Low, all sing the same song: "You cannot go on governing in the same spirit; you have got to deal with the Congress party and Congress principles, whatever you may think of them: be sure that before long the Mahometans will throw in their lot with Congressmen against you," and so forth and so forth. That is what they all cry out. I don't know how true this may or may not be.
+
+== 1906-06-06 10:02 ~
+from: narrator
+text: The Indian National Congress, founded in 1885, is the main voice of educated Indians asking for a bigger share in government. Most of its members are Hindu. "Mahometans", "Mahomedans" and "Mussulmans" are the British spellings of the time for Muslims.
+
+== 1906-08-10 10:00 ~
+from: narrator
+text: Summer 1906. Morley hints in Parliament that Indians will get more say, through elected seats on the councils that advise the Viceroy and the provinces. Muslim leaders are alarmed: in open elections, the Hindu majority could win almost every seat.
+
+== 1906-08-10 10:01 ~
+from: narrator
+text: Nawab Mohsin-ul-Mulk, who runs the Muslim college at Aligarh founded by Sir Syed Ahmed Khan, asks whether the Viceroy will receive a Muslim deputation. Minto agrees. Syed Husain Bilgrami drafts an address, and more than a thousand Muslims sign it.
+
+== 1906-10-01 10:58 ~
+from: narrator
+image: lodge.jpg | Viceregal Lodge, Simla, a grey stone mansion in the hills
+caption: Viceregal Lodge, Simla, on a postcard from 1905. Every summer the government of India moved up to Simla to escape the heat.
+text: Monday 1 October 1906. Viceregal Lodge, Simla, the summer capital of British India, in the foothills of the Himalayas.
+
+== 1906-10-01 11:00
+from: telegraph
+src: simla | report of the Simla correspondent, Indian Daily Telegraph, 3 October 1906
+text: The representatives of the Mahomedan community who were to present the address to His Excellency the Viceroy this morning at Viceregal Lodge collected in the Ballroom at 11 A.M. They numbered thirty-five and were seated in a horse-shoe facing His Excellency's chair.
+
+== 1906-10-01 11:01
+from: telegraph
+src: simla | Simla correspondent, Indian Daily Telegraph, 3 October 1906
+text: Precisely at 11 A.M. Lord Minto, preceded by his staff, entered the room, all standing to receive him. His Excellency was taken round and personally introduced to each member by the Aga Khan.
+
+== 1906-10-01 11:03 ~
+from: narrator
+image: agakhan-vf.jpg | Caricature of the Aga Khan in evening dress with a monocle
+caption: The Aga Khan, drawn by 'Spy' for Vanity Fair, London, 1904.
+text: Sir Sultan Muhammad Shah, Aga Khan III, is 28. He is the hereditary imam (spiritual leader) of the Ismaili Muslims, and one of the best-known Indians in Europe. He has been chosen to read the address.
+
+== 1906-10-01 11:04 ~
+from: telegraph
+src: simla | Simla correspondent, Indian Daily Telegraph, 3 October 1906
+text: The Khalifa from Patiala then asked, permission for the presentation of the address and the Aga Khan then advanced and facing His Excellency read the petition given below, all the representatives standing.
+
+== 1906-10-01 11:05 ~
+from: deputation
+src: simla | the address, para. 1
+text: We fully realise and appreciate the incalculable benefits conferred by British rule on the teeming millions belonging to diverse races and professing diverse religions who form the population of the vast continent of India, and have every reason to be grateful for the peace, security, personal freedom and liberty of worship that we now enjoy.
+
+== 1906-10-01 11:06 ~
+from: narrator
+text: A polite, loyal opening was expected of any address to a Viceroy. Then they come to the point.
+
+== 1906-10-01 11:08 ~ *
+from: deputation
+src: simla | the address, "Past Traditions"
+text: The Mahomedans of India number, according to the census taken in the year 1901, over sixty-two millions or between one-fifth and one-fourth of the total population of His Majesty's Indian dominions … a community in itself more numerous than the entire population of any first class European power except Russia may justly lay claim to adequate recognition as an important factor in the State.
+original: The Mahomedans of India number, according to the census taken in the year 1901, over sixty-two millions or between one-fifth and one-fourth of the total population of His Majesty's Indian dominions, and if a reduction be made for the uncivilised portions of the community enumerated under the heads of animist and other minor religions, as well as for those classes who are not Hindus at all, the proportion of Mahomedans to the Hindu majority becomes much larger. We therefore desire to submit that under any system of representation extended or limited a community in itself more numerous than the entire population of any first class European power except Russia may justly lay claim to adequate recognition as an important factor in the State.
+
+== 1906-10-01 11:09 ~
+from: deputation
+src: simla | the address, "Past Traditions"
+text: We venture, indeed, with your Excellency's permission to go a step further, and urge that the position accorded to the Mahomedan community in any kind of representation … should be commensurate, not merely with their numerical strength, but also with their political importance and the value of the contribution which they make to the defence of the empire
+original: We venture, indeed, with your Excellency's permission to go a step further, and urge that the position accorded to the Mahomedan community in any kind of representation, direct or indirect, and in all other ways affecting their status and influence should be commensurate, not merely with their numerical strength, but also with their political importance and the value of the contribution which they make to the defence of the empire, and we also hope that your Excellency will in this connection be pleased to give due consideration to the position which they occupied in India a little more than hundred years ago and of which the traditions have naturally not faded from their minds.
+
+== 1906-10-01 11:10 ~
+from: narrator
+text: "A little more than a hundred years ago" is a reminder that Muslim dynasties, the Mughals above all, ruled much of India before the British.
+
+== 1906-10-01 11:11 ~
+from: deputation
+src: simla | the address, "Past Traditions"
+text: … recent events have stirred up feelings, especially among the younger generation of Mahomedans, which might, in certain circumstances and under certain contingencies easily pass beyond the control of temperate counsel and sober guidance.
+original: The Mahomedans of India have always placed implicit reliance on the sense of justice and love of fair dealing that have characterised their rulers, and have in consequence abstained from pressing their claims by methods that might prove at all embarrassing, but earnestly as we desire that the Mahomedans of India should not in the future depart from that excellent and time-honoured tradition, recent events have stirred up feelings, especially among the younger generation of Mahomedans) which might, in certain circumstances and under certain contingencies easily pass beyond the control of temperate counsel and sober guidance.
+fix: Mahomedans) -> Mahomedans,
+
+== 1906-10-01 11:12 ~
+from: narrator
+text: "Recent events" means the Bengal protests, and rumours that the British might give in and undo the partition. The deputation is warning, politely, that young Muslims could take to the streets too.
+
+== 1906-10-01 11:14 ~ key
+from: deputation
+src: simla | the address, "A Distinct Community"
+text: Still, it cannot be denied that we Mahomedans are a distinct community with additional interests of our own which are not shared by other communities, and these have hitherto suffered from the fact that they have not been adequately represented.
+
+== 1906-10-01 11:15 ~ *
+from: deputation
+src: simla | the address, "A Distinct Community"
+text: Even in the provinces in which the Mahomedans constitute a distinct majority of the population, they have too often been treated as though they were inappreciably small political factors that might without unfairness be neglected. This has been the case, to some extent, in the Punjab, but in a more marked degree in Sind and in Eastern Bengal.
+
+== 1906-10-01 11:16 ~
+from: narrator
+text: Punjab, Sind and Eastern Bengal: the three Muslim-majority regions named here are, 41 years later, the heart of Pakistan.
+
+== 1906-10-01 11:17 ~
+from: deputation
+src: simla | the address, "The Results of Election"
+text: As for the results of election, it is most unlikely that the name of any Mahomedan candidate will ever be submitted for the approval of Government by the electoral bodies as now constituted unless he is in sympathy with the majority in all matters of importance.
+
+== 1906-10-01 11:20 ~ *
+from: deputation
+src: simla | the address, "The Viceroy's Council"
+text: With regard to the Imperial Legislative Council … we crave leave to suggest (1) that in the cadre of the Council the proportion of Mahomedan representatives should not be determined on the basis of the numerical strength of the community, and that in any case the Mahomedan representatives should never be an ineffective minority
+original: With regard to the Imperial Legislative Council whereon the due representation of Mahomedan interests is a matter of vital importance, we crave leave to suggest (1) that in the cadre of the Council the proportion of Mahomedan representatives should not be determined on the basis of the numerical strength of the community, and that in any case the Mahomedan representatives should never be an ineffective minority; (2) that as far as possible, appointment by election should be given preference over nomination; (3) that for the purposes of choosing Mahomedan members, Mahomedan landowners, lawyers, merchants and representatives of other important interests of a status to be subsequently determined by your Excellency's Government, Mahomedan members of the Provincial Councils and Mahomedan fellows of universities should be invested with electoral powers to be exercised in accordance with such procedure as may be prescribed by your Excellency's Government in that behalf.
+
+== 1906-10-01 11:21 ~
+from: narrator
+text: This is the heart of the request. Muslim members should be chosen by Muslim voters, voting separately from everyone else, and given more seats than their numbers alone would earn. The idea becomes known as "separate electorates".
+
+== 1906-10-01 11:23 ~
+from: deputation
+src: simla | the address, "A Mahomedan University"
+text: We are convinced that our aspirations as a community and our future progress are largely dependent on the foundation of a Mahomedan University which will be the centre of our religious and intellectual life.
+
+== 1906-10-01 11:24 ~
+from: narrator
+text: That wish comes true in 1920, when the college at Aligarh becomes Aligarh Muslim University.
+
+== 1906-10-01 11:27 ~
+from: telegraph
+src: simla | Indian Daily Telegraph, 3 October 1906, introducing the reply
+text: After the address; His Excellency rose and delivered a most sympathetic reply, which was frequently punctuated with cheers and cries of "Hear, hear" from the members of the deputation
+original: After the address; His Excellency rose and delivered a most sympathetic reply, which was frequently punctuated with cheers and cries of "Hear, hear" from the members of the deputation, particularly when his Excellency declared that he was entirely in accord with the views of the deputation that any electoral system must take cognizance of the various religious beliefs of this great Empire and that the British Government would always in the future as in the past safeguard the political rights of the different communities entrusted to their charge.
+
+== 1906-10-01 11:28 ~
+from: minto
+src: simla | Lord Minto's reply, opening
+text: Your Highness and Gentlemen, Allow me before I attempt to reply to the many considerations your address embodies, to welcome you heartily to Simla. Your presence here to-day is very full of meaning.
+original: Your Highness and Gentlemen, Allow me before I attempt to reply to the many considerations your address embodies, to welcome you heartily to Simla.Your presence here to-day is very full of meaning.
+fix: Simla.Your -> Simla. Your
+
+== 1906-10-01 11:30 ~
+from: minto
+src: simla | Lord Minto's reply
+text: You yourselves, the descendants of a conquering and ruling race, have told me to-day of your gratitude for the personal freedom, the liberty of worship, the general peace and the hopeful future which British administration has secured for India.
+
+== 1906-10-01 11:34 ~
+from: minto
+src: lm | p. 46, the reply as printed by Lady Minto
+text: But to what is all this unrest due? Not to the discontent of misgoverned millions. I defy anyone honestly to assert that: not to any uprising of a disaffected people: it is due to that educational growth in which only a very small portion of the population has as yet shared
+original: But to what is all this unrest due? Not to the discontent of misgoverned millions. I defy anyone honestly to assert that: not to any uprising of a disaffected people: it is due to that educational growth in mick only a very small portion of the population has as yet shared, of which British rule first sowed the seed, and the fruits of which British rule is now doing its best to foster and to direct.
+fix: mick -> which
+
+== 1906-10-01 11:38 ~
+from: minto
+src: simla | Lord Minto's reply, "The Question of Representation"
+text: The pith of your address, as I understand it, is a claim that in any system of representation whether it affects a Municipality, a District Board or a Legislative Council, in which it is proposed to introduce or increase an electoral organisation, the Mahomedan community should be represented as a community.
+
+== 1906-10-01 11:39 ~ key
+from: minto
+src: simla | Lord Minto's reply, "The Question of Representation"
+text: I am entirely in accord with you; please do not misunderstand me. I make no attempt to indicate by what means the representation of communities can be obtained, but I am as firmly convinced as I believe you to be that any electoral representation in India would be doomed to mischievous failure which aimed at granting a personal enfranchisement regardless of the beliefs and traditions of the communities composing the population of this continent.
+
+== 1906-10-01 11:40 ~
+from: narrator
+text: In plainer words: Minto agrees that in India people should be represented by community, not just as individual voters. Without promising the details, he has accepted the deputation's main demand.
+
+== 1906-10-01 11:42 ~ *
+from: minto
+src: simla | Lord Minto's reply, "An Assurance"
+text: In the meantime I can only say to you that the Mahomedan community may rest assured that their political rights and interests as a community will be safeguarded in any administrative reorganization with which I am concerned
+original: In the meantime I can only say to you that the Mahomedan community may rest assured that their political rights and interests as a community will be safeguarded in any administrative reorganization with which I am concerned and that you and the people of India may rely upon the British Raj to respect, as it has been its pride to do, the religious beliefs and the national traditions of the myriads composing the population of His Majesty's Indian Empire.
+
+== 1906-10-01 11:50 ~
+from: telegraph
+src: simla | Simla correspondent, Indian Daily Telegraph, 3 October 1906
+text: At the presentation of the address today most of the deputies wore ordinary European dress with a fez as distinguishing head-dress, but the Patiala representatives … and a few others, were in Indian dress, while a few others wore uniforms with gold lace.
+original: At the presentation of the address today most of the deputies wore ordinary European dress with a fez as distinguishing head-dress, but the Patiala representatives, Lieut. Hon. Malik Omar Hayat Khan, Khan Bahadur Ali Choudhary, Khan Bahadur Ahmad Mohiuddin Khan and a few others, were in Indian dress, while a few others wore uniforms with gold lace.
+
+== 1906-10-01 16:00 ~
+from: telegraph
+src: simla | Simla correspondent, Indian Daily Telegraph, 3 October 1906
+text: This afternoon a garden party was held in the Viceregal Lodge grounds when the Mahomedan representatives were received by the Viceroy, who spoke with each deputy individually.
+
+== 1906-10-01 21:00 ~
+from: narrator
+image: mintos.jpg | Lord Minto standing beside Lady Minto, who sits in a large white hat
+caption: Lord and Lady Minto in India, photographed by Underwood & Underwood before 1909.
+text: That night Lady Minto, who watched the ceremony from a side door with her daughters, writes up her journal.
+
+== 1906-10-01 21:01 ~ *
+from: ladyminto
+src: lm | p. 45, journal, 1 October 1906
+text: This has been a very eventful day: as someone said to me, "an epoch in Indian history".
+
+== 1906-10-01 21:02 ~
+from: ladyminto
+src: lm | p. 47, journal, 1 October 1906
+text: One of the Delegates said to me: "His Excellency has kindled love in our hearts. We have always been loyal, but now we feel that the Viceroy is our friend."
+original: We talked to many of the Delegates, as most of them speak English, and it was touching to hear their appreciation of the sympathy and understanding shown them. One of the Delegates said to me: "His Excellency has kindled love in our hearts. We have always been loyal, but now we feel that the Viceroy is our friend."
+
+== 1906-10-01 21:30 ~
+from: narrator
+text: The same evening, a British official sends Lady Minto a note. She copies it into her journal without his name.
+
+== 1906-10-01 21:31 ~ key
+from: official
+src: lm | pp. 47–48, letter copied into Lady Minto's journal, 1 October 1906
+text: I must send Your Excellency a line to say that a very, very big thing has happened to-day. A work of statesmanship that will affect India and Indian history for many a long year. It is nothing less than the pulling back of sixty-two millions of people from joining the ranks of the seditious opposition.
+original: I must send Your Excellency a line to say that a very, very big thing has happened to-day. A work of statesmanship that will affect India and Indian history for many along year. It is nothing less than the pulling back of sixty-two millions of people from joining the ranks of the seditious opposition.
+fix: along -> a long
+
+== 1906-10-01 21:32 ~
+from: narrator
+text: When this letter was published in 1934, critics read it as proof that the British wanted Muslims and Hindus apart. In 1923 Maulana Mohammad Ali, then president of the Congress, called the deputation "a command performance": staged at British request. Historians still argue about how far it was planned.
+
+== 1906-10-06 09:00 ~
+from: spectator
+src: spec06 | News of the Week, p. 17
+text: The occasion was of the first importance, for recent events in Eastern Bengal have gravely disquieted the Mohammedan population, and an unwise answer might have had far-reaching results for evil. Happily, Lord Minto showed that he appreciated the gravity of the case.
+original: The occasion was of the first importance, for recent events in Eastern Bengal have gravely disquieted the Mohammedan population, and an unwise answer might have bad far-reaching results for evil. Happily, Lord Minto showed that he appreciated the gravity of the case.
+fix: bad -> had
+
+== 1906-10-26 10:00 ~
+from: narrator
+text: In London, Morley reads Minto's account of the day.
+
+== 1906-10-26 10:01 ~
+from: morley
+src: lm | p. 48, Morley to Minto, 26 October 1906
+text: All that you tell me of your Mahommedans is full of interest, and I only regret that I could not have moved about unseen at your garden party. The whole thing has been as good as it could be, and it stamps your position and personal authority decisively.
+
+== 1906-10-26 10:02 ~ *
+from: morley
+src: lm | p. 48, Morley to Minto, 26 October 1906
+text: Among other good effects of your deliverance is this, that it has completely deranged the plans and tactics of the critical faction here, that is to say it has prevented them from any longer representing the Indian Government as the ordinary case of a bureaucracy versus the people.
+
+== 1906-12-26 13:59 ~
+from: narrator
+text: 26 December 1906, Calcutta. The Indian National Congress opens its yearly session. Its president is Dadabhai Naoroji, 81, a Parsi from Bombay and the first Indian ever elected to the British Parliament. He is so frail that much of his long speech is read out for him.
+
+== 1906-12-26 14:20 ~ key
+from: naoroji
+src: nao | p. 73, presidential address, Calcutta, 26 December 1906
+text: We do not ask any favours. We want only justice. Instead of going into any further divisions or details of our rights as British citizens, the whole matter can be comprised in one word — "Self-Government" or Swaraj like that of the United Kingdom or the Colonies.
+original: We do not ask any favours We want only justice Instead of going into any further divisions or details of our rights as British citizens, the whole matter can be compromised in one word — "Self-Government" or Swaraj like that of the United Kingdom or the Colonies
+fix: compromised -> comprised
+
+== 1906-12-26 14:21 ~
+from: narrator
+text: Swaraj means "self-rule". It is the first time a Congress president has made it the goal.
+
+== 1906-12-26 15:10 ~ *
+from: naoroji
+src: nao | p. 93, presidential address, Calcutta, 1906
+text: In this appeal for a thorough union for political purposes among all the people I make a particular one to my friends, the Mahomedans.
+
+== 1906-12-26 15:11 ~
+from: naoroji
+src: nao | p. 93, presidential address, Calcutta, 1906
+text: All the people in their political position are in one boat. They must sink or swim together. Without this union, all efforts will be vain.
+
+== 1906-12-26 15:13 ~
+from: naoroji
+src: nao | p. 94, quoting Sir Syed Ahmed Khan, as given by Sir Henry Cotton
+text: Mahomedans and Hindus were, he said, the two eyes of India. Injure the one and you injure the other.
+
+== 1906-12-26 15:30 ~ *
+from: naoroji
+src: nao | p. 95, the closing words of the address
+text: I say, be united, persevere and achieve self-government, so that the millions now perishing by poverty, famine and plague, and the scores of millions that are starving on scanty subsistence may be saved, and India may once more occupy her proud position of yore among the greatest and civilized nations of the world.
+original: Well, ladies and gentlemen, I have finished my task. I do not know what good fortune may be in store for me during the short period that may be left to me, and if I can leave a word of affection and devotion for my country and countrymen, I say, be united, persevere and achieve self-government, so that the millions now perishing by poverty, famine and plague, and the scores of millions that are starving on scanty subsistence may be saved, and India may once more occupy her proud position of yore among the greatest and civilized nations of the world.
+
+== 1906-12-27 10:00 ~
+from: narrator
+image: dacca-1906.jpg | A long line of delegates in coats and caps standing on a lawn
+caption: Nawab Salimullah with delegates to the All-India Muhammadan Educational Conference at Shahbagh, Dacca, December 1906. Photograph by Fritz Kapp.
+text: The same week, 250 km to the east, about 3,000 Muslim delegates gather in Dacca for the All-India Muhammadan Educational Conference, started by Sir Syed Ahmed Khan in 1886 to spread modern education among Muslims. Their host is the Nawab of Dacca, Khwaja Salimullah.
+
+== 1906-12-30 14:00 ~
+from: narrator
+text: Sunday 30 December. When the education sessions are over, the delegates hold a special meeting in the Shahbagh gardens, with Nawab Viqar-ul-Mulk in the chair. Salimullah rises to propose a new political party, and explains why Muslims stayed out of politics for so long.
+
+== 1906-12-30 14:05 ~
+from: salimullah
+src: dacca | speech moving the resolution, 30 December 1906
+text: In 1893, we were naturally very anxious to impress upon the British Government that we were loyal subjects and law-abiding citizens, for it was considered that our rulers had some doubts on the subject, which, however unnecessary, were perhaps not wholly unnatural at the time.
+
+== 1906-12-30 14:06 ~
+from: narrator
+text: The doubts went back to 1857, when many Muslims had joined the great uprising against British rule. The British blamed Muslims especially for it.
+
+== 1906-12-30 14:07 ~
+from: salimullah
+src: dacca | speech moving the resolution, 30 December 1906
+text: The voice of the reformer might have been drowned in the babel of the demagogue.
+original: Again, education had not toned down the passions of a war-like community, and turned the irascible temper of a newly fallen race into sweet reasonableness. There was, in addition, the great danger of our giving up the difficult and constructive work of education in favour of the easy task of a destructive critic in politics. The need of self-help might then have been ignored on account of the less taxing effort of criticizing others. The endeavour to deserve might then have been paralysed by the intensity of the desire to obtain. The voice of the reformer might have been drowned in the babel of the demagogue.
+
+== 1906-12-30 14:09 ~
+from: salimullah
+src: dacca | speech moving the resolution, 30 December 1906
+text: Today the aspect of affairs has greatly changed. The Government has been convinced of our steadfast loyalty under the most trying situations.
+
+== 1906-12-30 14:20 ~ key
+from: meeting
+src: dacca | first resolution of the inaugural session, moved by Nawab Salimullah
+text: Resolved that this meeting, composed of Musalmans from all parts of India, assembled at Dacca, decide that a Political Association be formed, styled All-India Muslim League, for the furtherance of the following objects:
+
+== 1906-12-30 14:21 ~
+from: meeting
+src: dacca | first resolution, object (a)
+text: (a) To promote, among the Musalmans of India, feelings of loyalty to the British Government, and to remove any misconception that may arise as to the intention of Government with regard to any of its measures.
+
+== 1906-12-30 14:22 ~ *
+from: meeting
+src: dacca | first resolution, object (b)
+text: (b) To protect and advance the political rights and interests of the Musalmans of India, and to respectfully represent their needs and aspirations to the Government.
+
+== 1906-12-30 14:23 ~
+from: meeting
+src: dacca | first resolution, object (c)
+text: (c) To prevent the rise, among the Musalmans of India, of any feeling of hostility towards other communities, without prejudice to the aforementioned objects of the League.
+
+== 1906-12-30 14:30 ~
+from: narrator
+text: Hakim Ajmal Khan of Delhi, who was also at Simla, seconds the resolution. It passes unanimously. The All-India Muslim League is born.
+
+== 1906-12-30 14:31 ~
+from: narrator
+text: Its first aim, loyalty to the British, sounds strange today. In 1906 it told the government that Muslims would press their case by petition, not protest. The League will change its aims many times in the next 40 years.
+
+== 1907-01-05 09:00 ~
+from: spectator
+src: spec07 | p. 10
+text: At the Mohammedan Educational Conference at Dacca last week three thousand delegates attended, and at a special meeting under the presidency of Vicar-ul-Mulk it was resolved to form an All India Moslem League.
+
+== 1907-01-05 09:01 ~
+from: spectator
+src: spec07 | p. 10
+text: … the Nawab of Dacca, who moved the resolution, declared that the formation of the League had been forced upon them to save themselves from being submerged by the noisy majority of the other races.
+original: The president in his address condemned the tone of the National Congress, and declared that, the safety of Mohammedans lying in loyalty to the Government, they must be prepared to fight for it if necessary ; while the Nawab of Dacca, who moved the resolution, declared that the formation of the League had been forced upon them to save themselves from being submerged by the noisy majority of the other races.
+
+== 1907-01-05 09:02 ~ *
+from: spectator
+src: spec07 | p. 10
+text: The objects of the League are excellent; but we confess that we do not like this feeling among Mohammedans that they must organise into a camp by themselves.
+
+== 1907-03-19 10:00 ~
+from: narrator
+text: March 1907. Moderate Hindu and Muslim leaders in Bengal, alarmed by riots, come to the Viceroy together. Among them is Surendranath Banerjea, leader of the partition protests, whom the British call the "King of Bengal".
+
+== 1907-03-19 10:01 ~
+from: minto
+src: lm | p. 108, Minto to Morley, 19 March 1907
+text: I think I told you that I was to receive a Deputation of Mahommedans and Hindus. They came to see me last Friday, and of all the wonderful things that have happened since I have been in India, this, to my mind, was the most wonderful.
+
+== 1907-03-19 10:02 ~
+from: minto
+src: lm | p. 109, Minto to Morley, 19 March 1907
+text: It was simply marvellous, with the troubles and anxieties of a few months ago still fresh in one's memory, to see the "King of Bengal" sitting on my sofa with his Mahommedan opponents, asking for my assistance to moderate the evil passions of the Bengali
+original: It was simply marvellous, with the troubles and anxieties of a few months ago still fresh in one's memory, to see the "King of Bengal" sitting on my sofa with his Mahommedan opponents, asking for my assistance to moderate the evil passions of the Bengali, and inveighing against the extravagances of Bepin Chandra Pal.
+
+== 1908-05-06 10:00 ~
+from: narrator
+text: The League grows. It holds its first full session in Karachi in December 1907, and in 1908 opens a London branch under Syed Ameer Ali, a retired judge, to lobby Morley face to face.
+
+== 1909-01-28 10:00 ~
+from: morley
+src: rec | vol. II p. 293, letter to Minto, 28 January 1909
+text: Yesterday I had my interview with the Moslems. They were strangely quiet, though they listened to my words of wisdom with severe attention. The end of my eloquence, so I am informed, was that the honest Moslems went away decidedly disappointed.
+
+== 1909-01-28 10:01 ~ *
+from: morley
+src: rec | vol. II pp. 293–294, letter to Minto, 28 January 1909
+text: We have to take care that in picking up the Mussulman, we don't drop our Hindu parcels, and this makes it impossible to blurt out the full length to which we are or may be ready to go in the Moslem direction.
+
+== 1909-05-25 10:00 ~
+from: narrator
+text: 25 May 1909. Parliament passes the Indian Councils Act, known as the Morley–Minto Reforms. For the first time, Indians can be elected to the councils that advise the Viceroy and the provinces, though British officials still hold the real power.
+
+== 1909-08-06 10:00 ~
+from: morley
+src: rec | vol. II p. 314, letter to Minto, 6 August 1909
+text: I note all you say about the dangerous question of the Mahometans. R. and others are pretty sure to say we have broken our pledges, whatever you do.
+
+== 1909-11-15 10:00 ~ *
+from: narrator
+text: 15 November 1909. The election rules are published. Muslims get separate electorates: seats reserved for Muslims, elected by Muslim voters alone. The promise made at Simla three years earlier is kept.
+
+== 1909-11-18 10:00 ~
+from: morley
+src: rec | vol. II p. 323, letter to Minto, 18 November 1909
+text: I am very sure of one thing, and this is that if we had not satisfied the Mahometans we should have had opinion here — which is now with us — dead against us. Nothing has been sacrificed for their sake that is of real importance.
+
+== 1909-12-06 10:00 ~ *
+from: morley
+src: rec | vol. II p. 325, letter to Minto, 6 December 1909
+text: I won't follow you again into our Mahometan dispute. Only I respectfully remind you once more that it was your early speech about their extra claims that first started the M. hare. I am convinced my decision was best.
+
+== 1909-12-06 10:01 ~
+from: narrator
+text: "Started the M. hare" means "set off the Muslim chase". Morley is blaming Minto's 1906 reply at Simla for raising Muslim hopes so high that London had to meet them.
+
+== 1911-12-12 12:00 ~ *
+from: narrator
+text: 12 December 1911. At a great durbar (royal assembly) in Delhi, King George V announces that the partition of Bengal is cancelled and the capital will move from Calcutta to Delhi. Many Muslims, especially in Dacca, feel the British have abandoned them.
+
+== 1913-03-22 10:00 ~
+from: narrator
+text: 1913. A Bombay lawyer who has spent years in the Congress joins the Muslim League as well: Muhammad Ali Jinnah. In 1916 he brings the two parties together in the Lucknow Pact, in which the Congress accepts separate electorates.
+
+== 1932-10-15 10:00 ~
+from: narrator
+text: Twenty-six years after Simla, Lady Minto, now a widow, writes in her journal about meeting Mahatma Gandhi at a party in London, when he came for the Round Table Conference on India's future.
+
+== 1932-10-15 10:01 ~ *
+from: ladyminto
+src: lm | p. 20, footnote quoting her journal of October 1932
+text: "Remember your name!" exclaimed Mr. Gandhi. "The Minto-Morley Reforms have been our undoing. Had it not been for the separate Electorates then established we should have settled our differences by now."
+
+== 1932-10-15 10:02 ~
+from: ladyminto
+src: lm | p. 20, footnote quoting her journal of October 1932
+text: "You forget, Mr. Gandhi", I replied, "that the separate Electorates were proposed by your leader and predecessor, Mr. Gokhale." "Ah!" said Mr. Gandhi, with a smile, "Gokhale was a good man, but even good men may make mistakes."
+
+== 1932-10-15 10:03 ~ *
+from: ladyminto
+src: lm | p. 20, footnote quoting her journal of October 1932
+text: "Yes", said a Punjab landowner now on the Council at the India Office, who was standing near, "and if Lord Minto had not insisted on separate Electorates we Mahommedans should not be in existence".
+
+== 1932-10-15 10:04 ~
+from: narrator
+text: Lady Minto's claim about Gokhale is disputed; he wanted more Indian seats, not necessarily separate ones. What both sides agreed on was that 1906 changed everything. Eight years later, at Lahore, the League would ask not for seats but for a country.
