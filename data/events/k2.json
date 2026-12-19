@@ -1,0 +1,1408 @@
+{
+ "order": 6,
+ "slug": "k2",
+ "title": "K2: The Mountain With No Name",
+ "subtitle": "1856–1909: the second-highest mountain on Earth, in what is now Gilgit-Baltistan, Pakistan. A surveyor spots it from 130 miles away and gives it a code instead of a name. Then, one by one, men go to find it, see it, and try to climb it. In their own words.",
+ "dateLabel": "1856 – 1909",
+ "tone": "triumphant",
+ "clocks": [
+  {
+   "id": "local",
+   "label": "Local time (approximate)"
+  }
+ ],
+ "povLabel": "You're following the men who first measured, mapped and tried to climb K2. Most dates are known only to the day or the month, so most times are marked ~.",
+ "whatHappenedNext": "K2 waited 45 more years. American teams came close in 1938 and 1939; in 1953 another American team was trapped by a storm and lost Art Gilkey. On 31 July 1954 two Italians, Achille Compagnoni and Lino Lacedelli, reached the summit by the ridge the Duke had tried, now called the Abruzzi Spur. The day before, Walter Bonatti and the Hunza porter Amir Mahdi carried oxygen up for them and survived a night in the open above 8,000 metres; Mahdi lost his toes to frostbite. In 1977 Ashraf Aman became the first Pakistani to stand on top. The first winter ascent came only in January 2021, by a team of ten Nepali climbers. K2 is still called K2. Its height today is given as 8,611 metres (28,251 feet), and it is the most dangerous of the world's highest mountains to climb.",
+ "sources": [
+  {
+   "title": "T. G. Montgomerie, Memoranda on the Progress of the Trigonometrical Survey in Kashmir (1861)",
+   "ref": "pp. 5, 8",
+   "url": "https://archive.org/details/dli.pahar.0536"
+  },
+  {
+   "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range' (1864)",
+   "ref": "pp. 19–42",
+   "url": "https://www.jstor.org/stable/1798464"
+  },
+  {
+   "title": "Francis Younghusband, The Heart of a Continent (1896)",
+   "ref": "Chapter VIII",
+   "url": "https://archive.org/details/heartofcontinent01youn_0"
+  },
+  {
+   "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (1912)",
+   "ref": "Chapters I, XII–XVII",
+   "url": "https://archive.org/details/karakoramwestern00defiuoft"
+  },
+  {
+   "title": "Images: Wikimedia Commons (Vittorio Sella's 1909 photographs, portraits)",
+   "ref": "Credited on each image",
+   "url": "https://commons.wikimedia.org/wiki/Category:K2"
+  }
+ ],
+ "suggestedQuestions": [],
+ "icon": {
+  "src": "/media/k2/group.jpg",
+  "alt": "K2, photographed by Vittorio Sella in 1909",
+  "credit": "Vittorio Sella, 1909, Duke of the Abruzzi's expedition; via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:K2_sella_1909.jpg"
+ },
+ "wallpaper": {
+  "src": "/media/k2/wall.jpg",
+  "alt": "K2 from the Godwin-Austen glacier, Vittorio Sella, 1909",
+  "credit": "Vittorio Sella, 1909; via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:K2_from_Godwin-Austen_glacier,_Vittorio_Sella,_1909.jpg"
+ },
+ "members": [
+  {
+   "id": "montgomerie",
+   "name": "T. G. Montgomerie",
+   "short": "Montgomerie",
+   "role": "Surveyor · Great Trigonometrical Survey of India",
+   "initials": "TM",
+   "avatar": {
+    "src": "/media/k2/montgomerie-avatar.jpg",
+    "alt": "Thomas George Montgomerie",
+    "credit": "Portrait of T. G. Montgomerie, before 1878; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:T_G_Montgomerie.jpg"
+   },
+   "about": "Thomas George Montgomerie, an officer of the Royal Engineers, ran the Survey of India's work in Kashmir from 1855. In 1856 he sketched the far Karakoram peaks and labelled them K1, K2 and so on. He later trained the 'pundits', Indian surveyors who mapped Tibet in secret, counting their steps on prayer beads.",
+   "facts": [
+    [
+     "Lived",
+     "1830 – 1878"
+    ],
+    [
+     "Born",
+     "Ayrshire, Scotland"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Thomas George Montgomerie, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Thomas_George_Montgomerie"
+   }
+  },
+  {
+   "id": "godwin",
+   "name": "H. H. Godwin-Austen",
+   "short": "Godwin-Austen",
+   "role": "Surveyor and mapmaker · Kashmir survey",
+   "initials": "GA",
+   "avatar": {
+    "src": "/media/k2/godwin-avatar.jpg",
+    "alt": "Henry Haversham Godwin-Austen",
+    "credit": "Woodburytype portrait of H. H. Godwin-Austen, 1890; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GodwinAusten.jpg"
+   },
+   "about": "Henry Haversham Godwin-Austen mapped the glaciers of Baltistan in 1860–61. He was the first European to see K2 close up, from a ridge above the Baltoro glacier. The glacier at K2's foot is named after him, and for a while people tried to name the mountain after him too.",
+   "facts": [
+    [
+     "Lived",
+     "1834 – 1923"
+    ],
+    [
+     "Paper",
+     "On the Glaciers of the Mustakh Range (1864)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Henry Haversham Godwin-Austen, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Henry_Haversham_Godwin-Austen"
+   }
+  },
+  {
+   "id": "younghusband",
+   "name": "Francis Younghusband",
+   "short": "Younghusband",
+   "role": "Army officer and explorer · aged 24 in 1887",
+   "initials": "FY",
+   "avatar": {
+    "src": "/media/k2/younghusband-avatar.jpg",
+    "alt": "Francis Younghusband, about 1905",
+    "credit": "Francis Younghusband, c. 1905; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francis_Younghusband_1905.jpg"
+   },
+   "about": "Born in Murree, in today's Pakistan. In 1887, aged 24, he travelled from Peking across the Gobi desert to Kashgar, then crossed the Mustagh Pass into Baltistan, seeing K2 from the north on the way. He later led the British invasion of Tibet in 1903–04.",
+   "facts": [
+    [
+     "Lived",
+     "1863 – 1942"
+    ],
+    [
+     "Book",
+     "The Heart of a Continent (1896)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Francis Younghusband, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Francis_Younghusband"
+   }
+  },
+  {
+   "id": "defilippi",
+   "name": "Filippo De Filippi",
+   "short": "De Filippi",
+   "role": "Doctor and chronicler · Duke of the Abruzzi's expedition, 1909",
+   "initials": "FD",
+   "avatar": {
+    "src": "/media/k2/defilippi-avatar.jpg",
+    "alt": "Filippo De Filippi",
+    "credit": "Filippo De Filippi, 1900s, M.lle Angioni, Florence; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Filippo_De_Filippi_(2).jpg"
+   },
+   "about": "An Italian doctor and explorer who went with the Duke of the Abruzzi to Alaska and the Ruwenzori, and in 1909 to K2. He wrote the expedition's official account, translated into English in 1912.",
+   "facts": [
+    [
+     "Lived",
+     "1869 – 1938"
+    ],
+    [
+     "Book",
+     "Karakoram and Western Himalaya 1909 (1912)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Filippo De Filippi, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Filippo_De_Filippi_(explorer)"
+   }
+  }
+ ],
+ "viewer": {
+  "name": "A traveller in Baltistan",
+  "detail": "Following the surveyors and climbers, 1856–1909"
+ },
+ "keyMoments": [
+  "185609101000-narrator",
+  "186108191130-godwin",
+  "188709271205-younghusband",
+  "190905241530-defilippi",
+  "190906240905-defilippi"
+ ],
+ "messages": [
+  {
+   "id": "185609100700-narrator",
+   "t": "1856-09-10T07:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "10 September 1856. Kashmir. A 26-year-old British army surveyor, Lieutenant Thomas Montgomerie, is standing on the summit of Haramukh, a mountain nearly 17,000 feet high north of Srinagar. His job: measure every peak he can see, as part of the Great Trigonometrical Survey of India."
+  },
+  {
+   "id": "185609100701-narrator",
+   "t": "1856-09-10T07:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The Survey measures land with triangles. Stand on one high point, take the angle to two others, and with some mathematics you can work out how far away and how high anything is, even a mountain you will never reach."
+  },
+  {
+   "id": "185609101000-narrator",
+   "t": "1856-09-10T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "About 130 miles to the north, across Baltistan, a line of white peaks sticks up above the haze: the Karakoram range. Nobody he knows has a name for them. So Montgomerie gives them letters: K for Karakoram, then a number. K1, K2, K3… In his notebook, two peaks stand out. He labels them K1 and K2.",
+   "highlight": true,
+   "media": {
+    "src": "/media/k2/montgomerie-sketch.jpg",
+    "alt": "A small pencil sketch of two pointed peaks on a ridge, with Montgomerie's signature",
+    "caption": "Montgomerie's sketch from Haramukh, 10 September 1856. The two peaks are labelled K1 and K2.",
+    "credit": "T. G. Montgomerie's sketch from Haramukh, 10 September 1856; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:K2_by_Montgomery.jpg"
+   }
+  },
+  {
+   "id": "185609101001-narrator",
+   "t": "1856-09-10T10:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Karakoram is a Turkic name, usually translated as \"black gravel\". It was the name of a trade pass to Central Asia, and the surveyors used it for the whole range."
+  },
+  {
+   "id": "185806011200-narrator",
+   "t": "1858-06-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Over the next two summers, Montgomerie's teams carry heavy instruments up to stations as high as 17,000 feet to fix the positions of the K peaks from different sides. Then, in the Survey's offices, clerks known as \"computers\" do the long sums by hand."
+  },
+  {
+   "id": "185906011200-narrator",
+   "t": "1859-06-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "When the sums are done, the answer surprises everyone. K2, a peak nobody had heard of, comes out at more than 28,000 feet. Only one mountain on Earth is higher: Peak XV on the Nepal–Tibet border, which the Survey had named Mount Everest.",
+   "highlight": true
+  },
+  {
+   "id": "186009201200-narrator",
+   "t": "1860-09-20T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "September 1860. One of Montgomerie's mapmakers, Captain Henry Godwin-Austen, is surveying the mountains of Baltistan. He climbs a 16,814-foot peak called Thyarlung, near the Shigar valley."
+  },
+  {
+   "id": "186009201205-godwin",
+   "t": "1860-09-20T12:05:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "Peak K 2, the highest on this side (overtopped only by Mount Everest in the far eastern Himalayas of Nepal), appeared of an airy-blue tint, surrounded by the yellower peak K 1 (Masherbrum), K 3, and others, all over 24,000 ft. in height.",
+   "original": "The view, as usual from these great altitudes, was grand and magnificent ; but it cannot be said that it was picturesque, being thrown too high above all the valleys, and the horizon on the high peaks lying away to the north and east — but grandly they looked, with not a cloud in the sky. Peak K 2, the highest on this side (overtopped only by Mount Everest in the far eastern Himalayas of Nepal), appeared of an airy-blue tint, surrounded by the yellower peak K 1 (Masherbrum), K 3, and others, all over 24,000 ft. in height.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 23",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186103011200-narrator",
+   "t": "1861-03-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Early 1861. Montgomerie writes up his report on the Kashmir survey for the Surveyor General. He remembers the work in the high, empty plains of Deosai, south of Skardu."
+  },
+  {
+   "id": "186103011205-montgomerie",
+   "t": "1861-03-01T12:05:00",
+   "approx": true,
+   "from": "montgomerie",
+   "type": "text",
+   "text": "Stations over 16,000 feet above the sea are not the most agreeable places for residence at the best of times, but when enveloped in clouds, they are unmistakably unpleasant…",
+   "original": "Stations over 16,000 feet above the sea are not the most agreeable places for residence at the best of times, but when enveloped in clouds, they are unmistakably unpleasant, though there is some slight compensation in the grandeur of a break up, or when the upper level of the clouds falls, as I have several times seen it fall, below the station on which I was pitched, leaving the camp on an island surrounded with a level sea of clouds, from which the peaks of the various ranges stood like other islands, and the waves of clouds surged backwards and forwards across the lower ridges between.",
+   "source": {
+    "title": "T. G. Montgomerie, Memoranda on the Progress of the Trigonometrical Survey in Kashmir (1861)",
+    "ref": "Memoranda, p. 7",
+    "url": "https://archive.org/details/dli.pahar.0536"
+   }
+  },
+  {
+   "id": "186103011206-montgomerie",
+   "t": "1861-03-01T12:06:00",
+   "approx": true,
+   "from": "montgomerie",
+   "type": "text",
+   "text": "…leaving the camp on an island surrounded with a level sea of clouds, from which the peaks of the various ranges stood like other islands, and the waves of clouds surged backwards and forwards across the lower ridges between.",
+   "original": "Stations over 16,000 feet above the sea are not the most agreeable places for residence at the best of times, but when enveloped in clouds, they are unmistakably unpleasant, though there is some slight compensation in the grandeur of a break up, or when the upper level of the clouds falls, as I have several times seen it fall, below the station on which I was pitched, leaving the camp on an island surrounded with a level sea of clouds, from which the peaks of the various ranges stood like other islands, and the waves of clouds surged backwards and forwards across the lower ridges between.",
+   "source": {
+    "title": "T. G. Montgomerie, Memoranda on the Progress of the Trigonometrical Survey in Kashmir (1861)",
+    "ref": "Memoranda, pp. 7–8",
+    "url": "https://archive.org/details/dli.pahar.0536"
+   }
+  },
+  {
+   "id": "186103011210-montgomerie",
+   "t": "1861-03-01T12:10:00",
+   "approx": true,
+   "from": "montgomerie",
+   "type": "text",
+   "text": "It was across the plains of Deosai that I took the first observation to the peak K2, (28,287 feet above the sea), at a distance of 186 miles, the side of one of our largest triangles.",
+   "highlight": true,
+   "source": {
+    "title": "T. G. Montgomerie, Memoranda on the Progress of the Trigonometrical Survey in Kashmir (1861)",
+    "ref": "Memoranda, p. 8",
+    "url": "https://archive.org/details/dli.pahar.0536"
+   }
+  },
+  {
+   "id": "186103011211-narrator",
+   "t": "1861-03-01T12:11:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "186 miles is about 300 km, roughly the distance from Lahore to Islamabad. That is how far away K2 was when it was first measured."
+  },
+  {
+   "id": "186103011215-montgomerie",
+   "t": "1861-03-01T12:15:00",
+   "approx": true,
+   "from": "montgomerie",
+   "type": "text",
+   "text": "The glaciers in the neighbourhood of the Nanya Parbut and K2 have not, as yet, been explored. They will, undoubtedly, be large, and those of the latter, at any rate, are, from all that has been seen and heard, likely to prove even larger than the ones already measured.",
+   "source": {
+    "title": "T. G. Montgomerie, Memoranda on the Progress of the Trigonometrical Survey in Kashmir (1861)",
+    "ref": "Memoranda, p. 5",
+    "url": "https://archive.org/details/dli.pahar.0536"
+   }
+  },
+  {
+   "id": "186103011216-narrator",
+   "t": "1861-03-01T12:16:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Nanya Parbut is Nanga Parbat, the great mountain above the Indus near today's Chilas. Montgomerie has a man for the job of going to look: Godwin-Austen."
+  },
+  {
+   "id": "186103011220-montgomerie",
+   "t": "1861-03-01T12:20:00",
+   "approx": true,
+   "from": "montgomerie",
+   "type": "text",
+   "text": "Circumstances permitting, the whole of the glaciers in the neighbourhood of the Nanya Parbut, and of K2 will be explored during the next field season…",
+   "original": "Circumstances permitting, the whole of the glaciers in the neighbourhood of the Nanya Parbut, and of K2 will be explored during the next field season, as well as those of Zanskar and other places.",
+   "source": {
+    "title": "T. G. Montgomerie, Memoranda on the Progress of the Trigonometrical Survey in Kashmir (1861)",
+    "ref": "Memoranda, p. 5",
+    "url": "https://archive.org/details/dli.pahar.0536"
+   }
+  },
+  {
+   "id": "186107300600-narrator",
+   "t": "1861-07-30T06:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Summer 1861. Godwin-Austen is back, marching through Skardu into the mountains of Baltistan with Balti porters and a local headman and guide called Mahomed. He is 27."
+  },
+  {
+   "id": "186107300610-godwin",
+   "t": "1861-07-30T06:10:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "Next morning, as the light in the east grew stronger, the view was one never to be forgotten. From the south-east to north-west the whole range of snowy mountains was visible, with only a few streaky purple clouds lying beneath them, which, without obscuring any of their sharp forms, added to their immense heights.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 27",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186107300615-godwin",
+   "t": "1861-07-30T06:15:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "K 1 (Masherbrum), and K 2, the second highest in the world, overtopped them all, and were conspicuous from their fine shapes.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 27",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186107300616-narrator",
+   "t": "1861-07-30T06:16:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "K1 turned out to have a local name, Masherbrum, and so did several of the others. K2 did not seem to have one. It is hidden so deep in the range that from almost every village you cannot see it at all."
+  },
+  {
+   "id": "186108170800-narrator",
+   "t": "1861-08-17T08:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "17 August 1861. Godwin-Austen's party leaves solid ground and climbs onto the Baltoro glacier, a river of ice about 35 miles long. No one has been this way for years."
+  },
+  {
+   "id": "186108182100-godwin",
+   "t": "1861-08-18T21:00:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "The wind blew all night, getting stronger towards morning ; and I pitied the poor coolies with only the rough, sharp stones to lie on, and separate them from the ice.",
+   "original": "The wind blew all night, getting stronger towards morning ; and I pitied the poor coolies with only the rough, sharp stones to lie on, and separate them from the ice. The Balti, who carry only one rug, huddled together two or three under the same covering.",
+   "highlight": true,
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 39",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186108190600-godwin",
+   "t": "1861-08-19T06:00:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "The Balti, who carry only one rug, huddled together two or three under the same covering. Mahomed told me next morning that he heard them saying, \" Would that the Sahib felt it as cold as this ! he would soon go back.\" Few, if any, got any sleep ; and all were right glad when the sun rose over the peaks ahead.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 39",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186108190601-narrator",
+   "t": "1861-08-19T06:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"Coolies\" was the word the British used for hired porters. The Balti men carrying the loads are doing the hardest work in this story, and almost none of their names were written down."
+  },
+  {
+   "id": "186108190700-godwin",
+   "t": "1861-08-19T07:00:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "As yet I had seen nothing of the great Peak of Karakoram (K 2). I knew that it could not be far off, but began to have some doubts as to whether it might not be beyond the Karakoram watershed.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 39",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186108190701-narrator",
+   "t": "1861-08-19T07:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A watershed is the ridge that divides rivers flowing one way from rivers flowing the other. Here it is also a border: rivers on this side run to the Indus and the Arabian Sea; on the other side, into Chinese Turkestan."
+  },
+  {
+   "id": "186108190800-godwin",
+   "t": "1861-08-19T08:00:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "The end of one of the spurs from Masherbrum seemed the only accessible place whence any sufficient altitude could be attained, and so we made for its base, across the moraines and ridges of ice.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "pp. 39–40",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186108191000-godwin",
+   "t": "1861-08-19T10:00:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "Eagerly I had looked, whenever we stopped to take breath, along the line of snowy mountains to the north in search of the Great Peak…",
+   "original": "Eagerly I had looked, whenever we stopped to take breath, along the line of snowy mountains to the north in search of the Great Peak ; and now, fixing the position on the plane-table, I showed those with me the mountain behind which lay the peak I had toiled up so far to see.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 40",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186108191100-godwin",
+   "t": "1861-08-19T11:00:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "Following up the ridge, another 1000 feet of elevation was gained, when a distant bit of rock and snow could be seen just peering above the nearer snow-line.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 40",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186108191130-godwin",
+   "t": "1861-08-19T11:30:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "After another sharp push up to a point where it was impossible to mount further, there no longer remained a doubt about it. There, with not a particle of cloud to hide it, stood the great Peak K 2 on the watershed of Asia!",
+   "highlight": true,
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 40",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186108191131-godwin",
+   "t": "1861-08-19T11:31:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "The elevation of Peak K 2, as determined by Capt. T. G. Montgomerie, b.e., is 28,265 feet.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 40",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186108191132-narrator",
+   "t": "1861-08-19T11:32:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The first European known to see K2 up close. Notice the height: 28,287 feet in Montgomerie's report, 28,265 here. Each new set of measurements nudges it. Today's figure is 28,251 feet (8,611 metres)."
+  },
+  {
+   "id": "186108191200-godwin",
+   "t": "1861-08-19T12:00:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "Whilst the guides under Mahomed were building up a cairn, I took a sketch of the glorious view. K 2 is a conical mass, with sides too steep to allow the snow to rest on them long ; it lies, therefore, only in large patches and stripes on the fissured surface.",
+   "original": "Whilst the guides under Mahomed were building up a cairn, I took a sketch of the glorious view. K 2 is a conical mass, with sides too steep to allow the snow to rest on them long ; it lies, therefore, only in large patches and stripes on the fissured surface. The sketch done, and having put the highest stone on the pile, we descended to the glacier below.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "pp. 40–41",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186108191201-narrator",
+   "t": "1861-08-19T12:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A cairn is a pile of stones left to mark a spot. Godwin-Austen puts the last stone on top himself, then turns back. He never gets closer."
+  },
+  {
+   "id": "186108211130-godwin",
+   "t": "1861-08-21T11:30:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "To those who may wish to visit this region, I would suggest that it can only be accomplished by some man of influence accompanying the party. On several occasions I saw very plainly that had it not been for Mahomed, we should have come to a dead stop…",
+   "original": "To those who may wish to visit this region, I would suggest that it can only be accomplished by some man of influence accompanying the party. On several occasions I saw very plainly that had it not been for Mahomed, we should have come to a dead stop : even he had great difficulty in persuading the men to proceed ; but for him they would have bolted, especially at the Mustakh.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 41",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186108211135-godwin",
+   "t": "1861-08-21T11:35:00",
+   "approx": true,
+   "from": "godwin",
+   "type": "text",
+   "text": "The day was beautifully clear, and from a spot some 3 miles down Peak K 2 was well seen.",
+   "source": {
+    "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+    "ref": "p. 41",
+    "url": "https://www.jstor.org/stable/1798464"
+   }
+  },
+  {
+   "id": "186401112000-narrator",
+   "t": "1864-01-11T20:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "11 January 1864, London. Godwin-Austen's paper on the glaciers is read to the Royal Geographical Society, with his map of the Baltoro."
+  },
+  {
+   "id": "188709080900-narrator",
+   "t": "1887-09-08T09:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Meanwhile, 8 September 1887, on the far side of the range. Francis Younghusband, a 24-year-old British officer born in Murree, leaves the oasis town of Yarkand in Chinese Turkestan. He has crossed China and the Gobi desert from Peking, and wants to reach India by a pass no European has crossed: the Mustagh."
+  },
+  {
+   "id": "188709080901-narrator",
+   "t": "1887-09-08T09:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "He has no climbing gear and no climbing experience. With him are a Balti guide called Wali, a few Balti and Ladakhi men, and his Chinese servant Liu-san."
+  },
+  {
+   "id": "188709251500-younghusband",
+   "t": "1887-09-25T15:00:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "Just before arriving there I chanced to look up rather suddenly, and a sight met my eyes which fairly staggered me. We had just turned a corner which brought into view, on the left hand, a peak of appalling height, which could be none other than K.2, 28,278 feet in height, second only to Mount Everest.",
+   "highlight": true,
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "pp. 158–159",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709251505-younghusband",
+   "t": "1887-09-25T15:05:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "Viewed from this direction, it appeared to rise in an almost perfect cone, but to an inconceivable height. We were quite close under it — perhaps not a dozen miles from its summit — and here on the northern side, where it is literally clothed in glacier, there must have been from fourteen to sixteen thousand feet of solid ice.",
+   "original": "Viewed from this direction, it appeared to rise in an almost perfect cone, but to an inconceivable height. We were quite close under it — perhaps not a dozen miles from its summit — and here on the northern side, where it is literally clothed in glacier, there must have been from fourteen to sixteen thousand feet of sold ice.",
+   "fixes": [
+    [
+     "sold",
+     "solid"
+    ]
+   ],
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "p. 159",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709251510-younghusband",
+   "t": "1887-09-25T15:10:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "It was one of those sights which impress a man for ever, and produce a permanent effect upon the mind — a lasting sense of the greatness and grandeur of Nature's works — which he can never lose or forget.",
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "p. 159",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709251511-narrator",
+   "t": "1887-09-25T15:11:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The first European to see K2 from the north, the Chinese side. Now he has to get over the wall of mountains it stands on."
+  },
+  {
+   "id": "188709271200-younghusband",
+   "t": "1887-09-27T12:00:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "The ascent to the pass was easy but trying, for we were now not far from nineteen thousand feet above sea-level, and at that height, walking uphill through deep snow, one quickly becomes exhausted. We could only take a dozen or twenty steps at a time, and we would then bend over on our sticks and pant as if we had been running hard uphill.",
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "p. 167",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709271205-younghusband",
+   "t": "1887-09-27T12:05:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "On reaching the summit we looked about for a way down, but there was nothing but a sheer precipice, and blocks of ice broken and tumbled about in such a way as to be quite impracticable.",
+   "highlight": true,
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "p. 161 (his letter, written a few days later)",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709271210-younghusband",
+   "t": "1887-09-27T12:10:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "I had had no experience of Alpine climbing, and I had no ice-axes or other mountaineering appliances with me. I had not even any proper boots.",
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "p. 167",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709271215-younghusband",
+   "t": "1887-09-27T12:15:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "I freely confess that I myself could never have attempted the descent, and that I — an Englishman — was afraid to go first. Luckily my guides were better plucked than myself, and, tying a rope round the leading man's waist, the rest of us hung on while he hewed steps across the ice-slope which led down to the precipice.",
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "p. 161",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709271216-narrator",
+   "t": "1887-09-27T12:16:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"Better plucked\" means braver. The Balti guide Wali goes first, cutting steps in the ice with an axe."
+  },
+  {
+   "id": "188709271300-younghusband",
+   "t": "1887-09-27T13:00:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "Step by step we advanced across it, all the time facing the precipice, and knowing that if we slipped (and the ice was very slippery) we should roll down the icy slope and over the precipice into eternity.",
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "p. 161",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709271330-younghusband",
+   "t": "1887-09-27T13:30:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "Half-way across, my Ladaki servant, whom Colonel Bell had sent back to me as a man thoroughly acquainted with Himalayan travel, turned back saying he was trembling all over and could not face the precipice.",
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "p. 161",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709271335-younghusband",
+   "t": "1887-09-27T13:35:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "It rather upset me seeing a born hill-man so affected; but I pretended not to care a bit, and laughed it off, pour encourager les autres, as the thing had to be done.",
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "p. 161",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709271336-narrator",
+   "t": "1887-09-27T13:36:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"Pour encourager les autres\" is French: \"to encourage the others\". Ladaki means from Ladakh."
+  },
+  {
+   "id": "188709271900-younghusband",
+   "t": "1887-09-27T19:00:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "For six hours we descended the precipice, partly rock and partly icy slope, and when I reached the bottom and looked back, it seemed utterly impossible that any man could have come down such a place.",
+   "highlight": true,
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "p. 162",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709272300-younghusband",
+   "t": "1887-09-27T23:00:00",
+   "approx": true,
+   "from": "younghusband",
+   "type": "text",
+   "text": "After eating some biscuits with the tea, I rolled myself up in my sheepskin and slept as soundly as ever I did.",
+   "source": {
+    "title": "Francis Younghusband, The Heart of a Continent (1896)",
+    "ref": "p. 162",
+    "url": "https://archive.org/details/heartofcontinent01youn_0"
+   }
+  },
+  {
+   "id": "188709280800-narrator",
+   "t": "1887-09-28T08:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "They walk down the Baltoro, past the ridge where Godwin-Austen built his cairn, and reach the village of Askole a few days later. The crossing makes Younghusband famous at 24."
+  },
+  {
+   "id": "188801011200-narrator",
+   "t": "1888-01-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "1888. a retired head of the Survey, General James Walker, proposes calling the mountain itself \"Mount Godwin-Austen\". Some maps print it. The Survey of India refuses. The question of what to call the mountain is still open."
+  },
+  {
+   "id": "189206011200-narrator",
+   "t": "1892-06-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "1892. The English mountaineer Martin Conway leads the first climbing expedition up the whole Baltoro. He names the great meeting place of glaciers below K2 \"Concordia\", after the Konkordiaplatz in the Swiss Alps, and names the glacier at K2's foot the Godwin-Austen glacier. He climbs a peak he calls Pioneer Peak, which he measures at about 23,000 feet. He sees K2, but does not try it."
+  },
+  {
+   "id": "190207011200-narrator",
+   "t": "1902-07-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "1902. The first real attempt on K2: six climbers led by Oscar Eckenstein, including the young Aleister Crowley, later notorious as an occultist. They spend a month on the Godwin-Austen glacier, try the north-east ridge, reach about 6,500 metres, and are beaten by storms, illness and cold."
+  },
+  {
+   "id": "190903261200-narrator",
+   "t": "1909-03-26T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "1909. Now comes the most serious attempt yet. Prince Luigi Amedeo, Duke of the Abruzzi, an Italian royal and naval officer, has already climbed in Alaska and in Africa's Mountains of the Moon. He brings guides and porters from Courmayeur in the Italian Alps, the great mountain photographer Vittorio Sella, a surveyor, and a doctor, Filippo De Filippi, who will write it all down.",
+   "media": {
+    "src": "/media/k2/abruzzi.jpg",
+    "alt": "A portrait of Luigi Amedeo, Duke of the Abruzzi, in naval uniform",
+    "caption": "Luigi Amedeo, Duke of the Abruzzi.",
+    "credit": "Bain News Service, Library of Congress; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luigi_Amedeo,_Duke_of_the_Abruzzi.jpg"
+   }
+  },
+  {
+   "id": "190903261201-narrator",
+   "t": "1909-03-26T12:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "In March 1909 they sail from Europe. Then by train across India, and on foot from Srinagar through Baltistan, with hundreds of Balti porters carrying their supplies."
+  },
+  {
+   "id": "190904151200-defilippi",
+   "t": "1909-04-15T12:00:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "Here we have K2, the highest mountain at present open to Europeans to attempt, only 750 feet lower than Mount Everest.",
+   "original": "The basin of the Baltoro glacier appeared by all accounts to be the most suited to a mountaineering and exploring expedition which proposed as its aim the investigation of the problem concerning the possibility of ascending the highest peaks. Here we have K2, the highest mountain at present open to Europeans to attempt, only 750 feet lower than Mount Everest.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 12",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190904151201-narrator",
+   "t": "1909-04-15T12:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"Open to Europeans\": Everest lies on the border of Nepal and Tibet, and both were closed to foreigners. K2, in Baltistan, was in the princely state of Jammu and Kashmir, under British protection, so it could be reached."
+  },
+  {
+   "id": "190904151205-defilippi",
+   "t": "1909-04-15T12:05:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "I may add a few words to explain the strange designation of the second highest peak in the world, K2, for the benefit of those who are not acquainted with the system of nomenclature of the Trigonometrical Survey of India.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "pp. 12–13",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190904151210-defilippi",
+   "t": "1909-04-15T12:10:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "Few and far between are those upon which the natives living at the foot of the ranges have felt the necessity of bestowing a name. Of the seventy-five peaks given in Burrard's list, only nineteen have native names.",
+   "original": "When the latter began its labours in the Himalaya it was confronted with the problem of how to designate individually the thousands of important peaks which had no name. Few and far between are those upon which the natives living at the foot of the ranges have felt the necessity of bestowing a name. Of the seventy-five peaks given in Burrard's list, only nineteen have native names.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 13",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190904151215-defilippi",
+   "t": "1909-04-15T12:15:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "Colonel Montgomerie, under whose direction the work of triangulation of the Himalaya began, invented an ingenious scheme of nomenclature which resembles the ancient system of designating the heavenly bodies, based upon the grouping of them into constellations. He designated the Karakoram region by the letter K, and each peak by the names K1, K2, K3, etc.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 13",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190904151220-defilippi",
+   "t": "1909-04-15T12:20:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "The only non-indigenous name adopted by the Trigonometrical Bureau of India is that of Everest for the highest peak, which was at first indicated as Peak XV ; but in the case of K2 the name Godwin Austen, proposed in 1888 by General Walker in recognition of the merits of the great Himalayan topographer, has been rejected.",
+   "highlight": true,
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 13",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190904151225-defilippi",
+   "t": "1909-04-15T12:25:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "Nor is it likely that a better fate awaits any of the numerous names which travellers have collected from among the natives of Baltistan.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 13",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190904151226-narrator",
+   "t": "1909-04-15T12:26:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Travellers did bring back local names, such as Chogori, often explained as \"big mountain\" in Balti. None stuck. The survey code did. A mountain labelled in a notebook in 1856 is still called K2 today."
+  },
+  {
+   "id": "190905241500-narrator",
+   "t": "1909-05-24T15:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "24 May 1909. After a month's march, the expedition reaches the end of the Baltoro, where Conway's Concordia opens up. K2 is still hidden behind a spur of marble."
+  },
+  {
+   "id": "190905241505-defilippi",
+   "t": "1909-05-24T15:05:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "We knew that this was the last obstacle between us and the sight of the Godwin Austen valley and K2, which lay behind it, and we were seized with unspeakable restlessness and fear lest the mist should cut us off from the long-looked-for reward…",
+   "original": "We knew that this was the last obstacle between us and the sight of the Godwin Austen valley and K2, which lay behind it, and we were seized with unspeakable restlessness and fear lest the mist should cut us off from the long-looked-for reward, which had been in the background of our consciousness through every step of the long way.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 217",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190905241530-defilippi",
+   "t": "1909-05-24T15:30:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "Suddenly, and without warning, as if a veil had been lifted from our eyes, the wide Godwin Austen valley lay before us in its whole length. Down at the end, alone, detached from all the other mountains, soared up K2, the indisputable sovereign of the region, gigantic and solitary…",
+   "original": "Suddenly, and without warning, as if a veil had been lifted from our eyes, the wide Godwin Austen valley lay before us in its whole length. Down at the end, alone, detached from all the other mountains, soared up K2, the indisputable sovereign of the region, gigantic and solitary, hidden from human sight by innumerable ranges, jealously defended by a vast throng of vassal peaks, protected from invasion by miles and miles of glaciers.",
+   "highlight": true,
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "pp. 217–218",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190905241531-narrator",
+   "t": "1909-05-24T15:31:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Vittorio Sella's glass-plate photographs from these weeks are still among the most famous mountain pictures ever taken.",
+   "media": {
+    "src": "/media/k2/group.jpg",
+    "alt": "K2, a huge pyramid of rock and ice, photographed in 1909",
+    "caption": "K2, photographed by Vittorio Sella on the 1909 expedition.",
+    "credit": "Vittorio Sella, 1909, Duke of the Abruzzi's expedition; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:K2_sella_1909.jpg"
+   }
+  },
+  {
+   "id": "190905241535-defilippi",
+   "t": "1909-05-24T15:35:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "the steepness of its sides, its ridges and its glaciers is appalling ; its rocky wall is 12,000 feet high.",
+   "original": "Its lines are ideally proportioned and perfectly balanced, its architectural design is powerful, adequate to the majesty of the peak without being heavy ; the steepness of its sides, its ridges and its glaciers is appalling ; its rocky wall is 12,000 feet high.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 218",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190905241630-defilippi",
+   "t": "1909-05-24T16:30:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "For a whole hour we stood absorbed. We gazed, we minutely inspected, we examined with our glasses the incredible rock wall. All the time our minds were assailed with increasing doubt, culminating almost in certainty, that this side of the mountain was not accessible, and did not offer even a reasonable point of attack.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 218",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190905300600-narrator",
+   "t": "1909-05-30T06:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "30 May. The Duke picks the south-east ridge, the one that looks least impossible. With his guides and a few Balti porters, he climbs to a saddle on it and sets up camp. De Filippi watches through a telescope from below.",
+   "media": {
+    "src": "/media/k2/abruzzi-ridge.jpg",
+    "alt": "A steep rocky ridge rising from a glacier toward a snowy summit",
+    "caption": "The south-east ridge of K2, photographed in 1909. It is now called the Abruzzi Spur.",
+    "credit": "Vittorio Sella, 1909; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_South_or_Abruzzi_ridge_of_K2.jpg"
+   }
+  },
+  {
+   "id": "190906011000-defilippi",
+   "t": "1909-06-01T10:00:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "This height gained, they found themselves on a slender crest of rocks quite broken and crumbling, so as to give no security to the foot nor safe hold for the hands.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "pp. 235–236",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190906011005-defilippi",
+   "t": "1909-06-01T10:05:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "On the other a dizzy steep of ice descended to the Godwin Austen, 3,000 feet and more below.",
+   "original": "On one side went down steeply into the valley the couloir by which they had come up ; on the other a dizzy steep of ice descended to the Godwin Austen, 3,000 feet and more below.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 236",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190906011100-defilippi",
+   "t": "1909-06-01T11:00:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "Slabs of rock which at a few yards distant looked like gentle and easy inclines, turned out to be little less than perpendicular. It was impossible to estimate the grade of the slopes or the distances between salient points of the ascent.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 236",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190906011300-defilippi",
+   "t": "1909-06-01T13:00:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "They went on for three hours, with all the slowness and precautions rendered necessary by the difficulties of the route, climbing always toward the reddish rock where the Duke had hoped to set up camp, and never reaching it, though it seemed constantly within a few steps of them.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 236",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190906011500-defilippi",
+   "t": "1909-06-01T15:00:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "The guides finally came to the reluctant conclusion that it was useless to proceed further, not because they had encountered insurmountable obstacles, but because it was hopeless to think of bringing so long and formidable an ascent to a successful issue…",
+   "original": "The guides finally came to the reluctant conclusion that it was useless to proceed further, not because they had encountered insurmountable obstacles, but because it was hopeless to think of bringing so long and formidable an ascent to a successful issue, when from the very first steps they had met with such difficulties as made the climb barely possible to guides not hampered by loads, and put out of the question the conveying of luggage necessary to keep one from perishing of cold and exhaustion.",
+   "highlight": true,
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 236",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190906011800-defilippi",
+   "t": "1909-06-01T18:00:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "The Duke heard their report, and wisely decided to relinquish the attack in that direction.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 236",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190906011801-narrator",
+   "t": "1909-06-01T18:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "They reach about 6,250 metres (20,500 feet), less than three-quarters of the way up. The irony: this is the very ridge by which K2 will finally be climbed, 45 years later. It still carries the Duke's name: the Abruzzi Spur."
+  },
+  {
+   "id": "190906141200-narrator",
+   "t": "1909-06-14T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "For three more weeks they circle the mountain, looking for any other way up: the west side, then up the Godwin-Austen glacier to the north-east.",
+   "media": {
+    "src": "/media/k2/west-camp.jpg",
+    "alt": "Tents on a snowfield below a huge rock face",
+    "caption": "The expedition's camp below the west face of K2, 1909.",
+    "credit": "Vittorio Sella, 1909; via Wikimedia Commons",
+    "license": "PD-US",
+    "sourceUrl": "https://en.wikipedia.org/wiki/File:K2_West_1909.jpg"
+   }
+  },
+  {
+   "id": "190906151200-defilippi",
+   "t": "1909-06-15T12:00:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "The appearance of K2 is quite changed; it has become a mountain of ice.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 258",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190906151205-defilippi",
+   "t": "1909-06-15T12:05:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "The wall, at a very steep angle of inclination, is live ice for 7,000 feet up, and crowned by seracs. It is absolutely inaccessible.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 258",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190906151206-narrator",
+   "t": "1909-06-15T12:06:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Seracs are towers of ice, as big as houses, that can collapse without warning."
+  },
+  {
+   "id": "190906240900-defilippi",
+   "t": "1909-06-24T09:00:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "He had a splendid view of K2, which always showed itself more lofty, more threatening and more inaccessible the higher one's point of view, as if to mock at any competition with itself.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 275",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190906240905-defilippi",
+   "t": "1909-06-24T09:05:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "He might now abandon the struggle in the consciousness that he had left undone nothing within human power to convince himself of the impossibility of the undertaking.",
+   "original": "If so, the Duke had now completed the circuit of exploration of K2. He might now abandon the struggle in the consciousness that he had left undone nothing within human power to convince himself of the impossiblity of the undertaking.",
+   "fixes": [
+    [
+     "impossiblity",
+     "impossibility"
+    ]
+   ],
+   "highlight": true,
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 275",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190906240906-narrator",
+   "t": "1909-06-24T09:06:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The Duke gives up on K2. But he has one more idea: if he cannot climb the second-highest mountain, perhaps he can climb higher than anyone has ever climbed. He turns to Bride Peak (Chogolisa), 25,110 feet, across the glacier."
+  },
+  {
+   "id": "190907180530-defilippi",
+   "t": "1909-07-18T05:30:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "At half-past five on the morning of July 18th the little party left their shelter. They all realized that the crisis was at hand…",
+   "original": "At half-past five on the morning of July 18th the little party left their shelter. They all realized that the crisis was at hand, that the day would either see their efforts crowned with success or witness their final discomfiture.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 318",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190907180630-defilippi",
+   "t": "1909-07-18T06:30:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "In an hour they had reached the top of the shoulder, and stood at 23,000 feet. All about them the mist had closed in, a danger graver than any other for the mountain climber…",
+   "original": "In an hour they had reached the top of the shoulder, and stood at 23,000 feet. All about them the mist had closed in, a danger graver than any other for the mountain climber, concealing surrounding perils, and making it impossible to contend with obstacles by rendering them invisible.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 318",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190907180900-defilippi",
+   "t": "1909-07-18T09:00:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "The pickaxes sunk to the handle without meeting any resistance, so there was no hope of their being able to stop the snow from sliding. Nothing could be seen beyond a few yards, but they realized that bottomless gulfs opened on every side.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 318",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190907181300-narrator",
+   "t": "1909-07-18T13:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "They have climbed a band of rock at 24,278 feet. The Duke thinks the top must be close.",
+   "media": {
+    "src": "/media/k2/chogolisa.jpg",
+    "alt": "Climbers roped together on a steep icefall",
+    "caption": "The Duke and his guides on an icefall of Bride Peak, 1909. Photograph by Vittorio Sella.",
+    "credit": "Vittorio Sella, 1909: the Duke and his guides on an icefall of Bride Peak (Chogolisa); via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abruzzi_on_Chogolisa.jpg"
+   }
+  },
+  {
+   "id": "190907181305-defilippi",
+   "t": "1909-07-18T13:05:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "The rocks were conquered in two hours, and the Duke believed himself to be at last upon the terminal crest. Instead of this another tract of steep snow-covered slope stretched away vaguely into the mist above them.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "pp. 318–319",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190907181310-defilippi",
+   "t": "1909-07-18T13:10:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "It would have been madness to go on blindly, over a slope of unknown inclination, even the general direction of which had not been made out from below, edged with a wide cornice and covered with deep and treacherous snow.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 319",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190907181311-narrator",
+   "t": "1909-07-18T13:11:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A cornice is an overhang of snow built out over a drop by the wind. Step on it and it can break off under you."
+  },
+  {
+   "id": "190907181330-defilippi",
+   "t": "1909-07-18T13:30:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "The calm mild weather permitted them to stop awhile, in the faint hope that some fugitive wind would brush away the mists.",
+   "highlight": true,
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 319",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190907181530-defilippi",
+   "t": "1909-07-18T15:30:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "They waited for two hours. At half-past three the weather was unchanged, and the Duke was forced to give the order for retreat.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "p. 319",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190907181531-narrator",
+   "t": "1909-07-18T15:31:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Their barometer readings give a height of 24,600 feet (7,500 metres), about 500 feet below the summit: the highest anyone was known to have climbed."
+  },
+  {
+   "id": "190907181535-defilippi",
+   "t": "1909-07-18T15:35:00",
+   "approx": true,
+   "from": "defilippi",
+   "type": "text",
+   "text": "However, the greatest importance of the Duke's ascent does not, I repeat, lie in its having surpassed by 700 feet this official record. Its significance lies rather in its having been made under such unfavourable conditions of snow and weather.",
+   "source": {
+    "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+    "ref": "ch. XVII",
+    "url": "https://archive.org/details/karakoramwestern00defiuoft"
+   }
+  },
+  {
+   "id": "190907181536-narrator",
+   "t": "1909-07-18T15:36:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The Duke's height record stood for 13 years, until British climbers went higher on Everest in 1922."
+  },
+  {
+   "id": "190908011200-narrator",
+   "t": "1909-08-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The expedition goes home in the autumn of 1909 with Sella's photographs, the first accurate map of the upper Baltoro, and a verdict: K2 looks unclimbable. The mountain with no name keeps its secret."
+  },
+  {
+   "id": "195407311800-narrator",
+   "t": "1954-07-31T18:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Until 31 July 1954. At about 6 pm, two Italian climbers, Achille Compagnoni and Lino Lacedelli, stand on top of K2. They came up the Abruzzi Spur, the Duke's ridge. Pakistan was seven years old, and K2 was now in Pakistan."
+  },
+  {
+   "id": "195407311801-narrator",
+   "t": "1954-07-31T18:01:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "They could not have done it without Amir Mahdi, a porter from Hunza, who with Walter Bonatti carried oxygen up to them the day before and survived a night in the open above 8,000 metres. He lost his toes to frostbite. Today K2 is still called K2, but its first Pakistani heroes have names."
+  }
+ ]
+}

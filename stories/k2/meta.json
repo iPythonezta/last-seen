@@ -1,0 +1,139 @@
+{
+  "order": 6,
+  "slug": "k2",
+  "mediaDir": "k2",
+  "title": "K2: The Mountain With No Name",
+  "subtitle": "1856–1909: the second-highest mountain on Earth, in what is now Gilgit-Baltistan, Pakistan. A surveyor spots it from 130 miles away and gives it a code instead of a name. Then, one by one, men go to find it, see it, and try to climb it. In their own words.",
+  "dateLabel": "1856 – 1909",
+  "tone": "triumphant",
+  "icon": "group.jpg | K2, photographed by Vittorio Sella in 1909",
+  "wallpaper": "wall.jpg | K2 from the Godwin-Austen glacier, Vittorio Sella, 1909",
+  "clocks": [
+    {
+      "id": "local",
+      "label": "Local time (approximate)"
+    }
+  ],
+  "povLabel": "You're following the men who first measured, mapped and tried to climb K2. Most dates are known only to the day or the month, so most times are marked ~.",
+  "viewer": {
+    "name": "A traveller in Baltistan",
+    "detail": "Following the surveyors and climbers, 1856–1909"
+  },
+  "members": [
+    {
+      "id": "montgomerie",
+      "name": "T. G. Montgomerie",
+      "short": "Montgomerie",
+      "role": "Surveyor · Great Trigonometrical Survey of India",
+      "initials": "TM",
+      "avatar": "montgomerie-avatar.jpg | Thomas George Montgomerie",
+      "about": "Thomas George Montgomerie, an officer of the Royal Engineers, ran the Survey of India's work in Kashmir from 1855. In 1856 he sketched the far Karakoram peaks and labelled them K1, K2 and so on. He later trained the 'pundits', Indian surveyors who mapped Tibet in secret, counting their steps on prayer beads.",
+      "facts": [
+        ["Lived", "1830 – 1878"],
+        ["Born", "Ayrshire, Scotland"]
+      ],
+      "aboutSource": {
+        "title": "Thomas George Montgomerie, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thomas_George_Montgomerie"
+      }
+    },
+    {
+      "id": "godwin",
+      "name": "H. H. Godwin-Austen",
+      "short": "Godwin-Austen",
+      "role": "Surveyor and mapmaker · Kashmir survey",
+      "initials": "GA",
+      "avatar": "godwin-avatar.jpg | Henry Haversham Godwin-Austen",
+      "about": "Henry Haversham Godwin-Austen mapped the glaciers of Baltistan in 1860–61. He was the first European to see K2 close up, from a ridge above the Baltoro glacier. The glacier at K2's foot is named after him, and for a while people tried to name the mountain after him too.",
+      "facts": [
+        ["Lived", "1834 – 1923"],
+        ["Paper", "On the Glaciers of the Mustakh Range (1864)"]
+      ],
+      "aboutSource": {
+        "title": "Henry Haversham Godwin-Austen, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Henry_Haversham_Godwin-Austen"
+      }
+    },
+    {
+      "id": "younghusband",
+      "name": "Francis Younghusband",
+      "short": "Younghusband",
+      "role": "Army officer and explorer · aged 24 in 1887",
+      "initials": "FY",
+      "avatar": "younghusband-avatar.jpg | Francis Younghusband, about 1905",
+      "about": "Born in Murree, in today's Pakistan. In 1887, aged 24, he travelled from Peking across the Gobi desert to Kashgar, then crossed the Mustagh Pass into Baltistan, seeing K2 from the north on the way. He later led the British invasion of Tibet in 1903–04.",
+      "facts": [
+        ["Lived", "1863 – 1942"],
+        ["Book", "The Heart of a Continent (1896)"]
+      ],
+      "aboutSource": {
+        "title": "Francis Younghusband, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Francis_Younghusband"
+      }
+    },
+    {
+      "id": "defilippi",
+      "name": "Filippo De Filippi",
+      "short": "De Filippi",
+      "role": "Doctor and chronicler · Duke of the Abruzzi's expedition, 1909",
+      "initials": "FD",
+      "avatar": "defilippi-avatar.jpg | Filippo De Filippi",
+      "about": "An Italian doctor and explorer who went with the Duke of the Abruzzi to Alaska and the Ruwenzori, and in 1909 to K2. He wrote the expedition's official account, translated into English in 1912.",
+      "facts": [
+        ["Lived", "1869 – 1938"],
+        ["Book", "Karakoram and Western Himalaya 1909 (1912)"]
+      ],
+      "aboutSource": {
+        "title": "Filippo De Filippi, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Filippo_De_Filippi_(explorer)"
+      }
+    }
+  ],
+  "refs": {
+    "montgomerie": {
+      "title": "T. G. Montgomerie, Memoranda on the Progress of the Trigonometrical Survey in Kashmir (1861)",
+      "url": "https://archive.org/details/dli.pahar.0536"
+    },
+    "godwin": {
+      "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range', Journal of the Royal Geographical Society 34 (1864)",
+      "url": "https://www.jstor.org/stable/1798464"
+    },
+    "younghusband": {
+      "title": "Francis Younghusband, The Heart of a Continent (1896)",
+      "url": "https://archive.org/details/heartofcontinent01youn_0"
+    },
+    "defilippi": {
+      "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (English edition, 1912)",
+      "url": "https://archive.org/details/karakoramwestern00defiuoft"
+    }
+  },
+  "whatHappenedNext": "K2 waited 45 more years. American teams came close in 1938 and 1939; in 1953 another American team was trapped by a storm and lost Art Gilkey. On 31 July 1954 two Italians, Achille Compagnoni and Lino Lacedelli, reached the summit by the ridge the Duke had tried, now called the Abruzzi Spur. The day before, Walter Bonatti and the Hunza porter Amir Mahdi carried oxygen up for them and survived a night in the open above 8,000 metres; Mahdi lost his toes to frostbite. In 1977 Ashraf Aman became the first Pakistani to stand on top. The first winter ascent came only in January 2021, by a team of ten Nepali climbers. K2 is still called K2. Its height today is given as 8,611 metres (28,251 feet), and it is the most dangerous of the world's highest mountains to climb.",
+  "sources": [
+    {
+      "title": "T. G. Montgomerie, Memoranda on the Progress of the Trigonometrical Survey in Kashmir (1861)",
+      "ref": "pp. 5, 8",
+      "url": "https://archive.org/details/dli.pahar.0536"
+    },
+    {
+      "title": "H. H. Godwin-Austen, 'On the Glaciers of the Mustakh Range' (1864)",
+      "ref": "pp. 19–42",
+      "url": "https://www.jstor.org/stable/1798464"
+    },
+    {
+      "title": "Francis Younghusband, The Heart of a Continent (1896)",
+      "ref": "Chapter VIII",
+      "url": "https://archive.org/details/heartofcontinent01youn_0"
+    },
+    {
+      "title": "Filippo De Filippi, Karakoram and Western Himalaya 1909 (1912)",
+      "ref": "Chapters I, XII–XVII",
+      "url": "https://archive.org/details/karakoramwestern00defiuoft"
+    },
+    {
+      "title": "Images: Wikimedia Commons (Vittorio Sella's 1909 photographs, portraits)",
+      "ref": "Credited on each image",
+      "url": "https://commons.wikimedia.org/wiki/Category:K2"
+    }
+  ],
+  "suggestedQuestions": []
+}

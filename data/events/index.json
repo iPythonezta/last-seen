@@ -75,6 +75,21 @@
     }
   },
   {
+    "slug": "k2",
+    "title": "K2: The Mountain With No Name",
+    "subtitle": "1856–1909: the second-highest mountain on Earth, in what is now Gilgit-Baltistan, Pakistan. A surveyor spots it from 130 miles away and gives it a code instead of a name. Then, one by one, men go to find it, see it, and try to climb it. In their own words.",
+    "dateLabel": "1856 – 1909",
+    "tone": "triumphant",
+    "memberCount": 4,
+    "messageCount": 104,
+    "historySpanMinutes": 51483541,
+    "iconSrc": "/media/k2/group.jpg",
+    "preview": {
+      "from": "Godwin-Austen",
+      "text": "After another sharp push up to a point where it was impossible to mount further, there no longer remained a doubt about it. There, with not a particle of cloud to hide it, stood the great Peak K 2 on the watershed of Asia!"
+    }
+  },
+  {
     "slug": "titanic-1912",
     "title": "Titanic",
     "subtitle": "Titanic's maiden voyage, her last night as the ships around her heard it over the wireless, and the four days until the survivors reached New York. From the Mount Temple's log and the 1912 inquiries.",
