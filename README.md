@@ -19,12 +19,12 @@ Join a conversation that happened decades or centuries ago. Messages arrive when
 
 <p align="center">
   <img src="docs/screenshots/library.png" width="23%" alt="The chat list, showing eight historical group chats">
-  <img src="docs/screenshots/chat.png" width="23%" alt="The Hitler and Stalin chat: a narrator line and Ribbentrop's telegram about Poland">
-  <img src="docs/screenshots/source.png" width="23%" alt="The source sheet for a message, showing the original record and a link to it">
-  <img src="docs/screenshots/highlights.png" width="23%" alt="Highlights mode with a mark showing four skipped messages">
+  <img src="docs/screenshots/chat.png" width="23%" alt="The Birth of Pakistan chat: the Narrator introduces Jinnah's address of 11 August 1947">
+  <img src="docs/screenshots/source.png" width="23%" alt="The source sheet for Jinnah's words, showing the original record and a link to it">
+  <img src="docs/screenshots/highlights.png" width="23%" alt="Highlights mode in the Birth of Pakistan chat, with a mark showing five skipped messages">
 </p>
 <p align="center">
-  <img src="docs/screenshots/desktop.png" width="94%" alt="WasApp on a desktop in dark mode: the Titanic's distress call arriving in the chat">
+  <img src="docs/screenshots/desktop.png" width="94%" alt="WasApp on a desktop: the chat list beside the welcome panel">
 </p>
 
 ## Why
@@ -49,11 +49,11 @@ Chat-style history already exists as fictional retellings and classroom template
 | Chat | When | Built from |
 |---|---|---|
 | **The Birth of Pakistan** | Apr 1947 – Jan 1948 | Jinnah's speeches and messages, Mountbatten's reports in *The Transfer of Power 1942–7* (HMSO), the Constituent Assembly debates |
-| **Hitler & Stalin: The Pact** | 1939 – 1941 | German Foreign Office files captured in 1945, published as *Nazi-Soviet Relations 1939–1941* (US State Department, 1948) |
 | **All-India Muslim League** | 1905 – 1932 | The 1906 Simla address and the Viceroy's reply, Lady Minto's journal, Morley's letters, Naoroji's speeches, the Dacca founding resolution |
+| **Alexander vs Porus** | 327–323 BC | Arrian's *Anabasis* (Chinnock translation, 1893) and Plutarch's *Life of Alexander* |
 | **Titanic** | 10–19 April 1912 | The Mount Temple wireless log and the US Senate and British inquiries |
 | **Apollo 13** | 13–17 April 1970 | NASA's air-to-ground voice transcript and mission audio |
-| **Alexander vs Porus** | 327–323 BC | Arrian's *Anabasis* (Chinnock translation, 1893) and Plutarch's *Life of Alexander* |
+| **Hitler & Stalin: The Pact** | 1939 – 1941 | German Foreign Office files captured in 1945, published as *Nazi-Soviet Relations 1939–1941* (US State Department, 1948) |
 | **The Wright Brothers** | 1899 – 1912 | Orville's diary, the Wrights' letters and the Chanute correspondence, the 17 December 1903 telegram, newspaper reports |
 | **Finding Mohenjo-daro** | 1829 – 1931 | Travellers' accounts and the Archaeological Survey of India's reports, up to Sir John Marshall's 1924 announcement |
 

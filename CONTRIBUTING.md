@@ -94,7 +94,7 @@ Header flags: `~` means the time is approximate, `*` makes a highlight, and `key
 - **Use the Narrator for context, not opinion.** Every fact a Narrator line states must be supported by a reliable source.
 - **Pace it.** Mark the turning points with `*` so Highlights mode tells the story on its own. Highlights keeps up to two Narrator lines before each highlight and the story's opening lines, so put context right before the moment it explains.
 - **End it properly**: what happened next, to the people and the places, in the final Narrator lines and in `whatHappenedNext`.
-- **Respect the dead.** Mark stories of disaster and loss as `"tone": "tragic"`: no emoji, no reactions, no jokes, and quiet Narrator lines for deaths.
+- **Respect the dead.** Mark stories of disaster and loss as `"tone": "tragic"`: no emoji, no reactions, no jokes, and quiet Narrator lines for deaths. If only part of a story turns to killing, set `"quietFrom"` in `meta.json` to the time it begins, so the messages after it arrive without the message sound.
 
 ### 4. Check it
 

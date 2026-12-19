@@ -16,7 +16,8 @@ public/media/<mediaDir>/
 - **Never invent words for real people.** Every message from a member needs `src:`. If the text is cut down from a longer passage, put the full passage in `original:`. The text may only *remove* words from it, in order (mark cuts with `…`).
 - Context the reader needs goes in **Narrator** lines (`from: narrator`), written by us and labelled in the app.
 - A time that is reconstructed or estimated gets the `~` flag and shows as approximate.
-- In a `"tone": "tragic"` story, the build rejects emojis, reactions and members announcing that they joined or left.
+- In a `"tone": "tragic"` story, the build rejects emojis, reactions and members announcing that they joined or left, and messages arrive without the message sound.
+- A story that is not tragic overall but turns to killing or death can set `quietFrom`: from that time on, messages arrive silently.
 - Every photo needs a credit and a licence in `credits.json`.
 
 ## story.txt

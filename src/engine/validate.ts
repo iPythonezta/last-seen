@@ -68,6 +68,7 @@ export function validateEvent(e: HistoryEvent, fileSlug?: string): string[] {
   for (const k of ["slug", "title", "subtitle", "dateLabel", "tone", "whatHappenedNext"] as const) {
     if (!e[k]) errs.push(`missing ${k}`);
   }
+  if (e.quietFrom !== undefined && Number.isNaN(Date.parse(e.quietFrom + "Z"))) errs.push(`bad quietFrom "${e.quietFrom}"`);
   if (fileSlug && e.slug !== fileSlug) errs.push(`slug "${e.slug}" does not match file name "${fileSlug}"`);
   if (!e.clocks?.length) errs.push("needs at least one clock");
   if (!e.members?.length) errs.push("needs members");

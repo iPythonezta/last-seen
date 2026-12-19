@@ -108,6 +108,10 @@ describe("validateEvent", () => {
     expect(errs).toMatch(/reactions/);
     expect(errs).toMatch(/emojis/);
   });
+  it("checks quietFrom is a real time", () => {
+    expect(validateEvent({ ...base, quietFrom: "1970-01-01T00:00" })).toEqual([]);
+    expect(validateEvent({ ...base, quietFrom: "after the riots" }).join()).toMatch(/quietFrom/);
+  });
 });
 
 describe("dates BC", () => {

@@ -1,11 +1,12 @@
 {
-  "order": 2,
+  "order": 6,
   "slug": "hitler-stalin-pact",
   "mediaDir": "pact1939",
   "title": "Hitler & Stalin: The Pact",
   "subtitle": "1939 to 1941: two dictators who swore to destroy each other make a deal, carve up Poland on a secret map, toast each other's health, and promise never to betray their partner. Read their own telegrams, captured from the German Foreign Office in 1945.",
   "dateLabel": "1939 – 1941",
   "tone": "tense",
+  "quietFrom": "1939-09-01T04:45",
   "icon": "group.jpg | Stalin shakes hands with Ribbentrop in the Kremlin, 23 August 1939",
   "wallpaper": "wall.jpg | The signing of the pact in the Kremlin, Moscow, 1939",
   "clocks": [{ "id": "local", "label": "Local time" }],

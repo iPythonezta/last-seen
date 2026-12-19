@@ -14,37 +14,66 @@ function share() {
   else navigator.clipboard?.writeText(data.url).catch(() => {});
 }
 
+const POINTS = [
+  {
+    title: "Only their own words",
+    text: "Every message is quoted from the original record. Tap any message to see its source.",
+    icon: "M12 2a5 5 0 0 0-5 5v3H6v12h12V10h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3z",
+  },
+  {
+    title: "Read at your pace",
+    text: "Live, at the real speed. Catch up, an hour of history a minute. Or only the highlights.",
+    icon: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l4.2 2.5-.8 1.3L11 13V7z",
+  },
+  {
+    title: "Context from the Narrator",
+    text: "Who people are and what is happening. The Narrator is the only voice that is ours.",
+    icon: "M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H8l-4 4V5a1 1 0 0 1 1-1zm7 3v2h2V7zm0 4v4h2v-4z",
+  },
+];
+
 function WebEmpty() {
   const progress = useProgress();
   const next = library.find((e) => unreadOf(e.slug, e.messageCount, progress) > 0) ?? library[0];
+  const started = next ? Boolean(progress[next.slug]) : false;
   return (
     <div className="web-empty">
-      <div className="web-actions">
+      <div className="welcome">
+        <img className="welcome-logo" src="/favicon.svg" width="76" height="76" alt="" />
+        <h1 className="welcome-title">WasApp</h1>
+        <p className="welcome-tag">History, replayed as a group chat.</p>
+        <p className="welcome-lede">
+          Join a conversation that happened decades or centuries ago. Messages arrive when they were really sent, in
+          the words of the people who were there.
+        </p>
+        <ul className="welcome-points">
+          {POINTS.map((pt) => (
+            <li key={pt.title}>
+              <span className="welcome-point-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden><path d={pt.icon} fill="currentColor" /></svg>
+              </span>
+              <strong>{pt.title}</strong>
+              <span>{pt.text}</span>
+            </li>
+          ))}
+        </ul>
         {next && (
-          <button type="button" className="web-action" onClick={() => navigate(`/e/${next.slug}`)}>
-            <span className="web-action-icon">
-              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M8 5.1v13.8L19 12z" fill="currentColor" /></svg>
-            </span>
-            {next && progress[next.slug] ? "Continue reading" : "Start reading"}
+          <button type="button" className="welcome-start" onClick={() => navigate(`/e/${next.slug}`)}>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden><path d="M8 5.1v13.8L19 12z" fill="currentColor" /></svg>
+            {started ? "Continue" : "Start with"} {next.title}
           </button>
         )}
-        <button type="button" className="web-action" onClick={share}>
-          <span className="web-action-icon">
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M18 16a3 3 0 0 0-2.2 1l-7-4a3 3 0 0 0 0-2l7-4A3 3 0 1 0 15 5l-7 4a3 3 0 1 0 0 6l7 4a3 3 0 1 0 3-3z" fill="currentColor" /></svg>
-          </span>
-          Share
-        </button>
-        <a className="web-action" href={REPO} target="_blank" rel="noreferrer">
-          <span className="web-action-icon">
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6z" fill="currentColor" /></svg>
-          </span>
-          Source code
-        </a>
+        <div className="welcome-links">
+          <button type="button" onClick={share}>
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden><path d="M18 16a3 3 0 0 0-2.2 1l-7-4a3 3 0 0 0 0-2l7-4A3 3 0 1 0 15 5l-7 4a3 3 0 1 0 0 6l7 4a3 3 0 1 0 3-3z" fill="currentColor" /></svg>
+            Share WasApp
+          </button>
+          <a href={REPO} target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden><path d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6z" fill="currentColor" /></svg>
+            Source code
+          </a>
+        </div>
       </div>
-      <p className="web-empty-lock">
-        <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden><path d="M12 2a5 5 0 0 0-5 5v3H6v12h12V10h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3z" fill="currentColor" /></svg>
-        Every message comes from the original record
-      </p>
     </div>
   );
 }

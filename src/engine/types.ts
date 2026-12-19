@@ -98,6 +98,11 @@ export interface HistoryEvent {
   subtitle: string;
   dateLabel: string;
   tone: Tone;
+  /**
+   * From this moment on (same format as message times), the story turns to killing or death:
+   * new messages arrive without the message sound. Tragic stories are silent throughout.
+   */
+  quietFrom?: string;
   clocks: Clock[];
   members: Member[];
   messages: Message[];

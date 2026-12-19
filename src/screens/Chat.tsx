@@ -193,12 +193,13 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
     });
   };
 
-  // A soft pop for each new message, like a real chat (never in tragic events).
+  // A soft pop for each new message, like a real chat (never in tragic events, nor once a story turns to killing).
   const lastPopped = useRef(readUpTo);
   useEffect(() => {
     if (readUpTo > lastPopped.current && !tragic) {
       const m = event.messages[readUpTo];
-      if (m.from !== NARRATOR) pop(pov.has(m.from) ? "out" : "in");
+      const quiet = event.quietFrom !== undefined && m.t >= event.quietFrom;
+      if (m.from !== NARRATOR && !quiet) pop(pov.has(m.from) ? "out" : "in");
     }
     lastPopped.current = readUpTo;
   }, [readUpTo, event, pov, tragic]);
