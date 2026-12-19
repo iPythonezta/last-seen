@@ -2,8 +2,8 @@
  "order": 2,
  "slug": "titanic-1912",
  "title": "Titanic",
- "subtitle": "The last night of Titanic, heard over the wireless by the ships around her. From the Mount Temple's log and the 1912 inquiries.",
- "dateLabel": "14–15 April 1912",
+ "subtitle": "Titanic's maiden voyage, her last night as the ships around her heard it over the wireless, and the four days until the survivors reached New York. From the Mount Temple's log and the 1912 inquiries.",
+ "dateLabel": "10–19 April 1912",
  "tone": "tragic",
  "clocks": [
   {
@@ -20,7 +20,7 @@
   "mounttemple"
  ],
  "povLabel": "You're listening in on the wireless from the radio room of the Mount Temple, a Canadian Pacific liner about 50 miles away. Lines from her log appear in the middle of the chat.",
- "whatHappenedNext": "Carpathia picked up about 700 survivors from Titanic's lifeboats and reached New York on the night of 18 April. More than 1,500 people died, among them the senior wireless operator, Jack Phillips. His junior, Harold Bride, survived. Inquiries in the United States and Britain followed, and the 1914 Safety of Life at Sea convention required lifeboat places for everyone on board and a wireless watch kept day and night.",
+ "whatHappenedNext": "Carpathia landed about 710 survivors in New York on the night of 18 April. More than 1,500 people died, among them the senior wireless operator, Jack Phillips. The US Senate inquiry (19 April to 25 May) and the British inquiry (2 May to 3 July) both found that the Californian could have done more to help. New rules followed: ships had to keep their wireless staffed day and night, and the 1914 Safety of Life at Sea convention required lifeboat places for everyone on board and set up the International Ice Patrol, which still watches the North Atlantic for icebergs today. Captain Rostron received the US Congressional Gold Medal and was later knighted. Harold Bride went back to sea as a wireless operator and died in 1956.",
  "sources": [
   {
    "title": "Mount Temple wireless log (procès-verbal), submitted to the US Senate inquiry, 1912",
@@ -46,6 +46,26 @@
    "title": "British Wreck Commissioner's Inquiry, Day 15: Harold Cottam",
    "ref": "Questions 17140–17145",
    "url": "https://www.titanicinquiry.org/BOTInq/BOTInq15Cottam01.php"
+  },
+  {
+   "title": "US Senate Inquiry, Final Report (1912): Reporting disaster",
+   "ref": "Wireless service; public information",
+   "url": "https://www.titanicinquiry.org/USInq/USReport/AmInqRep09.php"
+  },
+  {
+   "title": "US Senate Inquiry, Days 6 and 10: Guglielmo Marconi",
+   "ref": "Telegrams of 15–18 April read into the record",
+   "url": "https://www.titanicinquiry.org/USInq/AmInq10Marconi01.php"
+  },
+  {
+   "title": "US Senate Inquiry, Day 1: Captain Arthur Rostron",
+   "ref": "Testimony of 19 April 1912",
+   "url": "https://www.titanicinquiry.org/USInq/AmInq01Rostron02.php"
+  },
+  {
+   "title": "Harold Bride's report to the Marconi Company, 27 April 1912",
+   "ref": "Read into the US Senate inquiry, Day 14",
+   "url": "https://www.titanicinquiry.org/USInq/AmInq14Bride01.php"
   },
   {
    "title": "Photographs: Wikimedia Commons (public domain)",
@@ -321,6 +341,95 @@
     "title": "SS Mesaba, Wikipedia",
     "url": "https://en.wikipedia.org/wiki/SS_Mesaba"
    }
+  },
+  {
+   "id": "ismay",
+   "name": "Bruce Ismay",
+   "role": "Chairman of the White Star Line · survivor, on board Carpathia",
+   "initials": "BI",
+   "avatar": {
+    "src": "/media/titanic1912/ismay-avatar.jpg",
+    "alt": "J. Bruce Ismay",
+    "credit": "Unknown photographer, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:J._Bruce_Ismay.jpeg"
+   },
+   "about": "Joseph Bruce Ismay ran the White Star Line, which owned Titanic, and sailed on her maiden voyage. He left the ship in one of the last lifeboats and was picked up by Carpathia. He was the first witness at the US Senate inquiry.",
+   "facts": [
+    [
+     "Company",
+     "White Star Line"
+    ],
+    [
+     "Telegraph code name",
+     "Yamsi (Ismay backwards)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "J. Bruce Ismay, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/J._Bruce_Ismay"
+   }
+  },
+  {
+   "id": "whitestar",
+   "name": "White Star Line, New York",
+   "short": "White Star",
+   "role": "The shipping company that owned Titanic",
+   "initials": "WS",
+   "about": "The British shipping company that owned Titanic. Its American office was at 11 Broadway, New York, run by Philip Franklin.",
+   "aboutSource": {
+    "title": "White Star Line, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/White_Star_Line"
+   }
+  },
+  {
+   "id": "marconico",
+   "name": "Marconi Company, New York",
+   "short": "Marconi Co.",
+   "role": "Ran the wireless on Titanic and Carpathia",
+   "initials": "MC",
+   "about": "The Marconi Wireless Telegraph Company of America. It employed the wireless operators on most big liners, including Phillips and Bride on Titanic and Cottam on Carpathia, and ran shore stations along the coast. Its chief engineer was Frederick Sammis.",
+   "aboutSource": {
+    "title": "Marconi Wireless Telegraph Company of America, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marconi_Wireless_Telegraph_Company_of_America"
+   }
+  },
+  {
+   "id": "marconi",
+   "name": "Guglielmo Marconi",
+   "short": "Marconi",
+   "role": "Inventor of the wireless, in New York",
+   "initials": "GM",
+   "avatar": {
+    "src": "/media/titanic1912/marconi-avatar.jpg",
+    "alt": "Guglielmo Marconi",
+    "credit": "Unknown photographer, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg"
+   },
+   "about": "The Italian inventor who built the first practical radio-telegraph system and won the 1909 Nobel Prize in Physics. His companies supplied the wireless sets and operators on Titanic and Carpathia. He gave evidence at both the US and British inquiries.",
+   "facts": [
+    [
+     "Nobel Prize",
+     "Physics, 1909"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Guglielmo Marconi, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+   }
+  },
+  {
+   "id": "seagate",
+   "name": "Sea Gate station",
+   "short": "Sea Gate",
+   "role": "Marconi shore station at the entrance to New York harbour",
+   "initials": "SG",
+   "about": "A Marconi wireless station at Sea Gate, on the western tip of Coney Island, New York. Its messages to Carpathia as she came into harbour were picked up by the US Navy and read out at the Senate inquiry.",
+   "aboutSource": {
+    "title": "US Senate Inquiry, Day 6: Marconi",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq06Marconi02.php"
+   }
   }
  ],
  "viewer": {
@@ -341,24 +450,17 @@
   "191204142350-titanic",
   "191204150050-mounttemple",
   "191204150158-birma",
-  "191204150740-carpathia"
+  "191204150740-carpathia",
+  "191204151816-olympic"
  ],
  "messages": [
   {
-   "id": "191204140700-narrator",
-   "t": "1912-04-14T07:00:00",
-   "approx": false,
-   "from": "narrator",
-   "type": "text",
-   "text": "Sunday 14 April 1912. RMS Titanic is four days into her maiden voyage, Southampton to New York, with more than 2,200 people on board. You're listening in on the ships' wireless from the radio room of the liner Mount Temple."
-  },
-  {
-   "id": "191204140701-narrator",
-   "t": "1912-04-14T07:01:00",
+   "id": "191204100700-narrator",
+   "t": "1912-04-10T07:00:00",
    "approx": false,
    "from": "narrator",
    "type": "image",
-   "text": "Times here are New York time. Titanic's own clocks were 1 hour 50 minutes ahead; both are shown at the top.",
+   "text": "Wednesday 10 April 1912, noon in England. RMS Titanic, the largest ship in the world, leaves Southampton on her maiden voyage (her first ever) to New York.",
    "media": {
     "src": "/media/titanic1912/titanic.jpg",
     "alt": "RMS Titanic leaving Southampton",
@@ -367,6 +469,67 @@
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg"
    }
+  },
+  {
+   "id": "191204100701-narrator",
+   "t": "1912-04-10T07:01:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Times in this chat are New York time, five hours behind England. Once Titanic is out at sea, her own clocks are shown at the top too."
+  },
+  {
+   "id": "191204110900-narrator",
+   "t": "1912-04-11T09:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "After stops at Cherbourg in France and Queenstown in Ireland, Titanic heads west across the Atlantic with more than 2,200 people on board. She carries 20 lifeboats, with room for 1,178 people. That was more than the law then required."
+  },
+  {
+   "id": "191204121200-narrator",
+   "t": "1912-04-12T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Titanic's wireless room is run by two young men: Jack Phillips, who turned 25 on the second day of the voyage, and Harold Bride, 22. They work for the Marconi Company, not for the White Star Line, the company that owns the ship."
+  },
+  {
+   "id": "191204121201-narrator",
+   "t": "1912-04-12T12:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Most of their work is paid telegrams for passengers, sent in Morse code to shore stations such as Cape Race in Newfoundland. Ships also pass each other warnings about ice as a courtesy. The set reaches a few hundred miles by day and much further at night."
+  },
+  {
+   "id": "191204132200-narrator",
+   "t": "1912-04-13T22:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Saturday night, the set breaks down. Bride later wrote that they found the fault only after they \"had put in nearly six hours' work\". A pile of passengers' messages builds up while it is off.",
+   "source": {
+    "title": "Harold Bride's report to the Marconi Company, 27 April 1912, read into the US Senate inquiry",
+    "ref": "Bride's report to the Marconi Company, 27 April 1912",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq14Bride01.php"
+   }
+  },
+  {
+   "id": "191204140700-narrator",
+   "t": "1912-04-14T07:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Sunday 14 April 1912, day five at sea. You're listening in on the ships' wireless from the radio room of the liner Mount Temple, a Canadian Pacific ship heading for Saint John in Canada."
+  },
+  {
+   "id": "191204140701-narrator",
+   "t": "1912-04-14T07:01:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Titanic's own clocks are 1 hour 50 minutes ahead of New York; both are shown at the top."
   },
   {
    "id": "191204140710-caronia",
@@ -508,6 +671,19 @@
    "from": "narrator",
    "type": "text",
    "text": "Titanic's operator was in the middle of messages from Cape Race and didn't want to be interrupted. Not long after, the Californian's only wireless operator went off duty for the night."
+  },
+  {
+   "id": "191204142120-narrator",
+   "t": "1912-04-14T21:20:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Bride has gone to bed early. After the repair the night before, he wrote, \"I had promised to relieve Mr. Phillips on the following night at midnight instead of the usual time, 2 o'clock, as he seemed very tired.\"",
+   "source": {
+    "title": "Harold Bride's report to the Marconi Company, 27 April 1912, read into the US Senate inquiry",
+    "ref": "Bride's report to the Marconi Company, 27 April 1912",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq14Bride01.php"
+   }
   },
   {
    "id": "191204142150-narrator",
@@ -860,6 +1036,32 @@
    }
   },
   {
+   "id": "191204150015-narrator",
+   "t": "1912-04-15T00:15:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Shortly after 2 am on Titanic's clock, Captain Smith comes into the wireless room. Bride remembered his words: \"You can do nothing more; look out for yourselves.\" Phillips keeps sending for a few minutes more.",
+   "source": {
+    "title": "Harold Bride's report to the Marconi Company, 27 April 1912, read into the US Senate inquiry",
+    "ref": "Bride's report to the Marconi Company, 27 April 1912",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq14Bride01.php"
+   }
+  },
+  {
+   "id": "191204150025-narrator",
+   "t": "1912-04-15T00:25:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Then, with water washing over the boat deck, Phillips says \"Come, let's clear out.\" Bride wrote: \"here I saw the last of Mr. Phillips, for he disappeared walking aft.\" Aft means towards the back of the ship.",
+   "source": {
+    "title": "Harold Bride's report to the Marconi Company, 27 April 1912, read into the US Senate inquiry",
+    "ref": "Bride's report to the Marconi Company, 27 April 1912",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq14Bride01.php"
+   }
+  },
+  {
    "id": "191204150030-narrator",
    "t": "1912-04-15T00:30:00",
    "approx": false,
@@ -867,6 +1069,19 @@
    "type": "text",
    "text": "2:20 am on Titanic's clock. Titanic sinks.",
    "highlight": true
+  },
+  {
+   "id": "191204150035-narrator",
+   "t": "1912-04-15T00:35:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Bride is swept into the sea and climbs onto an upturned collapsible lifeboat. Jack Phillips does not survive the night. Bride wrote: \"I called Phillips several times, but got no response.\"",
+   "source": {
+    "title": "Harold Bride's report to the Marconi Company, 27 April 1912, read into the US Senate inquiry",
+    "ref": "Bride's report to the Marconi Company, 27 April 1912",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq14Bride01.php"
+   }
   },
   {
    "id": "191204150050-mounttemple",
@@ -969,7 +1184,12 @@
    "approx": true,
    "from": "narrator",
    "type": "text",
-   "text": "Dawn. Carpathia has spent the last four hours picking up Titanic's lifeboats."
+   "text": "About 8:30 am at the wreck site. Carpathia has spent four hours picking up Titanic's lifeboats. Captain Rostron later told the US Senate: \"We got all the boats alongside and all the people up aboard by 8:30.\"",
+   "source": {
+    "title": "US Senate Inquiry, Day 1: Captain Arthur Rostron (Carpathia), 19 April 1912",
+    "ref": "Day 1, 19 April 1912",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq01Rostron02.php"
+   }
   },
   {
    "id": "191204150645-mounttemple",
@@ -991,7 +1211,12 @@
    "approx": true,
    "from": "narrator",
    "type": "image",
-   "text": "Daylight over the ice field.",
+   "text": "Rostron described what daylight showed around him: \"There were about 20 icebergs that would be anywhere from about 150 to 200 feet high and numerous smaller bergs.\"",
+   "source": {
+    "title": "US Senate Inquiry, Day 1: Captain Arthur Rostron (Carpathia), 19 April 1912",
+    "ref": "Day 1, 19 April 1912",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq01Rostron02.php"
+   },
    "media": {
     "src": "/media/titanic1912/iceberg.jpg",
     "alt": "A large iceberg on a calm sea",
@@ -999,6 +1224,19 @@
     "credit": "Chief steward of the liner Prinz Adalbert, 15 April 1912, via Wikimedia Commons",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titanic_iceberg.jpg"
+   }
+  },
+  {
+   "id": "191204150655-narrator",
+   "t": "1912-04-15T06:55:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Before leaving, Rostron holds a service on board: \"a short prayer of thankfulness for those rescued and a short burial service for those who were lost.\"",
+   "source": {
+    "title": "US Senate Inquiry, Day 1: Captain Arthur Rostron (Carpathia), 19 April 1912",
+    "ref": "Day 1, 19 April 1912",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq01Rostron02.php"
    }
   },
   {
@@ -1036,7 +1274,7 @@
    "approx": true,
    "from": "narrator",
    "type": "image",
-   "text": "Carpathia turns for New York with the survivors.",
+   "text": "Carpathia turns for New York with about 700 survivors. The Californian stays to search the area.",
    "media": {
     "src": "/media/titanic1912/carpathia-deck.jpg",
     "alt": "Empty lifeboats on the deck of a ship",
@@ -1044,6 +1282,417 @@
     "credit": "Unknown photographer, 1912, via Wikimedia Commons",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpathia_Deck.jpg"
+   }
+  },
+  {
+   "id": "191204150831-narrator",
+   "t": "1912-04-15T08:31:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "From here the chat follows the messages after the rescue, from the US Senate inquiry's records: telegrams between Carpathia, other ships, shore stations and offices in New York. The Mount Temple sails on to Canada."
+  },
+  {
+   "id": "191204150832-narrator",
+   "t": "1912-04-15T08:32:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Carpathia has a single wireless operator, Harold Cottam. Rostron later explained his orders: \"First of all, the two official messages,\" to the Cunard and White Star companies. Then the names of the survivors, then the survivors' own telegrams.",
+   "source": {
+    "title": "US Senate Inquiry, Final Report (1912): Reporting disaster",
+    "ref": "Rostron's testimony, quoted in the report",
+    "url": "https://www.titanicinquiry.org/USInq/USReport/AmInqRep09.php"
+   }
+  },
+  {
+   "id": "191204150846-marconico",
+   "t": "1912-04-15T08:46:00",
+   "approx": false,
+   "from": "marconico",
+   "type": "text",
+   "text": "Get us quick information condition Titanic. Answer this office. INOCRAM.",
+   "source": {
+    "title": "US Senate Inquiry, Day 10: Guglielmo Marconi, telegrams read into the record",
+    "ref": "Telegram to Marconi Station, Camperdown, Nova Scotia, 8.46 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10Marconi01.php"
+   }
+  },
+  {
+   "id": "191204150847-narrator",
+   "t": "1912-04-15T08:47:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "INOCRAM is MARCONI spelled backwards: the Marconi Company of America's code signature. Its New York office has heard nothing reliable yet."
+  },
+  {
+   "id": "191204151026-marconico",
+   "t": "1912-04-15T10:26:00",
+   "approx": false,
+   "from": "marconico",
+   "type": "text",
+   "text": "Keep us advised Titanic.",
+   "source": {
+    "title": "US Senate Inquiry, Day 10: Guglielmo Marconi, telegrams read into the record",
+    "ref": "Telegram to Marconi Station, Cape Race, 10.26 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10Marconi01.php"
+   }
+  },
+  {
+   "id": "191204151300-narrator",
+   "t": "1912-04-15T13:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "All day New York hears only fragments and rumours. Some newspapers even report that all of Titanic's passengers are safe."
+  },
+  {
+   "id": "191204151815-narrator",
+   "t": "1912-04-15T18:15:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "6:16 pm. The White Star Line's New York office receives its first official news. It comes from Captain Herbert Haddock of the Olympic, Titanic's sister ship, passing on Carpathia's report."
+  },
+  {
+   "id": "191204151816-olympic",
+   "t": "1912-04-15T18:16:00",
+   "approx": false,
+   "from": "olympic",
+   "type": "text",
+   "text": "Carpathia reached Titanic's position at daybreak. Found boats and wreckage only. Titanic had foundered about 2.20 a.m. in 41.46 north, 50.14 west.",
+   "original": "Carpathia reached Titanic's position at daybreak. Found boats and wreckage only. Titanic had foundered about 2.20 a.m. in 41.46 north, 50.14 west. All her boats accounted for. About 675 souls saved, crew and passengers, latter nearly all women and children. Leyland Line steamship Californian remaining and searching position of disaster. Carpathia returning to New York with survivors; please inform Cunard. HADDOCK.",
+   "highlight": true,
+   "source": {
+    "title": "US Senate Inquiry, Final Report (1912): Reporting disaster",
+    "ref": "Message from Capt. Haddock, received 6.16 p.m., Monday 15 April",
+    "url": "https://www.titanicinquiry.org/USInq/USReport/AmInqRep09.php"
+   }
+  },
+  {
+   "id": "191204151816-olympic-2",
+   "t": "1912-04-15T18:16:20",
+   "approx": false,
+   "from": "olympic",
+   "type": "text",
+   "text": "All her boats accounted for. About 675 souls saved, crew and passengers, latter nearly all women and children. Leyland Line steamship Californian remaining and searching position of disaster. Carpathia returning to New York with survivors; please inform Cunard.",
+   "original": "Carpathia reached Titanic's position at daybreak. Found boats and wreckage only. Titanic had foundered about 2.20 a.m. in 41.46 north, 50.14 west. All her boats accounted for. About 675 souls saved, crew and passengers, latter nearly all women and children. Leyland Line steamship Californian remaining and searching position of disaster. Carpathia returning to New York with survivors; please inform Cunard. HADDOCK.",
+   "highlight": true,
+   "source": {
+    "title": "US Senate Inquiry, Final Report (1912): Reporting disaster",
+    "ref": "Message from Capt. Haddock, received 6.16 p.m., Monday 15 April",
+    "url": "https://www.titanicinquiry.org/USInq/USReport/AmInqRep09.php"
+   }
+  },
+  {
+   "id": "191204151817-narrator",
+   "t": "1912-04-15T18:17:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Foundered means sank. \"Souls\" means people. The final count was about 710 saved, and more than 1,500 lost."
+  },
+  {
+   "id": "191204151951-whitestar",
+   "t": "1912-04-15T19:51:00",
+   "approx": false,
+   "from": "whitestar",
+   "type": "text",
+   "text": "Passengers will probably land there Wednesday all safe.",
+   "original": "Passengers will probably land there Wednesday all safe. WHITE STAR LINE.",
+   "highlight": true,
+   "source": {
+    "title": "US Senate Inquiry, Final Report (1912): Reporting disaster",
+    "ref": "Telegram to Representative J. A. Hughes, Huntington, W. Va., handed in 7.51 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/USReport/AmInqRep09.php"
+   }
+  },
+  {
+   "id": "191204151952-narrator",
+   "t": "1912-04-15T19:52:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "About an hour and a half after Haddock's message, this telegram goes to Congressman James A. Hughes in West Virginia. His daughter Eloise was on Titanic with her husband. She survived; he did not. The Senate never found out who sent it, and said the sender was \"guilty of the most reprehensible conduct\".",
+   "source": {
+    "title": "US Senate Inquiry, Final Report (1912): Reporting disaster",
+    "ref": "Information withheld",
+    "url": "https://www.titanicinquiry.org/USInq/USReport/AmInqRep09.php"
+   }
+  },
+  {
+   "id": "191204160700-narrator",
+   "t": "1912-04-16T07:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Tuesday 16 April. The news is around the world.",
+   "media": {
+    "src": "/media/titanic1912/newsboy.jpg",
+    "alt": "A newspaper boy holding a poster that reads \"Titanic disaster: great loss of life\"",
+    "caption": "Ned Parfett sells the news outside the White Star Line's office in London, 16 April 1912.",
+    "credit": "Unknown photographer, 16 April 1912, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titanic_newspaper_boy.jpg"
+   }
+  },
+  {
+   "id": "191204160800-narrator",
+   "t": "1912-04-16T08:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "On Carpathia, Bride's feet are badly hurt from the night in the water. Even so, he wrote, \"I was asked to assist Mr. Cottam, the operator, who seemed fairly worn out with work. Hundreds of telegrams from survivors were waiting to go.\"",
+   "source": {
+    "title": "Harold Bride's report to the Marconi Company, 27 April 1912, read into the US Senate inquiry",
+    "ref": "Bride's report to the Marconi Company, 27 April 1912",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq14Bride01.php"
+   }
+  },
+  {
+   "id": "191204161500-marconico",
+   "t": "1912-04-16T15:00:00",
+   "approx": false,
+   "from": "marconico",
+   "type": "text",
+   "text": "Franklin, White Star, desires to know why they are not receiving messages from Carpathia. Rush answer.",
+   "source": {
+    "title": "US Senate Inquiry, Day 10: Guglielmo Marconi, telegrams read into the record",
+    "ref": "Telegram to Marconi Station, Camperdown, Nova Scotia, 3 p.m., marked \"Rush\"",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10Marconi01.php"
+   }
+  },
+  {
+   "id": "191204161501-narrator",
+   "t": "1912-04-16T15:01:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Philip Franklin runs the White Star Line in New York. Carpathia is sending survivors' names and their messages to their families first, and answering almost nothing else."
+  },
+  {
+   "id": "191204170859-narrator",
+   "t": "1912-04-17T08:59:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Wednesday morning, 17 April. A telegram finally reaches Franklin (\"Islefrank\" was his telegraph address). Bruce Ismay, the chairman of the White Star Line, survived and wrote it on board Carpathia on Monday afternoon."
+  },
+  {
+   "id": "191204170900-ismay",
+   "t": "1912-04-17T09:00:00",
+   "approx": true,
+   "from": "ismay",
+   "type": "text",
+   "text": "Deeply regret advise you Titanic sank this morning, after collision iceberg, resulting serious loss life. Further particulars later.",
+   "original": "ISLEFRANK, N. Y. C.: Deeply regret advise you Titanic sank this morning, after collision iceberg, resulting serious loss life. Further particulars later. BRUCE ISMAY.",
+   "highlight": true,
+   "source": {
+    "title": "US Senate Inquiry, Final Report (1912): Reporting disaster",
+    "ref": "Received by Mr. Franklin about 9 a.m., 17 April, via Halifax",
+    "url": "https://www.titanicinquiry.org/USInq/USReport/AmInqRep09.php"
+   }
+  },
+  {
+   "id": "191204170901-narrator",
+   "t": "1912-04-17T09:01:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"This morning\" meant Monday. The message took nearly two days to reach the shore, relayed through stations in Nova Scotia."
+  },
+  {
+   "id": "191204180315-marconi",
+   "t": "1912-04-18T03:15:00",
+   "approx": false,
+   "from": "marconi",
+   "type": "text",
+   "text": "Wire news dispatches immediately to Siasconset or to Navy boats. If this impossible ask captain give reason why no news allowed to be transmitted.",
+   "original": "To Opr. S. S. MPA. Wire news dispatches immediately to Siasconset or to Navy boats. if this impossible ask captain give reason why no news allowed to be transmitted. GUGLIELMO MARCONI",
+   "source": {
+    "title": "US Senate Inquiry, Day 10: Guglielmo Marconi, telegrams read into the record",
+    "ref": "Sent at 1 a.m. to Siasconset station, which transmitted it to Carpathia at 3.15 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10Marconi01.php"
+   }
+  },
+  {
+   "id": "191204180316-narrator",
+   "t": "1912-04-18T03:16:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Guglielmo Marconi, the inventor of the wireless, is in New York. Siasconset is his company's station on Nantucket island. Navy boats: the US Navy has sent cruisers to meet Carpathia. No reply came."
+  },
+  {
+   "id": "191204181210-marconico",
+   "t": "1912-04-18T12:10:00",
+   "approx": false,
+   "from": "marconico",
+   "type": "text",
+   "text": "Rush definite information whether Astor, Butts, or Guggenheim on Carpathia.",
+   "source": {
+    "title": "US Senate Inquiry, Day 10: Guglielmo Marconi, telegrams read into the record (cont.)",
+    "ref": "Telegram to Cowden, Siasconset, 12.10 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10Marconi02.php"
+   }
+  },
+  {
+   "id": "191204181211-narrator",
+   "t": "1912-04-18T12:11:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Three days after the sinking, families still don't know. John Jacob Astor, Archibald Butt (President Taft's military aide) and Benjamin Guggenheim had all died."
+  },
+  {
+   "id": "191204181325-marconico",
+   "t": "1912-04-18T13:25:00",
+   "approx": false,
+   "from": "marconico",
+   "type": "text",
+   "text": "Transfer at once Jack Binns to Carpathia, also Hawley and Dunn. Carpathia operator exhausted.",
+   "source": {
+    "title": "US Senate Inquiry, Day 10: Guglielmo Marconi, telegrams read into the record (cont.)",
+    "ref": "Telegram to Sam Small, tug Mary Scully, 1.25 p.m., signed McGrath and Sammis",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10Marconi02.php"
+   }
+  },
+  {
+   "id": "191204181326-narrator",
+   "t": "1912-04-18T13:26:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Jack Binns was the wireless operator famous for calling help to the sinking liner Republic in 1909. He was out on a tug chartered by a newspaper."
+  },
+  {
+   "id": "191204181800-narrator",
+   "t": "1912-04-18T18:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Thursday evening, 18 April. In the rain, Carpathia steams into New York harbour. Tens of thousands of people are waiting at the piers."
+  },
+  {
+   "id": "191204182012-seagate",
+   "t": "1912-04-18T20:12:00",
+   "approx": false,
+   "from": "seagate",
+   "type": "text",
+   "text": "Say, old man, Marconi Co. taking good care of you. Keep your mouth shut, and hold your story. It is fixed for you so you will get big money. Now, please do your best to clear.",
+   "original": "SEAGATE TO CARPATHIA - 8.12 P. M. Say, old man, Marconi Co. taking good care of you. Keep your mouth shut, and hold your story. It is fixed for you so you will get big money. Now, please do your best to clear.",
+   "highlight": true,
+   "source": {
+    "title": "US Senate Inquiry, Day 6: Guglielmo Marconi, messages intercepted by USS Florida",
+    "ref": "Intercepted by J. R. Simpson, chief electrician, US Navy, 8.12 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq06Marconi02.php"
+   }
+  },
+  {
+   "id": "191204182013-narrator",
+   "t": "1912-04-18T20:13:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "The battleship USS Florida's wireless operator picked up this message and three more like it. \"Clear\" means finish sending the messages waiting to go."
+  },
+  {
+   "id": "191204182030-marconico",
+   "t": "1912-04-18T20:30:00",
+   "approx": false,
+   "from": "marconico",
+   "type": "text",
+   "text": "Arranged for your exclusive story for dollars in four figures, Mr. Marconi agreeing. Say nothing until you see me. Where are you now?",
+   "original": "To Marconi officer, Carpathia and Titanic : 8.30 P. M. Arranged for your exclusive story for dollars in four figures, Mr. Marconi agreeing. Say nothing until you see me. Where are you now? J. M. SAMMIS, Opr. C.",
+   "source": {
+    "title": "US Senate Inquiry, Day 6: Guglielmo Marconi, messages intercepted by USS Florida",
+    "ref": "Intercepted by the US Navy, 8.30 p.m., signed J. M. Sammis",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq06Marconi02.php"
+   }
+  },
+  {
+   "id": "191204182031-narrator",
+   "t": "1912-04-18T20:31:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Frederick Sammis was the Marconi Company's chief engineer in America. \"Four figures\" means at least $1,000, for the operators' stories sold to a newspaper. Marconi told the Senate he knew nothing of these messages."
+  },
+  {
+   "id": "191204182133-seagate",
+   "t": "1912-04-18T21:33:00",
+   "approx": false,
+   "from": "seagate",
+   "type": "text",
+   "text": "Meet Mr. Marconi and Sammis at Strand Hotel, 502 West Fourteenth Street. Keep your mouth shut.",
+   "original": "9.33 P. M. From Seagate to Carpathia : A personal to operator Carpathia . Meet Mr. Marconi and Sammis at Strand Hotel, 502 West Fourteenth Street. Keep your mouth shut. Mr. MARCONI",
+   "source": {
+    "title": "US Senate Inquiry, Day 6: Guglielmo Marconi, messages intercepted by USS Florida",
+    "ref": "Intercepted by the US Navy, 9.33 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq06Marconi02.php"
+   }
+  },
+  {
+   "id": "191204182135-narrator",
+   "t": "1912-04-18T21:35:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "About 9:30 pm. Carpathia ties up at the Cunard line's Pier 54, after first leaving Titanic's empty lifeboats at the White Star piers.",
+   "highlight": true,
+   "media": {
+    "src": "/media/titanic1912/carpathia-pier.jpg",
+    "alt": "Carpathia moored alongside a long pier",
+    "caption": "Carpathia at Pier 54 in New York, photographed by day.",
+    "credit": "Unknown photographer, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpathia-54.jpg"
+   }
+  },
+  {
+   "id": "191204182150-narrator",
+   "t": "1912-04-18T21:50:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Harold Bride can't walk and is helped ashore. Marconi goes aboard to see the operators, and Senator William Alden Smith comes to speak to Captain Rostron.",
+   "media": {
+    "src": "/media/titanic1912/bride-carried.jpg",
+    "alt": "Harold Bride, his feet bandaged, being helped along a gangway by two men",
+    "caption": "Harold Bride is helped off Carpathia, his feet bandaged. (Library of Congress)",
+    "credit": "Bain News Service, April 1912, Library of Congress, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harold_Bride_being_carried_up_ramp_cph.3b31920.jpg"
+   }
+  },
+  {
+   "id": "191204190700-narrator",
+   "t": "1912-04-19T07:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Friday 19 April. The New York Times prints Harold Bride's own story of the night across its front page. The paper had paid for it."
+  },
+  {
+   "id": "191204191030-narrator",
+   "t": "1912-04-19T10:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "That morning Senator Smith opens the US Senate inquiry at the Waldorf-Astoria hotel in New York. The first witnesses include Bruce Ismay, Captain Rostron, Harold Cottam and Guglielmo Marconi."
+  },
+  {
+   "id": "191204191031-narrator",
+   "t": "1912-04-19T10:31:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Asked about the night, Rostron says: \"I may state this: That the position given me by the Titanic was absolutely correct and she was absolutely on her track, bound for New York.\"",
+   "source": {
+    "title": "US Senate Inquiry, Day 1: Captain Arthur Rostron (Carpathia), 19 April 1912",
+    "ref": "Day 1, 19 April 1912",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq01Rostron02.php"
    }
   }
  ]

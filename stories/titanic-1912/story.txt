@@ -1,16 +1,42 @@
 # Titanic, 14–15 April 1912. Format: docs/STORY_FORMAT.md
 # Times are New York time, as the Mount Temple logged them. Titanic's clocks were 1 h 50 min ahead.
 # Daytime ice warnings: Titanic times from the British report, minus 1 h 50 min.
+# After the rescue (15–19 April) the messages come from the US Senate inquiry's records.
 
-== 1912-04-14 07:00
-from: narrator
-text: Sunday 14 April 1912. RMS Titanic is four days into her maiden voyage, Southampton to New York, with more than 2,200 people on board. You're listening in on the ships' wireless from the radio room of the liner Mount Temple.
-
-== 1912-04-14 07:01
+== 1912-04-10 07:00
 from: narrator
 image: titanic.jpg | RMS Titanic leaving Southampton
 caption: Titanic leaving Southampton on 10 April 1912.
-text: Times here are New York time. Titanic's own clocks were 1 hour 50 minutes ahead; both are shown at the top.
+text: Wednesday 10 April 1912, noon in England. RMS Titanic, the largest ship in the world, leaves Southampton on her maiden voyage (her first ever) to New York.
+
+== 1912-04-10 07:01
+from: narrator
+text: Times in this chat are New York time, five hours behind England. Once Titanic is out at sea, her own clocks are shown at the top too.
+
+== 1912-04-11 09:00 ~
+from: narrator
+text: After stops at Cherbourg in France and Queenstown in Ireland, Titanic heads west across the Atlantic with more than 2,200 people on board. She carries 20 lifeboats, with room for 1,178 people. That was more than the law then required.
+
+== 1912-04-12 12:00 ~
+from: narrator
+text: Titanic's wireless room is run by two young men: Jack Phillips, who turned 25 on the second day of the voyage, and Harold Bride, 22. They work for the Marconi Company, not for the White Star Line, the company that owns the ship.
+
+== 1912-04-12 12:01 ~
+from: narrator
+text: Most of their work is paid telegrams for passengers, sent in Morse code to shore stations such as Cape Race in Newfoundland. Ships also pass each other warnings about ice as a courtesy. The set reaches a few hundred miles by day and much further at night.
+
+== 1912-04-13 22:00 ~
+src: bride | Bride's report to the Marconi Company, 27 April 1912
+from: narrator
+text: Saturday night, the set breaks down. Bride later wrote that they found the fault only after they "had put in nearly six hours' work". A pile of passengers' messages builds up while it is off.
+
+== 1912-04-14 07:00
+from: narrator
+text: Sunday 14 April 1912, day five at sea. You're listening in on the ships' wireless from the radio room of the liner Mount Temple, a Canadian Pacific ship heading for Saint John in Canada.
+
+== 1912-04-14 07:01
+from: narrator
+text: Titanic's own clocks are 1 hour 50 minutes ahead of New York; both are shown at the top.
 
 == 1912-04-14 07:10 *
 from: caronia
@@ -68,6 +94,11 @@ text: Keep out.
 == 1912-04-14 21:06
 from: narrator
 text: Titanic's operator was in the middle of messages from Cape Race and didn't want to be interrupted. Not long after, the Californian's only wireless operator went off duty for the night.
+
+== 1912-04-14 21:20 ~
+src: bride | Bride's report to the Marconi Company, 27 April 1912
+from: narrator
+text: Bride has gone to bed early. After the repair the night before, he wrote, "I had promised to relieve Mr. Phillips on the following night at midnight instead of the usual time, 2 o'clock, as he seemed very tired."
 
 == 1912-04-14 21:50 *
 from: narrator
@@ -225,9 +256,24 @@ type: note
 src: mtlog | 12.10 a.m.
 text: M.K.C., D. F. T and M.B.C. calling M.G.Y. No reply.
 
+== 1912-04-15 00:15 ~
+src: bride | Bride's report to the Marconi Company, 27 April 1912
+from: narrator
+text: Shortly after 2 am on Titanic's clock, Captain Smith comes into the wireless room. Bride remembered his words: "You can do nothing more; look out for yourselves." Phillips keeps sending for a few minutes more.
+
+== 1912-04-15 00:25 ~
+src: bride | Bride's report to the Marconi Company, 27 April 1912
+from: narrator
+text: Then, with water washing over the boat deck, Phillips says "Come, let's clear out." Bride wrote: "here I saw the last of Mr. Phillips, for he disappeared walking aft." Aft means towards the back of the ship.
+
 == 1912-04-15 00:30 *
 from: narrator
 text: 2:20 am on Titanic's clock. Titanic sinks.
+
+== 1912-04-15 00:35 ~
+src: bride | Bride's report to the Marconi Company, 27 April 1912
+from: narrator
+text: Bride is swept into the sea and climbs onto an upturned collapsible lifeboat. Jack Phillips does not survive the night. Bride wrote: "I called Phillips several times, but got no response."
 
 == 1912-04-15 00:50 key
 from: mounttemple
@@ -270,8 +316,9 @@ from: narrator
 text: C.Q. is a general call to any station listening. The Californian's operator is back at his set, and this is how his ship learns what happened in the night.
 
 == 1912-04-15 06:40 ~
+src: rostron | Day 1, 19 April 1912
 from: narrator
-text: Dawn. Carpathia has spent the last four hours picking up Titanic's lifeboats.
+text: About 8:30 am at the wreck site. Carpathia has spent four hours picking up Titanic's lifeboats. Captain Rostron later told the US Senate: "We got all the boats alongside and all the people up aboard by 8:30."
 
 == 1912-04-15 06:45 *
 from: mounttemple
@@ -283,7 +330,13 @@ text: M.P.A. reports rescued 20 boatloads.
 from: narrator
 image: iceberg.jpg | A large iceberg on a calm sea
 caption: An iceberg photographed near the site that morning by the chief steward of the liner Prinz Adalbert. It is often said to be the one Titanic struck.
-text: Daylight over the ice field.
+src: rostron | Day 1, 19 April 1912
+text: Rostron described what daylight showed around him: "There were about 20 icebergs that would be anywhere from about 150 to 200 feet high and numerous smaller bergs."
+
+== 1912-04-15 06:55 ~
+src: rostron | Day 1, 19 April 1912
+from: narrator
+text: Before leaving, Rostron holds a service on board: "a short prayer of thankfulness for those rescued and a short burial service for those who were lost."
 
 == 1912-04-15 07:40 key
 from: carpathia
@@ -302,4 +355,179 @@ original: M.P.A. calls C.Q. and says: "No need to stand by him; nothing more can
 from: narrator
 image: carpathia-deck.jpg | Empty lifeboats on the deck of a ship
 caption: Titanic's empty lifeboats on Carpathia's deck.
-text: Carpathia turns for New York with the survivors.
+text: Carpathia turns for New York with about 700 survivors. The Californian stays to search the area.
+
+== 1912-04-15 08:31
+from: narrator
+text: From here the chat follows the messages after the rescue, from the US Senate inquiry's records: telegrams between Carpathia, other ships, shore stations and offices in New York. The Mount Temple sails on to Canada.
+
+== 1912-04-15 08:32
+src: usrep | Rostron's testimony, quoted in the report
+from: narrator
+text: Carpathia has a single wireless operator, Harold Cottam. Rostron later explained his orders: "First of all, the two official messages," to the Cunard and White Star companies. Then the names of the survivors, then the survivors' own telegrams.
+
+== 1912-04-15 08:46
+from: marconico
+src: marconi10a | Telegram to Marconi Station, Camperdown, Nova Scotia, 8.46 a.m.
+text: Get us quick information condition Titanic. Answer this office. INOCRAM.
+
+== 1912-04-15 08:47
+from: narrator
+text: INOCRAM is MARCONI spelled backwards: the Marconi Company of America's code signature. Its New York office has heard nothing reliable yet.
+
+== 1912-04-15 10:26
+from: marconico
+src: marconi10a | Telegram to Marconi Station, Cape Race, 10.26 a.m.
+text: Keep us advised Titanic.
+
+== 1912-04-15 13:00 ~
+from: narrator
+text: All day New York hears only fragments and rumours. Some newspapers even report that all of Titanic's passengers are safe.
+
+== 1912-04-15 18:15
+from: narrator
+text: 6:16 pm. The White Star Line's New York office receives its first official news. It comes from Captain Herbert Haddock of the Olympic, Titanic's sister ship, passing on Carpathia's report.
+
+== 1912-04-15 18:16 key
+from: olympic
+src: usrep | Message from Capt. Haddock, received 6.16 p.m., Monday 15 April
+text: Carpathia reached Titanic's position at daybreak. Found boats and wreckage only. Titanic had foundered about 2.20 a.m. in 41.46 north, 50.14 west.
+original: Carpathia reached Titanic's position at daybreak. Found boats and wreckage only. Titanic had foundered about 2.20 a.m. in 41.46 north, 50.14 west. All her boats accounted for. About 675 souls saved, crew and passengers, latter nearly all women and children. Leyland Line steamship Californian remaining and searching position of disaster. Carpathia returning to New York with survivors; please inform Cunard. HADDOCK.
+
+== 1912-04-15 18:16:20 *
+from: olympic
+src: usrep | Message from Capt. Haddock, received 6.16 p.m., Monday 15 April
+text: All her boats accounted for. About 675 souls saved, crew and passengers, latter nearly all women and children. Leyland Line steamship Californian remaining and searching position of disaster. Carpathia returning to New York with survivors; please inform Cunard.
+original: Carpathia reached Titanic's position at daybreak. Found boats and wreckage only. Titanic had foundered about 2.20 a.m. in 41.46 north, 50.14 west. All her boats accounted for. About 675 souls saved, crew and passengers, latter nearly all women and children. Leyland Line steamship Californian remaining and searching position of disaster. Carpathia returning to New York with survivors; please inform Cunard. HADDOCK.
+
+== 1912-04-15 18:17
+from: narrator
+text: Foundered means sank. "Souls" means people. The final count was about 710 saved, and more than 1,500 lost.
+
+== 1912-04-15 19:51 *
+from: whitestar
+src: usrep | Telegram to Representative J. A. Hughes, Huntington, W. Va., handed in 7.51 p.m.
+text: Passengers will probably land there Wednesday all safe.
+original: Passengers will probably land there Wednesday all safe. WHITE STAR LINE.
+
+== 1912-04-15 19:52
+src: usrep | Information withheld
+from: narrator
+text: About an hour and a half after Haddock's message, this telegram goes to Congressman James A. Hughes in West Virginia. His daughter Eloise was on Titanic with her husband. She survived; he did not. The Senate never found out who sent it, and said the sender was "guilty of the most reprehensible conduct".
+
+== 1912-04-16 07:00 ~
+from: narrator
+image: newsboy.jpg | A newspaper boy holding a poster that reads "Titanic disaster: great loss of life"
+caption: Ned Parfett sells the news outside the White Star Line's office in London, 16 April 1912.
+text: Tuesday 16 April. The news is around the world.
+
+== 1912-04-16 08:00 ~
+src: bride | Bride's report to the Marconi Company, 27 April 1912
+from: narrator
+text: On Carpathia, Bride's feet are badly hurt from the night in the water. Even so, he wrote, "I was asked to assist Mr. Cottam, the operator, who seemed fairly worn out with work. Hundreds of telegrams from survivors were waiting to go."
+
+== 1912-04-16 15:00
+from: marconico
+src: marconi10a | Telegram to Marconi Station, Camperdown, Nova Scotia, 3 p.m., marked "Rush"
+text: Franklin, White Star, desires to know why they are not receiving messages from Carpathia. Rush answer.
+
+== 1912-04-16 15:01
+from: narrator
+text: Philip Franklin runs the White Star Line in New York. Carpathia is sending survivors' names and their messages to their families first, and answering almost nothing else.
+
+== 1912-04-17 08:59 ~
+from: narrator
+text: Wednesday morning, 17 April. A telegram finally reaches Franklin ("Islefrank" was his telegraph address). Bruce Ismay, the chairman of the White Star Line, survived and wrote it on board Carpathia on Monday afternoon.
+
+== 1912-04-17 09:00 ~ *
+from: ismay
+src: usrep | Received by Mr. Franklin about 9 a.m., 17 April, via Halifax
+text: Deeply regret advise you Titanic sank this morning, after collision iceberg, resulting serious loss life. Further particulars later.
+original: ISLEFRANK, N. Y. C.: Deeply regret advise you Titanic sank this morning, after collision iceberg, resulting serious loss life. Further particulars later. BRUCE ISMAY.
+
+== 1912-04-17 09:01
+from: narrator
+text: "This morning" meant Monday. The message took nearly two days to reach the shore, relayed through stations in Nova Scotia.
+
+== 1912-04-18 03:15
+from: marconi
+src: marconi10a | Sent at 1 a.m. to Siasconset station, which transmitted it to Carpathia at 3.15 a.m.
+text: Wire news dispatches immediately to Siasconset or to Navy boats. If this impossible ask captain give reason why no news allowed to be transmitted.
+original: To Opr. S. S. MPA. Wire news dispatches immediately to Siasconset or to Navy boats. if this impossible ask captain give reason why no news allowed to be transmitted. GUGLIELMO MARCONI
+
+== 1912-04-18 03:16
+from: narrator
+text: Guglielmo Marconi, the inventor of the wireless, is in New York. Siasconset is his company's station on Nantucket island. Navy boats: the US Navy has sent cruisers to meet Carpathia. No reply came.
+
+== 1912-04-18 12:10
+from: marconico
+src: marconi10b | Telegram to Cowden, Siasconset, 12.10 p.m.
+text: Rush definite information whether Astor, Butts, or Guggenheim on Carpathia.
+
+== 1912-04-18 12:11
+from: narrator
+text: Three days after the sinking, families still don't know. John Jacob Astor, Archibald Butt (President Taft's military aide) and Benjamin Guggenheim had all died.
+
+== 1912-04-18 13:25
+from: marconico
+src: marconi10b | Telegram to Sam Small, tug Mary Scully, 1.25 p.m., signed McGrath and Sammis
+text: Transfer at once Jack Binns to Carpathia, also Hawley and Dunn. Carpathia operator exhausted.
+
+== 1912-04-18 13:26
+from: narrator
+text: Jack Binns was the wireless operator famous for calling help to the sinking liner Republic in 1909. He was out on a tug chartered by a newspaper.
+
+== 1912-04-18 18:00 ~
+from: narrator
+text: Thursday evening, 18 April. In the rain, Carpathia steams into New York harbour. Tens of thousands of people are waiting at the piers.
+
+== 1912-04-18 20:12 *
+from: seagate
+src: marconi06 | Intercepted by J. R. Simpson, chief electrician, US Navy, 8.12 p.m.
+text: Say, old man, Marconi Co. taking good care of you. Keep your mouth shut, and hold your story. It is fixed for you so you will get big money. Now, please do your best to clear.
+original: SEAGATE TO CARPATHIA - 8.12 P. M. Say, old man, Marconi Co. taking good care of you. Keep your mouth shut, and hold your story. It is fixed for you so you will get big money. Now, please do your best to clear.
+
+== 1912-04-18 20:13
+from: narrator
+text: The battleship USS Florida's wireless operator picked up this message and three more like it. "Clear" means finish sending the messages waiting to go.
+
+== 1912-04-18 20:30
+from: marconico
+src: marconi06 | Intercepted by the US Navy, 8.30 p.m., signed J. M. Sammis
+text: Arranged for your exclusive story for dollars in four figures, Mr. Marconi agreeing. Say nothing until you see me. Where are you now?
+original: To Marconi officer, Carpathia and Titanic : 8.30 P. M. Arranged for your exclusive story for dollars in four figures, Mr. Marconi agreeing. Say nothing until you see me. Where are you now? J. M. SAMMIS, Opr. C.
+
+== 1912-04-18 20:31
+from: narrator
+text: Frederick Sammis was the Marconi Company's chief engineer in America. "Four figures" means at least $1,000, for the operators' stories sold to a newspaper. Marconi told the Senate he knew nothing of these messages.
+
+== 1912-04-18 21:33
+from: seagate
+src: marconi06 | Intercepted by the US Navy, 9.33 p.m.
+text: Meet Mr. Marconi and Sammis at Strand Hotel, 502 West Fourteenth Street. Keep your mouth shut.
+original: 9.33 P. M. From Seagate to Carpathia : A personal to operator Carpathia . Meet Mr. Marconi and Sammis at Strand Hotel, 502 West Fourteenth Street. Keep your mouth shut. Mr. MARCONI
+
+== 1912-04-18 21:35 ~ *
+from: narrator
+image: carpathia-pier.jpg | Carpathia moored alongside a long pier
+caption: Carpathia at Pier 54 in New York, photographed by day.
+text: About 9:30 pm. Carpathia ties up at the Cunard line's Pier 54, after first leaving Titanic's empty lifeboats at the White Star piers.
+
+== 1912-04-18 21:50 ~
+from: narrator
+image: bride-carried.jpg | Harold Bride, his feet bandaged, being helped along a gangway by two men
+caption: Harold Bride is helped off Carpathia, his feet bandaged. (Library of Congress)
+text: Harold Bride can't walk and is helped ashore. Marconi goes aboard to see the operators, and Senator William Alden Smith comes to speak to Captain Rostron.
+
+== 1912-04-19 07:00 ~
+from: narrator
+text: Friday 19 April. The New York Times prints Harold Bride's own story of the night across its front page. The paper had paid for it.
+
+== 1912-04-19 10:30 ~
+from: narrator
+text: That morning Senator Smith opens the US Senate inquiry at the Waldorf-Astoria hotel in New York. The first witnesses include Bruce Ismay, Captain Rostron, Harold Cottam and Guglielmo Marconi.
+
+== 1912-04-19 10:31 ~
+src: rostron | Day 1, 19 April 1912
+from: narrator
+text: Asked about the night, Rostron says: "I may state this: That the position given me by the Titanic was absolutely correct and she was absolutely on her track, bound for New York."

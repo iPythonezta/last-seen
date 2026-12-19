@@ -17,12 +17,12 @@
   {
     "slug": "titanic-1912",
     "title": "Titanic",
-    "subtitle": "The last night of Titanic, heard over the wireless by the ships around her. From the Mount Temple's log and the 1912 inquiries.",
-    "dateLabel": "14–15 April 1912",
+    "subtitle": "Titanic's maiden voyage, her last night as the ships around her heard it over the wireless, and the four days until the survivors reached New York. From the Mount Temple's log and the 1912 inquiries.",
+    "dateLabel": "10–19 April 1912",
     "tone": "tragic",
-    "memberCount": 11,
-    "messageCount": 55,
-    "historySpanMinutes": 1530,
+    "memberCount": 16,
+    "messageCount": 102,
+    "historySpanMinutes": 13171,
     "iconSrc": "/media/titanic1912/titanic-avatar.jpg",
     "preview": {
       "from": "Titanic",
