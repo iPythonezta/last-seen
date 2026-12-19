@@ -1,0 +1,447 @@
+# Alexander vs Porus, 327–325 BC. Format: docs/STORY_FORMAT.md
+# Speech and comment: Arrian, Anabasis (tr. Chinnock 1893) and Plutarch, Life of Alexander (Dryden/Clough). Both PD.
+# All dates are approximate: the sources give seasons. Battle of the Hydaspes: "the month Munychion" (18 April – 18 May 326 BC), Arrian V.19.
+
+== 327 BC-05-01 09:00 ~
+from: narrator
+image: map.jpg | Map of Alexander's route through the Indus lands
+caption: Alexander's route through the Indus lands, 327–325 BC. Almost all of it lies in today's Pakistan.
+text: Spring, 327 BC. Alexander, king of Macedon in northern Greece, is 28. In seven years he has conquered the whole Persian Empire, from Egypt to Afghanistan. Now he crosses the Hindu Kush mountains towards the lands of the Indus river, today's Pakistan.
+
+== 327 BC-05-01 09:01 ~
+from: narrator
+text: A word on these messages. Nobody wrote these words down as they were spoken. They come from two later writers, Arrian (about AD 130) and Plutarch (about AD 100), who used memoirs by men who were there, now lost. Arrian and Plutarch are in this chat too, commenting from their own time. Every word is quoted exactly from their books, in Victorian English translations.
+
+== 327 BC-11-15 10:00 ~
+from: narrator
+text: Autumn and winter, 327 BC. The army fights its way through the valleys of Bajaur and Swat, besieging walled towns one after another. Many of the people flee to a great rock fortress above the Indus, which the Greeks call Aornos, "too high for birds".
+
+== 327 BC-12-10 10:00 ~
+from: arrian
+src: arr | Book IV, ch. 28
+text: For stupendous is this rock in this land, about which the current report is, that it was found impregnable even by Heracles, the son of Zeus.
+
+== 327 BC-12-10 10:01 ~
+from: arrian
+src: arr | Book IV, ch. 28
+text: I am rather inclined to think that he did not penetrate so far; for men are wont to magnify the difficulty of difficult enterprises to such a degree as to assert that they would have been impracticable even to Heracles.
+original: I cannot affirm with confidence either way, whether the Theban, Tyrian, or Egyptian Heracles penetrated into India or not; but I am rather inclined to think that he did not penetrate so far; for men are wont to magnify the difficulty of difficult enterprises to such a degree as to assert that they would have been impracticable even to Heracles.
+
+== 327 BC-12-10 10:02 ~
+from: narrator
+text: Heracles (Hercules to the Romans) was the Greek hero-god Alexander claimed as his ancestor. To take a rock that Heracles had failed to take was irresistible. In 1926 the archaeologist Aurel Stein identified Aornos as Pir-Sar, a ridge high above the Indus in today's Shangla district.
+
+== 327 BC-12-20 10:00 ~
+from: narrator
+text: Alexander's men build a great earth ramp across a ravine towards the summit. After four days the defenders offer to surrender, planning to slip away at night.
+
+== 327 BC-12-24 10:00 ~ *
+from: arrian
+src: arr | Book IV, ch. 30
+text: Others retreating with panic terror perished by leaping down the precipices; and thus the rock which had been inexpugnable to Heracles was occupied by Alexander.
+
+== 326 BC-03-01 10:00 ~
+from: narrator
+text: Early 326 BC. Alexander's generals Hephaestion and Perdiccas have bridged the Indus, probably near Hund, upstream of today's Attock. Waiting on the bank is a gift from Taxiles, king of Taxila.
+
+== 326 BC-03-01 10:01 ~
+from: arrian
+src: arr | Book V, ch. 3
+text: He moreover found that 200 talents of silver, 3,000 oxen, above 10,000 sheep for sacrificial victims, and thirty elephants had arrived as gifts from Taxiles the Indian.
+original: He moreover found that 200 talents of silver, 3,000 oxen, above 10,000 sheep for sacrificial victims, and thirty elephants had arrived as gifts from Taxiles the Indian; 700 Indian horsemen also arrived from Taxiles as a reinforcement
+
+== 326 BC-03-01 10:02 ~
+from: narrator
+text: A talent was a weight of about 26 kilograms, so 200 talents is over five tonnes of silver.
+
+== 326 BC-03-20 10:00 ~
+from: narrator
+image: taxila.jpg | Stone ruins of a monastery on a hillside at Taxila
+caption: Taxila today: the Jaulian monastery, built several centuries after Alexander. The city's ruins lie about 30 km from Islamabad.
+text: Alexander enters Taxila (Takshashila), the largest city between the Indus and the Jhelum, and already famous as a place of learning. Taxiles comes to meet him.
+
+== 326 BC-03-20 10:05 ~ *
+from: taxiles
+src: plu | Life of Alexander, ch. 59
+text: To what purpose should we make war upon one another, if the design of your coming into these parts be not to rob us of our water or our necessary food, which are the only things that wise men are indispensably obliged to fight for?
+original: "To what purpose," said he, "should we make war upon one another, if the design of your coming into these parts be not to rob us of our water or our necessary food, which are the only things that wise men are indispensably obliged to fight for?
+
+== 326 BC-03-20 10:06 ~
+from: taxiles
+src: plu | Life of Alexander, ch. 59
+text: As for other riches and possessions, as they are accounted in the eye of the world, if I am better provided of them than you, I am ready to let you share with me; but if fortune has been more liberal to you than me, I have no objection to be obliged to you.
+
+== 326 BC-03-20 10:07 ~
+from: alexander
+src: plu | Life of Alexander, ch. 59
+text: Do you think your kind words and courteous behavior will bring you off in this interview without a contest? No, you shall not escape so. I shall contend and do battle with you so far, that how obliging soever you are, you shall not have the better of me.
+original: "Do you think," said he to him, "your kind words and courteous behavior will bring you off in this interview without a contest? No, you shall not escape so. I shall contend and do battle with you so far, that how obliging soever you are, you shall not have the better of me."
+
+== 326 BC-03-20 10:08 ~
+from: plutarch
+src: plu | Life of Alexander, ch. 59
+text: Then receiving some presents from him, he returned him others of greater value, and to complete his bounty, gave him in money ready coined one thousand talents; at which his old friends were much displeased, but it gained him the hearts of many of the barbarians.
+
+== 326 BC-03-20 10:09 ~
+from: narrator
+text: "Barbarians" is what Greeks called anyone who did not speak Greek. In a contest of generosity, Alexander makes sure he wins.
+
+== 326 BC-03-25 10:00 ~
+from: narrator
+text: At Taxila the Greeks meet India's naked philosophers, ascetics who own nothing. Arrian tells a story about such sages without saying where it happened: when Alexander's army came upon them in a meadow, they simply stamped their feet on the ground.
+
+== 326 BC-03-25 10:01 ~ key
+from: sages
+src: arr | Book VII, ch. 1
+text: O king Alexander, every man possesses as much of the earth as this upon which we have stepped; but thou being only a man like the rest of us, except in being meddlesome and arrogant, art come over so great a part of the earth from thy own land, giving trouble both to thyself and others. And yet thou also wilt soon die, and possess only as much of the earth as is sufficient for thy body to be buried in.
+
+== 326 BC-03-25 10:02 ~
+from: arrian
+src: arr | Book VII, ch. 2
+text: On this occasion Alexander commended both the words and the men who spoke them; but nevertheless he did just the opposite to that which he commended.
+
+== 326 BC-03-25 10:03 ~
+from: narrator
+text: At Taxila Alexander wanted one of the sages to live with him. Their leader, Dandamis, refused: he wanted nothing, he said, and India gave him all he needed. But another, Calanus, joined the army and travelled with it all the way to Persia.
+
+== 326 BC-04-25 10:00 ~
+from: narrator
+image: porus-awaits.jpg | Painting of an Indian king on a war elephant before his army
+caption: Porus waits for Alexander, as a 19th-century artist imagined him.
+text: Alexander marches south-east to the Hydaspes, the river now called the Jhelum. On the far bank, guarding every crossing, is Porus, king of the land between the Jhelum and the Chenab, with his army and his war elephants. Horses panic at the sight and smell of elephants, so Alexander's cavalry cannot land against them.
+
+== 326 BC-04-25 10:01 ~
+from: narrator
+text: It is the start of the monsoon and the snows are melting in the mountains: the river is high, wide and fast. Alexander makes a show of piling up grain, as if he means to wait for winter, when it can be forded. Night after night he marches troops up and down the bank, making noise, until Porus's men stop reacting.
+
+== 326 BC-05-09 18:00 ~
+from: narrator
+text: In secret, Alexander finds a crossing 150 stades, about 27 km, upstream, hidden by a wooded headland and an island. He leaves his general Craterus in the main camp, in full view of Porus, with these orders.
+
+== 326 BC-05-09 18:01 ~
+from: alexander
+src: arr | Book V, ch. 11 (orders to Craterus)
+text: If however Porus should take only a part of his army and march against me, and leave the other part with the elephants in his camp, in that case do thou also remain in thy present position. But if he leads all his elephants with him against me, and a part of the rest of his army is left behind in the camp, then do thou cross the river with all speed. For it is the elephants alone which render it impossible for the horses to land on the other bank. The rest of the army can easily cross.
+original: "If however," said he, "Porus should take only a part of his army and march against me, and leave the other part with the elephants in his camp, in that case do thou also remain in thy present position. But if he leads all his elephants with him against me, and a part of the rest of his army is left behind in the camp, then do thou cross the river with all speed. For it is the elephants alone," said he, "which render it impossible for the horses to land on the other bank. The rest of the army can easily cross."
+
+== 326 BC-05-09 23:00 ~
+from: arrian
+src: arr | Book V, ch. 12
+text: In the night a furious storm of rain occurred, by which his preparations and attempt to cross were rendered still more unobserved, since the noise of the thunder and the storm drowned with its din the clatter of the weapons and the noise which arose from the orders given by the officers.
+
+== 326 BC-05-10 05:00 ~
+from: narrator
+text: At dawn they cross, on boats and on skins stuffed with hay. But they land on a second island, and the storm has swollen the channel beyond it. Arrian says the water came above the infantry's chests, and only the horses' heads showed above the river.
+
+== 326 BC-05-10 05:30 ~
+from: alexander
+src: plu | Life of Alexander, ch. 60
+text: O ye Athenians, will ye believe what dangers I incur to merit your praise?
+
+== 326 BC-05-10 05:31 ~
+from: plutarch
+src: plu | Life of Alexander, ch. 60
+text: This, however, is Onesicritus's story.
+
+== 326 BC-05-10 05:32 ~
+from: narrator
+text: Onesicritus was a Greek who sailed with Alexander and wrote a famously unreliable memoir. Plutarch is warning us.
+
+== 326 BC-05-10 07:00 ~
+from: narrator
+text: Porus sends his son with 2,000 horsemen and 120 chariots, Ptolemy says, to stop the landing. The chariots stick in the wet clay. Arrian says the son and 400 of his horsemen are killed. Porus then leaves a few elephants facing Craterus and marches against Alexander with everything else.
+
+== 326 BC-05-10 08:00 ~
+from: arrian
+src: arr | Book V, ch. 15
+text: He then took all his cavalry to the number of 4,000 men, all his chariots to the number of 300, with 200 of his elephants and 30,000 choice infantry, and marched against Alexander.
+
+== 326 BC-05-10 10:00 ~
+from: narrator
+text: Porus lines up his elephants across the front, like towers in a wall, with infantry between and behind them. Alexander will not charge the elephants head-on. He attacks Porus's cavalry on the wing, while his general Coenus rides round behind them.
+
+== 326 BC-05-10 11:00 ~ *
+from: arrian
+src: arr | Book V, ch. 17
+text: The action was unlike any of the previous contests; for wherever the beasts could wheel round, they rushed forth against the ranks of infantry and demolished the phalanx of the Macedonians, dense as it was.
+
+== 326 BC-05-10 11:01 ~
+from: narrator
+text: The phalanx was the Macedonian infantry formation: a block of men many rows deep, holding spears about six metres long.
+
+== 326 BC-05-10 12:30 ~
+from: arrian
+src: arr | Book V, ch. 17
+text: But when the beasts were tired out, and they were no longer able to charge with any vigour, they began to retire, facing the foe like ships backing water, merely uttering a shrill piping sound.
+
+== 326 BC-05-10 13:00 ~
+from: plutarch
+src: plu | Life of Alexander, ch. 60
+text: This elephant, during the whole battle, gave many singular proofs of sagacity and of particular care of the king, whom as long as he was strong and in a condition to fight, he defended with great courage, repelling those who set upon him.
+
+== 326 BC-05-10 13:30 ~
+from: arrian
+src: arr | Book V, ch. 18
+text: He did not depart as Darius the Great King did, setting an example of flight to his men; but as long as any body of Indians remained compact in the battle, he kept up the struggle.
+original: he did not depart as Darius the Great King did, setting an example of flight to his men; but as long as any body of Indians remained compact in the battle, he kept up the struggle.
+
+== 326 BC-05-10 13:31 ~
+from: narrator
+text: Darius III, the last Persian emperor, twice fled the battlefield from Alexander. Porus, wounded in the right shoulder, fights on until his army is broken.
+
+== 326 BC-05-10 14:00 ~
+from: narrator
+text: Alexander wants him alive. He sends Taxiles to call on Porus to stop. When Porus sees his old enemy, he turns his elephant and nearly kills him with a javelin. Finally Alexander sends Meroës, an old friend of Porus. Exhausted and thirsty, Porus gets down from his elephant, drinks, and asks to be taken to Alexander.
+
+== 326 BC-05-10 15:00 ~
+from: narrator
+image: lebrun-porus.jpg | Painting: the wounded Porus carried before Alexander on horseback
+caption: Alexander and Porus, by Charles Le Brun, 1673.
+text: Alexander rides out to meet him. Porus is said to be enormously tall. Alexander asks him how he would like to be treated.
+
+== 326 BC-05-10 15:01 ~ key
+from: porus
+src: arr | Book V, ch. 19
+text: Treat me, O Alexander, in a kingly way!
+
+== 326 BC-05-10 15:02 ~
+from: alexander
+src: arr | Book V, ch. 19
+text: For my own sake, O Porus, thou shalt be thus treated; but for thy own sake do thou demand what is pleasing to thee!
+
+== 326 BC-05-10 15:03 ~
+from: narrator
+text: Porus answers that everything is included in that. Plutarch's version of his reply is two words: "As a king."
+
+== 326 BC-05-10 15:04 ~ *
+from: arrian
+src: arr | Book V, ch. 19
+text: Alexander, being still more pleased at this remark, not only granted him the rule over his own Indians, but also added another country to that which he had before, of larger extent than the former. Thus he treated the brave man in a kingly way, and from that time found him faithful in all things.
+
+== 326 BC-05-10 15:05 ~
+from: narrator
+text: Arrian puts the dead at about 23,000 Indians and about 310 Macedonians. Greek writers flattered Alexander, and most historians think his own losses were far higher. Two sons of Porus died in the battle.
+
+== 326 BC-05-25 10:00 ~
+from: narrator
+image: coin.jpg | Silver coin: a horseman with a lance attacks two riders on an elephant
+caption: A silver coin struck in Babylon around 322 BC, probably celebrating the battle: a horseman, perhaps Alexander, attacks an elephant carrying two riders.
+text: Alexander founds two cities on the Jhelum: Nicaea, "Victory", on the battlefield, and Bucephala, at the crossing point. Their exact sites, somewhere near today's Jhelum city, Mong or Jalalpur, are still argued over.
+
+== 326 BC-05-25 10:01 ~
+from: narrator
+text: Bucephala is named after Alexander's horse Bucephalas, who had carried him since he was a boy and dies here, of age and exhaustion, at about 30.
+
+== 326 BC-05-25 10:02 ~
+from: arrian
+src: arr | Book V, ch. 19
+text: Let so much honour be paid by me to this Bucephalas for the sake of his master.
+
+== 326 BC-07-25 10:00 ~
+from: narrator
+text: Summer, 326 BC. Alexander pushes east across the Chenab and the Ravi to the Hyphasis, the river Beas, in India today. It has rained for weeks. Beyond the river, he hears, are more kingdoms, more elephants, and then the Ganges. His soldiers, eight years and thousands of kilometres from home, refuse to go on. He calls his officers together.
+
+== 326 BC-07-25 10:30 ~
+from: alexander
+src: arr | Book V, ch. 25
+text: O Macedonians and Grecian allies, seeing that you no longer follow me into dangerous enterprises with a resolution equal to that which formerly animated you, I have collected you together into the same spot, so that I may either persuade you to march forward with me, or may be persuaded by you to return.
+
+== 326 BC-07-25 10:31 ~
+from: alexander
+src: arr | Book V, ch. 26
+text: I, for my part, think, that to a brave man there is no end to labours except the labours themselves, provided they lead to glorious achievements.
+
+== 326 BC-07-25 10:32 ~
+from: alexander
+src: arr | Book V, ch. 26
+text: But, O Macedonians and Grecian allies, stand firm! Glorious are the deeds of those who undergo labour and run the risk of danger; and it is delightful to live a life of valour and to die leaving behind immortal glory.
+
+== 326 BC-07-25 10:33 ~
+from: alexander
+src: arr | Book V, ch. 26
+text: For the land is yours, and you act as its viceroys.
+
+== 326 BC-07-25 10:40 ~
+from: narrator
+image: hyphasis.jpg | Engraving: soldiers kneel and plead before Alexander
+caption: Alexander's troops beg to go home. Engraving by Antonio Tempesta, 1608.
+text: A long silence. Alexander asks again and again for anyone who disagrees to speak. At last Coenus, one of his most senior generals, stands up.
+
+== 326 BC-07-25 10:41 ~
+from: coenus
+src: arr | Book V, ch. 27
+text: O king, I am going to speak on behalf of the bulk of the army.
+original: O king, inasmuch as thou dost not wish to rule Macedonians by compulsion, but sayest thou wilt lead them by persuasion, or yielding to their persuasion wilt not use violence towards them, I am going to make a speech, not on my own behalf and that of my colleagues here present, who are held in greater honour than the other soldiers, and most of us have already carried off the rewards of our labours, and from our pre-eminence are more zealous than the rest to serve thee in all things; but I am going to speak on behalf of the bulk of the army.
+
+== 326 BC-07-25 10:42 ~
+from: coenus
+src: arr | Book V, ch. 27
+text: For thou thyself seest how many Macedonians and Greeks started with thee, and how few of us have been left.
+
+== 326 BC-07-25 10:43 ~ *
+from: coenus
+src: arr | Book V, ch. 27
+text: All those whose parents still survive, feel a great yearning to see them once more; they feel a yearning after their wives and children, and a yearning for their native land itself.
+original: All those whose parents still survive, feel a great yearning to see them once more; they feel a yearning after their wives and children, and a yearning for their native land itself; which it is surely pardonable for them to yearn to see again with the honour and dignity they have acquired from thee
+
+== 326 BC-07-25 10:44 ~
+from: coenus
+src: arr | Book V, ch. 27
+text: Do not lead us now against our will; for thou wilt no longer find us the same men in regard to dangers, since free-will will be wanting to us in the contests. But, rather, if it seem good to thee, return to thy own land, see thy mother.
+
+== 326 BC-07-25 10:45 ~ key
+from: coenus
+src: arr | Book V, ch. 27
+text: Self-control in the midst of success is the noblest of all virtues, O king!
+
+== 326 BC-07-25 10:46 ~
+from: narrator
+text: The officers applaud, and many weep. Alexander, furious, shuts himself in his tent for three days, waiting for them to change their minds. They do not. When the sacrifices for crossing the river come out unfavourable, he announces that the army will turn back.
+
+== 326 BC-07-25 10:47 ~
+from: narrator
+text: Plutarch adds that a boy called Androcottus saw Alexander in the Punjab. This was Chandragupta Maurya, who within a few years would rule almost all of northern India, including the Punjab.
+
+== 326 BC-09-15 10:00 ~
+from: narrator
+text: Back on the Jhelum, Coenus falls ill and dies. Alexander buries him with as much splendour as he can. Porus is made king of all the conquered land between the Jhelum and the Beas.
+
+== 326 BC-11-05 07:00 ~
+from: narrator
+text: November 326 BC. Alexander will not go home the way he came. A fleet of nearly 2,000 boats, by Ptolemy's count, sets off down the Jhelum, with armies marching along both banks, heading for the Indus and the ocean, which no Greek has ever seen from here.
+
+== 325 BC-01-20 09:00 ~
+from: narrator
+text: Winter, 325 BC. The Malli, a fierce independent people near the meeting of the Chenab and the Ravi, refuse to submit. Their main town is traditionally identified with Multan. Alexander storms it, but his men are slow to bring the ladders to the inner citadel.
+
+== 325 BC-01-20 09:30 ~
+from: arrian
+src: arr | Book VI, ch. 9
+text: Alexander, thinking that the men who carried the ladders were too slow, snatched one from a man who was carrying it, placed it against the wall, and began to mount it, crouching under his shield.
+
+== 325 BC-01-20 09:31 ~
+from: narrator
+image: malli.jpg | Drawing: Alexander alone on top of a fortress wall, surrounded by enemies
+caption: The ladder breaks, leaving Alexander and a few companions inside the Malli town. André Castaigne, 1898–99.
+text: Too many guards crowd up behind him and the ladder breaks. Alexander is left standing alone on the wall, a target for every archer. Instead of jumping back down to safety, he jumps down inside.
+
+== 325 BC-01-20 09:35 ~ *
+from: arrian
+src: arr | Book VI, ch. 10
+text: Alexander himself also was wounded with an arrow under the breast through his breastplate into the chest, so that Ptolemy says air was breathed out from the wound together with the blood.
+
+== 325 BC-01-20 09:36 ~
+from: narrator
+text: The arrow has pierced his lung. Peucestas holds the sacred shield from Troy over him until the Macedonians break in. Plutarch says the arrowhead was three fingers broad and four long, stuck in the bone. When it is cut out he faints again.
+
+== 325 BC-01-25 10:00 ~
+from: narrator
+text: In the main camp, word spreads that Alexander is dead. Even a letter from him does not convince the soldiers. So he has himself carried down the river by boat, and as the boat nears the bank he raises his hand. When he mounts a horse, Arrian says, the riverbanks echo with cheering.
+
+== 325 BC-01-25 10:30 ~
+from: narrator
+text: His friends scold him for fighting like a private soldier instead of a general. Then an old Greek soldier from Boeotia speaks up, in his country accent.
+
+== 325 BC-01-25 10:31 ~
+from: boeotian
+src: arr | Book VI, ch. 13 (from the memoir of Nearchus)
+text: O Alexander, it is the part of heroes to perform great deeds!
+
+== 325 BC-04-15 10:00 ~
+from: narrator
+text: Spring, 325 BC: Sindh. The fleet sails down the Indus. A local ruler the Greeks call Sabbas, or Sambus, rebels, urged on by philosophers. Alexander captures ten of them and sets them a test: each must answer a hard question, and whoever answers worst will die first. The eldest is to judge.
+
+== 325 BC-04-15 10:01 ~
+from: sages
+src: plu | Life of Alexander, ch. 64 (asked: which are more numerous, the dead or the living?)
+text: The living, because those who are dead are not at all.
+
+== 325 BC-04-15 10:02 ~
+from: sages
+src: plu | Life of Alexander, ch. 64 (asked: which is the cunningest of beasts?)
+text: That which men have not yet found out.
+original: "That," said he, "which men have not yet found out."
+
+== 325 BC-04-15 10:03 ~
+from: sages
+src: plu | Life of Alexander, ch. 64 (asked: why did you persuade Sabbas to revolt?)
+text: No other than that he should either live or die nobly.
+original: "No other," said he, "than that he should either live or die nobly."
+
+== 325 BC-04-15 10:04 ~
+from: sages
+src: plu | Life of Alexander, ch. 64 (asked: which is eldest, night or day?)
+text: Day was eldest, by one day at least.
+
+== 325 BC-04-15 10:05 ~
+from: sages
+src: plu | Life of Alexander, ch. 64 (asked: how can a man become a god?)
+text: By doing that which was impossible for men to do.
+
+== 325 BC-04-15 10:06 ~
+from: sages
+src: plu | Life of Alexander, ch. 64 (asked: how long is it decent for a man to live?)
+text: Till death appeared more desirable than life.
+
+== 325 BC-04-15 10:07 ~
+from: narrator
+text: Alexander orders the judge to give his verdict.
+
+== 325 BC-04-15 10:08 ~
+from: sages
+src: plu | Life of Alexander, ch. 64 (the judge)
+text: All that I can determine is, that they have every one answered worse than another.
+original: "All that I can determine," said he, "is, that they have every one answered worse than another."
+
+== 325 BC-04-15 10:09 ~
+from: alexander
+src: plu | Life of Alexander, ch. 64
+text: Nay, then you shall die first, for giving such a sentence.
+original: "Nay," said the king, "then you shall die first, for giving such a sentence."
+
+== 325 BC-04-15 10:10 ~ *
+from: sages
+src: plu | Life of Alexander, ch. 64
+text: Not so, O king, unless you said falsely that he should die first who made the worst answer.
+
+== 325 BC-04-15 10:11 ~
+from: plutarch
+src: plu | Life of Alexander, ch. 64
+text: In conclusion he gave them presents and dismissed them.
+
+== 325 BC-07-20 10:00 ~
+from: narrator
+text: Summer, 325 BC. The fleet reaches Patala, near the head of the Indus delta, somewhere in the region of today's Hyderabad or Thatta. Sailing on towards the sea, the Greeks meet something they have never seen in the Mediterranean: a strong tide.
+
+== 325 BC-07-25 10:00 ~
+from: arrian
+src: arr | Book VI, ch. 19
+text: While their vessels were moored here, the phenomenon of the ebb and flow of the tide in the great sea occurred, so that their ships were left upon dry ground. This caused Alexander and his companions no small alarm, inasmuch as they were previously quite unacquainted with it.
+
+== 325 BC-07-28 10:00 ~
+from: narrator
+text: Alexander sails out of the mouth of the Indus into the Arabian Sea. He sacrifices bulls to the sea god Poseidon and throws golden cups into the waves, praying for the fleet he will send along the coast to the Persian Gulf under his admiral Nearchus.
+
+== 325 BC-09-15 10:00 ~
+from: narrator
+image: gedrosia.jpg | Drawing: soldiers and animals struggling across sand dunes
+caption: The army crosses the Gedrosian desert. André Castaigne, 1898–99.
+text: Autumn, 325 BC. Alexander leads the army home by land, through the Gedrosian desert, the Makran coast of today's Balochistan. It is a catastrophe. Over the 60 days it takes to reach Pura, the main town of Gedrosia, thousands die of heat and thirst, along with most of the animals and camp followers.
+
+== 325 BC-09-20 12:00 ~
+from: narrator
+text: Arrian tells one story from that march. Alexander, as thirsty as anyone, is walking at the head of the army. A few soldiers find a trickle of water, collect it in a helmet, and bring it to him.
+
+== 325 BC-09-20 12:01 ~ *
+from: arrian
+src: arr | Book VI, ch. 26
+text: He took it, and commending the men who brought it, immediately poured it upon the ground in the sight of all. As a result of this action, the entire army was re-invigorated to so great a degree that any one would have imagined that the water poured away by Alexander had furnished a draught to every man.
+
+== 325 BC-10-30 10:00 ~
+from: narrator
+text: The survivors struggle on into Persia. Calanus, the sage from Taxila, falls ill there in 324 BC. Rather than live as an invalid, he chooses to die on a funeral pyre in front of the whole army, singing in his own language, while the trumpets sound and the elephants trumpet in his honour.
+
+== 325 BC-10-30 10:01 ~
+from: arrian
+src: arr | Book VII, ch. 1
+text: I verily believe that if he had found no one else to strive with, he would have striven with himself.

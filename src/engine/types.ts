@@ -7,12 +7,14 @@ export type Tone = "tragic" | "tense" | "triumphant" | "quiet";
  * local times in the FIRST clock. Other clocks are derived:
  * - offsetMinutes: same instant, shown in another zone (e.g. Cape Race = ship - 110)
  * - elapsedFrom: an elapsed-time clock (e.g. Apollo GET) counted from this naive time in the first clock
+ * - dateOnly: show dates, never times (for eras where the records give only days or seasons)
  */
 export interface Clock {
   id: string;
   label: string;
   offsetMinutes?: number;
   elapsedFrom?: string;
+  dateOnly?: boolean;
 }
 
 export interface Member {

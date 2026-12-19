@@ -73,5 +73,20 @@
       "from": "Jinnah",
       "text": "You are free; you are free to go to your temples, you are free to go to your Mosques or to any other places of worship in this State of Pakistan. You may belong to any religion or caste or creed—that has nothing to do with the business of the State."
     }
+  },
+  {
+    "slug": "alexander-porus",
+    "title": "Alexander vs Porus",
+    "subtitle": "327–325 BC: Alexander the Great fights his way through what is now Pakistan, from the rock of Aornos in Swat to the Jhelum, where King Porus stands against him, then down the Indus to the sea and across the Makran desert. In the words of the ancient historians.",
+    "dateLabel": "327–325 BC",
+    "tone": "tense",
+    "memberCount": 8,
+    "messageCount": 92,
+    "historySpanMinutes": 1314781,
+    "iconSrc": "/media/porus/coin.jpg",
+    "preview": {
+      "from": "Porus",
+      "text": "Treat me, O Alexander, in a kingly way!"
+    }
   }
 ]

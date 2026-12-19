@@ -71,9 +71,12 @@ export function compileStory(slug: string): HistoryEvent & { order?: number } {
 
   for (const b of blocks) {
     const at = `${slug}/story.txt:${b.line}`;
-    const hm = b.header.match(/^(\d{4}-\d{2}-\d{2})[ T](\d{1,2}:\d{2}(?::\d{2})?)\s*(.*)$/);
-    if (!hm) throw new StoryError(`${at}: header must be "== YYYY-MM-DD HH:MM[:SS] [~] [*] [key]"`);
-    const [, date, time, flagStr] = hm;
+    // Dates BC are written "326 BC-05-01" and stored as ISO expanded years (326 BC = astronomical -325).
+    const hm = b.header.match(/^(\d{4}|\d{1,4} BC)(-\d{2}-\d{2})[ T](\d{1,2}:\d{2}(?::\d{2})?)\s*(.*)$/);
+    if (!hm) throw new StoryError(`${at}: header must be "== YYYY-MM-DD HH:MM[:SS] [~] [*] [key]" (or "326 BC-MM-DD ...")`);
+    const [, year, monthDay, time, flagStr] = hm;
+    const bc = year.endsWith(" BC");
+    const date = bc ? `-${String(parseInt(year) - 1).padStart(6, "0")}${monthDay}` : year + monthDay;
     const flags = flagStr.split(/\s+/).filter(Boolean);
     for (const f of flags) if (!["~", "*", "key"].includes(f)) throw new StoryError(`${at}: unknown flag "${f}"`);
     const [h, mi, s = "00"] = time.split(":");
@@ -98,7 +101,8 @@ export function compileStory(slug: string): HistoryEvent & { order?: number } {
       source = { title: r.title, ref, url: r.url };
     }
 
-    const base = `${t.slice(0, 16).replace(/[-:T]/g, "")}-${from}`;
+    const stamp = bc ? `bc${parseInt(year)}${monthDay}T${t.slice(-8, -3)}` : t.slice(0, 16);
+    const base = `${stamp.replace(/[-:T]/g, "")}-${from}`;
     let id = base;
     for (let n = 2; ids.has(id); n++) id = `${base}-${n}`;
     ids.add(id);

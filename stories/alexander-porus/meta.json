@@ -1,0 +1,165 @@
+{
+ "order": 5,
+ "slug": "alexander-porus",
+ "mediaDir": "porus",
+ "title": "Alexander vs Porus",
+ "subtitle": "327–325 BC: Alexander the Great fights his way through what is now Pakistan, from the rock of Aornos in Swat to the Jhelum, where King Porus stands against him, then down the Indus to the sea and across the Makran desert. In the words of the ancient historians.",
+ "dateLabel": "327–325 BC",
+ "tone": "tense",
+ "icon": "coin.jpg | Silver coin of about 322 BC showing a horseman attacking an elephant and its riders",
+ "clocks": [
+  {
+   "id": "local",
+   "label": "Date (approximate)",
+   "dateOnly": true
+  }
+ ],
+ "povLabel": "You're following the campaign as it crosses the land that is now Pakistan. Every date is approximate: the ancient writers give seasons, not days.",
+ "viewer": {
+  "name": "A traveller on the Indus",
+  "detail": "Following Alexander's army, 327–325 BC"
+ },
+ "members": [
+  {
+   "id": "alexander",
+   "name": "Alexander the Great",
+   "short": "Alexander",
+   "role": "King of Macedon · aged 28–31",
+   "initials": "AL",
+   "avatar": "alexander-avatar.jpg | Alexander, from the Alexander Mosaic at Pompeii",
+   "about": "Alexander III of Macedon became king at 20 in 336 BC and in eight years conquered the Persian Empire, the largest state in the world. In 327 BC he crossed the Hindu Kush into the Indus lands, which Persia had once claimed as its province of Hindush.",
+   "facts": [
+    [
+     "Born",
+     "356 BC, Pella, Macedonia"
+    ],
+    [
+     "Died",
+     "June 323 BC, Babylon, aged 32"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Alexander the Great, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+   }
+  },
+  {
+   "id": "porus",
+   "name": "Porus",
+   "short": "Porus",
+   "role": "King of the land between the Jhelum and the Chenab",
+   "initials": "PO",
+   "about": "Porus ruled the rich country between the Hydaspes (Jhelum) and Acesines (Chenab) rivers in today's Punjab. 'Porus' is the Greek form of his name; it probably comes from Paurava, the royal line of the Puru clan. No Indian record of him survives: everything we know comes from Greek and Roman writers.",
+   "facts": [
+    [
+     "Battle",
+     "Hydaspes, spring 326 BC"
+    ],
+    [
+     "Died",
+     "about 317 BC"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Porus, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Porus"
+   }
+  },
+  {
+   "id": "taxiles",
+   "name": "Taxiles",
+   "short": "Taxiles",
+   "role": "King of Taxila",
+   "initials": "TX",
+   "about": "The ruler of Taxila, near today's Islamabad. The Greeks called him Taxiles after his city; Indian tradition names him Ambhi. He was an old enemy of Porus and welcomed Alexander as an ally.",
+   "aboutSource": {
+    "title": "Ambhi, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ambhi"
+   }
+  },
+  {
+   "id": "coenus",
+   "name": "Coenus",
+   "short": "Coenus",
+   "role": "Macedonian general",
+   "initials": "CO",
+   "about": "Coenus, son of Polemocrates, one of Alexander's most trusted generals. He led a cavalry division at the Hydaspes and spoke for the exhausted army at the river Hyphasis.",
+   "aboutSource": {
+    "title": "Coenus, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Coenus"
+   }
+  },
+  {
+   "id": "sages",
+   "name": "The Indian sages",
+   "short": "Sages",
+   "role": "Philosophers the Greeks called gymnosophists, 'naked wise men'",
+   "initials": "IS",
+   "about": "Ascetic philosophers who lived without clothes or possessions. Several met Alexander; one, Calanus, travelled with his army.",
+   "aboutSource": {
+    "title": "Gymnosophists, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gymnosophists"
+   }
+  },
+  {
+   "id": "boeotian",
+   "name": "An old Boeotian soldier",
+   "short": "Boeotian",
+   "role": "From Boeotia in Greece; his name is not recorded",
+   "initials": "BO"
+  },
+  {
+   "id": "arrian",
+   "name": "Arrian",
+   "short": "Arrian",
+   "role": "Historian · commenting from about AD 130",
+   "initials": "AR",
+   "about": "Lucius Flavius Arrianus, a Greek writer and Roman governor, wrote the Anabasis of Alexander about 450 years after these events. He worked mainly from the lost memoirs of two men who were there: Ptolemy, Alexander's general and later king of Egypt, and Aristobulus, an engineer on the campaign.",
+   "aboutSource": {
+    "title": "Arrian, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Arrian"
+   }
+  },
+  {
+   "id": "plutarch",
+   "name": "Plutarch",
+   "short": "Plutarch",
+   "role": "Biographer · commenting from about AD 100",
+   "initials": "PL",
+   "about": "Plutarch of Chaeronea wrote his Life of Alexander about 400 years after these events, using sources now lost, including letters he believed Alexander wrote himself.",
+   "aboutSource": {
+    "title": "Plutarch, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Plutarch"
+   }
+  }
+ ],
+ "whatHappenedNext": "Alexander reached Babylon, and died there in June 323 BC, aged 32, without ever returning to India. His governors in the Indus lands lasted only a few years. Porus was murdered by one of Alexander's officers, Eudemus, in about 317 BC. By then a young Indian ruler, Chandragupta Maurya, who according to Plutarch had seen Alexander as a boy, was taking over the Punjab and Taxila. In about 303 BC Alexander's general Seleucus gave up the lands west of the Indus to Chandragupta in exchange for 500 war elephants. Taxila became one of the great centres of learning of the ancient world, and its ruins near Islamabad are now a UNESCO World Heritage Site. 'Sikandar', the Persian form of Alexander's name, is still a common name in Pakistan.",
+ "sources": [
+  {
+   "title": "Arrian, The Anabasis of Alexander, translated by E. J. Chinnock (1893)",
+   "ref": "Books IV–VII",
+   "url": "https://www.gutenberg.org/ebooks/46976"
+  },
+  {
+   "title": "Plutarch, Life of Alexander, in Lives, Dryden translation revised by A. H. Clough",
+   "ref": "Chapters 59–66",
+   "url": "https://www.gutenberg.org/ebooks/674"
+  },
+  {
+   "title": "Images: Wikimedia Commons",
+   "ref": "Credited on each image",
+   "url": "https://commons.wikimedia.org/wiki/Category:Battle_of_the_Hydaspes"
+  }
+ ],
+ "refs": {
+  "arr": {
+   "title": "Arrian, The Anabasis of Alexander, tr. E. J. Chinnock (1893), Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/46976"
+  },
+  "plu": {
+   "title": "Plutarch, Life of Alexander, tr. Dryden, rev. Clough, Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/674"
+  }
+ },
+ "suggestedQuestions": []
+}

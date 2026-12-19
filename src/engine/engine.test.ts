@@ -81,3 +81,21 @@ describe("validateEvent", () => {
     expect(errs).toMatch(/emojis/);
   });
 });
+
+describe("dates BC", () => {
+  it("formats and groups expanded ISO years", async () => {
+    const { formatDate, dayKey } = await import("./clocks");
+    expect(formatDate("-000325-05-01T12:00:00", { id: "x", label: "x" })).toBe("1 May 326 BC");
+    expect(dayKey("-000325-05-01T12:00:00")).not.toBe(dayKey("-000325-05-02T12:00:00"));
+  });
+});
+
+describe("date-only clocks", () => {
+  it("shows dates instead of times", async () => {
+    const { formatOnClock } = await import("./clocks");
+    const { toMs } = await import("./timeline");
+    const c = { id: "x", label: "x", dateOnly: true };
+    expect(formatOnClock(toMs("-000325-05-10T15:00:00"), c)).toBe("10 May");
+    expect(formatOnClock(toMs("-000325-05-10T15:00:00"), c, true)).toBe("10 May 326 BC");
+  });
+});

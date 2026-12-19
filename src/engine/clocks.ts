@@ -12,6 +12,8 @@ export function formatOnClock(ms: number, clock: Clock, withSeconds = false): st
     return `${pad(Math.floor(s / 3600), 3)}:${pad(Math.floor(s / 60) % 60)}:${pad(s % 60)}`;
   }
   const d = new Date(ms + (clock.offsetMinutes ?? 0) * 60_000);
+  // Date-only clocks: short "10 May" in bubbles, the full date where detail is asked for (header, source sheet).
+  if (clock.dateOnly) return withSeconds ? dateLabel(d) : `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`;
   const h = d.getUTCHours();
   const hh = h % 12 === 0 ? 12 : h % 12;
   return `${hh}:${pad(d.getUTCMinutes())}${withSeconds ? ":" + pad(d.getUTCSeconds()) : ""} ${h < 12 ? "am" : "pm"}`;
@@ -22,10 +24,16 @@ export function formatTime(t: string, clock: Clock, approx = false, withSeconds 
 }
 
 export function formatDate(t: string, clock?: Clock): string {
-  const d = new Date(toMs(t) + (clock?.offsetMinutes ?? 0) * 60_000);
-  return `${DAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+  return dateLabel(new Date(toMs(t) + (clock?.offsetMinutes ?? 0) * 60_000));
+}
+
+function dateLabel(d: Date): string {
+  const y = d.getUTCFullYear();
+  // Before AD 1 the weekday means nothing; astronomical year 0 is 1 BC.
+  if (y <= 0) return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${1 - y} BC`;
+  return `${DAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${y}`;
 }
 
 export function dayKey(t: string): string {
-  return t.slice(0, 10);
+  return t.split("T")[0];
 }
