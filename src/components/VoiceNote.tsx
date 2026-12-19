@@ -12,8 +12,9 @@ export function VoiceNote({ media, member, colorIndex }: { media: Media; member?
   const [playing, setPlaying] = useState(false);
   const [time, setTime] = useState(0);
   const [rate, setRate] = useState(1);
-  const duration = media.durationSec ?? 0;
-  const progress = duration ? time / duration : 0;
+  // Trust the file's real length once it loads; the JSON value is only a first guess.
+  const [duration, setDuration] = useState(media.durationSec ?? 0);
+  const progress = duration ? Math.min(1, Math.max(0, time / duration)) : 0;
 
   const stop = (e: React.SyntheticEvent) => e.stopPropagation(); // keep taps off the source sheet
 
@@ -30,7 +31,8 @@ export function VoiceNote({ media, member, colorIndex }: { media: Media; member?
     const a = ref.current;
     if (!a || !duration) return;
     const box = e.currentTarget.getBoundingClientRect();
-    a.currentTime = ((e.clientX - box.left) / box.width) * duration;
+    const f = Math.min(1, Math.max(0, (e.clientX - box.left) / box.width));
+    a.currentTime = f * duration;
     setTime(a.currentTime);
   };
 
@@ -55,7 +57,7 @@ export function VoiceNote({ media, member, colorIndex }: { media: Media; member?
           {BARS.map((h, i) => (
             <span key={i} style={{ height: h + 2 }} className={i / BARS.length < progress ? "on" : ""} />
           ))}
-          <span className="voice-knob" style={{ left: `${progress * 100}%` }} />
+          <span className="voice-knob" style={{ left: `calc(${progress} * (100% - 12px))` }} />
         </span>
         <span className="voice-time">{fmt(playing || time ? time : duration)}</span>
       </span>
@@ -74,6 +76,7 @@ export function VoiceNote({ media, member, colorIndex }: { media: Media; member?
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
         onEnded={() => { setPlaying(false); setTime(0); }}
+        onLoadedMetadata={(e) => Number.isFinite(e.currentTarget.duration) && setDuration(e.currentTarget.duration)}
         onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
       />
     </span>
