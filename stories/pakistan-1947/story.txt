@@ -1,4 +1,4 @@
-# The Night Pakistan Was Born, April 1947 – January 1948. Format: docs/STORY_FORMAT.md
+# The Birth of Pakistan, April 1947 – January 1948. Format: docs/STORY_FORMAT.md
 # Jinnah: Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (src gives the item number and the newspaper).
 # Gandhi, Nehru, Patel, Liaquat, Mountbatten: The Transfer of Power vols XI and XII (letters, broadcasts, Mountbatten's records and weekly reports). Words quoted inside Mountbatten's reports are marked as such in src.
 # Nehru, 14 August: Constituent Assembly debates. The midnight radio announcement is described by the narrator only.
