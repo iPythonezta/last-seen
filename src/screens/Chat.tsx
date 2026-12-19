@@ -13,8 +13,10 @@ import { Lightbox } from "../components/Lightbox";
 import { GroupInfo } from "../components/GroupInfo";
 import { ModeSheet, modeLabel } from "../components/ModeSheet";
 import { EndCard } from "./EndCard";
+import { ThemeToggle } from "../components/ThemeToggle";
 
-const SPEEDS = [1, 2, 4];
+// Cycle order when tapping the speed button.
+const SPEEDS = [1, 2, 4, 0.5];
 
 function initialMode(): Mode {
   const m = new URLSearchParams(location.search).get("mode");
@@ -151,7 +153,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   return (
     <div className={`chat tone-${event.tone}`}>
       <header className="chat-head">
-        <button type="button" className="icon-btn" onClick={() => navigate("/")} aria-label="Back to chats">
+        <button type="button" className="icon-btn chat-back" onClick={() => navigate("/")} aria-label="Back to chats">
           <svg viewBox="0 0 24 24" width="24" height="24"><path d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z" fill="currentColor" /></svg>
         </button>
         <button type="button" className="chat-id" onClick={() => setInfo(true)} aria-label="Group info">
@@ -176,6 +178,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
             )}
           </button>
         )}
+        <ThemeToggle />
         <button type="button" className="icon-btn" onClick={() => setInfo(true)} aria-label="Group info and sources">
           <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="5" r="2" fill="currentColor" /><circle cx="12" cy="12" r="2" fill="currentColor" /><circle cx="12" cy="19" r="2" fill="currentColor" /></svg>
         </button>
