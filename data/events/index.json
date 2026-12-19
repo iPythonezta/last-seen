@@ -15,6 +15,21 @@
     }
   },
   {
+    "slug": "mohenjo-daro",
+    "title": "Finding Mohenjo-daro",
+    "subtitle": "How a forgotten civilisation was found under the plains of Punjab and Sindh: from a deserter's notes in 1829 to the 1924 announcement that stunned the world, in the explorers' and archaeologists' own words.",
+    "dateLabel": "1829 – 1931",
+    "tone": "triumphant",
+    "memberCount": 9,
+    "messageCount": 82,
+    "historySpanMinutes": 53503381,
+    "iconSrc": "/media/mohenjo/group.jpg",
+    "preview": {
+      "from": "Marshall",
+      "text": "That the finds from the two sites belonged to the same stage of culture and approximately to the same age, and that they were totally distinct from anything previously known to us in India was at once evident."
+    }
+  },
+  {
     "slug": "muslim-league-1906",
     "title": "All-India Muslim League",
     "subtitle": "1905 to 1932: Bengal split in two, 35 Muslim leaders at the Viceroy's summer palace, Naoroji's call for Swaraj, a new party founded in a Dacca garden, and the long fight over separate electorates. In the words of the people there.",
@@ -27,6 +42,21 @@
     "preview": {
       "from": "Minto",
       "text": "I am entirely in accord with you; please do not misunderstand me. I make no attempt to indicate by what means the representation of communities can be obtained, but I am as firmly convinced as I believe you to be that any electoral representation in India would be doomed to mischievous failure which aimed at granting a personal enfranchisement regardless of the beliefs and traditions of the communities composing the population of this continent."
+    }
+  },
+  {
+    "slug": "hitler-stalin-pact",
+    "title": "Hitler & Stalin: The Pact",
+    "subtitle": "1939 to 1941: two dictators who swore to destroy each other make a deal, carve up Poland on a secret map, toast each other's health, and promise never to betray their partner. Read their own telegrams, captured from the German Foreign Office in 1945.",
+    "dateLabel": "1939 – 1941",
+    "tone": "tense",
+    "memberCount": 9,
+    "messageCount": 140,
+    "historySpanMinutes": 26483700,
+    "iconSrc": "/media/pact1939/group.jpg",
+    "preview": {
+      "from": "Hitler",
+      "text": "Herr Stalin, Moscow. 1) I sincerely welcome the signing of the new German-Soviet Commercial Agreement as the first step in the reordering of German-Soviet relations."
     }
   },
   {
@@ -75,21 +105,6 @@
     }
   },
   {
-    "slug": "hitler-stalin-pact",
-    "title": "Hitler & Stalin: The Pact",
-    "subtitle": "1939 to 1941: two dictators who swore to destroy each other make a deal, carve up Poland on a secret map, toast each other's health, and promise never to betray their partner. Read their own telegrams, captured from the German Foreign Office in 1945.",
-    "dateLabel": "1939 – 1941",
-    "tone": "tense",
-    "memberCount": 9,
-    "messageCount": 140,
-    "historySpanMinutes": 26483700,
-    "iconSrc": "/media/pact1939/group.jpg",
-    "preview": {
-      "from": "Hitler",
-      "text": "Herr Stalin, Moscow. 1) I sincerely welcome the signing of the new German-Soviet Commercial Agreement as the first step in the reordering of German-Soviet relations."
-    }
-  },
-  {
     "slug": "wright-1903",
     "title": "The Wright Brothers",
     "subtitle": "From a letter to the Smithsonian in 1899 to the first flights, the failures, the doubters and world fame, in the brothers' own letters and diaries.",
@@ -102,21 +117,6 @@
     "preview": {
       "from": "Wilbur",
       "text": "It is my belief that flight is possible and while I am taking up the investigation for pleasure rather than profit, I think there is a slight possibility of achieving fame and fortune from it."
-    }
-  },
-  {
-    "slug": "mohenjo-daro",
-    "title": "Finding Mohenjo-daro",
-    "subtitle": "How a forgotten civilisation was found under the plains of Punjab and Sindh: from a deserter's notes in 1829 to the 1924 announcement that stunned the world, in the explorers' and archaeologists' own words.",
-    "dateLabel": "1829 – 1931",
-    "tone": "triumphant",
-    "memberCount": 9,
-    "messageCount": 82,
-    "historySpanMinutes": 53503381,
-    "iconSrc": "/media/mohenjo/group.jpg",
-    "preview": {
-      "from": "Marshall",
-      "text": "That the finds from the two sites belonged to the same stage of culture and approximately to the same age, and that they were totally distinct from anything previously known to us in India was at once evident."
     }
   }
 ]
