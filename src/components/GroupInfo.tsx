@@ -20,6 +20,7 @@ export function GroupInfo({
         <ul className="gi-members">
           {event.viewer && (
             <li>
+              <button type="button" className="gi-member" onClick={() => onProfile("__you")}>
               {event.viewer.avatar ? (
                 <img className="avatar" src={event.viewer.avatar.src} alt="" width={42} height={42} />
               ) : (
@@ -29,6 +30,7 @@ export function GroupInfo({
                 <strong>You <em className="gi-you">· reading as {event.viewer.name}</em></strong>
                 <small>{event.viewer.detail}</small>
               </span>
+              </button>
             </li>
           )}
           {event.members.map((m) => (

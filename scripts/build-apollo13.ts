@@ -341,6 +341,7 @@ const event: HistoryEvent & { order: number } = {
   viewer: {
     name: "Mission Control",
     detail: "Houston · CAPCOM desk",
+    member: "houston",
     avatar: media("houston-avatar.jpg", "Mission Control in Houston"),
   },
   clocks: [

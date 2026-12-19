@@ -17,6 +17,9 @@ import { ThemeToggle } from "../components/ThemeToggle";
 import { clearProgress, getProgress, saveProgress } from "../lib/progress";
 import { ContactInfo } from "../components/ContactInfo";
 
+/** Profile key for the reader's own profile. */
+const YOU = "__you";
+
 // Cycle order when tapping the speed button.
 const SPEEDS = [1, 2, 4, 0.5];
 
@@ -70,6 +73,14 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   const members = useMemo(() => new Map(event.members.map((m) => [m.id, m])), [event]);
   const colorOf = useCallback((id: string) => Math.max(0, event.members.findIndex((m) => m.id === id)) % 6, [event]);
   const pov = useMemo(() => new Set(event.pov ?? []), [event]);
+  // The reader's own profile: the member they read as, or one built from the viewer if none is linked.
+  const youMember = useMemo(() => {
+    const v = event.viewer;
+    if (!v) return undefined;
+    const id = v.member ?? (event.pov?.length === 1 ? event.pov[0] : undefined);
+    const linked = id ? event.members.find((m) => m.id === id) : undefined;
+    return { ...(linked ?? { id: "you", name: v.name }), name: v.name, role: v.detail, avatar: v.avatar ?? linked?.avatar };
+  }, [event]);
   const primary = event.clocks[0];
   const tragic = event.tone === "tragic";
 
@@ -241,7 +252,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
           </div>
           {event.viewer && (
             <div className="system-row">
-              <button type="button" className="viewer-pill" onClick={() => setInfo(true)}>
+              <button type="button" className="viewer-pill" onClick={() => setProfile(YOU)} aria-label={`Your profile: reading as ${event.viewer.name}`}>
                 {event.viewer.avatar && <img src={event.viewer.avatar.src} alt="" width={20} height={20} />}
                 <span>You're reading as <strong>{event.viewer.name}</strong>. Their messages appear on the right, as sent.</span>
               </button>
@@ -333,7 +344,22 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
 
       {modeMenu && <ModeSheet mode={mode} onPick={setMode} onClose={() => setModeMenu(false)} />}
       {info && <GroupInfo event={event} colorOf={colorOf} onClose={() => setInfo(false)} onProfile={(id) => { setInfo(false); setProfile(id); }} />}
-      {profile && members.get(profile) && (
+      {profile === YOU && youMember && event.viewer && (
+        <ContactInfo
+          member={youMember}
+          colorIndex={colorOf(youMember.id)}
+          messageCount={event.messages.filter((m) => pov.has(m.from)).length}
+          sentByViewer
+          you={{
+            name: event.viewer.name,
+            detail: event.viewer.detail,
+            povMembers: event.members.filter((m) => pov.has(m.id)),
+            onMember: setProfile,
+          }}
+          onClose={() => setProfile(null)}
+        />
+      )}
+      {profile && profile !== YOU && members.get(profile) && (
         <ContactInfo
           member={members.get(profile)!}
           colorIndex={colorOf(profile)}

@@ -22,6 +22,7 @@
   "viewer": {
     "name": "Mission Control",
     "detail": "Houston · CAPCOM desk",
+    "member": "houston",
     "avatar": {
       "src": "/media/apollo13/houston-avatar.jpg",
       "alt": "Mission Control in Houston",

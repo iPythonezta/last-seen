@@ -109,7 +109,11 @@ export interface HistoryEvent {
   /** One line explaining the point of view, e.g. "Mission Control's side of the radio". */
   povLabel?: string;
   /** Who the reader is "logged in as": the side whose messages appear as sent. */
-  viewer?: { name: string; detail: string; avatar?: Media };
+  /**
+   * Who the reader is "logged in as". `member` links to the member whose profile is "yours";
+   * it defaults to the only pov member when there is exactly one.
+   */
+  viewer?: { name: string; detail: string; avatar?: Media; member?: string };
 }
 
 /** Library card data, generated into data/events/index.json by the validator. */
