@@ -14,6 +14,8 @@ interface Props {
   first: boolean;
   /** For sent messages: someone else has replied since (blue ticks). */
   read: boolean;
+  /** Show our plain-English rewording under the quote (reader preference). */
+  showPlain: boolean;
   onOpen: (m: Message) => void;
   onImage: (m: Message) => void;
   /** Open the sender's profile. */
@@ -37,7 +39,8 @@ function Meta({ msg, clock, mine, read, overlay = false }: { msg: Message; clock
   );
 }
 
-export function Bubble({ msg, member, colorIndex, clock, mine, first, read, onOpen, onImage, onProfile }: Props) {
+export function Bubble({ msg, member, colorIndex, clock, mine, first, read, showPlain, onOpen, onImage, onProfile }: Props) {
+  const plain = showPlain ? msg.plain : undefined;
   if (msg.type === "note") {
     // A log line describing what happened, in the record's own words.
     return (
@@ -94,7 +97,7 @@ export function Bubble({ msg, member, colorIndex, clock, mine, first, read, onOp
         className={`bubble bubble-${side}${first ? " has-tail" : ""}${isImage ? " bubble-image" : ""}${isAudio ? " bubble-audio" : ""}`}
         onClick={() => (isImage ? onImage(msg) : onOpen(msg))}
         onKeyDown={(e) => e.key === "Enter" && (isImage ? onImage(msg) : onOpen(msg))}
-        aria-label={`${member?.name ?? ""}: ${msg.text ?? msg.media?.alt ?? ""}.${msg.plain ? ` In plain English: ${msg.plain}.` : ""} Tap for source.`}
+        aria-label={`${member?.name ?? ""}: ${msg.text ?? msg.media?.alt ?? ""}.${plain ? ` In plain English: ${plain}.` : ""} Tap for source.`}
       >
         {first && !mine && (
           <span className={`sender ${nameColor}`}>
@@ -121,13 +124,13 @@ export function Bubble({ msg, member, colorIndex, clock, mine, first, read, onOp
           <span className={`text${isAudio ? " transcript" : ""}`}>
             {isAudio && <span className="transcript-label">Transcript · </span>}
             {msg.text}
-            {!msg.plain && <span className="meta-spacer" aria-hidden />}
+            {!plain && <span className="meta-spacer" aria-hidden />}
           </span>
         )}
-        {msg.plain && (
+        {plain && (
           <span className="plain">
             <span className="plain-label">In plain English (our words)</span>
-            {msg.plain}
+            {plain}
             <span className="meta-spacer" aria-hidden />
           </span>
         )}

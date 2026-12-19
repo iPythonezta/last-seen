@@ -7,6 +7,7 @@ import { dayKey, formatDate, formatOnClock, formatTime } from "../engine/clocks"
 import { loadEvent } from "../lib/events";
 import { navigate } from "../lib/router";
 import { pop, setSoundOn, soundOn } from "../lib/sound";
+import { PLAIN_WHY, plainOn, setPlainOn } from "../lib/plain";
 import { Bubble, TypingBubble } from "../components/Bubble";
 import { SourceSheet } from "../components/SourceSheet";
 import { Lightbox } from "../components/Lightbox";
@@ -69,6 +70,9 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   const [info, setInfo] = useState(false);
   const [modeMenu, setModeMenu] = useState(false);
   const [sound, setSound] = useState(soundOn);
+  const hasPlain = useMemo(() => event.messages.some((m) => m.plain), [event]);
+  const [plain, setPlainState] = useState(plainOn);
+  const setPlain = (on: boolean) => { setPlainOn(on); setPlainState(on); };
 
   const members = useMemo(() => new Map(event.members.map((m) => [m.id, m])), [event]);
   const colorOf = useCallback((id: string) => Math.max(0, event.members.findIndex((m) => m.id === id)) % 6, [event]);
@@ -250,6 +254,16 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
               Every message here comes from the original record. Tap any message to see its source. Context comes only from the Narrator.
             </div>
           </div>
+          {hasPlain && (
+            <div className="system-row">
+              <div className="plain-notice">
+                <p><strong>Plain English</strong> {PLAIN_WHY}</p>
+                <button type="button" className="plain-switch" aria-pressed={plain} onClick={() => setPlain(!plain)}>
+                  {plain ? "Hide our wording" : "Show our wording"}
+                </button>
+              </div>
+            </div>
+          )}
           {event.viewer && (
             <div className="system-row">
               <button type="button" className="viewer-pill" onClick={() => setProfile(YOU)} aria-label={`Your profile: reading as ${event.viewer.name}`}>
@@ -276,6 +290,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
                   mine={mine}
                   first={first}
                   read={read}
+                  showPlain={plain}
                   onOpen={setSheet}
                   onImage={setPhoto}
                   onProfile={setProfile}
@@ -343,7 +358,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
       </footer>
 
       {modeMenu && <ModeSheet mode={mode} onPick={setMode} onClose={() => setModeMenu(false)} />}
-      {info && <GroupInfo event={event} colorOf={colorOf} onClose={() => setInfo(false)} onProfile={(id) => { setInfo(false); setProfile(id); }} />}
+      {info && <GroupInfo event={event} colorOf={colorOf} plain={hasPlain ? { on: plain, set: setPlain } : undefined} onClose={() => setInfo(false)} onProfile={(id) => { setInfo(false); setProfile(id); }} />}
       {profile === YOU && youMember && event.viewer && (
         <ContactInfo
           member={youMember}

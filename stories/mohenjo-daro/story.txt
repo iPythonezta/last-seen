@@ -16,7 +16,6 @@ from: masson
 src: masson | vol. I, p. 452, "Arrival at Haripah"
 text: A long march preceded our arrival at Haripah, through jangal of the closest description.
 original: A long march preceded our arrival at Haripah, through jangal of the closest description. East of the village was an abundance of luxuriant grass, where, along with many others, I went to allow my nag to graze.
-plain: We reached Harappa after a long march through very thick jungle.
 
 == 1829-04-10 18:01 ~
 from: narrator
@@ -26,13 +25,11 @@ text: Haripah is Masson's spelling of Harappa, a village in today's Sahiwal Dist
 from: masson
 src: masson | vol. I, p. 452
 text: When I joined the camp I found it in front of the village and ruinous brick castle. Behind us was a large circular mound, or eminence, and to the west was an irregular rocky height, crowned with remains of buildings, in fragments of walls, with niches, after the eastern manner.
-plain: Our camp was in front of the village and a ruined brick castle. Behind us was a large round mound, and to the west a rocky hill topped with the remains of buildings: broken walls with niches, in the eastern style.
 
 == 1829-04-10 18:10 ~
 from: masson
 src: masson | vol. I, p. 453
 text: The entire neighbourhood is embellished with numerous pipal trees, some of them in the last stage of lingering existence; bespeaking a great antiquity, when we remember their longevity.
-plain: The whole area is full of pipal trees, some of them nearly dead. Since these trees live so long, that suggests the place is very old.
 
 == 1829-04-10 18:15 ~
 from: masson
@@ -40,7 +37,6 @@ src: masson | vol. I, p. 453
 text: Tradition affirms the existence here of a city, so considerable that it extended to Chicha Watni, thirteen cosses distant, and that it was destroyed by a particular visitation of Providence, brought down by the lust and crimes of the sovereign.
 original: Tradition affirms the existence here of a city, so considerable that it extended to Chicha Watni, thirteen tosses distant, and that it was destroyed by a particular visitation of Providence, brought down by the lust and crimes of the sovereign.
 fix: tosses -> cosses
-plain: Local tradition says a city stood here, so large it stretched to Chichawatni, thirteen kos (about 40 km) away, and that God destroyed it because of its king's lust and crimes.
 
 == 1829-04-10 18:16 ~
 from: narrator
@@ -51,7 +47,6 @@ from: masson
 src: masson | vol. I, p. 453
 text: It was impossible to survey the scene before us, and to look upon the ground on which we stood, without perceiving that every condition of Arrian's Sangala was here fulfilled.
 original: It was impossible to survey the scene before us, and to look upon the ground on which we stood, without perceiving that every condition of Arrian's Sangala was here fulfilled, — the brick fortress, with a lake, or rather swamp, at the north-eastern angle
-plain: Looking around, I was sure this matched every detail of Sangala, the city Arrian describes in his history of Alexander.
 
 == 1829-04-10 20:01 ~
 from: narrator
@@ -61,7 +56,6 @@ text: Masson guesses wrong. He thinks this is Sangala, a town Alexander the Grea
 from: masson
 src: masson | vol. I, p. 454
 text: Our precautions were vain against the swarms of our tiny antagonists, the gnats, and at sunset they so annoyed us, and particularly the horses, which became absolutely frantic, that we had no alternative but to decamp, and march throughout the night.
-plain: Nothing protected us from the swarms of gnats. At sunset they tormented us, and the horses went wild, so we had to pack up and march all night.
 
 == 1829-04-10 21:01 ~
 from: narrator
@@ -80,7 +74,6 @@ text: About fifty miles eastward of Toolumba, I passed inland for four miles to 
 from: burnes
 src: burnes | vol. III, p. 137
 text: There is a ruined citadel on the river side of the town but otherwise Harapa is a perfect chaos, and has not an entire building the bricks have been removed to build a small place of the old name hard by.
-plain: There is a ruined fort on the river side of the town, but otherwise Harappa is a complete mess with not one building intact. The bricks have been taken to build a small village of the same name nearby.
 
 == 1831-06-20 15:06 ~
 from: narrator
@@ -143,7 +136,6 @@ from: fleet
 src: fleet | 'Seals from Harappa', JRAS 1912
 text: The place is now of no importance : but extensive ruins and mounds, one of which rises to the height of sixty feet, indicate that the case was otherwise in ancient times.
 original: The place is now of no importance : but extensive ruins and mounds, one of which rises to the height of sixty feet, indicate that the case was otherwise in ancient times and it has yielded thousands of coins of the 'Indo-Scythians' and their successors.
-plain: The place doesn't matter now, but its large ruins and mounds, one of them sixty feet high, show that it once did.
 
 == 1912-06-01 12:06 ~
 from: narrator
@@ -261,7 +253,6 @@ src: iln1 | The Illustrated London News, 20 September 1924, p. 528
 text: Not often has it been given to archaeologists, as it was given to Schliemann at Tiryns and Mycenae, or to Stein in the deserts of Turkestan, to light upon the remains of a long-forgotten civilisation. It looks, however, at this moment, as if we were on the threshold of such a discovery in the plains of the Indus.
 original: NOT often has it been given to archeologists, as it was given to Schliemann at Tiryns and Mycenae, or to Stein in the deserts of Turkestan, to light upon the remains of a long-forgotten civilisation. It looks, however, at this moment, as if we were on the threshold of such a discovery in the plains of the Indus.
 fix: archeologists -> archaeologists
-plain: Archaeologists rarely get the chance, as Schliemann did at Tiryns and Mycenae in Greece, or Stein in the deserts of Central Asia, to find the remains of a forgotten civilisation. But right now it looks as if we are about to make such a discovery in the plains of the Indus.
 
 == 1924-09-20 08:02
 from: narrator
@@ -290,7 +281,6 @@ text: Pictographic means writing made of little pictures, like early Egyptian hi
 from: marshall
 src: iln1 | The Illustrated London News, 20 September 1924
 text: What seems prima facie more probably is that this forgotten civilisation, of which the excavations of Harappa and Mohenjo-Daro have now given us a first glimpse, was developed in the Indus valley itself, and just as distinctive of that region as the civilisation of the Pharoahs was distinctive of the Nile.
-plain: At first sight it seems more likely that this forgotten civilisation grew up in the Indus valley itself, and belonged to that region just as ancient Egypt's civilisation belonged to the Nile.
 
 == 1924-09-20 08:08
 from: narrator
@@ -316,7 +306,6 @@ from: sayce
 src: iln2 | The Illustrated London News, 27 September 1924
 text: The inscribed "seals" or plaques found at Harappa and Mohenjo-Daro are practically identical with the Proto-Elamite "tablettes de comptabilité" discovered by De Morgan at Susa. The identity is such that the "seals" and tablets might have come from the same hand.
 original: The inscribed "seals "' or plaques found at Harappa and Mohenjo-Daro are practically identical with the Proto-Elamite ‘‘ tablettes de comptabilité" discovered by De Morgan at Susa. The form and size of the plaques are the same, the “unicorns" are the same, and the pictographs and numerals are also the same. The identity is such that the “seals"’ and tablets might have come from the same hand.
-plain: The inscribed 'seals' found at Harappa and Mohenjo-daro are practically the same as the early Elamite 'account tablets' that De Morgan dug up at Susa, in Iran. They are so alike they could have been made by the same hand.
 
 == 1924-09-27 08:04
 from: narrator
@@ -329,7 +318,6 @@ from: sayce
 src: iln2 | The Illustrated London News, 27 September 1924
 text: They belong to the third millennium B.C. It is evident, therefore, that as far back as the third millennium B.C. there was intercourse between Susa and the North-West of India. The discovery opens up a new historical vista, and is likely to revolutionise our ideas of the age and origin of Indian civilisation.
 original: They belong to the third millennium B.C., and extend from the age of the Babylonian King Manistusu (B.C. 2600) to that of the Third Dynasty of Ur (B.C. 2300). A native king a little later has added a text in the same pictographs to a cuneiform inscription. It is evident, therefore, that as far back as the third millennium B.C. there was intercourse between Susa and the North-West of India. The discovery opens up a new historical vista, and is likely to revolutionise our ideas of the age and origin of Indian civilisation.
-plain: They date from the third millennium BC (3000–2000 BC). So already back then there was contact between Susa and north-west India. This discovery opens up a new view of history and will probably transform what we think about how old Indian civilisation is and where it came from.
 
 == 1924-09-27 08:06
 from: narrator
@@ -358,7 +346,6 @@ text: The Sumerians built the first cities of Mesopotamia, in today's Iraq. "Con
 from: marshall
 src: asi2324 | Annual Report 1923–24, p. 48
 text: Now that these important facts of their age and affinities have been established, much interest is naturally concentrated on the discoveries at Harappa and Mohenjo-daro, and there has been not a little wild writing in the Press on the subject.
-plain: Now that we know how old these finds are and what they are related to, everyone is interested in Harappa and Mohenjo-daro, and the newspapers have printed a lot of wild nonsense about them.
 
 == 1925-01-15 12:05 ~
 from: marshall

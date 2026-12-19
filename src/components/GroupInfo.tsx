@@ -1,10 +1,15 @@
 import type { HistoryEvent } from "../engine/types";
 import { Avatar } from "./Avatar";
+import { PLAIN_WHY } from "../lib/plain";
 
 /** Group info screen: who is in the chat, whose phone we're reading, and the sources. */
 export function GroupInfo({
-  event, colorOf, onClose, onProfile,
-}: { event: HistoryEvent; colorOf: (id: string) => number; onClose: () => void; onProfile: (id: string) => void }) {
+  event, colorOf, onClose, onProfile, plain,
+}: {
+  event: HistoryEvent; colorOf: (id: string) => number; onClose: () => void; onProfile: (id: string) => void;
+  /** Present when this chat has plain-English lines the reader can switch off. */
+  plain?: { on: boolean; set: (on: boolean) => void };
+}) {
   return (
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet group-info" role="dialog" aria-modal="true" aria-label="Group info" onClick={(e) => e.stopPropagation()}>
@@ -52,6 +57,16 @@ export function GroupInfo({
             </span>
           </li>
         </ul>
+        {plain && (
+          <>
+            <h3 className="sheet-h">Plain English</h3>
+            <p className="gi-rule">{PLAIN_WHY}</p>
+            <label className="gi-toggle">
+              <input type="checkbox" checked={plain.on} onChange={(e) => plain.set(e.target.checked)} />
+              Show our plain-English wording
+            </label>
+          </>
+        )}
         <h3 className="sheet-h">How this chat was made</h3>
         <p className="gi-rule">
           Every message from a real person is taken from the original record and links back to it. We may shorten a

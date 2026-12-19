@@ -494,6 +494,19 @@ a { color: var(--accent); }
   display: block; margin-top: 6px; padding-top: 6px; border-top: 1px dashed color-mix(in srgb, var(--meta) 45%, transparent);
   font-size: 13.5px; line-height: 1.4; color: inherit; white-space: pre-wrap; overflow-wrap: anywhere;
 }
+.plain-notice {
+  max-width: 340px; background: var(--notice); color: var(--notice-ink); border-radius: 8px; padding: 8px 12px 4px;
+  font-size: 12.5px; line-height: 1.4; text-align: center; box-shadow: var(--shadow); margin: 0 0 6px;
+}
+.plain-notice p { margin: 0 0 6px; }
+.plain-notice strong { display: block; color: var(--ink); }
+.plain-switch {
+  font: inherit; font-weight: 600; color: var(--chip-on-ink); background: var(--chip-on); border: 0; padding: 6px 14px;
+  min-height: 36px; cursor: pointer; border-radius: 8px;
+}
+.plain-switch:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+.gi-toggle { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 14px; cursor: pointer; }
+.gi-toggle input { width: 18px; height: 18px; accent-color: var(--accent); }
 .plain-label { display: block; font-size: 11px; font-weight: 600; letter-spacing: .02em; color: var(--meta); margin-bottom: 1px; }
 
 /* Typing */
