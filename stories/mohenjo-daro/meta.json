@@ -170,6 +170,27 @@
       }
     },
     {
+      "id": "mackay",
+      "name": "Ernest Mackay",
+      "role": "Archaeologist at Mohenjo-daro, 1926–31",
+      "initials": "EM",
+      "about": "A British archaeologist who had dug in Egypt, Palestine and at Kish in Iraq. He joined the Survey's work at Mohenjo-daro in 1926, wrote up parts of the 1925–26 season, and led the excavations there until 1931.",
+      "facts": [
+        [
+          "Lived",
+          "1880 – 1943"
+        ],
+        [
+          "Book",
+          "Further Excavations at Mohenjo-daro (1938)"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Ernest J. H. Mackay, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ernest_J._H._Mackay"
+      }
+    },
+    {
       "id": "iln",
       "name": "The Illustrated London News",
       "short": "ILN",

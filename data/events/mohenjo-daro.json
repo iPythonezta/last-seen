@@ -243,6 +243,27 @@
    }
   },
   {
+   "id": "mackay",
+   "name": "Ernest Mackay",
+   "role": "Archaeologist at Mohenjo-daro, 1926–31",
+   "initials": "EM",
+   "about": "A British archaeologist who had dug in Egypt, Palestine and at Kish in Iraq. He joined the Survey's work at Mohenjo-daro in 1926, wrote up parts of the 1925–26 season, and led the excavations there until 1931.",
+   "facts": [
+    [
+     "Lived",
+     "1880 – 1943"
+    ],
+    [
+     "Book",
+     "Further Excavations at Mohenjo-daro (1938)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Ernest J. H. Mackay, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ernest_J._H._Mackay"
+   }
+  },
+  {
    "id": "iln",
    "name": "The Illustrated London News",
    "short": "ILN",
@@ -509,6 +530,19 @@
    "text": "Winter 1872–73. Cunningham is now head of the Archaeological Survey of India (ASI), which he founded. He returns to Harappa to dig, and is shocked by what has happened to it."
   },
   {
+   "id": "187301151204-cunningham",
+   "t": "1873-01-15T12:04:00",
+   "approx": true,
+   "from": "cunningham",
+   "type": "text",
+   "text": "On the south face of the southern mound, there are the traces of a large square building with rooms on four sides surrounding a court-yard, as in a Buddhist monastery. The walls were very massive; but the whole have now been removed to form ballast for the Railway.",
+   "source": {
+    "title": "Alexander Cunningham, ASI Report for 1872–73 (1875), via Harappa.com",
+    "ref": "Report for 1872–73, published 1875",
+    "url": "https://www.harappa.com/content/sir-alexander-cunningham-1853-1873"
+   }
+  },
+  {
    "id": "187301151205-cunningham",
    "t": "1873-01-15T12:05:00",
    "approx": true,
@@ -760,6 +794,58 @@
    "text": "Banerji falls ill, and in 1924 he moves to the Survey's eastern circle in Bengal. In the winter of 1923–24 Madho Sarup Vats takes over at Mohenjo-daro, and Sahni goes back to Harappa."
   },
   {
+   "id": "192401200900-narrator",
+   "t": "1924-01-20T09:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "January 1924. With very little money, Vats starts on a new mound at Mohenjo-daro, north of the village cart track. Unlike the stupa mound, it seems to hold ordinary houses."
+  },
+  {
+   "id": "192401200905-vats",
+   "t": "1924-01-20T09:05:00",
+   "approx": true,
+   "from": "vats",
+   "type": "text",
+   "text": "After clearing the surface of brushwood and jungle digging operations were begun by sinking a 10′ trial trench in the centre of the mound running east and west. Before two feet of earth had been removed a number of brick walls were exposed with cross walls at intervals indicating the existence of a series of rooms.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 51 (Western Circle)",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192401200910-vats",
+   "t": "1924-01-20T09:10:00",
+   "approx": true,
+   "from": "vats",
+   "type": "text",
+   "text": "…this first trial trench also yielded a variety of interesting minor antiquities, including three square seals of steatite engraved with the device of a rhinoceros or unicorn and bearing a few letters in the Indo-Sumerian pictographic script…",
+   "original": "Besides giving an idea of the nature of the buildings to be found here this first trial trench also yielded a variety of interesting minor antiquities, including three square seals of steatite engraved with the device of a rhinoceros or unicorn and bearing a few letters in the Indo-Sumerian pictographic script, already familiar from other finds from this site as well as from Harappa.",
+   "highlight": true,
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 51 (Western Circle)",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192401200911-narrator",
+   "t": "1924-01-20T09:11:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Steatite is soapstone. The one-horned animal, which the diggers call a \"unicorn\", turns out to be the most common picture on Indus seals. \"Indo-Sumerian\" is the Survey's name for the unknown writing, because it looks a little like early Sumerian signs from Iraq.",
+   "media": {
+    "src": "/media/mohenjo/seal.jpg",
+    "alt": "A square stone seal carved with a one-horned animal and a line of signs",
+    "caption": "A \"unicorn\" seal from Mohenjo-daro.",
+    "credit": "SpeakingArch, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seal,_3rd-2nd_Millennium_BCE_Mohenjodaro_Harappa,_Indian_Museum_Kolkata.jpg"
+   }
+  },
+  {
    "id": "192403011200-vats",
    "t": "1924-03-01T12:00:00",
    "approx": true,
@@ -802,6 +888,40 @@
    }
   },
   {
+   "id": "192403011210-vats",
+   "t": "1924-03-01T12:10:00",
+   "approx": true,
+   "from": "vats",
+   "type": "text",
+   "text": "Portions of five buildings were brought to light in this area separated one from the other by narrow streets. That they served as residential houses is obvious, and one of their most striking features is the substantial character of their construction.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 51 (Western Circle)",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192403011211-vats",
+   "t": "1924-03-01T12:11:00",
+   "approx": true,
+   "from": "vats",
+   "type": "text",
+   "text": "The walls are generally built of solid brick masonry in mud mortar, the size of bricks in common use being 11″×5½″×2¾″, the ratio of the length, breadth and thickness thus being 4:2:1, which is admirably suited for the purpose of bonding.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 51 (Western Circle)",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192403011212-narrator",
+   "t": "1924-03-01T12:12:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Bonding means laying bricks so the joints overlap and the wall holds together. The same 4:2:1 brick turns up across the whole Indus world, hundreds of miles apart: a sign of shared rules, perhaps even a shared government."
+  },
+  {
    "id": "192403151200-sahni",
    "t": "1924-03-15T12:00:00",
    "approx": true,
@@ -813,6 +933,75 @@
     "ref": "Annual Report 1923–24, p. 52 (Northern Circle)",
     "url": "https://archive.org/details/dli.ministry.09383"
    }
+  },
+  {
+   "id": "192403151205-sahni",
+   "t": "1924-03-15T12:05:00",
+   "approx": true,
+   "from": "sahni",
+   "type": "text",
+   "text": "Four other trial trenches were dug in site F in places which appeared most favourable for examination. One of them to the west of the main trench disclosed at the depth of about 8 feet a well-preserved water reservoir lined with brick and provided with a narrow covered channel.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 52 (Northern Circle)",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192403151210-sahni",
+   "t": "1924-03-15T12:10:00",
+   "approx": true,
+   "from": "sahni",
+   "type": "text",
+   "text": "In one of the sites explored at Mohenjo-daro in Sind, Mr. Banerji brought to light a tank analogous to the one found at Harappa and is of opinion that it was used as a charanamritakunda, i.e., a receptacle for the holy water used for the washing of the sacred image, but in face of our almost complete ignorance of the people and religion to which these remains belong this opinion cannot be regarded as more than a mere surmise.",
+   "highlight": true,
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, pp. 52–53 (Northern Circle)",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192403151211-narrator",
+   "t": "1924-03-15T12:11:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A surmise is a guess. Sahni politely doubts Banerji's idea of a holy-water tank. Nobody can read the writing, so nobody knows what these people believed. A hundred years later, that is still true."
+  },
+  {
+   "id": "192403151215-sahni",
+   "t": "1924-03-15T12:15:00",
+   "approx": true,
+   "from": "sahni",
+   "type": "text",
+   "text": "What appears to be a faience chess-piece also deserves mention.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 52 (Northern Circle)",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192403151220-sahni",
+   "t": "1924-03-15T12:20:00",
+   "approx": true,
+   "from": "sahni",
+   "type": "text",
+   "text": "Two other trenches at this spot revealed a corner of a brick building in which two earthenware vessels containing human bones lay buried. These are the only urns so far met with at Harappa.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 53 (Northern Circle)",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192403151221-narrator",
+   "t": "1924-03-15T12:21:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Faience is a glazed material made from crushed quartz, the shiny blue-green of many Indus beads. Little game pieces and dice are common finds in Indus cities: people here played board games."
   },
   {
    "id": "192407011200-marshall",
@@ -1125,6 +1314,54 @@
    }
   },
   {
+   "id": "192501151201-marshall",
+   "t": "1925-01-15T12:01:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "If, therefore, those scholars are right who consider the Sumerians to have been an intrusive element in Mesopotamia, then the possibility is clearly suggested of India proving ultimately to be the cradle of their civilization, which in its turn lay at the root of Babylonian, Assyrian and Western Asiatic culture generally.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 50",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192501151202-marshall",
+   "t": "1925-01-15T12:02:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "It is obviously far too early, however, to regard this as more than a reasonable hypothesis, but the mere stating of the problem shows what fascinating vistas are now being opened up…",
+   "original": "It is obviously far too early, however, to regard this as more than a reasonable hypothesis, but the mere stating of the problem shows what fascinating vistas are now being opened up, and emphasises the need for pushing on with the exploration of the Indus sites on an extended scale and with as little delay as possible.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 50",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192501151203-narrator",
+   "t": "1925-01-15T12:03:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"Intrusive\" means they came from somewhere else. You wonder if the Indus valley was where civilisation in the Middle East began. Today archaeologists think the Indus and Sumer grew up separately, and traded with each other by land and sea."
+  },
+  {
+   "id": "192501151204-marshall",
+   "t": "1925-01-15T12:04:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "It is manifest from the formation of the characters themselves that originally the writing was a pictographic one, one of the commonest characters for example on our Indian seals bearing still the obvious likeness of a fish.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 50",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
    "id": "192501151205-marshall",
    "t": "1925-01-15T12:05:00",
    "approx": true,
@@ -1157,7 +1394,131 @@
    "approx": true,
    "from": "narrator",
    "type": "text",
-   "text": "The money comes. In the winter of 1925–26 you go to Mohenjo-daro yourself, with hundreds of workmen. On the mound beside the stupa, your team uncovers a large building with a sunken pool in its middle."
+   "text": "The money comes. In the winter of 1925–26 you go to Mohenjo-daro yourself, with hundreds of workmen and officers from all over the Survey. The season before, K. N. Dikshit had been digging there on his own."
+  },
+  {
+   "id": "192512010905-marshall",
+   "t": "1925-12-01T09:05:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "It was also necessary that communication between the camp and the nearest railway station at Dokri, 8 miles distant, should be secured by the construction of a driving road between the two places. All this meant considerable outlay before the actual work of digging could begin.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1925–26 (published 1928)",
+    "ref": "Annual Report 1925–26, p. 73",
+    "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+   }
+  },
+  {
+   "id": "192512010910-marshall",
+   "t": "1925-12-01T09:10:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "Mr. Dikshit had already been excavating for a season (1924-25) at Mohenjo-daro on a quasi independent footing and not unnaturally felt some disappointment when it was decided to extend the scope of the operations and place them under other control.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1925–26 (published 1928)",
+    "ref": "Annual Report 1925–26, p. 73",
+    "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+   }
+  },
+  {
+   "id": "192512010915-marshall",
+   "t": "1925-12-01T09:15:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "Unfortunately after the excavations had started his health broke down, he lost heart in the work and eventually withdrew on medical leave before he could complete the plans or write up the report.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1925–26 (published 1928)",
+    "ref": "Annual Report 1925–26, p. 73",
+    "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+   }
+  },
+  {
+   "id": "192512010916-narrator",
+   "t": "1925-12-01T09:16:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "For the second time, the man who dug Mohenjo-daro first sees it handed to someone else. Dikshit recovers: in 1937 he becomes the head of the Survey himself."
+  },
+  {
+   "id": "192601101200-mackay",
+   "t": "1926-01-10T12:00:00",
+   "approx": true,
+   "from": "mackay",
+   "type": "text",
+   "text": "The main street of the quarter is about 25 feet wide and is traversed by a narrow brickwork drain which is four feet deep and closed above by bricks laid flat or arranged in pairs to form a steep pent arch.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1925–26 (published 1928)",
+    "ref": "Annual Report 1925–26, p. 88, area DK (written up from Dikshit's notes)",
+    "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+   }
+  },
+  {
+   "id": "192601101205-mackay",
+   "t": "1926-01-10T12:05:00",
+   "approx": true,
+   "from": "mackay",
+   "type": "text",
+   "text": "Into this drain water was carried from the houses on either side by subsidiary drains and from it fell into a series of soakpits…",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1925–26 (published 1928)",
+    "ref": "Annual Report 1925–26, p. 88, area DK",
+    "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+   }
+  },
+  {
+   "id": "192601101206-narrator",
+   "t": "1926-01-10T12:06:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A soak pit is a brick-lined pit where dirty water settles and drains away. The report notes they must have been cleaned out regularly. Most cities in the world would not have covered street drains for another 4,000 years."
+  },
+  {
+   "id": "192602011200-vats",
+   "t": "1926-02-01T12:00:00",
+   "approx": true,
+   "from": "vats",
+   "type": "text",
+   "text": "In the street to the west of No. 11 were six skeletons, including one of a child and one possibly of a woman, all lying on the same level about a foot above the floor level of the street.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1925–26 (published 1928)",
+    "ref": "Annual Report 1925–26, p. 95, area VS",
+    "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+   }
+  },
+  {
+   "id": "192602011205-vats",
+   "t": "1926-02-01T12:05:00",
+   "approx": true,
+   "from": "vats",
+   "type": "text",
+   "text": "They are certainly not regular burials inasmuch as they were found in different positions…",
+   "original": "They are certainly not regular burials inasmuch as they were found in different positions, one with legs stretched out and arms thrown forward in front of the head, another lying on its face and three others on their backs.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1925–26 (published 1928)",
+    "ref": "Annual Report 1925–26, p. 95, area VS",
+    "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+   }
+  },
+  {
+   "id": "192602011206-narrator",
+   "t": "1926-02-01T12:06:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Years later, some writers called skeletons like these the victims of a last massacre that destroyed the city. Later archaeologists found no sign of a battle, and bodies from different times. How Mohenjo-daro ended is still argued over."
+  },
+  {
+   "id": "192602100900-narrator",
+   "t": "1926-02-10T09:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Meanwhile, on the mound beside the stupa, your own team uncovers a large building with a sunken pool in its middle."
   },
   {
    "id": "192602151200-marshall",

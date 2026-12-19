@@ -96,6 +96,11 @@ text: In the 1850s British engineers build the railway between Lahore and Multan
 from: narrator
 text: Winter 1872–73. Cunningham is now head of the Archaeological Survey of India (ASI), which he founded. He returns to Harappa to dig, and is shocked by what has happened to it.
 
+== 1873-01-15 12:04 ~
+from: cunningham
+src: cunningham | Report for 1872–73, published 1875
+text: On the south face of the southern mound, there are the traces of a large square building with rooms on four sides surrounding a court-yard, as in a Buddhist monastery. The walls were very massive; but the whole have now been removed to form ballast for the Railway.
+
 == 1873-01-15 12:05 ~ *
 from: cunningham
 src: cunningham | Report for 1872–73, published 1875
@@ -200,6 +205,27 @@ text: In 1923 Banerji writes to you that the site must be far older than the stu
 from: narrator
 text: Banerji falls ill, and in 1924 he moves to the Survey's eastern circle in Bengal. In the winter of 1923–24 Madho Sarup Vats takes over at Mohenjo-daro, and Sahni goes back to Harappa.
 
+== 1924-01-20 09:00 ~
+from: narrator
+text: January 1924. With very little money, Vats starts on a new mound at Mohenjo-daro, north of the village cart track. Unlike the stupa mound, it seems to hold ordinary houses.
+
+== 1924-01-20 09:05 ~
+from: vats
+src: asi2324 | Annual Report 1923–24, p. 51 (Western Circle)
+text: After clearing the surface of brushwood and jungle digging operations were begun by sinking a 10′ trial trench in the centre of the mound running east and west. Before two feet of earth had been removed a number of brick walls were exposed with cross walls at intervals indicating the existence of a series of rooms.
+
+== 1924-01-20 09:10 ~ *
+from: vats
+src: asi2324 | Annual Report 1923–24, p. 51 (Western Circle)
+text: …this first trial trench also yielded a variety of interesting minor antiquities, including three square seals of steatite engraved with the device of a rhinoceros or unicorn and bearing a few letters in the Indo-Sumerian pictographic script…
+original: Besides giving an idea of the nature of the buildings to be found here this first trial trench also yielded a variety of interesting minor antiquities, including three square seals of steatite engraved with the device of a rhinoceros or unicorn and bearing a few letters in the Indo-Sumerian pictographic script, already familiar from other finds from this site as well as from Harappa.
+
+== 1924-01-20 09:11 ~
+from: narrator
+image: seal.jpg | A square stone seal carved with a one-horned animal and a line of signs
+caption: A "unicorn" seal from Mohenjo-daro.
+text: Steatite is soapstone. The one-horned animal, which the diggers call a "unicorn", turns out to be the most common picture on Indus seals. "Indo-Sumerian" is the Survey's name for the unknown writing, because it looks a little like early Sumerian signs from Iraq.
+
 == 1924-03-01 12:00 ~
 from: vats
 src: asi2324 | Annual Report 1923–24, p. 52 (Western Circle)
@@ -216,10 +242,52 @@ image: excavations-1924.jpg | Excavated brick walls at Mohenjo-daro, 1924
 caption: Brick buildings uncovered at Mohenjo-daro, 1924.
 text: Wells and drains: this city had planned plumbing, 4,500 years ago.
 
+== 1924-03-01 12:10 ~
+from: vats
+src: asi2324 | Annual Report 1923–24, p. 51 (Western Circle)
+text: Portions of five buildings were brought to light in this area separated one from the other by narrow streets. That they served as residential houses is obvious, and one of their most striking features is the substantial character of their construction.
+
+== 1924-03-01 12:11 ~
+from: vats
+src: asi2324 | Annual Report 1923–24, p. 51 (Western Circle)
+text: The walls are generally built of solid brick masonry in mud mortar, the size of bricks in common use being 11″×5½″×2¾″, the ratio of the length, breadth and thickness thus being 4:2:1, which is admirably suited for the purpose of bonding.
+
+== 1924-03-01 12:12 ~
+from: narrator
+text: Bonding means laying bricks so the joints overlap and the wall holds together. The same 4:2:1 brick turns up across the whole Indus world, hundreds of miles apart: a sign of shared rules, perhaps even a shared government.
+
 == 1924-03-15 12:00 ~
 from: sahni
 src: asi2324 | Annual Report 1923–24, p. 52 (Northern Circle)
 text: The exploration of the ancient mounds at Harappa was resumed again in the season under review and good headway was made with it. It is evident, however, that a great deal of further excavation will be necessary before we can hope to gain anything like a clear understanding of the unfamiliar monuments with which we are dealing.
+
+== 1924-03-15 12:05 ~
+from: sahni
+src: asi2324 | Annual Report 1923–24, p. 52 (Northern Circle)
+text: Four other trial trenches were dug in site F in places which appeared most favourable for examination. One of them to the west of the main trench disclosed at the depth of about 8 feet a well-preserved water reservoir lined with brick and provided with a narrow covered channel.
+
+== 1924-03-15 12:10 ~ *
+from: sahni
+src: asi2324 | Annual Report 1923–24, pp. 52–53 (Northern Circle)
+text: In one of the sites explored at Mohenjo-daro in Sind, Mr. Banerji brought to light a tank analogous to the one found at Harappa and is of opinion that it was used as a charanamritakunda, i.e., a receptacle for the holy water used for the washing of the sacred image, but in face of our almost complete ignorance of the people and religion to which these remains belong this opinion cannot be regarded as more than a mere surmise.
+
+== 1924-03-15 12:11 ~
+from: narrator
+text: A surmise is a guess. Sahni politely doubts Banerji's idea of a holy-water tank. Nobody can read the writing, so nobody knows what these people believed. A hundred years later, that is still true.
+
+== 1924-03-15 12:15 ~
+from: sahni
+src: asi2324 | Annual Report 1923–24, p. 52 (Northern Circle)
+text: What appears to be a faience chess-piece also deserves mention.
+
+== 1924-03-15 12:20 ~
+from: sahni
+src: asi2324 | Annual Report 1923–24, p. 53 (Northern Circle)
+text: Two other trenches at this spot revealed a corner of a brick building in which two earthenware vessels containing human bones lay buried. These are the only urns so far met with at Harappa.
+
+== 1924-03-15 12:21 ~
+from: narrator
+text: Faience is a glazed material made from crushed quartz, the shiny blue-green of many Indus beads. Little game pieces and dice are common finds in Indus cities: people here played board games.
 
 == 1924-07-01 12:00 ~ *
 from: marshall
@@ -347,6 +415,26 @@ from: marshall
 src: asi2324 | Annual Report 1923–24, p. 48
 text: Now that these important facts of their age and affinities have been established, much interest is naturally concentrated on the discoveries at Harappa and Mohenjo-daro, and there has been not a little wild writing in the Press on the subject.
 
+== 1925-01-15 12:01 ~
+from: marshall
+src: asi2324 | Annual Report 1923–24, p. 50
+text: If, therefore, those scholars are right who consider the Sumerians to have been an intrusive element in Mesopotamia, then the possibility is clearly suggested of India proving ultimately to be the cradle of their civilization, which in its turn lay at the root of Babylonian, Assyrian and Western Asiatic culture generally.
+
+== 1925-01-15 12:02 ~
+from: marshall
+src: asi2324 | Annual Report 1923–24, p. 50
+text: It is obviously far too early, however, to regard this as more than a reasonable hypothesis, but the mere stating of the problem shows what fascinating vistas are now being opened up…
+original: It is obviously far too early, however, to regard this as more than a reasonable hypothesis, but the mere stating of the problem shows what fascinating vistas are now being opened up, and emphasises the need for pushing on with the exploration of the Indus sites on an extended scale and with as little delay as possible.
+
+== 1925-01-15 12:03 ~
+from: narrator
+text: "Intrusive" means they came from somewhere else. You wonder if the Indus valley was where civilisation in the Middle East began. Today archaeologists think the Indus and Sumer grew up separately, and traded with each other by land and sea.
+
+== 1925-01-15 12:04 ~
+from: marshall
+src: asi2324 | Annual Report 1923–24, p. 50
+text: It is manifest from the formation of the characters themselves that originally the writing was a pictographic one, one of the commonest characters for example on our Indian seals bearing still the obvious likeness of a fish.
+
 == 1925-01-15 12:05 ~
 from: marshall
 src: asi2324 | Annual Report 1923–24, p. 50
@@ -360,7 +448,59 @@ original: Knossos. From a digger's point of view, Mohenjo-daro is an almost idea
 
 == 1925-12-01 09:00 ~
 from: narrator
-text: The money comes. In the winter of 1925–26 you go to Mohenjo-daro yourself, with hundreds of workmen. On the mound beside the stupa, your team uncovers a large building with a sunken pool in its middle.
+text: The money comes. In the winter of 1925–26 you go to Mohenjo-daro yourself, with hundreds of workmen and officers from all over the Survey. The season before, K. N. Dikshit had been digging there on his own.
+
+== 1925-12-01 09:05 ~
+from: marshall
+src: asi2526 | Annual Report 1925–26, p. 73
+text: It was also necessary that communication between the camp and the nearest railway station at Dokri, 8 miles distant, should be secured by the construction of a driving road between the two places. All this meant considerable outlay before the actual work of digging could begin.
+
+== 1925-12-01 09:10 ~
+from: marshall
+src: asi2526 | Annual Report 1925–26, p. 73
+text: Mr. Dikshit had already been excavating for a season (1924-25) at Mohenjo-daro on a quasi independent footing and not unnaturally felt some disappointment when it was decided to extend the scope of the operations and place them under other control.
+
+== 1925-12-01 09:15 ~
+from: marshall
+src: asi2526 | Annual Report 1925–26, p. 73
+text: Unfortunately after the excavations had started his health broke down, he lost heart in the work and eventually withdrew on medical leave before he could complete the plans or write up the report.
+
+== 1925-12-01 09:16 ~
+from: narrator
+text: For the second time, the man who dug Mohenjo-daro first sees it handed to someone else. Dikshit recovers: in 1937 he becomes the head of the Survey himself.
+
+== 1926-01-10 12:00 ~
+from: mackay
+src: asi2526 | Annual Report 1925–26, p. 88, area DK (written up from Dikshit's notes)
+text: The main street of the quarter is about 25 feet wide and is traversed by a narrow brickwork drain which is four feet deep and closed above by bricks laid flat or arranged in pairs to form a steep pent arch.
+
+== 1926-01-10 12:05 ~
+from: mackay
+src: asi2526 | Annual Report 1925–26, p. 88, area DK
+text: Into this drain water was carried from the houses on either side by subsidiary drains and from it fell into a series of soakpits…
+
+== 1926-01-10 12:06 ~
+from: narrator
+text: A soak pit is a brick-lined pit where dirty water settles and drains away. The report notes they must have been cleaned out regularly. Most cities in the world would not have covered street drains for another 4,000 years.
+
+== 1926-02-01 12:00 ~
+from: vats
+src: asi2526 | Annual Report 1925–26, p. 95, area VS
+text: In the street to the west of No. 11 were six skeletons, including one of a child and one possibly of a woman, all lying on the same level about a foot above the floor level of the street.
+
+== 1926-02-01 12:05 ~
+from: vats
+src: asi2526 | Annual Report 1925–26, p. 95, area VS
+text: They are certainly not regular burials inasmuch as they were found in different positions…
+original: They are certainly not regular burials inasmuch as they were found in different positions, one with legs stretched out and arms thrown forward in front of the head, another lying on its face and three others on their backs.
+
+== 1926-02-01 12:06 ~
+from: narrator
+text: Years later, some writers called skeletons like these the victims of a last massacre that destroyed the city. Later archaeologists found no sign of a battle, and bodies from different times. How Mohenjo-daro ended is still argued over.
+
+== 1926-02-10 09:00 ~
+from: narrator
+text: Meanwhile, on the mound beside the stupa, your own team uncovers a large building with a sunken pool in its middle.
 
 == 1926-02-15 12:00 ~ key
 from: marshall
