@@ -12,10 +12,15 @@ export interface Step {
   typingMs: number;
 }
 
+/**
+ * Reading pace at 1x. Readers found the first pace too fast (they kept missing messages and settled on 0.5x),
+ * so every reading-time figure below is twice the original; 0.5x, 2x and 4x scale from this new 1x.
+ */
+const PACE = 2;
 export const FIRST_WAIT_MS = 700;
-export const MIN_READ_MS = 1200;
-export const MAX_READ_MS = 6000;
-export const CATCHUP_MAX_GAP_MS = 6000;
+export const MIN_READ_MS = 1200 * PACE;
+export const MAX_READ_MS = 6000 * PACE;
+export const CATCHUP_MAX_GAP_MS = 6000 * PACE;
 /** Catch up: 1 minute of reading = 1 hour of history. */
 export const CATCHUP_RATE = 60;
 
@@ -23,16 +28,16 @@ export const toMs = (t: string) => Date.parse(t + "Z");
 
 /** Time a reader needs for a message before the next one should arrive. */
 export function readMs(m: Message): number {
-  if (m.type === "image") return 2800;
+  if (m.type === "image") return 2800 * PACE;
   if (m.type === "audio") return Math.min(MAX_READ_MS, Math.max(MIN_READ_MS, (m.media?.durationSec ?? 3) * 1000));
   const n = (m.text ?? "").split(/\s+/).filter(Boolean).length;
-  return Math.min(MAX_READ_MS, Math.max(MIN_READ_MS, (n / 5) * 1000)); // ~300 words a minute
+  return Math.min(MAX_READ_MS, Math.max(MIN_READ_MS, (n / 5) * 1000 * PACE)); // ~150 words a minute
 }
 
 function typingFor(m: Message, waitMs: number): number {
   if (m.from === NARRATOR || m.type === "join" || m.type === "leave" || m.type === "note") return 0;
   const len = (m.text ?? "").length;
-  return Math.round(Math.min(2500, 500 + len * 25, waitMs * 0.7));
+  return Math.round(Math.min(2500 * PACE, (500 + len * 25) * PACE, waitMs * 0.7));
 }
 
 /** How many history-milliseconds pass per real millisecond while waiting, per mode. */
@@ -76,7 +81,7 @@ export function buildSchedule(messages: Message[], mode: Mode): Step[] {
         const gap = (toMs(msg.t) - toMs(prev.t)) / CATCHUP_RATE;
         waitMs = Math.max(floor, Math.min(gap, CATCHUP_MAX_GAP_MS));
       } else {
-        waitMs = floor + 400;
+        waitMs = floor + 400 * PACE;
       }
     }
     prevShowAt += waitMs;
