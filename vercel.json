@@ -1,3 +1,6 @@
 {
-  "rewrites": [{ "source": "/((?!api/|assets/|media/).*)", "destination": "/index.html" }]
+  "rewrites": [{ "source": "/((?!api/|assets/|media/).*)", "destination": "/index.html" }],
+  "functions": {
+    "api/historian.ts": { "includeFiles": "data/events/**", "maxDuration": 60 }
+  }
 }
