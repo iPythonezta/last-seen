@@ -1,11 +1,78 @@
-# The Night Pakistan Was Born, June–October 1947. Format: docs/STORY_FORMAT.md
-# Jinnah's words: Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (src gives the item number and the 1947 newspaper).
-# Mountbatten's words: his speech of 14 August and his Personal Report No. 17 of 16 August 1947, placed at the moments it describes (marked ~).
-# The midnight radio announcement is described by the narrator only: no reliable transcript of its exact words survives in print.
+# The Night Pakistan Was Born, April 1947 – January 1948. Format: docs/STORY_FORMAT.md
+# Jinnah: Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (src gives the item number and the newspaper).
+# Gandhi, Nehru, Patel, Liaquat, Mountbatten: The Transfer of Power vols XI and XII (letters, broadcasts, Mountbatten's records and weekly reports). Words quoted inside Mountbatten's reports are marked as such in src.
+# Nehru, 14 August: Constituent Assembly debates. The midnight radio announcement is described by the narrator only.
+
+== 1947-04-15 10:00 ~
+from: narrator
+text: Spring 1947. For seven years the All-India Muslim League, led by Muhammad Ali Jinnah, has demanded a separate country for the Muslim-majority regions of British India: Pakistan. The Indian National Congress, led by Jawaharlal Nehru and guided by Mahatma Gandhi, wants India to stay united.
+
+== 1947-04-15 10:01 ~
+from: narrator
+text: Riots between Hindus, Muslims and Sikhs have already killed thousands in Calcutta, Noakhali, Bihar and Punjab. A new Viceroy, Lord Mountbatten, arrived in March with orders from London to hand power to Indians by June 1948.
+
+== 1947-04-15 10:02 ~
+from: narrator
+image: gandhi-jinnah.jpg | Gandhi and Jinnah smiling together on the steps of Jinnah's house
+caption: Gandhi and Jinnah in Bombay in September 1944, during their talks about Pakistan. The talks failed.
+text: Gandhi and Jinnah have known each other for more than 30 years and disagree about almost everything. At the Viceroy's request, they now sign a joint appeal for peace, their signatures side by side.
+
+== 1947-04-15 10:03 ~
+from: joint
+src: q | No. 975, joint declaration issued from the Viceroy's House (dated 11 March in this edition; it was published on 15 April 1947)
+text: We deeply deplore the recent acts of lawlessness and violence that have brought the utmost disgrace and greatest misery to innocent people, irrespective of who were aggressors and who were victims.
+
+== 1947-04-15 10:04 ~ *
+from: joint
+src: q | No. 975, joint declaration of Gandhi and Jinnah, April 1947
+text: We denounce for all time use of force to achieve political ends and we call upon all communities of India to whatever persuasion they may belong not only to refrain from all acts of violence and disorder; but also to avoid both in speech and writing any incitement to such acts.
+
+== 1947-05-06 18:00 ~
+from: narrator
+text: 6 May. Gandhi goes to see Jinnah at his house in New Delhi. Afterwards Jinnah issues a short statement, which Gandhi has approved.
+
+== 1947-05-06 18:01 ~ *
+from: jinnah
+src: q | No. 989, statement issued with the approval of Mr. Gandhi after the Jinnah–Gandhi meeting, New Delhi, 6 May 1947
+text: We discussed two matters. One was the division of India into Pakistan and Hindustan and Mr. Gandhi does not accept the principle of division. He thinks division is not inevitable whereas in my opinion not only Pakistan is inevitable but this is the only practical solution of India’s political problem.
+
+== 1947-05-06 18:02 ~
+from: jinnah
+src: q | No. 989, statement of 6 May 1947
+text: The second matter which we discussed was the letter which we have both signed jointly appealing to the people to maintain peace and we have both come to the conclusion that we must do our best in our respective spheres to see that the appeal of our is carried out.
+
+== 1947-06-02 10:00 ~
+from: narrator
+text: Monday 2 June. Mountbatten shows the final plan to seven leaders at the Viceroy's House: Nehru, Vallabhbhai Patel and J. B. Kripalani for the Congress; Jinnah, Liaquat Ali Khan and Abdur Rab Nishtar for the Muslim League; and Baldev Singh for the Sikhs.
+
+== 1947-06-02 10:30 ~
+from: narrator
+text: They agree that Nehru, Jinnah and Baldev Singh will each speak on the radio the next evening. The official minutes record that Sardar Patel, the minister in charge of broadcasting, pointed out "with a smile on his face" that scripts were supposed to be sent to him first. Jinnah answered that he would say what came from his heart.
+
+== 1947-06-02 12:30
+from: narrator
+text: Gandhi is not at the table. Monday is his day of silence, and he will not break it even today. When he comes to see the Viceroy, he writes his answers on the backs of five old envelopes. Mountbatten has been worried about Gandhi's speeches at his evening prayer meetings.
+
+== 1947-06-02 12:31
+from: gandhi
+src: top11 | No. 24, Gandhi's note to Mountbatten, 2 June 1947 (Viceroy's Interview No. 142)
+text: I am sorry I can’t speak; when I took the decision about the Monday silence I did reserve two exceptions, i.e. about speaking to high functionaries on urgent matters or attending upon sick people. But I know you do not want me to break my silence.
+
+== 1947-06-02 12:32 *
+from: gandhi
+src: top11 | No. 24, Gandhi's note of 2 June 1947
+text: Have I said one word against you during my speeches? If you admit that I have not, your warning is superfluous.
+original: Have I said one word against you during my speeches r If you admit that I have not, your warning is superfluous.
+fix: speeches r -> speeches
+
+== 1947-06-02 12:33
+from: gandhi
+src: top11 | No. 24, Gandhi's note of 2 June 1947
+text: There are one or two things I must talk about, but not today. If we meet each other again I shall speak.
 
 == 1947-06-03 18:00 ~
 from: narrator
-text: Tuesday 3 June 1947, New Delhi. For seven years the All-India Muslim League, led by Muhammad Ali Jinnah, has demanded a separate country for the Muslim-majority regions of British India: Pakistan.
+text: Tuesday 3 June 1947, New Delhi. Decision day.
 
 == 1947-06-03 18:01 ~
 from: narrator
@@ -13,9 +80,41 @@ image: june3.jpg | Mountbatten at a table with Nehru, Jinnah and other leaders
 caption: The Viceroy, Lord Mountbatten, meets Jawaharlal Nehru, Jinnah and other leaders to agree the plan, June 1947.
 text: Tonight the Viceroy, Lord Mountbatten, announces the British government's plan on All-India Radio: British India will be divided into two independent countries, India and Pakistan. Punjab and Bengal, where Muslims and non-Muslims live side by side, will themselves be split.
 
-== 1947-06-03 19:30 ~
+== 1947-06-03 19:00
+from: mountbatten
+src: top11 | No. 44, broadcast on All-India Radio, 3 June 1947, 7 pm
+text: Nothing I have seen or heard in the past few weeks has shaken my firm opinion that with a reasonable measure of goodwill between the communities a unified India would be by far the best solution of the problem.
+
+== 1947-06-03 19:01 *
+from: mountbatten
+src: top11 | No. 44, broadcast of 3 June 1947
+text: But there can be no question of coercing any large areas in which one community has a majority, to live against their will under a Government in which another community has a majority. And the only alternative to coercion is partition.
+
+== 1947-06-03 19:19 ~
 from: narrator
 text: Then the party leaders speak on the radio, one after another: Jawaharlal Nehru for the Indian National Congress, then Jinnah for the Muslim League, then Baldev Singh for the Sikhs.
+
+== 1947-06-03 19:20 ~ *
+from: nehru
+src: top11 | No. 46, broadcast on All-India Radio, 3 June 1947
+text: It is with no joy in my heart that I commend these proposals to you, though I have no doubt in my mind that this is the right course. For generations we have dreamt and struggled for a free and independent united India. The proposals to allow certain parts to secede, if they so will, is painful for any of us to contemplate.
+
+== 1947-06-03 19:21 ~
+from: nehru
+src: top11 | No. 46, broadcast of 3 June 1947
+text: We are little men serving great causes, but because the cause is great, something of that greatness falls upon us also.
+
+== 1947-06-03 19:22 ~
+from: nehru
+src: top11 | No. 46, broadcast of 3 June 1947
+text: There has been violence — shameful, degrading and revolting violence — in various parts of the country. This must end.
+original: There has been violence — shameful, degrading and revolting violence-— in various parts of the country. This must end.
+
+== 1947-06-03 19:30 ~
+from: narrator
+image: jinnah-radio.jpg | Jinnah seated at two All India Radio microphones
+caption: Jinnah at the All-India Radio microphones, 3 June 1947.
+text: Then it is Jinnah's turn.
 
 == 1947-06-03 19:31 ~
 from: jinnah
@@ -47,13 +146,188 @@ text: Once more I most earnestly appeal to all to maintain peace and order. Paki
 from: narrator
 text: "Pakistan Zindabad" means "Long live Pakistan", the slogan of the Muslim League's campaign. Jinnah ends his broadcast with it, on government radio.
 
+== 1947-06-03 23:00 ~
+from: narrator
+text: Within hours Sardar Patel writes to the Viceroy. Jinnah has ended with "Pakistan Zindabad" and asked voters in the North-West Frontier Province to choose Pakistan. Patel is furious.
+
+== 1947-06-03 23:01 ~
+from: patel
+src: top11 | No. 51, letter to Mountbatten, 3 June 1947
+text: I am deeply distressed at the abuse by Mr. Jinnah of the hospitality extended to him by the All-India Radio and his breach of the rules of broadcast which, as you are aware, are almost as inviolable as the laws of the Nature.
+original: I am deeply distressed at the abuse by Mr. Jinnah of the hospitality extended to him by the All-India Radio1 and his breach of the rules of broadcast which, as you are aware, are almost as inviolable as the laws of the Nature.
+fix: Radio1 -> Radio
+
+== 1947-06-03 23:02 ~ *
+from: patel
+src: top11 | No. 51, letter of 3 June 1947
+text: I had not seen the script before the broadcast but I noticed later that not only did he depart from the script but he has also committed a sacrilege by making a political, partisan and propagandist broadcast.
+
+== 1947-06-03 23:03 ~
+from: patel
+src: top11 | No. 51, letter of 3 June 1947
+text: I only hope that its consequences will not be equally mischievous and that he stood before the listeners self-condemned.
+
+== 1947-06-04 17:00 ~
+from: narrator
+text: 4 June. At a press conference Mountbatten says he expects power to be handed over by 15 August, ten weeks away. That evening a deeply unhappy Gandhi comes to see him, an hour before his prayer meeting. Congress leaders fear he will speak out against the plan.
+
+== 1947-06-04 18:00
+from: narrator
+image: mb-gandhi.jpg | Gandhi standing between Lord and Lady Mountbatten outside the Viceroy's House
+caption: Gandhi with Lord and Lady Mountbatten at the Viceroy's House, 1947.
+text: Mountbatten's own record of the meeting:
+
+== 1947-06-04 18:01 *
+from: mountbatten
+src: top11 | No. 69, Viceroy's Interview No. 143, 4 June 1947, 6 pm
+text: I told him that although many newspapers had christened it “The Mountbatten Plan”, they should really have christened it “The Gandhi Plan”, since all the salient ingredients were suggested to me by him.
+original: I told him that although many newspapers had christened it “The Mount- batten Plan”, they should really have christened it “The Gandhi Plan”, since all the salient ingredients were suggested to me by him.
+fix: Mount- batten -> Mountbatten
+
+== 1947-06-04 18:02
+from: narrator
+text: Gandhi had urged the Viceroy not to force a plan on anyone, to let Indians choose, and to get the British out quickly. Mountbatten notes that Gandhi also teased him about "you and your magic tricks" in getting the Congress and the League to agree on anything. At his prayer meeting that evening, Gandhi does not attack the plan.
+
 == 1947-06-09 20:00 ~
 from: narrator
 text: 9 June. The Council of the Muslim League meets in Delhi and accepts the plan. Only 8 members vote against.
 
+== 1947-06-13 10:00 ~
+from: narrator
+text: The North-West Frontier Province will vote in a referendum: Pakistan or India. Its government belongs to Khan Abdul Ghaffar Khan, "Badshah Khan", and his Khudai Khidmatgars ("Servants of God"), allies of the Congress. Gandhi has suggested that Jinnah go to the Frontier himself and try to win them over.
+
+== 1947-06-13 10:01 ~
+from: gandhi
+src: top11 | Enclosure to No. 176, letter to Jinnah, 13 June 1947
+text: Dear Qaide Azam, His Excellency the Viceroy writes saying that you will gladly accept my suggestion and put the case of Pakistan to the leaders and the people there, provided I can obtain an undertaking from the Congress that they will not interfere.
+original: Dear Qaide Azam, His Excellency the Viceroy writes saying that 4 you will gladly accept my suggestion and put the case of Pakistan to the leaders and the people there, provided I can obtain an undertaking from the Congress that they will not interfere’.
+fix: that 4 you -> that you
+
+== 1947-06-13 10:02 ~
+from: gandhi
+src: top11 | Enclosure to No. 176, letter to Jinnah, 13 June 1947
+text: I do not know what you mean by the undertaking from the Congress that they will not interfere.
+
+== 1947-06-13 12:00 ~ *
+from: jinnah
+src: top11 | Enclosure to No. 177, Jinnah's reply to Gandhi, 13 June 1947
+text: Dear Mr. Gandhi, I am in receipt of your letter of 13th June and I thought it was quite clear what I meant that the Congress should undertake that they will not interfere with the people of the Frontier in any way whatsoever.
+original: Dear Mr. Gandhi, I am in receipt of your letter of 13 th June and I thought it was quite clear what I meant that the Congress should undertake that they will not interfere with the people of the Frontier in any way whatsoever.
+fix: 13 th -> 13th
+
+== 1947-06-13 12:01 ~
+from: narrator
+text: Jinnah sends copies of both letters to the Viceroy the same day. The visit never happens.
+
+== 1947-06-28 21:00 ~
+from: narrator
+text: Late June. Gandhi suspects the Viceroy is leaning towards Jinnah. After his evening prayer and walk he writes to him.
+
+== 1947-06-28 21:01 ~
+from: gandhi
+src: top11 | No. 382, letter to Mountbatten, 27/28 June 1947
+text: But my eyes were opened when, if I understood you correctly, you said that Qaide Azam Jinnah and the League members were equally in the right with the Congress members and that possibly Qaide Azam Jinnah was more so. I suggest that this is not humanly possible.
+
+== 1947-07-02 18:00 ~
+from: narrator
+text: Early July. One big question is still open: who will be Governor-General, the King's representative, in each new country? Nehru has asked Mountbatten to stay on in India. Mountbatten hoped to serve both countries at once while the army, money and property are divided. Jinnah has kept him waiting for three weeks. Now he gives his answer.
+
+== 1947-07-02 18:01 ~
+from: mountbatten
+src: top11 | No. 506, Viceroy's Personal Report No. 11, 4 July 1947, para. 23
+text: He pointed out that he had already agreed to the three heads of the Pakistan Defence Services being British; but remarked that the only way in which he could sell the idea of all these British high officials to the inhabitants of Pakistan would be if he himself became the Governor General.
+
+== 1947-07-02 18:02 ~
+from: narrator
+text: Mountbatten points out that a Governor-General has little real power, and that as Prime Minister Jinnah could truly run Pakistan. According to his report, Jinnah replies:
+
+== 1947-07-02 18:03 ~ *
+from: jinnah
+src: top11 | No. 506, Personal Report No. 11, para. 25 (Jinnah as quoted by Mountbatten)
+text: In my position it is I who will give the advice and others will act on it.
+
+== 1947-07-03 11:00 ~
+from: narrator
+text: Mountbatten tries once more, this time with the Muslim League leaders in the room. Jinnah says he knows all the drawbacks, but he will accept nothing except being Governor-General of Pakistan on 15 August.
+
+== 1947-07-03 11:01 ~
+from: mountbatten
+src: top11 | No. 506, Personal Report No. 11, para. 31
+text: I asked him “do you realise what this will cost you?”.
+
+== 1947-07-03 11:02 ~
+from: jinnah
+src: top11 | No. 506, Personal Report No. 11, para. 31 (Jinnah as quoted by Mountbatten)
+text: It may cost me several crores of rupees in assets
+original: He said sadly “It may cost me several crores of rupees in assets”
+
+== 1947-07-03 11:03 ~ *
+from: mountbatten
+src: top11 | No. 506, Personal Report No. 11, para. 31
+text: It may well cost you the whole of your assets and the future of Pakistan. I then got up and left the room.
+original: to which I replied somewhat acidly “It may well cost you the whole of your assets and the future of Pakis¬ tan”. I then got up and left the room.
+fix: Pakis¬ tan -> Pakistan
+
+== 1947-07-03 11:04 ~
+from: narrator
+text: A crore is ten million. Mountbatten's point: nearly all the property the two countries must share is in India's territory, and a neutral Governor-General over both would have helped Pakistan get its fair share.
+
+== 1947-07-03 14:00 ~
+from: narrator
+text: After lunch, Liaquat Ali Khan, Jinnah's right-hand man and soon to be Pakistan's first Prime Minister, comes to see Mountbatten. He says no one can expect Jinnah, having achieved Pakistan, to give up being its first Governor-General.
+
+== 1947-07-03 14:01 ~
+from: mountbatten
+src: top11 | No. 506, Personal Report No. 11, para. 32
+text: Not even if it means that he will be its last?
+original: “Not even if it means that he will be its last” ?, I asked Liaquat.
+
+== 1947-07-03 14:02 ~ *
+from: liaquat
+src: top11 | No. 506, Personal Report No. 11, para. 32 (Liaquat as quoted by Mountbatten)
+text: We must do our best, but whatever happens I hope that you will stay on with India for otherwise there will be terrible trouble and Pakistan will suffer severely.
+
+== 1947-07-03 14:03 ~
+from: mountbatten
+src: top11 | No. 506, Personal Report No. 11, para. 33
+text: I am now in a complete quandary. I have always held the view that I should stay on with both sides or with neither of them. I never dreamt that both sides would ask me to stay with one side.
+
+== 1947-07-03 14:04 ~
+from: narrator
+text: In the end Mountbatten stays on as Governor-General of India, and Jinnah becomes Governor-General of Pakistan.
+
 == 1947-07-18 12:00 ~
 from: narrator
 text: 18 July. In London the King gives his assent to the Indian Independence Act. Power will pass to India and Pakistan at midnight on 14–15 August 1947: less than a month away. Offices, the army, the railways, even typewriters and books, all have to be divided.
+
+== 1947-07-20 12:00 ~
+from: narrator
+text: 20 July. The Frontier referendum result: 289,244 votes for Pakistan and 2,874 for India. Badshah Khan's followers stayed away from the polls in protest. The province will join Pakistan.
+
+== 1947-07-28 09:00 ~
+from: narrator
+text: 28 July. Gandhi is leaving Delhi for Bihar and Noakhali, in Bengal, where Hindus and Muslims have been killing each other. Mountbatten has said that as Governor-General of India he would like to live in a smaller house. It is Monday again.
+
+== 1947-07-28 09:01 ~
+from: gandhi
+src: top | No. 255, letter to Mountbatten, 28 July 1947
+text: It is my silence day. Hence this infliction in the shape of my hand writing.
+
+== 1947-07-28 09:02 ~
+from: gandhi
+src: top | No. 255, letter of 28 July 1947
+text: May I say I deeply appreciated your wish to go to an unpretentious house as the chosen Governor General of the millions of the half famished villagers of the Union. I hope it will be possible to carry out the wish.
+
+== 1947-08-04 12:00 ~
+from: narrator
+text: 4 August. In Delhi, Nehru is choosing his first cabinet. Lahore, the capital of Punjab, has seen weeks of riots and fires, and nobody yet knows which side of the border it will fall on.
+
+== 1947-08-04 12:01 ~
+from: nehru
+src: top | No. 331, letter to Mountbatten, 4 August 1947
+text: I had a visit from some members of the East Punjab Ministry yesterday. They informed me that the situation in Lahore continues to be very tense and the advent of August 15th was looked upon with apprehension by many who expect a possibility of trouble then.
+original: I had a visit from some members of the East Punjab Ministry yesterday. They informed me that the situation in Lahore continues to be very tense and the advent of August 15th was looked upon with apprehension by many who expect a possibihty of trouble then.
+fix: possibihty -> possibility
 
 == 1947-08-07 09:00
 from: narrator
@@ -132,6 +406,15 @@ original: Now, I think we should keep that in front of us as our ideal and you w
 == 1947-08-11 10:37
 from: narrator
 text: This is the most quoted speech Jinnah ever made, and it is still argued over in Pakistan today. In the Assembly sat Hindu members too: its temporary chairman the day before was Jogendra Nath Mandal, a Hindu leader from Bengal, who became Pakistan's first Law Minister.
+
+== 1947-08-13 11:00 ~
+from: narrator
+text: 13 August. Rumours are leaking about where the borders will run. A delegation from the Chittagong Hill Tracts, a mostly Buddhist hill area of Bengal, has told Patel it fears being given to Pakistan. He writes to the Viceroy.
+
+== 1947-08-13 11:01 ~
+from: patel
+src: top | No. 452, letter to Mountbatten, 13 August 1947
+text: I have told them that the proposition was so monstrous that if it should happen they would be justified in resisting to the utmost of their power and count on our maximum support in such resistance.
 
 == 1947-08-13 16:00 ~
 from: narrator
@@ -278,6 +561,31 @@ text: The welcome we have had from the people of Pakistan has been most surprisi
 from: narrator
 text: Mountbatten flies back to Delhi, where at midnight India too becomes independent. Austere means serious and reserved.
 
+== 1947-08-14 23:00 ~
+from: narrator
+image: tryst.jpg | Nehru speaking at a microphone in the Constituent Assembly
+caption: Nehru speaks in the Constituent Assembly, New Delhi, on the night of 14 August 1947.
+text: New Delhi, late on 14 August. India's Constituent Assembly meets in a special session. Shortly before midnight, Nehru rises to speak.
+
+== 1947-08-14 23:01 ~ *
+from: nehru
+src: cad | Constituent Assembly of India, debates of 14 August 1947
+text: Long years ago we made a tryst with destiny, and now the time comes when we shall redeem our pledge, not wholly or in full measure, but very substantially.
+
+== 1947-08-14 23:02 ~
+from: nehru
+src: cad | Constituent Assembly of India, 14 August 1947
+text: At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom.
+
+== 1947-08-14 23:03 ~
+from: nehru
+src: cad | Constituent Assembly of India, 14 August 1947
+text: The ambition of the greatest man of our generation has been to wipe every tear from every eye. That may be beyond us, but as long as there are tears and suffering, so long our work will not be over.
+
+== 1947-08-14 23:04 ~
+from: narrator
+text: "The greatest man of our generation" is Gandhi. He is not in Delhi tonight.
+
 == 1947-08-14 23:58 ~
 from: narrator
 text: Across the new Pakistan, people gather round radio sets. It is the 27th night of Ramazan, one of the holiest nights of the Muslim year.
@@ -289,6 +597,16 @@ text: Around midnight. From the radio station in Lahore, the announcer Zahur Aza
 == 1947-08-15 00:01 ~
 from: narrator
 text: Legally, both countries became independent at the stroke of midnight, so Pakistan's first official day was 15 August. From 1948 it chose to celebrate on 14 August, the day of the ceremony in Karachi.
+
+== 1947-08-15 08:30 ~
+from: narrator
+image: nehru-sworn.jpg | A crowded ceremony in the Durbar Hall in Delhi
+caption: Delhi, 15 August 1947: Mountbatten swears in Nehru as India's first Prime Minister.
+text: In Delhi, Mountbatten is sworn in as Governor-General of India, and Nehru as its first Prime Minister.
+
+== 1947-08-15 08:31 ~
+from: narrator
+text: Gandhi spends 15 August in Calcutta, fasting, praying and spinning, in an abandoned house in Beliaghata, together with the Muslim League leader H. S. Suhrawardy. He has gone there to try to keep the city from rioting.
 
 == 1947-08-15 09:00 ~
 from: narrator
@@ -326,6 +644,10 @@ from: narrator
 image: refugee-train.jpg | A train packed with refugees, people crowded on its roof
 caption: A refugee train in Punjab, 1947.
 text: What follows is one of the largest migrations in history. Muslims flee east Punjab and other parts of India for Pakistan; Hindus and Sikhs flee west Punjab and Sindh for India. Trains, foot columns and villages are attacked on both sides of the border.
+
+== 1947-08-17 17:02 ~
+from: narrator
+text: Lahore goes to Pakistan. So, despite Patel's protest, do the Chittagong Hill Tracts. Leaders on both sides call parts of the award unjust, but all of them accept it.
 
 == 1947-08-18 10:00
 from: jinnah
@@ -386,6 +708,20 @@ from: jinnah
 src: q | No. 1039, broadcast from Lahore, 30 October 1947
 text: Let us now plan to build and reconstruct and regenerate our great nation and our sovereign State of Pakistan.
 
-== 1947-10-30 20:34
+== 1948-01-30 17:17 ~
 from: narrator
-text: Jinnah lived less than a year more. He had been hiding from almost everyone that he had advanced tuberculosis. He died in Karachi on 11 September 1948, aged 71, and is buried there, in the city where he was born and where Pakistan began.
+text: Friday 30 January 1948, New Delhi. On his way to his evening prayer meeting, Gandhi is shot dead by Nathuram Godse, a Hindu extremist who blamed him for being too soft on Muslims and on Pakistan. He was 78.
+
+== 1948-01-30 21:00 ~
+from: jinnah
+src: q | No. 1055, statement on the assassination of Mr. Gandhi, Karachi, 30 January 1948 (The Pakistan Times, 31 January)
+text: I am shocked to learn of the most dastardly attack on the life of Mr. Gandhi, resulting in his death. There can be no controversy in the face of death.
+
+== 1948-01-30 21:01 ~ key
+from: jinnah
+src: q | No. 1055, statement of 30 January 1948
+text: Whatever our political differences, he was one of the greatest men produced by the Hindu community, and a leader who commanded their universal confidence and respect.
+
+== 1948-09-11 12:00 ~
+from: narrator
+text: Jinnah had been hiding from almost everyone that he had advanced tuberculosis. He died in Karachi on 11 September 1948, aged 71, and is buried there, in the city where he was born and where Pakistan began.

@@ -1,9 +1,9 @@
 {
  "jinnah-avatar.jpg": {
-  "title": "File:Jinnah1945c.jpg",
+  "title": "File:Mountbatten Jinnah.jpg",
   "license": "Public domain",
-  "credit": "Unknown photographer, 1945–47, via Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Jinnah1945c.jpg"
+  "credit": "Imperial War Museum, 1947 (cropped), via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountbatten_Jinnah.jpg"
  },
  "jinnah-gg.jpg": {
   "title": "File:GGJinnah.jpg",
@@ -28,5 +28,71 @@
   "license": "Public domain",
   "credit": "Unknown photographer, 1945–47, via Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:A_refugee_train,_Punjab,_1947.jpg"
+ },
+ "mountbatten-avatar.jpg": {
+  "title": "File:Mountbatten Jinnah.jpg",
+  "license": "Public domain",
+  "credit": "Imperial War Museum, 1947 (cropped), via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountbatten_Jinnah.jpg"
+ },
+ "nehru-avatar.jpg": {
+  "title": "File:Gandhi and Nehru in 1946.jpg",
+  "license": "Public domain",
+  "credit": "Unknown photographer, 6 July 1946, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Gandhi_and_Nehru_in_1946.jpg"
+ },
+ "gandhi-avatar.jpg": {
+  "title": "File:Gandhi and Nehru in 1946.jpg",
+  "license": "Public domain",
+  "credit": "Unknown photographer, 6 July 1946, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Gandhi_and_Nehru_in_1946.jpg"
+ },
+ "patel-avatar.jpg": {
+  "title": "File:Sardar patel (cropped).jpg",
+  "license": "Public domain",
+  "credit": "Unknown photographer, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Sardar_patel_(cropped).jpg"
+ },
+ "liaquat-avatar.jpg": {
+  "title": "File:Liaquat Ali Khan 1945.jpg",
+  "license": "Public domain",
+  "credit": "Unknown photographer, 1945, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Liaquat_Ali_Khan_1945.jpg"
+ },
+ "jinnah-radio.jpg": {
+  "title": "File:Jinnah announces the creation of Pakistan over All India Radio.jpg",
+  "license": "Public domain",
+  "credit": "All India Radio, 3 June 1947, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Jinnah_announces_the_creation_of_Pakistan_over_All_India_Radio.jpg"
+ },
+ "mb-gandhi.jpg": {
+  "title": "File:Mountbattens with Gandhi (IND 5298).jpg",
+  "license": "Public domain",
+  "credit": "Imperial War Museum (IND 5298), 1947, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountbattens_with_Gandhi_(IND_5298).jpg"
+ },
+ "gandhi-jinnah.jpg": {
+  "title": "File:Gandhi Jinnah 1944.jpg",
+  "license": "Public domain",
+  "credit": "Unknown photographer, September 1944, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Gandhi_Jinnah_1944.jpg"
+ },
+ "tryst.jpg": {
+  "title": "File:Jawaharlal Nehru gives his \"tryst with destiny\" speech at Parliament House in New Delhi in 1947 (02).jpg",
+  "license": "Public domain",
+  "credit": "Unknown photographer, 14 August 1947, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_gives_his_%22tryst_with_destiny%22_speech_at_Parliament_House_in_New_Delhi_in_1947_(02).jpg"
+ },
+ "nehru-sworn.jpg": {
+  "title": "File:Lord Mountbatten swears in Jawaharlal Nehru as the first Prime Minister of free India on Aug 15, 1947.jpg",
+  "license": "Public domain",
+  "credit": "Unknown photographer, 15 August 1947, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Lord_Mountbatten_swears_in_Jawaharlal_Nehru_as_the_first_Prime_Minister_of_free_India_on_Aug_15,_1947.jpg"
+ },
+ "nehru-jinnah.jpg": {
+  "title": "File:Nehrujinnah.jpg",
+  "license": "Public domain",
+  "credit": "Unknown photographer, 1946, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Nehrujinnah.jpg"
  }
 }

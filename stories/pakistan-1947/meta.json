@@ -1,114 +1,245 @@
 {
- "order": 4,
- "slug": "pakistan-1947",
- "mediaDir": "pakistan1947",
- "title": "The Night Pakistan Was Born",
- "subtitle": "June to October 1947: the plan to divide India, Jinnah's arrival in Karachi, the 11 August speech, the last Viceroy's farewell, midnight on the radio, and the hard months that followed. In the words of Jinnah and Mountbatten.",
- "dateLabel": "3 June – 30 October 1947",
- "tone": "tense",
- "icon": "jinnah-gg.jpg | Jinnah speaking in the Constituent Assembly, 14 August 1947",
- "clocks": [
-  {
-   "id": "local",
-   "label": "Local time"
-  }
- ],
- "povLabel": "You're following events from Karachi as a newspaper reader and radio listener. Messages come from speeches, broadcasts and official reports of the time.",
- "viewer": {
-  "name": "A listener in Karachi",
-  "detail": "Following the news, summer 1947"
- },
- "members": [
-  {
-   "id": "jinnah",
-   "name": "Muhammad Ali Jinnah",
-   "short": "Jinnah",
-   "role": "Quaid-e-Azam · President of the All-India Muslim League",
-   "initials": "MJ",
-   "avatar": "jinnah-avatar.jpg | Muhammad Ali Jinnah in 1945",
-   "about": "Born in Karachi in 1876 and trained as a lawyer in London, Jinnah led the All-India Muslim League in its campaign for a separate homeland for India's Muslims. He became Pakistan's first Governor-General on 15 August 1947 and is called Quaid-e-Azam, 'the Great Leader'.",
-   "facts": [
-    [
-     "Born",
-     "25 December 1876, Karachi"
-    ],
-    [
-     "Died",
-     "11 September 1948, Karachi"
-    ],
-    [
-     "From 15 Aug 1947",
-     "Governor-General of Pakistan"
-    ]
-   ],
-   "aboutSource": {
-    "title": "Muhammad Ali Jinnah, Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah"
-   }
+  "order": 4,
+  "slug": "pakistan-1947",
+  "mediaDir": "pakistan1947",
+  "title": "The Night Pakistan Was Born",
+  "subtitle": "April 1947 to January 1948: Gandhi and Jinnah's joint appeal, the plan to divide India, Patel's fury at Jinnah's broadcast, the fight over who would be Governor-General, Nehru's 'tryst with destiny', midnight on the radio, and the hard months that followed. In the leaders' own words.",
+  "dateLabel": "15 April 1947 – 30 January 1948",
+  "tone": "tense",
+  "icon": "jinnah-gg.jpg | Jinnah speaking in the Constituent Assembly, 14 August 1947",
+  "clocks": [
+    {
+      "id": "local",
+      "label": "Local time"
+    }
+  ],
+  "povLabel": "You're following events from Karachi as a newspaper reader and radio listener. Messages come from speeches, broadcasts and official reports of the time.",
+  "viewer": {
+    "name": "A listener in Karachi",
+    "detail": "Following the news, summer 1947"
   },
-  {
-   "id": "mountbatten",
-   "name": "Lord Mountbatten",
-   "short": "Mountbatten",
-   "role": "Viceroy of India, the last",
-   "initials": "LM",
-   "about": "Louis Mountbatten, a British admiral and a relative of the King, arrived as Viceroy in March 1947 with orders to hand over power. He brought the date forward to August 1947. He wrote a confidential report to London every week; his words here come from those reports and his speeches.",
-   "facts": [
-    [
-     "Viceroy",
-     "March – August 1947"
-    ],
-    [
-     "Then",
-     "Governor-General of India, 1947–48"
-    ]
-   ],
-   "aboutSource": {
-    "title": "Louis Mountbatten, Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Louis_Mountbatten,_1st_Earl_Mountbatten_of_Burma"
-   }
+  "members": [
+    {
+      "id": "jinnah",
+      "name": "Muhammad Ali Jinnah",
+      "short": "Jinnah",
+      "role": "Quaid-e-Azam · President of the All-India Muslim League",
+      "initials": "MJ",
+      "avatar": "jinnah-avatar.jpg | Muhammad Ali Jinnah in New Delhi, 1947",
+      "about": "Born in Karachi in 1876 and trained as a lawyer in London, Jinnah led the All-India Muslim League in its campaign for a separate homeland for India's Muslims. He became Pakistan's first Governor-General on 15 August 1947 and is called Quaid-e-Azam, 'the Great Leader'.",
+      "facts": [
+        [
+          "Born",
+          "25 December 1876, Karachi"
+        ],
+        [
+          "Died",
+          "11 September 1948, Karachi"
+        ],
+        [
+          "From 15 Aug 1947",
+          "Governor-General of Pakistan"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Muhammad Ali Jinnah, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah"
+      }
+    },
+    {
+      "id": "mountbatten",
+      "name": "Lord Mountbatten",
+      "short": "Mountbatten",
+      "role": "Viceroy of India, the last",
+      "initials": "LM",
+      "about": "Louis Mountbatten, a British admiral and a relative of the King, arrived as Viceroy in March 1947 with orders to hand over power. He brought the date forward to August 1947. He wrote a confidential report to London every week; his words here come from those reports, his records of meetings and his speeches.",
+      "facts": [
+        [
+          "Viceroy",
+          "March – August 1947"
+        ],
+        [
+          "Then",
+          "Governor-General of India, 1947–48"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Louis Mountbatten, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louis_Mountbatten,_1st_Earl_Mountbatten_of_Burma"
+      },
+      "avatar": "mountbatten-avatar.jpg | Lord Mountbatten in New Delhi, 1947"
+    },
+    {
+      "id": "nehru",
+      "name": "Jawaharlal Nehru",
+      "short": "Nehru",
+      "role": "Indian National Congress · India's first Prime Minister",
+      "initials": "JN",
+      "avatar": "nehru-avatar.jpg | Jawaharlal Nehru in 1946",
+      "about": "A Cambridge-educated lawyer from Allahabad and Gandhi's chosen heir, Nehru led the Congress in talks with the British and the Muslim League. He headed the interim government from 1946 and became India's first Prime Minister on 15 August 1947, serving until his death in 1964.",
+      "facts": [
+        [
+          "Born",
+          "14 November 1889, Allahabad"
+        ],
+        [
+          "Died",
+          "27 May 1964, New Delhi"
+        ],
+        [
+          "From 15 Aug 1947",
+          "Prime Minister of India"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Jawaharlal Nehru, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru"
+      }
+    },
+    {
+      "id": "gandhi",
+      "name": "Mahatma Gandhi",
+      "short": "Gandhi",
+      "role": "Leader of India's independence movement",
+      "initials": "MG",
+      "avatar": "gandhi-avatar.jpg | Mahatma Gandhi in 1946",
+      "about": "Mohandas Karamchand Gandhi led India's campaign against British rule through non-violent protest. He held no office in 1947 and opposed dividing India, but the Congress leaders still looked to him. Every Monday he kept a day of silence and answered only in writing.",
+      "facts": [
+        [
+          "Born",
+          "2 October 1869, Porbandar"
+        ],
+        [
+          "Died",
+          "30 January 1948, New Delhi"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Mahatma Gandhi, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+      }
+    },
+    {
+      "id": "patel",
+      "name": "Sardar Vallabhbhai Patel",
+      "short": "Patel",
+      "role": "Congress leader · Minister for Home and for Information & Broadcasting",
+      "initials": "VP",
+      "avatar": "patel-avatar.jpg | Sardar Vallabhbhai Patel",
+      "about": "A tough organiser from Gujarat, called 'Sardar' (leader), Patel was the Congress's strongman. In 1947 he was in charge of All-India Radio, which is why Jinnah's broadcast angered him so much. After independence he became India's Deputy Prime Minister.",
+      "facts": [
+        [
+          "Born",
+          "31 October 1875, Nadiad"
+        ],
+        [
+          "Died",
+          "15 December 1950, Bombay"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Vallabhbhai Patel, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel"
+      }
+    },
+    {
+      "id": "liaquat",
+      "name": "Liaquat Ali Khan",
+      "short": "Liaquat",
+      "role": "Muslim League · Pakistan's first Prime Minister",
+      "initials": "LA",
+      "avatar": "liaquat-avatar.jpg | Liaquat Ali Khan in 1945",
+      "about": "Jinnah's closest colleague and General Secretary of the Muslim League, Liaquat was Finance Member of the interim government in 1946–47. He became Pakistan's first Prime Minister on 15 August 1947 and was assassinated in Rawalpindi in 1951.",
+      "facts": [
+        [
+          "Born",
+          "1 October 1895, Karnal"
+        ],
+        [
+          "Died",
+          "16 October 1951, Rawalpindi"
+        ],
+        [
+          "From 15 Aug 1947",
+          "Prime Minister of Pakistan"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Liaquat Ali Khan, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liaquat_Ali_Khan"
+      }
+    },
+    {
+      "id": "king",
+      "name": "King George VI",
+      "short": "The King",
+      "role": "King of the United Kingdom, Emperor of India until 1947",
+      "initials": "GR",
+      "avatar": "king-avatar.jpg | King George VI",
+      "about": "The British King. Until August 1947 he was also Emperor of India. His message to Pakistan was read out by Mountbatten in Karachi on 14 August.",
+      "aboutSource": {
+        "title": "George VI, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/George_VI"
+      }
+    },
+    {
+      "id": "joint",
+      "name": "Gandhi and Jinnah (joint appeal)",
+      "short": "Gandhi & Jinnah",
+      "role": "A statement both men signed, April 1947",
+      "initials": "G+J",
+      "about": "A short appeal for peace that Gandhi and Jinnah signed together at the Viceroy's request. It was published from the Viceroy's House in April 1947 with their two signatures side by side.",
+      "aboutSource": {
+        "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV, No. 975",
+        "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+      }
+    }
+  ],
+  "whatHappenedNext": "Pakistan began life with almost nothing: no capital buildings, few trained officials, and millions of refugees to feed and house. Between 10 and 20 million people crossed the new borders in 1947, and estimates of those killed range from 200,000 to two million. War broke out with India over Kashmir in October 1947. Jinnah, already seriously ill with tuberculosis, died in Karachi on 11 September 1948. Liaquat Ali Khan, the first Prime Minister, was assassinated in 1951. Pakistan's first constitution came in 1956. Independence Day is celebrated on 14 August, the day of the transfer ceremony in Karachi.",
+  "sources": [
+    {
+      "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV, ed. Khurshid Ahmad Khan Yusufi (1996)",
+      "ref": "Nos. 997–1038, from The Dawn, The Pakistan Times and other papers of 1947",
+      "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+    },
+    {
+      "title": "The Transfer of Power 1942–7, vol. XI (HMSO, 1982)",
+      "ref": "Broadcasts of 3 June 1947; Gandhi's notes and letters; Patel's letter of 3 June; Viceroy's Personal Report No. 11",
+      "url": "https://archive.org/details/constitutionalre06nich"
+    },
+    {
+      "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+      "ref": "Gandhi's and Nehru's letters of July–August 1947; Patel's letter of 13 August; Viceroy's Personal Report No. 17; address to the Pakistan Constituent Assembly",
+      "url": "https://archive.org/details/indiatransferofp12nich"
+    },
+    {
+      "title": "Constituent Assembly of India debates, 14 August 1947",
+      "ref": "Nehru's 'tryst with destiny' speech",
+      "url": "https://en.wikisource.org/wiki/A_Tryst_With_Destiny"
+    },
+    {
+      "title": "Photographs: Wikimedia Commons",
+      "ref": "Credited on each photo",
+      "url": "https://commons.wikimedia.org/wiki/Category:Partition_of_India"
+    }
+  ],
+  "refs": {
+    "q": {
+      "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+      "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+    },
+    "top": {
+      "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+      "url": "https://archive.org/details/indiatransferofp12nich"
+    },
+    "top11": {
+      "title": "The Transfer of Power 1942–7, vol. XI (HMSO, 1982)",
+      "url": "https://archive.org/details/constitutionalre06nich"
+    },
+    "cad": {
+      "title": "Constituent Assembly of India debates, 14 August 1947 (text on Wikisource)",
+      "url": "https://en.wikisource.org/wiki/A_Tryst_With_Destiny"
+    }
   },
-  {
-   "id": "king",
-   "name": "King George VI",
-   "short": "The King",
-   "role": "King of the United Kingdom, Emperor of India until 1947",
-   "initials": "GR",
-   "avatar": "king-avatar.jpg | King George VI",
-   "about": "The British King. Until August 1947 he was also Emperor of India. His message to Pakistan was read out by Mountbatten in Karachi on 14 August.",
-   "aboutSource": {
-    "title": "George VI, Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/George_VI"
-   }
-  }
- ],
- "whatHappenedNext": "Pakistan began life with almost nothing: no capital buildings, few trained officials, and millions of refugees to feed and house. Between 10 and 20 million people crossed the new borders in 1947, and estimates of those killed range from 200,000 to two million. War broke out with India over Kashmir in October 1947. Jinnah, already seriously ill with tuberculosis, died in Karachi on 11 September 1948. Liaquat Ali Khan, the first Prime Minister, was assassinated in 1951. Pakistan's first constitution came in 1956. Independence Day is celebrated on 14 August, the day of the transfer ceremony in Karachi.",
- "sources": [
-  {
-   "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV, ed. Khurshid Ahmad Khan Yusufi (1996)",
-   "ref": "Nos. 997–1038, from The Dawn, The Pakistan Times and other papers of 1947",
-   "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
-  },
-  {
-   "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
-   "ref": "Viceroy's Personal Report No. 17, 16 August 1947; address to the Pakistan Constituent Assembly",
-   "url": "https://archive.org/details/indiatransferofp12nich"
-  },
-  {
-   "title": "Photographs: Wikimedia Commons",
-   "ref": "Credited on each photo",
-   "url": "https://commons.wikimedia.org/wiki/Category:Partition_of_India"
-  }
- ],
- "refs": {
-  "q": {
-   "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
-   "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
-  },
-  "top": {
-   "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
-   "url": "https://archive.org/details/indiatransferofp12nich"
-  }
- },
- "suggestedQuestions": []
+  "suggestedQuestions": []
 }
