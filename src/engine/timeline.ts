@@ -40,12 +40,16 @@ export function historyRate(mode: Mode): number {
   return mode === "live" ? 1 : mode === "catchup" ? CATCHUP_RATE : 0;
 }
 
-/** Which message indices Highlights mode plays: highlights, plus the narrator line just before each. */
+/**
+ * Which message indices Highlights mode plays: highlights, plus the narrator lines right around each
+ * (the one before sets the scene, the one after explains what was just said).
+ */
 export function highlightIndices(messages: Message[]): number[] {
   const out: number[] = [];
   messages.forEach((m, i) => {
     const next = messages[i + 1];
-    if (m.highlight || (m.from === NARRATOR && next?.highlight)) out.push(i);
+    const prev = messages[i - 1];
+    if (m.highlight || (m.from === NARRATOR && (next?.highlight || prev?.highlight))) out.push(i);
   });
   return out;
 }

@@ -383,6 +383,14 @@
    }
   },
   {
+   "id": "191204140711-narrator",
+   "t": "1912-04-14T07:11:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "The first ice warning of the day, from Caronia's captain, James Barr. Growlers are small icebergs that float low in the water and are hard to see. 42° N. and 49° to 51° W. are latitude and longitude: the ice lies across Titanic's route."
+  },
+  {
    "id": "191204141152-baltic",
    "t": "1912-04-14T11:52:00",
    "approx": false,
@@ -545,7 +553,15 @@
    "approx": false,
    "from": "narrator",
    "type": "text",
-   "text": "CQD was the wireless call for a ship in distress."
+   "text": "CQD was the wireless call for a ship in distress. 41.46 N., 50.14 W. is Titanic's position: latitude 41°46′ north, longitude 50°14′ west. \"Old man\" was friendly slang between operators."
+  },
+  {
+   "id": "191204142226-narrator-2",
+   "t": "1912-04-14T22:26:30",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Ships are known on the wireless by call signs, and the log uses them: M.G.Y. is Titanic, M.P.A. Carpathia, M.K.C. Olympic, D.F.T. Frankfurt, S.B.A. Birma, M.W.L. Californian and M.B.C. Baltic."
   },
   {
    "id": "191204142235-mounttemple",
@@ -945,7 +961,7 @@
    "approx": false,
    "from": "narrator",
    "type": "text",
-   "text": "The Californian's operator is back at his set. This is how his ship learns what happened in the night."
+   "text": "C.Q. is a general call to any station listening. The Californian's operator is back at his set, and this is how his ship learns what happened in the night."
   },
   {
    "id": "191204150640-narrator",

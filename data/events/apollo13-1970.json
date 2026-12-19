@@ -314,6 +314,14 @@
       "original": "Roger. Sounds good. And this is the crew of Apollo 13 wishing everybody there a nice evening, and we're just about ready to close out our in- spection of Aquarius and get back for a pleasant evening in Odyssey. Good night."
     },
     {
+      "id": "055-46-12-n",
+      "t": "1970-04-13T20:59:12",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "“Roger” is radio talk for “message received”. The crew are called “13”, short for Apollo 13."
+    },
+    {
       "id": "055-46-30-cc",
       "t": "1970-04-13T20:59:30",
       "approx": false,
@@ -365,6 +373,14 @@
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       },
       "original": "- - we'd like you to roll right to 060 and null your rates for photography of the Comet Bennett. To do that, we would like you to enable quads C and D. For the maneuver, use all your quads. And in precisely 1 minute, we'd like you to terminate the battery charge on battery B. One other request, we'd like to have you verify - -"
+    },
+    {
+      "id": "055-48-47-n",
+      "t": "1970-04-13T21:01:47",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Roll right to 060 and null your rates: turn the ship to 60 degrees and stop it rotating, so the windows face Comet Bennett."
     },
     {
       "id": "055-49-12-cmp",
@@ -438,7 +454,7 @@
       "approx": false,
       "from": "narrator",
       "type": "text",
-      "text": "A routine chore. Fans inside the two oxygen tanks stir the super-cold contents so the gauges read correctly. Both men in this conversation are called Jack."
+      "text": "A routine chore. Fans inside the two oxygen tanks stir the super-cold contents so the gauges read correctly. Shaft and trunnion are angle settings for the ship's navigation telescope. Both men in this conversation are called Jack."
     },
     {
       "id": "055-53-06-cmp",
@@ -554,6 +570,14 @@
       }
     },
     {
+      "id": "055-55-36-n",
+      "t": "1970-04-13T21:08:36",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "MAIN B BUS UNDERVOLT: the voltage on main bus B has dropped. A bus is a power line; Odyssey has two, A and B, that feed everything on board."
+    },
+    {
       "id": "055-55-40-n",
       "t": "1970-04-13T21:08:40",
       "approx": false,
@@ -608,6 +632,14 @@
       "highlight": true
     },
     {
+      "id": "055-56-11-n",
+      "t": "1970-04-13T21:09:11",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "CAUTION AND WARNING is the panel of alarm lights and the buzzer in the cabin."
+    },
+    {
       "id": "055-56-40-cc",
       "t": "1970-04-13T21:09:40",
       "approx": false,
@@ -645,6 +677,14 @@
       ]
     },
     {
+      "id": "055-57-05-n",
+      "t": "1970-04-13T21:10:05",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "O2 QUANTITY 2 is the gauge for oxygen tank 2 (O2 is the chemical symbol for oxygen)."
+    },
+    {
       "id": "055-57-30-cdr",
       "t": "1970-04-13T21:10:30",
       "approx": false,
@@ -658,6 +698,14 @@
       }
     },
     {
+      "id": "055-57-31-n",
+      "t": "1970-04-13T21:10:31",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "PGNCS, said “pings”, is the Primary Guidance, Navigation and Control System: the main navigation computer and gyroscopes. RESTART means the computer rebooted itself."
+    },
+    {
       "id": "055-58-07-lmp",
       "t": "1970-04-13T21:11:07",
       "approx": false,
@@ -669,6 +717,14 @@
         "ref": "GET 055:58:07, speaker LMP",
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       }
+    },
+    {
+      "id": "055-58-08-n",
+      "t": "1970-04-13T21:11:08",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "AC 2 is one of the two alternating-current power circuits. “Zip” means zero."
     },
     {
       "id": "055-58-25-lmp",
@@ -755,6 +811,14 @@
         "ref": "GET 056:00:35, speaker CC",
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       }
+    },
+    {
+      "id": "056-00-36-n",
+      "t": "1970-04-13T21:13:36",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Fuel cells make electricity (and drinking water) by combining hydrogen and oxygen. Quad Delta is one of four clusters of small steering thrusters, labelled A to D."
     },
     {
       "id": "056-00-53-lmp",
@@ -954,6 +1018,14 @@
       "highlight": true
     },
     {
+      "id": "057-24-13-n",
+      "t": "1970-04-13T22:37:13",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "LM, said “lem”, is the lunar module: Aquarius, the small lander that was meant to take Lovell and Haise down to the Moon. It has its own oxygen, power and engine."
+    },
+    {
       "id": "057-40-00-n",
       "t": "1970-04-13T22:53:00",
       "approx": false,
@@ -981,6 +1053,14 @@
         "ref": "GET 061:28:53, speaker CC",
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       }
+    },
+    {
+      "id": "061-28-54-n",
+      "t": "1970-04-14T02:41:54",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "GO means approved. A burn is a firing of a rocket engine."
     },
     {
       "id": "076-40-00-n",
@@ -1025,6 +1105,14 @@
       ]
     },
     {
+      "id": "077-41-45-n",
+      "t": "1970-04-14T18:54:45",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "The 250 is a camera lens, 250 millimetres long. Tsiolkovsky is a huge crater on the far side of the Moon, named after a Russian space pioneer."
+    },
+    {
       "id": "078-02-25-cc",
       "t": "1970-04-14T19:15:25",
       "approx": false,
@@ -1036,6 +1124,14 @@
         "ref": "GET 078:02:25, speaker CC",
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       }
+    },
+    {
+      "id": "078-02-26-n",
+      "t": "1970-04-14T19:15:26",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Apollo 12 left a seismometer, an earthquake detector, on the Moon in 1969. Apollo 13's spent booster, the rocket's third stage, was aimed at the Moon so scientists could measure the shaking."
     },
     {
       "id": "079-25-00-n",
@@ -1117,6 +1213,14 @@
         "ref": "GET 080:30:28, speaker CDR",
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       }
+    },
+    {
+      "id": "080-30-29-n",
+      "t": "1970-04-14T21:43:29",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Lithium hydroxide canisters are the filters that soak carbon dioxide out of the cabin air."
     },
     {
       "id": "080-36-25-lmp",
@@ -1235,6 +1339,14 @@
       }
     },
     {
+      "id": "082-52-42-n",
+      "t": "1970-04-15T00:05:42",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "El Lago is a small town next to Mission Control where several astronaut families lived."
+    },
+    {
       "id": "083-31-00-n",
       "t": "1970-04-15T00:44:00",
       "approx": false,
@@ -1338,6 +1450,14 @@
       "original": "Okay. That's two lithium hydroxide canisters, one roll of that special gray tape, two LCGs which we're going to use the bags from, one LM cue card and ..."
     },
     {
+      "id": "090-10-29-n",
+      "t": "1970-04-15T07:23:29",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "LCGs are liquid cooling garments: water-cooled long underwear worn under spacesuits. Their storage bags become part of the mailbox. A cue card is a stiff checklist card."
+    },
+    {
       "id": "090-34-46-cmp",
       "t": "1970-04-15T07:47:46",
       "approx": false,
@@ -1433,6 +1553,14 @@
       }
     },
     {
+      "id": "092-45-01-n",
+      "t": "1970-04-15T09:58:01",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Frank Borman commanded Apollo 8, the first flight around the Moon, in December 1968. Lovell was on that crew too."
+    },
+    {
       "id": "092-50-51-cc",
       "t": "1970-04-15T10:03:51",
       "approx": false,
@@ -1494,6 +1622,14 @@
       "highlight": true
     },
     {
+      "id": "094-33-22-n",
+      "t": "1970-04-15T11:46:22",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "CO2 is carbon dioxide. A reading this low means the homemade filter is working."
+    },
+    {
       "id": "094-34-25-lmp",
       "t": "1970-04-15T11:47:25",
       "approx": false,
@@ -1553,6 +1689,14 @@
         "ref": "GET 138:02:06, speaker CDR",
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       }
+    },
+    {
+      "id": "138-02-07-n",
+      "t": "1970-04-17T07:15:07",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "SM SEP: service module separation. The service module held the oxygen tanks, the fuel cells and the main engine."
     },
     {
       "id": "138-02-09-cc",
@@ -1633,6 +1777,14 @@
         "ref": "GET 138:05:22, speaker LMP",
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       }
+    },
+    {
+      "id": "138-05-23-n",
+      "t": "1970-04-17T07:18:23",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "SPS is the Service Propulsion System, the main engine; the bell is its nozzle. The high gain antenna is the dish used for long-distance radio."
     },
     {
       "id": "138-05-31-lmp",
@@ -1725,6 +1877,14 @@
         "ref": "GET 141:29:56, speaker CDR",
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       }
+    },
+    {
+      "id": "141-29-57-n",
+      "t": "1970-04-17T10:42:57",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Jettison means cast off."
     },
     {
       "id": "141-30-05-cc",
@@ -1856,6 +2016,14 @@
       ]
     },
     {
+      "id": "142-38-37-n",
+      "t": "1970-04-17T11:51:37",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "LOS means loss of signal: radio contact is about to drop out."
+    },
+    {
       "id": "142-39-30-n",
       "t": "1970-04-17T11:52:30",
       "approx": false,
@@ -1890,6 +2058,14 @@
         "url": "https://apollojournals.org/alsj/a13/AS13_TEC.txt"
       },
       "highlight": true
+    },
+    {
+      "id": "142-46-09-n",
+      "t": "1970-04-17T11:59:09",
+      "approx": false,
+      "from": "narrator",
+      "type": "text",
+      "text": "Drogues are the two small parachutes that steady the capsule before the three main parachutes, the “mains”, open."
     },
     {
       "id": "142-49-17-cmp",

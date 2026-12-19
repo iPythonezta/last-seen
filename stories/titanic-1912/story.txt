@@ -17,6 +17,10 @@ from: caronia
 src: botrep | 9 a.m. Titanic time (Turnbull, 16099)
 text: Captain, 'Titanic.' - Westbound steamers report bergs, growlers and field ice in 42° N. from 49° to 51° W., 12th April. Compliments. - Barr.
 
+== 1912-04-14 07:11
+from: narrator
+text: The first ice warning of the day, from Caronia's captain, James Barr. Growlers are small icebergs that float low in the water and are hard to see. 42° N. and 49° to 51° W. are latitude and longitude: the ice lies across Titanic's route.
+
 == 1912-04-14 11:52
 from: baltic
 src: botrep | 1.42 p.m. Titanic time (16176)
@@ -84,7 +88,11 @@ original: Titanic sending C.Q.D. Answer him, but he replies: "Can not read you, 
 
 == 1912-04-14 22:26
 from: narrator
-text: CQD was the wireless call for a ship in distress.
+text: CQD was the wireless call for a ship in distress. 41.46 N., 50.14 W. is Titanic's position: latitude 41°46′ north, longitude 50°14′ west. "Old man" was friendly slang between operators.
+
+== 1912-04-14 22:26:30
+from: narrator
+text: Ships are known on the wireless by call signs, and the log uses them: M.G.Y. is Titanic, M.P.A. Carpathia, M.K.C. Olympic, D.F.T. Frankfurt, S.B.A. Birma, M.W.L. Californian and M.B.C. Baltic.
 
 == 1912-04-14 22:35
 from: mounttemple
@@ -259,7 +267,7 @@ text: M.W.L. calls C.Q. I answer him and advise him of M.G.Y. and send him M.G.Y
 
 == 1912-04-15 03:26
 from: narrator
-text: The Californian's operator is back at his set. This is how his ship learns what happened in the night.
+text: C.Q. is a general call to any station listening. The Californian's operator is back at his set, and this is how his ship learns what happened in the night.
 
 == 1912-04-15 06:40 ~
 from: narrator
