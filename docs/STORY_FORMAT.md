@@ -1,6 +1,6 @@
 # Story format
 
-Every chat in Last Seen is written as plain text in `stories/<slug>/`. You don't edit the app's JSON by hand: `npm run stories` compiles each story into `data/events/<slug>.json`, and the build validates the result. If a story breaks the rules, it can't be deployed.
+Every chat in WasApp is written as plain text in `stories/<slug>/`. You don't edit the app's JSON by hand: `npm run stories` compiles each story into `data/events/<slug>.json`, and the build validates the result. If a story breaks the rules, it can't be deployed.
 
 ```
 stories/<slug>/

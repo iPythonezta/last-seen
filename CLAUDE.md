@@ -1,4 +1,4 @@
-# Last Seen: history, replayed as a group chat
+# WasApp: history, replayed as a group chat
 
 Buildathon project for **Banao: Back to the Express** (72-hour build). This file is the project brief for Claude Code.
 

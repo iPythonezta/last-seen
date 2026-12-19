@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent } from "react";
 import type { HistoryEvent, Message } from "../engine/types";
 import { NARRATOR } from "../engine/types";
 import { historyRate, toMs, type Mode } from "../engine/timeline";
@@ -73,6 +73,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   // Choosing messages to share: null when not selecting, else the chosen message ids.
   const [selected, setSelected] = useState<Set<string> | null>(null);
   const [toast, setToast] = useState("");
+  const canHover = useMemo(() => matchMedia("(hover: hover)").matches, []);
   const [modeMenu, setModeMenu] = useState(false);
   const [sound, setSound] = useState(soundOn);
   const hasPlain = useMemo(() => event.messages.some((m) => m.plain), [event]);
@@ -98,6 +99,19 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   const flash = (text: string) => { setToast(text); setTimeout(() => setToast(""), 2600); };
   const chosenMessages = (ids: Set<string>) => event.messages.filter((m) => ids.has(m.id));
   const startSelect = (m: Message) => { pb.pause(); setSheet(null); setSelected(new Set([m.id])); };
+  // Press and hold a message (touch screens) to start selecting, as in a messaging app.
+  const press = useRef<{ timer: number; x: number; y: number; fired: boolean } | null>(null);
+  const pressStart = (e: ReactPointerEvent, m: Message) => {
+    if (e.pointerType === "mouse" || selected) return;
+    const p = { x: e.clientX, y: e.clientY, fired: false, timer: 0 };
+    p.timer = window.setTimeout(() => { p.fired = true; navigator.vibrate?.(15); startSelect(m); }, 450);
+    press.current = p;
+  };
+  const pressMove = (e: ReactPointerEvent) => {
+    const p = press.current;
+    if (p && !p.fired && Math.hypot(e.clientX - p.x, e.clientY - p.y) > 10) { clearTimeout(p.timer); press.current = null; }
+  };
+  const pressEnd = () => { const p = press.current; if (p && !p.fired) { clearTimeout(p.timer); press.current = null; } };
   const toggleSelect = (id: string) =>
     setSelected((cur) => {
       const next = new Set(cur);
@@ -291,7 +305,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
           <div className="system-row">
             <div className="notice">
               <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden><path d="M12 2a5 5 0 0 0-5 5v3H6v12h12V10h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3z" fill="currentColor" /></svg>
-              Every message here comes from the original record. Tap any message to see its source. Context comes only from the Narrator.
+              Every message here comes from the original record. Tap any message to see its source. {canHover ? "Hover over a message and click the arrow to share it." : "Press and hold a message to share it."} Context comes only from the Narrator.
             </div>
           </div>
           {hasPlain && (
@@ -322,7 +336,15 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
               <div
                 key={msg.id}
                 className={`msg-wrap${selected?.has(msg.id) ? " is-selected" : ""}`}
-                onClickCapture={selected ? (e) => { e.stopPropagation(); e.preventDefault(); toggleSelect(msg.id); } : undefined}
+                onClickCapture={(e) => {
+                  if (press.current?.fired) { e.stopPropagation(); e.preventDefault(); press.current = null; return; }
+                  if (selected) { e.stopPropagation(); e.preventDefault(); toggleSelect(msg.id); }
+                }}
+                onPointerDown={(e) => pressStart(e, msg)}
+                onPointerMove={pressMove}
+                onPointerUp={pressEnd}
+                onPointerCancel={pressEnd}
+                onContextMenu={(e) => { if (press.current) e.preventDefault(); }}
               >
                 {resumeAt >= 0 && index > resumeAt && (visible[i - 1]?.index ?? -1) <= resumeAt && resumeMarker}
                 {newDay && <div className="system-row"><span className="day-pill">{formatDate(msg.t, primary)}</span></div>}
@@ -338,6 +360,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
                   onOpen={setSheet}
                   onImage={setPhoto}
                   onProfile={setProfile}
+                  onForward={selected ? undefined : startSelect}
                 />
               </div>
             );

@@ -9,7 +9,7 @@ import { ThemeToggle } from "./components/ThemeToggle";
 const REPO = "https://github.com/iPythonezta/last-seen";
 
 function share() {
-  const data = { title: "Last Seen", text: "History, replayed as a group chat", url: location.origin };
+  const data = { title: "WasApp", text: "History, replayed as a group chat", url: location.origin };
   if (navigator.share) navigator.share(data).catch(() => {});
   else navigator.clipboard?.writeText(data.url).catch(() => {});
 }
@@ -63,7 +63,7 @@ function Rail() {
       <a className="rail-btn" href={REPO} target="_blank" rel="noreferrer" aria-label="Source code on GitHub" title="Source code">
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6z" fill="currentColor" /></svg>
       </a>
-      <img className="rail-logo" src="/favicon.svg" alt="Last Seen" width="32" height="32" />
+      <img className="rail-logo" src="/favicon.svg" alt="WasApp" width="32" height="32" />
     </nav>
   );
 }

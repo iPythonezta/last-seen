@@ -1,18 +1,27 @@
 import type { HistoryEvent, Member, Message } from "../engine/types";
 import { NARRATOR } from "../engine/types";
 import { dayKey, formatDate, formatTime } from "../engine/clocks";
+import { wallpaperOn } from "./wallpaper";
 
 // A 4:5 portrait card (fits Instagram, WhatsApp status and X) drawn like a screenshot of the chat,
 // in the app's light theme and brand green.
 const W = 1080;
 const H = 1350;
-const BRAND = "#0F5E52";
 const BRAND_LIGHT = "#4ADE80";
-const C = {
-  head: "#ffffff", ink: "#111b21", meta: "#667781", wall: "#efeae2", doodle: "rgba(84,101,111,0.07)",
-  in: "#ffffff", out: "#d9fdd3", notice: "#ffeecd", noticeInk: "#54656f", tick: "#53bdeb",
+// The card follows the reader's theme, using the same colours as the app (src/styles.css).
+const LIGHT = {
+  frame: "#0F5E52", head: "#ffffff", line: "#e9edef", ink: "#111b21", meta: "#667781", wall: "#efeae2",
+  doodle: "rgba(84,101,111,0.07)", veil: "rgba(239,234,226,0.74)", in: "#ffffff", out: "#d9fdd3",
+  notice: "#ffeecd", noticeInk: "#54656f", pill: "#ffffff", tick: "#53bdeb",
+  sender: ["#1b6ae0", "#c4357d", "#12866b", "#b5520f", "#7b3ec9", "#b8302a"],
 };
-const SENDER = ["#1b6ae0", "#c4357d", "#12866b", "#b5520f", "#7b3ec9", "#b8302a"];
+const DARK: typeof LIGHT = {
+  frame: "#0b2e28", head: "#202c33", line: "#222d34", ink: "#e9edef", meta: "#8696a0", wall: "#0b141a",
+  doodle: "rgba(255,255,255,0.045)", veil: "rgba(11,20,26,0.8)", in: "#202c33", out: "#005c4b",
+  notice: "#182229", noticeInk: "#ffd279", pill: "#182229", tick: "#53bdeb",
+  sender: ["#53a6fd", "#ff72a1", "#06cf9c", "#ffbc38", "#a791ff", "#ff7b72"],
+};
+let C = LIGHT;
 const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
 const MONO = 'ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace';
 
@@ -95,10 +104,12 @@ export async function renderShareImage(event: HistoryEvent, chosen?: Message[]):
   canvas.width = W;
   canvas.height = H;
   const ctx = canvas.getContext("2d")!;
+  C = document.documentElement.dataset.theme === "dark" ? DARK : LIGHT;
+  const wallSrc = wallpaperOn() ? event.wallpaper?.src : undefined;
   const picked = chosen?.map(asCardLine);
   const lineCap = picked ? 3 : 1; // a reader's own selection shows messages in full (within reason)
   const clock = event.clocks[0];
-  const members = new Map(event.members.map((m, i) => [m.id, { m, color: SENDER[i % SENDER.length] }]));
+  const members = new Map(event.members.map((m, i) => [m.id, { m, color: C.sender[i % C.sender.length] }]));
   const pov = new Set(event.pov ?? []);
 
   const avatarSrcs = new Set<string>();
@@ -106,9 +117,10 @@ export async function renderShareImage(event: HistoryEvent, chosen?: Message[]):
     const src = members.get(msg.from)?.m.avatar?.src;
     if (src) avatarSrcs.add(src);
   }
-  const [logo, icon, ...avatarImgs] = await Promise.all([
+  const [logo, icon, wallImg, ...avatarImgs] = await Promise.all([
     loadImage("/favicon.svg"),
     event.icon ? loadImage(event.icon.src) : Promise.resolve(null),
+    wallSrc ? loadImage(wallSrc) : Promise.resolve(null),
     ...[...avatarSrcs].map(loadImage),
   ]);
   const avatars = new Map([...avatarSrcs].map((src, i) => [src, avatarImgs[i]]));
@@ -146,7 +158,7 @@ export async function renderShareImage(event: HistoryEvent, chosen?: Message[]):
         draw: (y) => {
           ctx.font = `500 22px ${FONT}`;
           const w = ctx.measureText(label).width + 36;
-          ctx.fillStyle = "#ffffff";
+          ctx.fillStyle = C.pill;
           ctx.beginPath();
           ctx.roundRect(cx + (cw - w) / 2, y + 12, w, 40, 12);
           ctx.fill();
@@ -168,7 +180,7 @@ export async function renderShareImage(event: HistoryEvent, chosen?: Message[]):
         h: h + 16,
         draw: (y) => {
           const w = cw - 120;
-          ctx.fillStyle = msg.type === "note" ? "#ffffff" : C.notice;
+          ctx.fillStyle = msg.type === "note" ? C.in : C.notice;
           ctx.beginPath();
           ctx.roundRect(cx + 60, y + 8, w, h, 16);
           ctx.fill();
@@ -271,12 +283,12 @@ export async function renderShareImage(event: HistoryEvent, chosen?: Message[]):
   }
 
   // ---- Brand frame ----
-  ctx.fillStyle = BRAND;
+  ctx.fillStyle = C.frame;
   ctx.fillRect(0, 0, W, CH);
   if (logo) ctx.drawImage(logo, 64, 44, 76, 76);
   ctx.fillStyle = "#ffffff";
   ctx.font = `700 46px ${FONT}`;
-  ctx.fillText("Last Seen", 160, 92);
+  ctx.fillText("WasApp", 160, 92);
   ctx.fillStyle = "rgba(255,255,255,0.72)";
   ctx.font = `400 26px ${FONT}`;
   ctx.fillText("History, replayed as a group chat", 160, 128);
@@ -296,19 +308,31 @@ export async function renderShareImage(event: HistoryEvent, chosen?: Message[]):
   ctx.beginPath();
   ctx.roundRect(cx, cy, cw, ch, 36);
   ctx.clip();
-  // Wallpaper dots
-  ctx.fillStyle = C.doodle;
-  for (let yy = cy + headH + 18; yy < cy + ch; yy += 44) {
-    for (let xx = cx + ((yy / 44) % 2 ? 22 : 0) + 12; xx < cx + cw; xx += 44) {
-      ctx.beginPath();
-      ctx.arc(xx, yy, 3, 0, Math.PI * 2);
-      ctx.fill();
+  if (wallImg) {
+    // The chat's own wallpaper, as the reader sees it: photo to cover, under the wall-coloured veil.
+    const wx = cx, wy = cy + headH, ww = cw, wh = ch - headH;
+    const scale = Math.max(ww / wallImg.naturalWidth, wh / wallImg.naturalHeight);
+    const iw = wallImg.naturalWidth * scale, ih = wallImg.naturalHeight * scale;
+    if (event.tone === "tragic") ctx.filter = "grayscale(1)";
+    ctx.drawImage(wallImg, wx + (ww - iw) / 2, wy + (wh - ih) / 2, iw, ih);
+    ctx.filter = "none";
+    ctx.fillStyle = C.veil;
+    ctx.fillRect(wx, wy, ww, wh);
+  } else {
+    // Wallpaper dots
+    ctx.fillStyle = C.doodle;
+    for (let yy = cy + headH + 18; yy < cy + ch; yy += 44) {
+      for (let xx = cx + ((yy / 44) % 2 ? 22 : 0) + 12; xx < cx + cw; xx += 44) {
+        ctx.beginPath();
+        ctx.arc(xx, yy, 3, 0, Math.PI * 2);
+        ctx.fill();
+      }
     }
   }
   // Header
   ctx.fillStyle = C.head;
   ctx.fillRect(cx, cy, cw, headH);
-  ctx.fillStyle = "#e9edef";
+  ctx.fillStyle = C.line;
   ctx.fillRect(cx, cy + headH - 2, cw, 2);
   const iconSize = 80;
   if (icon) drawRound(ctx, icon, cx + 32, cy + (headH - iconSize) / 2, iconSize);
@@ -363,14 +387,14 @@ export function messagesAsText(event: HistoryEvent, msgs: Message[]): string {
   return [
     lines.join("\n\n"),
     sources.length ? `Source${sources.length > 1 ? "s" : ""}: ${sources.join("; ")}` : "",
-    `${event.title}, on Last Seen: ${location.origin}/e/${event.slug}`,
+    `${event.title}, on WasApp: ${location.origin}/e/${event.slug}`,
   ].filter(Boolean).join("\n\n");
 }
 
 /** Shares through the native sheet when possible, otherwise downloads the PNG. */
 export async function shareEvent(event: HistoryEvent, chosen?: Message[]): Promise<"shared" | "downloaded"> {
   const blob = await renderShareImage(event, chosen);
-  const file = new File([blob], `last-seen-${event.slug}${chosen ? "-messages" : ""}.png`, { type: "image/png" });
+  const file = new File([blob], `wasapp-${event.slug}${chosen ? "-messages" : ""}.png`, { type: "image/png" });
   const url = `${location.origin}/e/${event.slug}`;
   const text = chosen ? messagesAsText(event, chosen) : `${event.title}: told in the words of the people who were there. ${url}`;
   if (navigator.canShare?.({ files: [file] })) {

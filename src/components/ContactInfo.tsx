@@ -67,7 +67,7 @@ export function ContactInfo({
             )}
             {member.aboutSource && (
               <p className="contact-note">
-                Background written by Last Seen, not {member.name}'s own words. From{" "}
+                Background written by WasApp, not {member.name}'s own words. From{" "}
                 <a href={member.aboutSource.url} target="_blank" rel="noreferrer">{member.aboutSource.title} ↗</a>
               </p>
             )}

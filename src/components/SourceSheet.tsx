@@ -40,7 +40,7 @@ export function SourceSheet({ msg, member, clocks, onClose, onShare, onSelect }:
 
         {isNarrator ? (
           <p className="sheet-body">
-            Narrator lines are context written by the Last Seen team, not words from the record.
+            Narrator lines are context written by the WasApp team, not words from the record.
             {msg.source && <> Based on: <a href={msg.source.url} target="_blank" rel="noreferrer">{msg.source.title}</a>.</>}
           </p>
         ) : (

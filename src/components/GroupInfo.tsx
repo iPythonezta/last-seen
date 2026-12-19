@@ -55,7 +55,7 @@ export function GroupInfo({
             <span className="avatar avatar-initials narrator-avatar" style={{ width: 42, height: 42 }} aria-hidden>N</span>
             <span>
               <strong>Narrator</strong>
-              <small>Context written by the Last Seen team. Never put in anyone's mouth.</small>
+              <small>Context written by the WasApp team. Never put in anyone's mouth.</small>
             </span>
           </li>
         </ul>

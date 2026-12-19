@@ -88,7 +88,7 @@ export function Library({ activeSlug }: { activeSlug?: string }) {
   return (
     <div className="library">
       <header className="lib-bar">
-        <h1><img className="lib-logo" src="/favicon.svg" alt="" width="28" height="28" />Last Seen</h1>
+        <h1><img className="lib-logo" src="/favicon.svg" alt="" width="28" height="28" />WasApp</h1>
         <ThemeToggle />
       </header>
 

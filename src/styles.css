@@ -1063,3 +1063,33 @@ a { color: var(--accent); }
   z-index: 5;
   box-shadow: var(--shadow);
 }
+
+/* Share arrow beside each message: shown on hover (mouse) or keyboard focus; zero-width slot so nothing shifts. */
+.system-row { position: relative; }
+.fwd-slot { position: relative; width: 0; align-self: center; flex: none; }
+.fwd-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--pill);
+  color: var(--meta);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.12s;
+}
+.row-in .fwd-btn, .system-row .fwd-btn { left: 6px; }
+.row-out .fwd-btn { right: 6px; }
+.row:hover .fwd-btn, .system-row:hover .fwd-btn, .fwd-btn:focus-visible { opacity: 1; }
+.fwd-btn:hover { color: var(--accent); }
+@media (hover: none) {
+  .fwd-slot { display: none; }
+  /* Press-and-hold selects a message, so don't pop up the text-selection menu. */
+  .bubble, .narrator { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+}

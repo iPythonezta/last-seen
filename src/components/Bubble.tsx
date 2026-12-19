@@ -20,6 +20,26 @@ interface Props {
   onImage: (m: Message) => void;
   /** Open the sender's profile. */
   onProfile?: (memberId: string) => void;
+  /** Share this message (the hover button). Left out while the reader is selecting. */
+  onForward?: (m: Message) => void;
+}
+
+/** A share arrow that appears beside a message on hover, without moving the layout. */
+function Forward({ msg, onForward }: { msg: Message; onForward?: (m: Message) => void }) {
+  if (!onForward) return null;
+  return (
+    <span className="fwd-slot">
+      <button
+        type="button"
+        className="fwd-btn"
+        onClick={(e) => { e.stopPropagation(); onForward(msg); }}
+        aria-label="Share this message"
+        title="Share"
+      >
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden><path d="M14 5l7 7-7 7v-4.1c-5 0-8.5 1.6-11 5.1 1-5 4-10 11-11z" fill="currentColor" /></svg>
+      </button>
+    </span>
+  );
 }
 
 function Ticks({ read }: { read: boolean }) {
@@ -39,7 +59,7 @@ function Meta({ msg, clock, mine, read, overlay = false }: { msg: Message; clock
   );
 }
 
-export function Bubble({ msg, member, colorIndex, clock, mine, first, read, showPlain, onOpen, onImage, onProfile }: Props) {
+export function Bubble({ msg, member, colorIndex, clock, mine, first, read, showPlain, onOpen, onImage, onProfile, onForward }: Props) {
   const plain = showPlain ? msg.plain : undefined;
   if (msg.type === "note") {
     // A log line describing what happened, in the record's own words.
@@ -71,6 +91,7 @@ export function Bubble({ msg, member, colorIndex, clock, mine, first, read, show
           )}
           <span className="narrator-text">{msg.text}</span>
         </button>
+        <Forward msg={msg} onForward={onForward} />
       </div>
     );
   }
@@ -82,6 +103,7 @@ export function Bubble({ msg, member, colorIndex, clock, mine, first, read, show
 
   return (
     <div className={`row row-${side}${first ? " row-first" : ""}`}>
+      {mine && <Forward msg={msg} onForward={onForward} />}
       {!mine && (
         <div className="row-avatar">
           {first && (
@@ -136,6 +158,7 @@ export function Bubble({ msg, member, colorIndex, clock, mine, first, read, show
         )}
         {(msg.text || !isImage) && <Meta msg={msg} clock={clock} mine={mine} read={read} />}
       </div>
+      {!mine && <Forward msg={msg} onForward={onForward} />}
     </div>
   );
 }
