@@ -20,6 +20,7 @@ import { ThemeToggle } from "../components/ThemeToggle";
 import { clearProgress, getProgress, saveProgress } from "../lib/progress";
 import { ContactInfo } from "../components/ContactInfo";
 import { ChatSearch } from "../components/ChatSearch";
+import { MoreIcon, SearchIcon, ShareIcon, SkipIcon, SoundIcon } from "../components/icons";
 
 /** Profile key for the reader's own profile. */
 const YOU = "__you";
@@ -308,21 +309,36 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
             <span className="chat-status">{status}</span>
           </span>
         </button>
-        <button type="button" className="icon-btn" onClick={() => setSearch("")} aria-label="Search this chat" title="Search this chat">
-          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M10.5 4a6.5 6.5 0 0 1 5.2 10.4l4.4 4.4-1.4 1.4-4.4-4.4A6.5 6.5 0 1 1 10.5 4zm0 2a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9z" fill="currentColor" /></svg>
-        </button>
-        {!pb.done && (
-          <button type="button" className="icon-btn" onClick={showAll} aria-label="Show the whole chat at once" title="Show the whole chat">
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M4 6.5v11l8-5.5zM12 6.5v11l8-5.5zM20 6h2v12h-2z" fill="currentColor" /></svg>
+        <div className="head-actions">
+          {!pb.done && (
+            <button type="button" className="head-pill" onClick={showAll} title="Show every message at once">
+              <SkipIcon />
+              Show all
+            </button>
+          )}
+          <button type="button" className="icon-btn" onClick={() => setSearch("")} aria-label="Search this chat" title="Search">
+            <SearchIcon />
           </button>
-        )}
-        <button type="button" className="icon-btn head-share" onClick={shareMoments} aria-label="Share the key moments as an image" title="Share key moments">
-          <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z" fill="currentColor" /></svg>
-        </button>
-        <ThemeToggle />
-        <button type="button" className="icon-btn" onClick={() => setInfo(true)} aria-label="Group info and sources">
-          <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="5" r="2" fill="currentColor" /><circle cx="12" cy="12" r="2" fill="currentColor" /><circle cx="12" cy="19" r="2" fill="currentColor" /></svg>
-        </button>
+          {!tragic && (
+            <button
+              type="button"
+              className="icon-btn"
+              onClick={() => { setSoundOn(!sound); setSound(!sound); }}
+              aria-label={sound ? "Mute message sounds" : "Turn on message sounds"}
+              title={sound ? "Mute" : "Unmute"}
+              aria-pressed={sound}
+            >
+              <SoundIcon on={sound} />
+            </button>
+          )}
+          <button type="button" className="icon-btn head-share" onClick={shareMoments} aria-label="Share the key moments as an image" title="Share key moments">
+            <ShareIcon />
+          </button>
+          <ThemeToggle />
+          <button type="button" className="icon-btn" onClick={() => setInfo(true)} aria-label="Group info and sources" title="Group info">
+            <MoreIcon />
+          </button>
+        </div>
       </header>
 
       {search !== null && (
@@ -491,8 +507,8 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
       )}
       {toast && <div className="toast" role="status">{toast}</div>}
 
-      {modeMenu && <ModeSheet mode={mode} onPick={setMode} onClose={() => setModeMenu(false)} />}
-      {info && <GroupInfo event={event} colorOf={colorOf} plain={hasPlain ? { on: plain, set: setPlain } : undefined} wallpaper={event.wallpaper ? { on: wall, set: setWall } : undefined} sound={tragic ? undefined : { on: sound, set: (on) => { setSoundOn(on); setSound(on); } }} onClose={() => setInfo(false)} onProfile={(id) => { setInfo(false); setProfile(id); }} />}
+      {modeMenu && <ModeSheet mode={mode} onPick={setMode} onShowAll={pb.done ? undefined : () => { setModeMenu(false); showAll(); }} onClose={() => setModeMenu(false)} />}
+      {info && <GroupInfo event={event} colorOf={colorOf} plain={hasPlain ? { on: plain, set: setPlain } : undefined} wallpaper={event.wallpaper ? { on: wall, set: setWall } : undefined} onClose={() => setInfo(false)} onProfile={(id) => { setInfo(false); setProfile(id); }} />}
       {profile === YOU && youMember && event.viewer && (
         <ContactInfo
           member={youMember}

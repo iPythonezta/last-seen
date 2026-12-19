@@ -1175,4 +1175,30 @@ a { color: var(--accent); }
 .msg-wrap.is-found > .system-row { animation: found 2.2s ease-out; }
 @keyframes found { 0%, 35% { background: rgb(37 211 102 / 0.28); } 100% { background: transparent; } }
 /* Phones keep the header to four buttons; sharing is also in the end card and on every message. */
+/* Header buttons: same size, same outline icons, quiet until hovered. */
+.head-actions { display: flex; align-items: center; gap: 2px; flex: none; }
+.chat-head .icon-btn { width: 40px; height: 40px; transition: background-color 0.15s, color 0.15s; }
+.chat-head .icon-btn:hover { color: var(--ink); }
+.head-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  margin-right: 8px;
+  padding: 0 15px 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 550;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.head-pill svg { color: var(--accent); }
+.head-pill:hover { background: var(--field); border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+.head-pill:focus-visible, .chat-head .icon-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+/* Phones keep four round buttons; Show all moves into the playback menu, sharing into each message and the end card. */
+@media (max-width: 599px) { .head-pill { display: none; } }
 @media (max-width: 479px) { .chat-head .head-share { display: none; } }

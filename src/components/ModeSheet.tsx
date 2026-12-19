@@ -9,7 +9,13 @@ const MODES: { id: Mode; label: string; hint: string; icon: string; color: strin
 export const modeLabel = (m: Mode) => MODES.find((x) => x.id === m)!.label;
 
 /** Pop-up menu above the dock, like a chat app's attachment menu. */
-export function ModeSheet({ mode, onPick, onClose }: { mode: Mode; onPick: (m: Mode) => void; onClose: () => void }) {
+export function ModeSheet({ mode, onPick, onShowAll, onClose }: {
+  mode: Mode;
+  onPick: (m: Mode) => void;
+  /** Present until the chat is finished: reveal every message at once. */
+  onShowAll?: () => void;
+  onClose: () => void;
+}) {
   return (
     <div className="mode-backdrop" onClick={onClose}>
       <div className="mode-sheet" role="dialog" aria-label="Playback mode" onClick={(e) => e.stopPropagation()}>
@@ -24,6 +30,17 @@ export function ModeSheet({ mode, onPick, onClose }: { mode: Mode; onPick: (m: M
             </span>
           </button>
         ))}
+        {onShowAll && (
+          <button type="button" className="mode-opt mode-opt-all" onClick={onShowAll}>
+            <span className="mode-icon" style={{ background: "#7c6cf2" }}>
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden><path d="M5 5.5v13l9-6.5zM17 5.5h2.5v13H17z" fill="#fff" /></svg>
+            </span>
+            <span className="mode-text">
+              <strong>Show all</strong>
+              <small>Every message at once, to the end</small>
+            </span>
+          </button>
+        )}
       </div>
     </div>
   );
