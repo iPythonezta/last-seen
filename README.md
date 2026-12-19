@@ -18,10 +18,11 @@ Join a conversation that happened decades or centuries ago. Messages arrive when
 ---
 
 <p align="center">
-  <img src="docs/screenshots/library.png" width="23%" alt="The chat list, showing eight historical group chats">
-  <img src="docs/screenshots/chat.png" width="23%" alt="The Birth of Pakistan chat: the Narrator introduces Jinnah's address of 11 August 1947">
-  <img src="docs/screenshots/source.png" width="23%" alt="The source sheet for Jinnah's words, showing the original record and a link to it">
-  <img src="docs/screenshots/highlights.png" width="23%" alt="Highlights mode in the Birth of Pakistan chat, with a mark showing five skipped messages">
+  <img src="docs/screenshots/library.png" width="19%" alt="The chat list, with Dastan the Historian pinned at the top and an Ask Historian button">
+  <img src="docs/screenshots/chat.png" width="19%" alt="The Birth of Pakistan chat: the Narrator introduces Jinnah's address of 11 August 1947">
+  <img src="docs/screenshots/source.png" width="19%" alt="The source sheet for Jinnah's words, showing the original record and a link to it">
+  <img src="docs/screenshots/highlights.png" width="19%" alt="Highlights mode in the Birth of Pakistan chat, with a mark showing five skipped messages">
+  <img src="docs/screenshots/historian.png" width="19%" alt="Dastan the Historian answering a question about a forwarded Jinnah quote, citing the record">
 </p>
 <p align="center">
   <img src="docs/screenshots/desktop.png" width="94%" alt="WasApp on a desktop: the chat list beside the welcome panel">
@@ -42,20 +43,32 @@ Chat-style history already exists as fictional retellings and classroom template
 - **Share a moment** as an image or as text with its source attached, or share the key moments of a whole story.
 - **Search a chat**, jump to any message, or *Show all* to read the whole story at once.
 - **Pick up where you left off.** Progress is saved on your device. There are no accounts and no tracking.
+- **Ask Historian.** Unsure about something, or want more detail? Ask Dastan, WasApp's Historian (see below).
 - Light and dark themes, a desktop layout, and a phone-first design that works on slow connections.
+
+## Ask Historian
+
+Dastan is WasApp's Historian: an AI member with its own chat, pinned at the top of the chat list and one tap away from every story.
+
+- **Ask anything about the stories**, from "Why is K2 called K2?" to "Why did Jinnah accept a smaller Pakistan?". Dastan answers in plain words and shows the records it used as cards. Tap a card to jump to that exact message in its chat.
+- **Forward a message.** Tap any message, choose *Ask Historian about this*, and add your question. Key moments in each chat also carry an *Unsure what this means? Ask Historian* prompt.
+- **Only the records.** Dastan answers only from WasApp's own sources, says so when the records are silent, and never puts words in a real person's mouth or plays a historical figure. It will not blame or stereotype any community, and attempts to change its rules are refused before they reach the model.
+- **Fair limits.** Each device gets 20 free questions a day, with per-minute, per-network and daily caps so no one can use up the shared quota. Answers are cached, so repeated questions are free. When the limit is reached, Dastan says when questions come back and shows a preview of *WasApp Plus* (coming soon; there is no payment code).
+- **Never a single point of failure.** It runs on free open-weight and free-tier models (Groq first, Google Gemini as a fallback). If both are busy or you are offline, Dastan searches the records on your device and shows the most relevant messages instead. The stories never depend on it.
 
 ## The stories
 
 | Chat | When | Built from |
 |---|---|---|
 | **The Birth of Pakistan** | Apr 1947 – Jan 1948 | Jinnah's speeches and messages, Mountbatten's reports in *The Transfer of Power 1942–7* (HMSO), the Constituent Assembly debates |
+| **Finding Mohenjo-daro** | 1829 – 1931 | Travellers' accounts and the Archaeological Survey of India's annual reports (1923–26): the first seals, streets and drains, Sir John Marshall's 1924 announcement and the Great Bath |
 | **All-India Muslim League** | 1905 – 1932 | The 1906 Simla address and the Viceroy's reply, Lady Minto's journal, Morley's letters, Naoroji's speeches, the Dacca founding resolution |
+| **Hitler & Stalin: The Pact** | 1939 – 1941 | German Foreign Office files captured in 1945, published as *Nazi-Soviet Relations 1939–1941* (US State Department, 1948) |
 | **Alexander vs Porus** | 327–323 BC | Arrian's *Anabasis* (Chinnock translation, 1893) and Plutarch's *Life of Alexander* |
+| **K2: The Mountain With No Name** | 1856 – 1909 | Montgomerie's 1861 survey memo, Godwin-Austen's 1864 paper, Younghusband's *The Heart of a Continent*, De Filippi's account of the Duke of the Abruzzi's 1909 expedition, Vittorio Sella's photographs |
 | **Titanic** | 10–19 April 1912 | The Mount Temple wireless log and the US Senate and British inquiries |
 | **Apollo 13** | 13–17 April 1970 | NASA's air-to-ground voice transcript and mission audio |
-| **Hitler & Stalin: The Pact** | 1939 – 1941 | German Foreign Office files captured in 1945, published as *Nazi-Soviet Relations 1939–1941* (US State Department, 1948) |
 | **The Wright Brothers** | 1899 – 1912 | Orville's diary, the Wrights' letters and the Chanute correspondence, the 17 December 1903 telegram, newspaper reports |
-| **Finding Mohenjo-daro** | 1829 – 1931 | Travellers' accounts and the Archaeological Survey of India's reports, up to Sir John Marshall's 1924 announcement |
 
 Each chat ends with what happened next and a full list of its sources.
 
@@ -108,7 +121,7 @@ npm run dev        # http://localhost:5173
 | `npm test` | Runs the engine tests and compiles and validates every story |
 | `npm run build` | Runs both of the above, type-checks, and builds the site into `dist/` |
 
-There is no server and no database. WasApp is a static site: each story is a JSON file the app plays, so it costs nothing to host and nothing can go down mid-story. It is deployed on Vercel, and every push to `main` goes live.
+WasApp is a static site: each story is a JSON file the app plays, so it costs nothing to host and nothing can go down mid-story. The only server code is one Vercel function, `api/historian.ts`, for Ask Historian. It reads its keys from environment variables (`GROQ_API_KEY`, `GEMINI_API_KEY`, and the Upstash Redis `KV_REST_API_URL` / `KV_REST_API_TOKEN` for rate limits and the answer cache); no key is ever in the repo or sent to the browser. Without them, or under `npm run dev`, Dastan falls back to searching the records on your device. It is deployed on Vercel, and every push to `main` goes live.
 
 ### Project layout
 
@@ -125,7 +138,7 @@ docs/STORY_FORMAT.md     the full story format
 ## What's next
 
 **Coming soon**
-- **Ask the Historian**: an AI member of each chat that answers questions only from that story's sources, quotes them, and says plainly when the records don't know. The app will keep working fully when it is offline or rate-limited.
+- **WasApp Plus**: unlimited questions to Dastan, and **guided tours** in which the Historian walks you through several chats in order, starting with "How Pakistan was made, 1906 → 1947" (the Muslim League's founding, then the Birth of Pakistan).
 - **Urdu and other languages**: translated Narrator lines, with the original quotes kept alongside.
 - **Classroom mode** for teachers: discussion questions, a printable source pack, and a version for projectors.
 
@@ -135,7 +148,7 @@ docs/STORY_FORMAT.md     the full story format
 - **The Cuban Missile Crisis**: two linked chats, the Kennedy–Khrushchev letters and the Washington group.
 - **The Race to the South Pole**: Scott's and Amundsen's journals, side by side.
 - **Shackleton's Endurance**: the survival story in which every man of the expedition lived.
-- **Deeper Mohenjo-daro**: more of the 1920s excavation reports, and Harappa.
+- **Harappa**: its own chat, from Daya Ram Sahni's excavation reports.
 
 **Bigger ideas**
 - **Turn any archive into a chat**: a tool that takes a timestamped record (a ship's log, a mission transcript, a diary) and drafts a story file for a human to check.
