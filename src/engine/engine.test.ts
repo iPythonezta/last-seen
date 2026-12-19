@@ -42,6 +42,10 @@ describe("buildSchedule", () => {
 });
 
 describe("isFaithful", () => {
+  it("applies fixes that join OCR-split words", () => {
+    expect(isFaithful("the 13th to Karachi", "the 13 th to Karachi", [["13 th", "13th"]])).toBe(true);
+    expect(isFaithful("the 13th to Karachi", "the 13 th to Karachi")).toBe(false);
+  });
   it("allows cuts, case and punctuation changes", () => {
     expect(isFaithful("Houston, we've had a problem…", "HOUSTON, WE'VE HAD A PROBLEM. We've had a MAIN B BUS UNDERVOLT.")).toBe(true);
   });

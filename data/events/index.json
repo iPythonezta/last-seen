@@ -58,5 +58,20 @@
       "from": "Marshall",
       "text": "That the finds from the two sites belonged to the same stage of culture and approximately to the same age, and that they were totally distinct from anything previously known to us in India was at once evident."
     }
+  },
+  {
+    "slug": "pakistan-1947",
+    "title": "The Night Pakistan Was Born",
+    "subtitle": "June to October 1947: the plan to divide India, Jinnah's arrival in Karachi, the 11 August speech, the last Viceroy's farewell, midnight on the radio, and the hard months that followed. In the words of Jinnah and Mountbatten.",
+    "dateLabel": "3 June – 30 October 1947",
+    "tone": "tense",
+    "memberCount": 3,
+    "messageCount": 78,
+    "historySpanMinutes": 214714,
+    "iconSrc": "/media/pakistan1947/jinnah-gg.jpg",
+    "preview": {
+      "from": "Jinnah",
+      "text": "You are free; you are free to go to your temples, you are free to go to your Mosques or to any other places of worship in this State of Pakistan. You may belong to any religion or caste or creed—that has nothing to do with the business of the State."
+    }
   }
 ]

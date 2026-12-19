@@ -1,0 +1,391 @@
+# The Night Pakistan Was Born, June–October 1947. Format: docs/STORY_FORMAT.md
+# Jinnah's words: Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (src gives the item number and the 1947 newspaper).
+# Mountbatten's words: his speech of 14 August and his Personal Report No. 17 of 16 August 1947, placed at the moments it describes (marked ~).
+# The midnight radio announcement is described by the narrator only: no reliable transcript of its exact words survives in print.
+
+== 1947-06-03 18:00 ~
+from: narrator
+text: Tuesday 3 June 1947, New Delhi. For seven years the All-India Muslim League, led by Muhammad Ali Jinnah, has demanded a separate country for the Muslim-majority regions of British India: Pakistan.
+
+== 1947-06-03 18:01 ~
+from: narrator
+image: june3.jpg | Mountbatten at a table with Nehru, Jinnah and other leaders
+caption: The Viceroy, Lord Mountbatten, meets Jawaharlal Nehru, Jinnah and other leaders to agree the plan, June 1947.
+text: Tonight the Viceroy, Lord Mountbatten, announces the British government's plan on All-India Radio: British India will be divided into two independent countries, India and Pakistan. Punjab and Bengal, where Muslims and non-Muslims live side by side, will themselves be split.
+
+== 1947-06-03 19:30 ~
+from: narrator
+text: Then the party leaders speak on the radio, one after another: Jawaharlal Nehru for the Indian National Congress, then Jinnah for the Muslim League, then Baldev Singh for the Sikhs.
+
+== 1947-06-03 19:31 ~
+from: jinnah
+src: q | No. 997, broadcast from All-India Radio, New Delhi, 3 June 1947 (The Dawn, 4 June)
+text: I am glad that I am afforded an opportunity to speak to you directly through this radio from New Delhi. It is the first time I believe that a non-official has been afforded an opportunity to address people through the medium of this powerful instrument on political matters.
+
+== 1947-06-03 19:32 ~
+from: jinnah
+src: q | No. 997, broadcast of 3 June 1947
+text: We must remember that we have to take momentous decisions and handle grave issues facing us in the solution of the complex political problems of this great sub-continent inhabited by 400 million people.
+original: We must remember that we have to take momentous decisions and handle grave issues facing us in the solution of the complex political problems of this great sub-continent inhabited by 400 milion people.
+fix: milion -> million
+
+== 1947-06-03 19:33 ~ *
+from: jinnah
+src: q | No. 997, broadcast of 3 June 1947
+text: It is clear that the Plan does not meet, in some important respects, our point of view and we cannot say or feel that we are satisfied or that we agree with some of the matters dealt with by the plan.
+
+== 1947-06-03 19:34 ~
+from: narrator
+text: Jinnah had wanted all of Punjab and Bengal, and Assam too. The plan gives Pakistan only the Muslim-majority half of each province: what he had called a "moth-eaten" Pakistan. Even so, it is Pakistan.
+
+== 1947-06-03 19:35 ~ key
+from: jinnah
+src: q | No. 997, broadcast of 3 June 1947
+text: Once more I most earnestly appeal to all to maintain peace and order. Pakistan Zindabad.
+
+== 1947-06-03 19:36 ~
+from: narrator
+text: "Pakistan Zindabad" means "Long live Pakistan", the slogan of the Muslim League's campaign. Jinnah ends his broadcast with it, on government radio.
+
+== 1947-06-09 20:00 ~
+from: narrator
+text: 9 June. The Council of the Muslim League meets in Delhi and accepts the plan. Only 8 members vote against.
+
+== 1947-07-18 12:00 ~
+from: narrator
+text: 18 July. In London the King gives his assent to the Indian Independence Act. Power will pass to India and Pakistan at midnight on 14–15 August 1947: less than a month away. Offices, the army, the railways, even typewriters and books, all have to be divided.
+
+== 1947-08-07 09:00
+from: narrator
+text: Thursday 7 August. Jinnah leaves Delhi for good, flying to Karachi, the city where he was born, which will be Pakistan's first capital.
+
+== 1947-08-07 09:01 *
+from: jinnah
+src: q | No. 1019, message to Hindustan, New Delhi, 7 August 1947
+text: I bid farewell to the citizens of Delhi, amongst whom I have many friends of all communities and I earnestly appeal to everyone to live in this great and historic city with peace. The past must be buried and let us start afresh as two independent sovereign States of Hindustan and Pakistan. I wish Hindustan prosperity and peace.
+
+== 1947-08-07 09:02
+from: narrator
+text: Hindustan is what Jinnah called the new India.
+
+== 1947-08-09 21:00
+from: narrator
+text: Saturday 9 August. At a dinner in Karachi given by Ghulam Hussain Hidayatullah, who is to be the Governor of Sindh, Jinnah talks about his childhood.
+
+== 1947-08-09 21:01
+from: jinnah
+src: q | No. 1020, speech at a dinner, Karachi, 9 August 1947 (The Daily Gazette and The Dawn, 10 August)
+text: Yes, I am Karachi-born, and it was on the sands of Karachi that I played marbles in my boyhood. I was schooled at Karachi.
+
+== 1947-08-09 21:02
+from: jinnah
+src: q | No. 1020, speech at a dinner, Karachi, 9 August 1947
+text: Miss Fatima Jinnah is a constant source of help and encouragement to me.
+
+== 1947-08-09 21:03
+from: narrator
+text: Fatima Jinnah, his younger sister, a dentist, has lived with him and looked after him since 1929. She will later be called Madar-e-Millat, "Mother of the Nation".
+
+== 1947-08-11 10:00
+from: narrator
+text: Monday 11 August. The Constituent Assembly of Pakistan, the body that will write the country's constitution and act as its parliament, has met for the first time the day before. This morning it elects Jinnah as its first President, and approves the new green and white flag.
+
+== 1947-08-11 10:30
+from: jinnah
+src: q | No. 1022, presidential address to the Constituent Assembly of Pakistan, Karachi, 11 August 1947
+text: I cordially thank you, with the utmost sincerity, for the honour you have conferred upon me—the greatest honour that is possible for this Sovereign Assembly to confer—by electing me as your first President.
+
+== 1947-08-11 10:31
+from: jinnah
+src: q | No. 1022, address of 11 August 1947
+text: You will no doubt agree with me that the first duty of a Government is to maintain law and order, so that the life, property and religious beliefs of its subjects are fully protected by the State.
+original: You will no doubt agree with me that the first duty of a Government is to maintain law and order, so that the life. property and religious beliefs of its subjects are fully protected by the State.
+
+== 1947-08-11 10:32
+from: jinnah
+src: q | No. 1022, address of 11 August 1947
+text: One of the biggest curses from which India is suffering—I do not say that other countries are free from it, but, I think, our condition is much worse—is bribery and corruption. That really is a poison.
+
+== 1947-08-11 10:33
+from: jinnah
+src: q | No. 1022, address of 11 August 1947
+text: If you change your past and work together in a spirit that every one of you, no matter what relations he had with you in the past, no matter what is his colour, caste or creed, is first, second and last a citizen of this State with equal rights, privileges and obligations, there will be no end to the progress you will make.
+original: If you change your past and work together ina spirit that every one of you, no matter what relations he had with you in the past, no matter what is his colour, caste or creed, is first, second and last a citizen of this State with equal rights, privileges and obligations, there will be no end to the progress you will make.
+fix: ina -> in a
+
+== 1947-08-11 10:34 key
+from: jinnah
+src: q | No. 1022, address of 11 August 1947
+text: You are free; you are free to go to your temples, you are free to go to your Mosques or to any other places of worship in this State of Pakistan. You may belong to any religion or caste or creed—that has nothing to do with the business of the State.
+
+== 1947-08-11 10:35 *
+from: jinnah
+src: q | No. 1022, address of 11 August 1947
+text: We are starting with this fundamental principle that we are all citizens and equal citizens of one State.
+
+== 1947-08-11 10:36
+from: jinnah
+src: q | No. 1022, address of 11 August 1947
+text: You will find that in course of time Hindus would cease to be Hindus and Muslims would cease to be Muslims, not in the religious sense, because that is the personal faith of each individual, but in the political sense as citizens of the State.
+original: Now, I think we should keep that in front of us as our ideal and you will find that in course of time Hindus would cease to be Hindus and Muslims would cease to be Muslims, not in the religious sense, because that is the personal faith of each individual, but in the political sense as citizens of the State.
+
+== 1947-08-11 10:37
+from: narrator
+text: This is the most quoted speech Jinnah ever made, and it is still argued over in Pakistan today. In the Assembly sat Hindu members too: its temporary chairman the day before was Jogendra Nath Mandal, a Hindu leader from Bengal, who became Pakistan's first Law Minister.
+
+== 1947-08-13 16:00 ~
+from: narrator
+text: Wednesday 13 August. Lord Mountbatten and his wife Edwina fly into Karachi for the handover. He is the last Viceroy of India: the King's representative, who has ruled British India.
+
+== 1947-08-13 16:30 ~
+from: mountbatten
+src: top | Personal Report No. 17, 16 August 1947, para. 53
+text: My wife and I flew down on the afternoon of the 13th to Karachi to bid godspeed and farewell to Pakistan. The route from the airfield was fairly thickly lined by cheering crowds.
+original: My wife and I flew down on the afternoon of the 13 th to Karachi to bid godspeed and farewell to Pakistan. The route from the airfield was fairly thickly lined by cheering crowds
+fix: 13 th -> 13th
+
+== 1947-08-13 16:31 ~
+from: mountbatten
+src: top | Personal Report No. 17, para. 53
+text: Birnie told me that a plot had been unearthed to throw a bomb at Jinnah in the State procession on the following day, and that discussions had been going on as to whether to cancel the drive or alter the route, but that Jinnah had expressed the view that if I was prepared to go through with the drive, then so was he.
+original: Birnie told me that a plot had been unearthed to throw a bomb at Jinnah in the State procession on the following day (see also paragraph 33), and that discussions had been going on as to whether to cancel the drive or alter the route, but that jinnah had expressed the view that if I was prepared to go through with the drive, then so was he.
+fix: jinnah -> Jinnah
+
+== 1947-08-13 16:32 ~
+from: narrator
+text: Colonel Birnie is Jinnah's new Military Secretary. The two men decide to ride through Karachi together in an open car anyway.
+
+== 1947-08-13 21:00
+from: narrator
+text: That night there is a state banquet for 60 guests. Both sides have agreed: two toasts, no speeches.
+
+== 1947-08-13 21:30
+from: jinnah
+src: q | No. 1024, speech at the banquet for Lord Mountbatten, Karachi, 13 August 1947
+text: This is one of the most momentous and unique occasions. Today, we are on the eve of complete transfer of power to the peoples of India, and there will emerge and establish two Independent Sovereign Dominions of Pakistan and Hindustan on the appointed day, the 15th of August, 1947.
+
+== 1947-08-13 21:31
+from: jinnah
+src: q | No. 1024, banquet speech, 13 August 1947
+text: Your Excellency Lord Mountbatten, you are the last Viceroy of India, but Pakistan and Hindustan will always remember you.
+original: "Your Excellency Lord Mountbatten, how much we appreciate your having carried out whole-heartedly the policy and the principle that was laid down by the plan of 3rd June and the Indian Independence Act which was passed by the British Parliament and received the assent of His Majesty the King on the 10th of July with grace, dignity and great ability. You are the last Viceroy of India, but Pakistan and Hindustan will always remember you, and your name will remain cherished
+fix: You -> you
+
+== 1947-08-13 21:32 ~
+from: mountbatten
+src: top | Personal Report No. 17, para. 55
+text: Judge then of my horror when Jinnah stood up and pulled half a dozen closely typed sheets out of his pocket, and proceeded to deliver a speech, finally proposing the health of the King. I had to make an impromptu speech proposing the health of Pakistan.
+
+== 1947-08-13 21:33 ~
+from: narrator
+text: "Proposing the health of" means raising a toast to. Impromptu means made up on the spot.
+
+== 1947-08-13 22:30 ~
+from: mountbatten
+src: top | Personal Report No. 17, para. 56
+text: I sat between Miss Jinnah and Begum Liaquat Ali Khan. They both pulled my leg about the midnight ceremonies in Delhi saying that it was astounding that a responsible Government could be guided by astrologers in such an important matter.
+
+== 1947-08-13 22:31 ~
+from: narrator
+text: India's leaders had chosen midnight on the advice of astrologers. Begum Ra'ana Liaquat Ali Khan is the wife of Pakistan's first Prime Minister. It is also the holy month of Ramazan: Jinnah had to turn a planned lunch into a dinner so that guests who were fasting could eat.
+
+== 1947-08-14 09:00
+from: narrator
+image: jinnah-gg.jpg | Jinnah standing at a lectern, speaking, in the Assembly hall
+caption: Jinnah replies to Mountbatten in the Constituent Assembly, 14 August 1947.
+text: Thursday 14 August, the Constituent Assembly building in Karachi. Mountbatten, in full naval uniform, addresses the Assembly. First he reads a message from the King.
+
+== 1947-08-14 09:05
+from: king
+src: top | Read by Lord Mountbatten to the Pakistan Constituent Assembly, 14 August 1947
+text: I send you my greetings and warmest wishes on this great occasion when the new Dominion of Pakistan is about to take its place in the British Commonwealth of Nations. In thus achieving your independence by agreement, you have set an example to all freedom-loving people throughout the world.
+original: I send you my greetings and warmest wishes on this great occasion when the new Dominion of Pakistan is about to take its place in the British Commonwealth of Nations. In thus achieving your independence by agreement, you have set an example to all freedom-loving people through¬ out the world.
+fix: through¬ out -> throughout
+
+== 1947-08-14 09:06
+from: narrator
+text: A Dominion is a fully independent country in the British Commonwealth that, at first, keeps the British King as its head of state. Pakistan stayed a Dominion until it became a republic in 1956.
+
+== 1947-08-14 09:10
+from: mountbatten
+src: top | Address to the Pakistan Constituent Assembly, 14 August 1947
+text: I am speaking to you today as your Viceroy. Tomorrow the Government of the new Dominion of Pakistan will rest in your hands and I shall be the Constitutional head of your neighbour the Dominion of India.
+original: 1 am speaking to you today as your Viceroy. Tomorrow the Government of the new Dominion of Pakistan will rest in your hands and I shall be the Constitutional head of your neighbour the Dominion of India.
+fix: 1 am -> I am
+
+== 1947-08-14 09:12 key
+from: mountbatten
+src: top | Address to the Pakistan Constituent Assembly, 14 August 1947
+text: The birth of Pakistan is an event in history. History seems sometimes to move with the infinite slowness of a glacier, and sometimes to rush forward in a torrent. There is no time to look back. There is time only to look forward.
+original: The birth of Pakistan is an event in history. We, who are part of history, and are helping to make it, are not well-placed, even if we wished, to moralise on the event, to look back and survey the sequence of the past that led to it. History seems sometimes to move with the infinite slowness of a glacier, and sometimes to rush forward in a torrent. Just now, in this part of the world our united efforts have melted the ice and moved some impediments in the stream, and we are carried onwards in the full flood. There is no time to look back. There is time only to look forward.
+
+== 1947-08-14 09:14
+from: mountbatten
+src: top | Address to the Pakistan Constituent Assembly, 14 August 1947
+text: All this has been achieved with toil and sweat. I wish I could say also without tears and blood, but terrible crimes have been committed.
+
+== 1947-08-14 09:15
+from: narrator
+text: For months there have been riots and killings between Muslims, Hindus and Sikhs, in Calcutta, Bihar, Rawalpindi, Lahore and Amritsar. Many fear worse is coming.
+
+== 1947-08-14 09:17 *
+from: mountbatten
+src: top | Address to the Pakistan Constituent Assembly, 14 August 1947
+text: This is a parting between friends, who have learned to honour and respect one another, even in disagreement.
+
+== 1947-08-14 09:18
+from: mountbatten
+src: top | Address to the Pakistan Constituent Assembly, 14 August 1947
+text: May Pakistan prosper always. May her citizens be blessed with health and happiness; may learning and the arts of peace flourish in her boundaries, and may she continue in friendship with her neighbours and with all the nations of the world.
+
+== 1947-08-14 09:25
+from: jinnah
+src: q | No. 1025, speech at the inauguration of the Pakistan Constituent Assembly, 14 August 1947 (The Star of India, 15 August)
+text: I once more thank you and Lady Mountbatten for your kindness and good wishes. Yes, we are parting as friends and sincerely hope that we shall remain friends.
+
+== 1947-08-14 09:26 *
+from: jinnah
+src: q | No. 1025, speech of 14 August 1947
+text: The tolerance and goodwill that great Emperor Akbar showed to all the non-Muslims is not of recent origin. It dates back thirteen centuries ago when our Prophet (Peace be upon him) not only by words but by deeds treated the Jews and Christians, after he had conquered them, with the utmost tolerance and regard and respect for their faith and beliefs.
+
+== 1947-08-14 09:27
+from: narrator
+text: Mountbatten had praised the Mughal emperor Akbar, who ruled from 1556 to 1605, for his religious tolerance. Jinnah answers that Muslim tolerance is far older than Akbar.
+
+== 1947-08-14 10:00 ~
+from: narrator
+text: Then the drive. Jinnah and Mountbatten ride through Karachi side by side in an open car, past the crowds, despite the bomb warning. Nothing happens.
+
+== 1947-08-14 10:30 ~ key
+from: mountbatten
+src: top | Personal Report No. 17, para. 58
+text: As we turned in at the gates of Government House, Jinnah put his hand on my knee and said with deep emotion, "Thank God I have brought you back alive"!
+original: As we turned in at the gates of Government House, Jinnah put his hand on my knee and said with deep emotion, “Thank God I have brought you back alive” ! I retorted by pointing out how much more serious it would have been if he had been bumped oft.
+
+== 1947-08-14 10:31 ~
+from: mountbatten
+src: top | Personal Report No. 17, para. 58
+text: I retorted by pointing out how much more serious it would have been if he had been bumped off.
+original: I retorted by pointing out how much more serious it would have been if he had been bumped oft.
+fix: oft -> off
+
+== 1947-08-14 12:00 ~
+from: mountbatten
+src: top | Personal Report No. 17, para. 59
+text: The welcome we have had from the people of Pakistan has been most surprising. Miss Jinnah literally had tears in her eyes when she bade us farewell and to my wife's surprise kissed her on both cheeks. Even the austere Jinnah himself showed some emotion on bidding us farewell.
+
+== 1947-08-14 12:01 ~
+from: narrator
+text: Mountbatten flies back to Delhi, where at midnight India too becomes independent. Austere means serious and reserved.
+
+== 1947-08-14 23:58 ~
+from: narrator
+text: Across the new Pakistan, people gather round radio sets. It is the 27th night of Ramazan, one of the holiest nights of the Muslim year.
+
+== 1947-08-15 00:00 ~ key
+from: narrator
+text: Around midnight. From the radio station in Lahore, the announcer Zahur Azar says in English, and then Mustafa Ali Hamdani in Urdu, that this is the Pakistan Broadcasting Service. Stations in Peshawar and Dacca follow. Pakistan is independent.
+
+== 1947-08-15 00:01 ~
+from: narrator
+text: Legally, both countries became independent at the stroke of midnight, so Pakistan's first official day was 15 August. From 1948 it chose to celebrate on 14 August, the day of the ceremony in Karachi.
+
+== 1947-08-15 09:00 ~
+from: narrator
+text: Friday 15 August. In Karachi, Jinnah is sworn in as Governor-General of Pakistan by Sir Abdul Rashid, Chief Justice of the Lahore High Court. Liaquat Ali Khan becomes Prime Minister. Pakistan is made of two parts, West and East, a thousand miles apart, with India in between.
+
+== 1947-08-15 09:30
+from: jinnah
+src: q | No. 1026, message on the eve of the inauguration of the Pakistan Broadcasting Service, Karachi, 15 August 1947 (The Pakistan Times)
+text: It is with feelings of greatest happiness and emotion that I send you my greetings. August 15 is the birthday of the independent and sovereign State of Pakistan.
+
+== 1947-08-15 09:31 *
+from: jinnah
+src: q | No. 1026, message of 15 August 1947
+text: Our object should be peace within and peace without. We want to live peacefully and maintain cordial and friendly relationships with our immediate neighbours and with the world at large.
+
+== 1947-08-15 09:32
+from: jinnah
+src: q | No. 1026, message of 15 August 1947
+text: Today is Jummat-ul-Wida, last Friday of the holy month of Ramazan, a day of rejoicing for all of us wherever we may be in this vast subcontinent.
+original: "Today is Jummat-ul-Wida, last Friday of the holy ; month of Ramazan, a day of rejoicing for all of us wherever we may be in this vast subcontinent and for the matter of that throughout the world.
+
+== 1947-08-15 09:33
+from: jinnah
+src: q | No. 1026, message of 15 August 1947
+text: Finally, let me tell you, fellow citizens, Pakistan is a land of great potential resources. But to build it up into a country worthy of the Muslim nation, we shall require every ounce of energy that we possess and I am confident that it will come from all whole-heartedly. Pakistan Zindabad.
+original: "Finally, let me tell you, fellow citizens, Pakistan isa land of great potential resources. But to build it up into a country worthy of the Muslim nation, we shall require every ounce of energy that we possess and I am confident that it will come from all whole-heartedly. Pakistan Zindabad."
+fix: isa -> is a
+
+== 1947-08-17 17:00 ~
+from: narrator
+text: Sunday 17 August. Two days after independence, the new border through Punjab and Bengal is finally published: the Radcliffe Award, drawn in five weeks by a British judge, Sir Cyril Radcliffe, who had never been to India before. Millions find themselves on the "wrong" side of a line.
+
+== 1947-08-17 17:01 ~
+from: narrator
+image: refugee-train.jpg | A train packed with refugees, people crowded on its roof
+caption: A refugee train in Punjab, 1947.
+text: What follows is one of the largest migrations in history. Muslims flee east Punjab and other parts of India for Pakistan; Hindus and Sikhs flee west Punjab and Sindh for India. Trains, foot columns and villages are attacked on both sides of the border.
+
+== 1947-08-18 10:00
+from: jinnah
+src: q | No. 1027, Eid message to the nation, Karachi, 18 August 1947
+text: This is our first Eid immediately following in the heralding of free independent Sovereign Pakistan having been established.
+
+== 1947-08-18 10:01
+from: jinnah
+src: q | No. 1027, Eid message, 18 August 1947
+text: No doubt we have achieved Pakistan, but that is only yet the beginning of an end.
+
+== 1947-08-18 10:02
+from: jinnah
+src: q | No. 1027, Eid message, 18 August 1947
+text: For many, Eid will be not an occasion of such great joy and rejoicing as in Pakistan. Those of our brethren who are minorities in Hindustan may rest assured that we shall never neglect or forget them.
+
+== 1947-08-24 12:00
+from: jinnah
+src: q | No. 1028, statement on the situation in East Punjab, Karachi, 24 August 1947 (The Dawn, 25 August)
+text: I have been watching with increasing grief and concern the orgies of violence in the Eastern Punjab, which have taken such a heavy toll of Muslim lives and inflicted indescribable tragedies on hundreds of thousands of Muslims.
+
+== 1947-08-24 12:01
+from: jinnah
+src: q | No. 1028, statement of 24 August 1947
+text: It is because I realise this and my heart is also deeply grieved that I consider it my duty to call upon the Muslims to temper their sentiments with reason.
+
+== 1947-08-24 12:02
+from: narrator
+text: The killing did not go one way. In West Punjab, Hindus and Sikhs were massacred too, and Mountbatten, Nehru and Gandhi made appeals in India just like this one. Gandhi went on a fast in Calcutta to stop the riots there.
+
+== 1947-09-12 12:00
+from: jinnah
+src: q | No. 1030, appeal for the Quaid-i-Azam's Relief Fund for refugees, Karachi, 12 September 1947
+text: The sufferings that have been inflicted on our people in the East Punjab, Delhi and various other parts of the Dominion of India have few parallels in their extent. They have confronted Pakistan on the morrow of its birth with problems of gigantic dimensions.
+
+== 1947-09-12 12:01
+from: narrator
+text: Karachi, a city of about 450,000 people, takes in hundreds of thousands of refugees. Government offices work from tents, barracks and borrowed buildings, short even of paper and pins.
+
+== 1947-10-30 20:30
+from: narrator
+text: Thursday 30 October. Jinnah has come to Lahore, where refugee camps are overflowing. At 8:30 pm he broadcasts from the Lahore station of the Pakistan Broadcasting Service.
+
+== 1947-10-30 20:31
+from: jinnah
+src: q | No. 1039, broadcast from Lahore, 30 October 1947
+text: I am speaking to you under deep distress and with a heavy heart.
+
+== 1947-10-30 20:32 *
+from: jinnah
+src: q | No. 1039, broadcast from Lahore, 30 October 1947
+text: We have, undoubtedly, achieved Pakistan and that too without bloody war and practically peacefully by moral and intellectual force and with the power of pen which is no less mighty than the sword and so our righteous cause has triumphed. Are we now going to besmear and tarnish this greatest achievement for which there is no parallel in the whole history of the world by resorting to frenzy, savagery and butchery?
+original: We have, undoubtedly, achieved Pakistan and that too without bloody war and practically peacefully by moral and intellectual force and with the power of pen which is no less mighty than the sword and so our righteous cause has triumphed. Are we now going to besmear and tarnish this greatest achievement for which there is no parallel in the whole history of the world by resorting to frenzy, savagely and butchery?
+fix: savagely -> savagery
+
+== 1947-10-30 20:33
+from: jinnah
+src: q | No. 1039, broadcast from Lahore, 30 October 1947
+text: Let us now plan to build and reconstruct and regenerate our great nation and our sovereign State of Pakistan.
+
+== 1947-10-30 20:34
+from: narrator
+text: Jinnah lived less than a year more. He had been hiding from almost everyone that he had advanced tuberculosis. He died in Karachi on 11 September 1948, aged 71, and is buried there, in the city where he was born and where Pakistan began.

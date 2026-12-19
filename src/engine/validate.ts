@@ -10,8 +10,14 @@ export function words(s: string): string[] {
 
 /** True if every word of `text` appears in `original`, in order (words may only be removed). */
 export function isFaithful(text: string, original: string, fixes: [string, string][] = []): boolean {
-  const fixMap = new Map(fixes.map(([from, to]) => [words(from).join(" "), words(to).join(" ")]));
-  const orig = words(original).flatMap((w) => (fixMap.get(w) ?? w).split(" "));
+  // A fix may span several words: OCR often splits one word ("13 th", "through¬ out").
+  const fx = fixes.map(([from, to]) => [words(from), words(to)] as const);
+  const src = words(original);
+  const orig: string[] = [];
+  for (let k = 0; k < src.length; ) {
+    const hit = fx.find(([from]) => from.length > 0 && from.every((w, j) => src[k + j] === w));
+    if (hit) { orig.push(...hit[1]); k += hit[0].length; } else orig.push(src[k++]);
+  }
   let i = 0;
   for (const w of words(text)) {
     while (i < orig.length && orig[i] !== w) i++;

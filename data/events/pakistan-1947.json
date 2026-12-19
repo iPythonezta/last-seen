@@ -1,0 +1,1085 @@
+{
+ "order": 4,
+ "slug": "pakistan-1947",
+ "title": "The Night Pakistan Was Born",
+ "subtitle": "June to October 1947: the plan to divide India, Jinnah's arrival in Karachi, the 11 August speech, the last Viceroy's farewell, midnight on the radio, and the hard months that followed. In the words of Jinnah and Mountbatten.",
+ "dateLabel": "3 June – 30 October 1947",
+ "tone": "tense",
+ "clocks": [
+  {
+   "id": "local",
+   "label": "Local time"
+  }
+ ],
+ "povLabel": "You're following events from Karachi as a newspaper reader and radio listener. Messages come from speeches, broadcasts and official reports of the time.",
+ "whatHappenedNext": "Pakistan began life with almost nothing: no capital buildings, few trained officials, and millions of refugees to feed and house. Between 10 and 20 million people crossed the new borders in 1947, and estimates of those killed range from 200,000 to two million. War broke out with India over Kashmir in October 1947. Jinnah, already seriously ill with tuberculosis, died in Karachi on 11 September 1948. Liaquat Ali Khan, the first Prime Minister, was assassinated in 1951. Pakistan's first constitution came in 1956. Independence Day is celebrated on 14 August, the day of the transfer ceremony in Karachi.",
+ "sources": [
+  {
+   "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV, ed. Khurshid Ahmad Khan Yusufi (1996)",
+   "ref": "Nos. 997–1038, from The Dawn, The Pakistan Times and other papers of 1947",
+   "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+  },
+  {
+   "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+   "ref": "Viceroy's Personal Report No. 17, 16 August 1947; address to the Pakistan Constituent Assembly",
+   "url": "https://archive.org/details/indiatransferofp12nich"
+  },
+  {
+   "title": "Photographs: Wikimedia Commons",
+   "ref": "Credited on each photo",
+   "url": "https://commons.wikimedia.org/wiki/Category:Partition_of_India"
+  }
+ ],
+ "suggestedQuestions": [],
+ "icon": {
+  "src": "/media/pakistan1947/jinnah-gg.jpg",
+  "alt": "Jinnah speaking in the Constituent Assembly, 14 August 1947",
+  "credit": "Unknown photographer, 14 August 1947, via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:GGJinnah.jpg"
+ },
+ "members": [
+  {
+   "id": "jinnah",
+   "name": "Muhammad Ali Jinnah",
+   "short": "Jinnah",
+   "role": "Quaid-e-Azam · President of the All-India Muslim League",
+   "initials": "MJ",
+   "avatar": {
+    "src": "/media/pakistan1947/jinnah-avatar.jpg",
+    "alt": "Muhammad Ali Jinnah in 1945",
+    "credit": "Unknown photographer, 1945–47, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jinnah1945c.jpg"
+   },
+   "about": "Born in Karachi in 1876 and trained as a lawyer in London, Jinnah led the All-India Muslim League in its campaign for a separate homeland for India's Muslims. He became Pakistan's first Governor-General on 15 August 1947 and is called Quaid-e-Azam, 'the Great Leader'.",
+   "facts": [
+    [
+     "Born",
+     "25 December 1876, Karachi"
+    ],
+    [
+     "Died",
+     "11 September 1948, Karachi"
+    ],
+    [
+     "From 15 Aug 1947",
+     "Governor-General of Pakistan"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Muhammad Ali Jinnah, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah"
+   }
+  },
+  {
+   "id": "mountbatten",
+   "name": "Lord Mountbatten",
+   "short": "Mountbatten",
+   "role": "Viceroy of India, the last",
+   "initials": "LM",
+   "about": "Louis Mountbatten, a British admiral and a relative of the King, arrived as Viceroy in March 1947 with orders to hand over power. He brought the date forward to August 1947. He wrote a confidential report to London every week; his words here come from those reports and his speeches.",
+   "facts": [
+    [
+     "Viceroy",
+     "March – August 1947"
+    ],
+    [
+     "Then",
+     "Governor-General of India, 1947–48"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Louis Mountbatten, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Louis_Mountbatten,_1st_Earl_Mountbatten_of_Burma"
+   }
+  },
+  {
+   "id": "king",
+   "name": "King George VI",
+   "short": "The King",
+   "role": "King of the United Kingdom, Emperor of India until 1947",
+   "initials": "GR",
+   "avatar": {
+    "src": "/media/pakistan1947/king-avatar.jpg",
+    "alt": "King George VI",
+    "credit": "Library of Congress, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_George_VI_LOC_matpc.14736_A_(cropped).jpg"
+   },
+   "about": "The British King. Until August 1947 he was also Emperor of India. His message to Pakistan was read out by Mountbatten in Karachi on 14 August.",
+   "aboutSource": {
+    "title": "George VI, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/George_VI"
+   }
+  }
+ ],
+ "viewer": {
+  "name": "A listener in Karachi",
+  "detail": "Following the news, summer 1947"
+ },
+ "keyMoments": [
+  "194706031935-jinnah",
+  "194708111034-jinnah",
+  "194708140912-mountbatten",
+  "194708141030-mountbatten",
+  "194708150000-narrator"
+ ],
+ "messages": [
+  {
+   "id": "194706031800-narrator",
+   "t": "1947-06-03T18:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Tuesday 3 June 1947, New Delhi. For seven years the All-India Muslim League, led by Muhammad Ali Jinnah, has demanded a separate country for the Muslim-majority regions of British India: Pakistan."
+  },
+  {
+   "id": "194706031801-narrator",
+   "t": "1947-06-03T18:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Tonight the Viceroy, Lord Mountbatten, announces the British government's plan on All-India Radio: British India will be divided into two independent countries, India and Pakistan. Punjab and Bengal, where Muslims and non-Muslims live side by side, will themselves be split.",
+   "media": {
+    "src": "/media/pakistan1947/june3.jpg",
+    "alt": "Mountbatten at a table with Nehru, Jinnah and other leaders",
+    "caption": "The Viceroy, Lord Mountbatten, meets Jawaharlal Nehru, Jinnah and other leaders to agree the plan, June 1947.",
+    "credit": "Unknown photographer, 1945–47, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lord_Mountbatten_meets_Nehru,_Jinnah_and_other_Leaders_to_plan_Partition_of_India.jpg"
+   }
+  },
+  {
+   "id": "194706031930-narrator",
+   "t": "1947-06-03T19:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Then the party leaders speak on the radio, one after another: Jawaharlal Nehru for the Indian National Congress, then Jinnah for the Muslim League, then Baldev Singh for the Sikhs."
+  },
+  {
+   "id": "194706031931-jinnah",
+   "t": "1947-06-03T19:31:00",
+   "approx": true,
+   "from": "jinnah",
+   "type": "text",
+   "text": "I am glad that I am afforded an opportunity to speak to you directly through this radio from New Delhi. It is the first time I believe that a non-official has been afforded an opportunity to address people through the medium of this powerful instrument on political matters.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 997, broadcast from All-India Radio, New Delhi, 3 June 1947 (The Dawn, 4 June)",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194706031932-jinnah",
+   "t": "1947-06-03T19:32:00",
+   "approx": true,
+   "from": "jinnah",
+   "type": "text",
+   "text": "We must remember that we have to take momentous decisions and handle grave issues facing us in the solution of the complex political problems of this great sub-continent inhabited by 400 million people.",
+   "original": "We must remember that we have to take momentous decisions and handle grave issues facing us in the solution of the complex political problems of this great sub-continent inhabited by 400 milion people.",
+   "fixes": [
+    [
+     "milion",
+     "million"
+    ]
+   ],
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 997, broadcast of 3 June 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194706031933-jinnah",
+   "t": "1947-06-03T19:33:00",
+   "approx": true,
+   "from": "jinnah",
+   "type": "text",
+   "text": "It is clear that the Plan does not meet, in some important respects, our point of view and we cannot say or feel that we are satisfied or that we agree with some of the matters dealt with by the plan.",
+   "highlight": true,
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 997, broadcast of 3 June 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194706031934-narrator",
+   "t": "1947-06-03T19:34:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Jinnah had wanted all of Punjab and Bengal, and Assam too. The plan gives Pakistan only the Muslim-majority half of each province: what he had called a \"moth-eaten\" Pakistan. Even so, it is Pakistan."
+  },
+  {
+   "id": "194706031935-jinnah",
+   "t": "1947-06-03T19:35:00",
+   "approx": true,
+   "from": "jinnah",
+   "type": "text",
+   "text": "Once more I most earnestly appeal to all to maintain peace and order. Pakistan Zindabad.",
+   "highlight": true,
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 997, broadcast of 3 June 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194706031936-narrator",
+   "t": "1947-06-03T19:36:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"Pakistan Zindabad\" means \"Long live Pakistan\", the slogan of the Muslim League's campaign. Jinnah ends his broadcast with it, on government radio."
+  },
+  {
+   "id": "194706092000-narrator",
+   "t": "1947-06-09T20:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "9 June. The Council of the Muslim League meets in Delhi and accepts the plan. Only 8 members vote against."
+  },
+  {
+   "id": "194707181200-narrator",
+   "t": "1947-07-18T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "18 July. In London the King gives his assent to the Indian Independence Act. Power will pass to India and Pakistan at midnight on 14–15 August 1947: less than a month away. Offices, the army, the railways, even typewriters and books, all have to be divided."
+  },
+  {
+   "id": "194708070900-narrator",
+   "t": "1947-08-07T09:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Thursday 7 August. Jinnah leaves Delhi for good, flying to Karachi, the city where he was born, which will be Pakistan's first capital."
+  },
+  {
+   "id": "194708070901-jinnah",
+   "t": "1947-08-07T09:01:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "I bid farewell to the citizens of Delhi, amongst whom I have many friends of all communities and I earnestly appeal to everyone to live in this great and historic city with peace. The past must be buried and let us start afresh as two independent sovereign States of Hindustan and Pakistan. I wish Hindustan prosperity and peace.",
+   "highlight": true,
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1019, message to Hindustan, New Delhi, 7 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708070902-narrator",
+   "t": "1947-08-07T09:02:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Hindustan is what Jinnah called the new India."
+  },
+  {
+   "id": "194708092100-narrator",
+   "t": "1947-08-09T21:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Saturday 9 August. At a dinner in Karachi given by Ghulam Hussain Hidayatullah, who is to be the Governor of Sindh, Jinnah talks about his childhood."
+  },
+  {
+   "id": "194708092101-jinnah",
+   "t": "1947-08-09T21:01:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "Yes, I am Karachi-born, and it was on the sands of Karachi that I played marbles in my boyhood. I was schooled at Karachi.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1020, speech at a dinner, Karachi, 9 August 1947 (The Daily Gazette and The Dawn, 10 August)",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708092102-jinnah",
+   "t": "1947-08-09T21:02:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "Miss Fatima Jinnah is a constant source of help and encouragement to me.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1020, speech at a dinner, Karachi, 9 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708092103-narrator",
+   "t": "1947-08-09T21:03:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Fatima Jinnah, his younger sister, a dentist, has lived with him and looked after him since 1929. She will later be called Madar-e-Millat, \"Mother of the Nation\"."
+  },
+  {
+   "id": "194708111000-narrator",
+   "t": "1947-08-11T10:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Monday 11 August. The Constituent Assembly of Pakistan, the body that will write the country's constitution and act as its parliament, has met for the first time the day before. This morning it elects Jinnah as its first President, and approves the new green and white flag."
+  },
+  {
+   "id": "194708111030-jinnah",
+   "t": "1947-08-11T10:30:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "I cordially thank you, with the utmost sincerity, for the honour you have conferred upon me—the greatest honour that is possible for this Sovereign Assembly to confer—by electing me as your first President.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1022, presidential address to the Constituent Assembly of Pakistan, Karachi, 11 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708111031-jinnah",
+   "t": "1947-08-11T10:31:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "You will no doubt agree with me that the first duty of a Government is to maintain law and order, so that the life, property and religious beliefs of its subjects are fully protected by the State.",
+   "original": "You will no doubt agree with me that the first duty of a Government is to maintain law and order, so that the life. property and religious beliefs of its subjects are fully protected by the State.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1022, address of 11 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708111032-jinnah",
+   "t": "1947-08-11T10:32:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "One of the biggest curses from which India is suffering—I do not say that other countries are free from it, but, I think, our condition is much worse—is bribery and corruption. That really is a poison.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1022, address of 11 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708111033-jinnah",
+   "t": "1947-08-11T10:33:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "If you change your past and work together in a spirit that every one of you, no matter what relations he had with you in the past, no matter what is his colour, caste or creed, is first, second and last a citizen of this State with equal rights, privileges and obligations, there will be no end to the progress you will make.",
+   "original": "If you change your past and work together ina spirit that every one of you, no matter what relations he had with you in the past, no matter what is his colour, caste or creed, is first, second and last a citizen of this State with equal rights, privileges and obligations, there will be no end to the progress you will make.",
+   "fixes": [
+    [
+     "ina",
+     "in a"
+    ]
+   ],
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1022, address of 11 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708111034-jinnah",
+   "t": "1947-08-11T10:34:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "You are free; you are free to go to your temples, you are free to go to your Mosques or to any other places of worship in this State of Pakistan. You may belong to any religion or caste or creed—that has nothing to do with the business of the State.",
+   "highlight": true,
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1022, address of 11 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708111035-jinnah",
+   "t": "1947-08-11T10:35:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "We are starting with this fundamental principle that we are all citizens and equal citizens of one State.",
+   "highlight": true,
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1022, address of 11 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708111036-jinnah",
+   "t": "1947-08-11T10:36:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "You will find that in course of time Hindus would cease to be Hindus and Muslims would cease to be Muslims, not in the religious sense, because that is the personal faith of each individual, but in the political sense as citizens of the State.",
+   "original": "Now, I think we should keep that in front of us as our ideal and you will find that in course of time Hindus would cease to be Hindus and Muslims would cease to be Muslims, not in the religious sense, because that is the personal faith of each individual, but in the political sense as citizens of the State.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1022, address of 11 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708111037-narrator",
+   "t": "1947-08-11T10:37:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "This is the most quoted speech Jinnah ever made, and it is still argued over in Pakistan today. In the Assembly sat Hindu members too: its temporary chairman the day before was Jogendra Nath Mandal, a Hindu leader from Bengal, who became Pakistan's first Law Minister."
+  },
+  {
+   "id": "194708131600-narrator",
+   "t": "1947-08-13T16:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Wednesday 13 August. Lord Mountbatten and his wife Edwina fly into Karachi for the handover. He is the last Viceroy of India: the King's representative, who has ruled British India."
+  },
+  {
+   "id": "194708131630-mountbatten",
+   "t": "1947-08-13T16:30:00",
+   "approx": true,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "My wife and I flew down on the afternoon of the 13th to Karachi to bid godspeed and farewell to Pakistan. The route from the airfield was fairly thickly lined by cheering crowds.",
+   "original": "My wife and I flew down on the afternoon of the 13 th to Karachi to bid godspeed and farewell to Pakistan. The route from the airfield was fairly thickly lined by cheering crowds",
+   "fixes": [
+    [
+     "13 th",
+     "13th"
+    ]
+   ],
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Personal Report No. 17, 16 August 1947, para. 53",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708131631-mountbatten",
+   "t": "1947-08-13T16:31:00",
+   "approx": true,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "Birnie told me that a plot had been unearthed to throw a bomb at Jinnah in the State procession on the following day, and that discussions had been going on as to whether to cancel the drive or alter the route, but that Jinnah had expressed the view that if I was prepared to go through with the drive, then so was he.",
+   "original": "Birnie told me that a plot had been unearthed to throw a bomb at Jinnah in the State procession on the following day (see also paragraph 33), and that discussions had been going on as to whether to cancel the drive or alter the route, but that jinnah had expressed the view that if I was prepared to go through with the drive, then so was he.",
+   "fixes": [
+    [
+     "jinnah",
+     "Jinnah"
+    ]
+   ],
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Personal Report No. 17, para. 53",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708131632-narrator",
+   "t": "1947-08-13T16:32:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Colonel Birnie is Jinnah's new Military Secretary. The two men decide to ride through Karachi together in an open car anyway."
+  },
+  {
+   "id": "194708132100-narrator",
+   "t": "1947-08-13T21:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "That night there is a state banquet for 60 guests. Both sides have agreed: two toasts, no speeches."
+  },
+  {
+   "id": "194708132130-jinnah",
+   "t": "1947-08-13T21:30:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "This is one of the most momentous and unique occasions. Today, we are on the eve of complete transfer of power to the peoples of India, and there will emerge and establish two Independent Sovereign Dominions of Pakistan and Hindustan on the appointed day, the 15th of August, 1947.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1024, speech at the banquet for Lord Mountbatten, Karachi, 13 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708132131-jinnah",
+   "t": "1947-08-13T21:31:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "Your Excellency Lord Mountbatten, you are the last Viceroy of India, but Pakistan and Hindustan will always remember you.",
+   "original": "\"Your Excellency Lord Mountbatten, how much we appreciate your having carried out whole-heartedly the policy and the principle that was laid down by the plan of 3rd June and the Indian Independence Act which was passed by the British Parliament and received the assent of His Majesty the King on the 10th of July with grace, dignity and great ability. You are the last Viceroy of India, but Pakistan and Hindustan will always remember you, and your name will remain cherished",
+   "fixes": [
+    [
+     "You",
+     "you"
+    ]
+   ],
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1024, banquet speech, 13 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708132132-mountbatten",
+   "t": "1947-08-13T21:32:00",
+   "approx": true,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "Judge then of my horror when Jinnah stood up and pulled half a dozen closely typed sheets out of his pocket, and proceeded to deliver a speech, finally proposing the health of the King. I had to make an impromptu speech proposing the health of Pakistan.",
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Personal Report No. 17, para. 55",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708132133-narrator",
+   "t": "1947-08-13T21:33:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"Proposing the health of\" means raising a toast to. Impromptu means made up on the spot."
+  },
+  {
+   "id": "194708132230-mountbatten",
+   "t": "1947-08-13T22:30:00",
+   "approx": true,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "I sat between Miss Jinnah and Begum Liaquat Ali Khan. They both pulled my leg about the midnight ceremonies in Delhi saying that it was astounding that a responsible Government could be guided by astrologers in such an important matter.",
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Personal Report No. 17, para. 56",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708132231-narrator",
+   "t": "1947-08-13T22:31:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "India's leaders had chosen midnight on the advice of astrologers. Begum Ra'ana Liaquat Ali Khan is the wife of Pakistan's first Prime Minister. It is also the holy month of Ramazan: Jinnah had to turn a planned lunch into a dinner so that guests who were fasting could eat."
+  },
+  {
+   "id": "194708140900-narrator",
+   "t": "1947-08-14T09:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "image",
+   "text": "Thursday 14 August, the Constituent Assembly building in Karachi. Mountbatten, in full naval uniform, addresses the Assembly. First he reads a message from the King.",
+   "media": {
+    "src": "/media/pakistan1947/jinnah-gg.jpg",
+    "alt": "Jinnah standing at a lectern, speaking, in the Assembly hall",
+    "caption": "Jinnah replies to Mountbatten in the Constituent Assembly, 14 August 1947.",
+    "credit": "Unknown photographer, 14 August 1947, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GGJinnah.jpg"
+   }
+  },
+  {
+   "id": "194708140905-king",
+   "t": "1947-08-14T09:05:00",
+   "approx": false,
+   "from": "king",
+   "type": "text",
+   "text": "I send you my greetings and warmest wishes on this great occasion when the new Dominion of Pakistan is about to take its place in the British Commonwealth of Nations. In thus achieving your independence by agreement, you have set an example to all freedom-loving people throughout the world.",
+   "original": "I send you my greetings and warmest wishes on this great occasion when the new Dominion of Pakistan is about to take its place in the British Commonwealth of Nations. In thus achieving your independence by agreement, you have set an example to all freedom-loving people through¬ out the world.",
+   "fixes": [
+    [
+     "through¬ out",
+     "throughout"
+    ]
+   ],
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Read by Lord Mountbatten to the Pakistan Constituent Assembly, 14 August 1947",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708140906-narrator",
+   "t": "1947-08-14T09:06:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "A Dominion is a fully independent country in the British Commonwealth that, at first, keeps the British King as its head of state. Pakistan stayed a Dominion until it became a republic in 1956."
+  },
+  {
+   "id": "194708140910-mountbatten",
+   "t": "1947-08-14T09:10:00",
+   "approx": false,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "I am speaking to you today as your Viceroy. Tomorrow the Government of the new Dominion of Pakistan will rest in your hands and I shall be the Constitutional head of your neighbour the Dominion of India.",
+   "original": "1 am speaking to you today as your Viceroy. Tomorrow the Government of the new Dominion of Pakistan will rest in your hands and I shall be the Constitutional head of your neighbour the Dominion of India.",
+   "fixes": [
+    [
+     "1 am",
+     "I am"
+    ]
+   ],
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Address to the Pakistan Constituent Assembly, 14 August 1947",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708140912-mountbatten",
+   "t": "1947-08-14T09:12:00",
+   "approx": false,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "The birth of Pakistan is an event in history. History seems sometimes to move with the infinite slowness of a glacier, and sometimes to rush forward in a torrent. There is no time to look back. There is time only to look forward.",
+   "original": "The birth of Pakistan is an event in history. We, who are part of history, and are helping to make it, are not well-placed, even if we wished, to moralise on the event, to look back and survey the sequence of the past that led to it. History seems sometimes to move with the infinite slowness of a glacier, and sometimes to rush forward in a torrent. Just now, in this part of the world our united efforts have melted the ice and moved some impediments in the stream, and we are carried onwards in the full flood. There is no time to look back. There is time only to look forward.",
+   "highlight": true,
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Address to the Pakistan Constituent Assembly, 14 August 1947",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708140914-mountbatten",
+   "t": "1947-08-14T09:14:00",
+   "approx": false,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "All this has been achieved with toil and sweat. I wish I could say also without tears and blood, but terrible crimes have been committed.",
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Address to the Pakistan Constituent Assembly, 14 August 1947",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708140915-narrator",
+   "t": "1947-08-14T09:15:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "For months there have been riots and killings between Muslims, Hindus and Sikhs, in Calcutta, Bihar, Rawalpindi, Lahore and Amritsar. Many fear worse is coming."
+  },
+  {
+   "id": "194708140917-mountbatten",
+   "t": "1947-08-14T09:17:00",
+   "approx": false,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "This is a parting between friends, who have learned to honour and respect one another, even in disagreement.",
+   "highlight": true,
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Address to the Pakistan Constituent Assembly, 14 August 1947",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708140918-mountbatten",
+   "t": "1947-08-14T09:18:00",
+   "approx": false,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "May Pakistan prosper always. May her citizens be blessed with health and happiness; may learning and the arts of peace flourish in her boundaries, and may she continue in friendship with her neighbours and with all the nations of the world.",
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Address to the Pakistan Constituent Assembly, 14 August 1947",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708140925-jinnah",
+   "t": "1947-08-14T09:25:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "I once more thank you and Lady Mountbatten for your kindness and good wishes. Yes, we are parting as friends and sincerely hope that we shall remain friends.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1025, speech at the inauguration of the Pakistan Constituent Assembly, 14 August 1947 (The Star of India, 15 August)",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708140926-jinnah",
+   "t": "1947-08-14T09:26:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "The tolerance and goodwill that great Emperor Akbar showed to all the non-Muslims is not of recent origin. It dates back thirteen centuries ago when our Prophet (Peace be upon him) not only by words but by deeds treated the Jews and Christians, after he had conquered them, with the utmost tolerance and regard and respect for their faith and beliefs.",
+   "highlight": true,
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1025, speech of 14 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708140927-narrator",
+   "t": "1947-08-14T09:27:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Mountbatten had praised the Mughal emperor Akbar, who ruled from 1556 to 1605, for his religious tolerance. Jinnah answers that Muslim tolerance is far older than Akbar."
+  },
+  {
+   "id": "194708141000-narrator",
+   "t": "1947-08-14T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Then the drive. Jinnah and Mountbatten ride through Karachi side by side in an open car, past the crowds, despite the bomb warning. Nothing happens."
+  },
+  {
+   "id": "194708141030-mountbatten",
+   "t": "1947-08-14T10:30:00",
+   "approx": true,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "As we turned in at the gates of Government House, Jinnah put his hand on my knee and said with deep emotion, \"Thank God I have brought you back alive\"!",
+   "original": "As we turned in at the gates of Government House, Jinnah put his hand on my knee and said with deep emotion, “Thank God I have brought you back alive” ! I retorted by pointing out how much more serious it would have been if he had been bumped oft.",
+   "highlight": true,
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Personal Report No. 17, para. 58",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708141031-mountbatten",
+   "t": "1947-08-14T10:31:00",
+   "approx": true,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "I retorted by pointing out how much more serious it would have been if he had been bumped off.",
+   "original": "I retorted by pointing out how much more serious it would have been if he had been bumped oft.",
+   "fixes": [
+    [
+     "oft",
+     "off"
+    ]
+   ],
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Personal Report No. 17, para. 58",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708141200-mountbatten",
+   "t": "1947-08-14T12:00:00",
+   "approx": true,
+   "from": "mountbatten",
+   "type": "text",
+   "text": "The welcome we have had from the people of Pakistan has been most surprising. Miss Jinnah literally had tears in her eyes when she bade us farewell and to my wife's surprise kissed her on both cheeks. Even the austere Jinnah himself showed some emotion on bidding us farewell.",
+   "source": {
+    "title": "The Transfer of Power 1942–7, vol. XII (HMSO, 1983)",
+    "ref": "Personal Report No. 17, para. 59",
+    "url": "https://archive.org/details/indiatransferofp12nich"
+   }
+  },
+  {
+   "id": "194708141201-narrator",
+   "t": "1947-08-14T12:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Mountbatten flies back to Delhi, where at midnight India too becomes independent. Austere means serious and reserved."
+  },
+  {
+   "id": "194708142358-narrator",
+   "t": "1947-08-14T23:58:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Across the new Pakistan, people gather round radio sets. It is the 27th night of Ramazan, one of the holiest nights of the Muslim year."
+  },
+  {
+   "id": "194708150000-narrator",
+   "t": "1947-08-15T00:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Around midnight. From the radio station in Lahore, the announcer Zahur Azar says in English, and then Mustafa Ali Hamdani in Urdu, that this is the Pakistan Broadcasting Service. Stations in Peshawar and Dacca follow. Pakistan is independent.",
+   "highlight": true
+  },
+  {
+   "id": "194708150001-narrator",
+   "t": "1947-08-15T00:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Legally, both countries became independent at the stroke of midnight, so Pakistan's first official day was 15 August. From 1948 it chose to celebrate on 14 August, the day of the ceremony in Karachi."
+  },
+  {
+   "id": "194708150900-narrator",
+   "t": "1947-08-15T09:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Friday 15 August. In Karachi, Jinnah is sworn in as Governor-General of Pakistan by Sir Abdul Rashid, Chief Justice of the Lahore High Court. Liaquat Ali Khan becomes Prime Minister. Pakistan is made of two parts, West and East, a thousand miles apart, with India in between."
+  },
+  {
+   "id": "194708150930-jinnah",
+   "t": "1947-08-15T09:30:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "It is with feelings of greatest happiness and emotion that I send you my greetings. August 15 is the birthday of the independent and sovereign State of Pakistan.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1026, message on the eve of the inauguration of the Pakistan Broadcasting Service, Karachi, 15 August 1947 (The Pakistan Times)",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708150931-jinnah",
+   "t": "1947-08-15T09:31:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "Our object should be peace within and peace without. We want to live peacefully and maintain cordial and friendly relationships with our immediate neighbours and with the world at large.",
+   "highlight": true,
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1026, message of 15 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708150932-jinnah",
+   "t": "1947-08-15T09:32:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "Today is Jummat-ul-Wida, last Friday of the holy month of Ramazan, a day of rejoicing for all of us wherever we may be in this vast subcontinent.",
+   "original": "\"Today is Jummat-ul-Wida, last Friday of the holy ; month of Ramazan, a day of rejoicing for all of us wherever we may be in this vast subcontinent and for the matter of that throughout the world.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1026, message of 15 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708150933-jinnah",
+   "t": "1947-08-15T09:33:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "Finally, let me tell you, fellow citizens, Pakistan is a land of great potential resources. But to build it up into a country worthy of the Muslim nation, we shall require every ounce of energy that we possess and I am confident that it will come from all whole-heartedly. Pakistan Zindabad.",
+   "original": "\"Finally, let me tell you, fellow citizens, Pakistan isa land of great potential resources. But to build it up into a country worthy of the Muslim nation, we shall require every ounce of energy that we possess and I am confident that it will come from all whole-heartedly. Pakistan Zindabad.\"",
+   "fixes": [
+    [
+     "isa",
+     "is a"
+    ]
+   ],
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1026, message of 15 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708171700-narrator",
+   "t": "1947-08-17T17:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Sunday 17 August. Two days after independence, the new border through Punjab and Bengal is finally published: the Radcliffe Award, drawn in five weeks by a British judge, Sir Cyril Radcliffe, who had never been to India before. Millions find themselves on the \"wrong\" side of a line."
+  },
+  {
+   "id": "194708171701-narrator",
+   "t": "1947-08-17T17:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "What follows is one of the largest migrations in history. Muslims flee east Punjab and other parts of India for Pakistan; Hindus and Sikhs flee west Punjab and Sindh for India. Trains, foot columns and villages are attacked on both sides of the border.",
+   "media": {
+    "src": "/media/pakistan1947/refugee-train.jpg",
+    "alt": "A train packed with refugees, people crowded on its roof",
+    "caption": "A refugee train in Punjab, 1947.",
+    "credit": "Unknown photographer, 1945–47, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_refugee_train,_Punjab,_1947.jpg"
+   }
+  },
+  {
+   "id": "194708181000-jinnah",
+   "t": "1947-08-18T10:00:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "This is our first Eid immediately following in the heralding of free independent Sovereign Pakistan having been established.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1027, Eid message to the nation, Karachi, 18 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708181001-jinnah",
+   "t": "1947-08-18T10:01:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "No doubt we have achieved Pakistan, but that is only yet the beginning of an end.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1027, Eid message, 18 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708181002-jinnah",
+   "t": "1947-08-18T10:02:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "For many, Eid will be not an occasion of such great joy and rejoicing as in Pakistan. Those of our brethren who are minorities in Hindustan may rest assured that we shall never neglect or forget them.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1027, Eid message, 18 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708241200-jinnah",
+   "t": "1947-08-24T12:00:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "I have been watching with increasing grief and concern the orgies of violence in the Eastern Punjab, which have taken such a heavy toll of Muslim lives and inflicted indescribable tragedies on hundreds of thousands of Muslims.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1028, statement on the situation in East Punjab, Karachi, 24 August 1947 (The Dawn, 25 August)",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708241201-jinnah",
+   "t": "1947-08-24T12:01:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "It is because I realise this and my heart is also deeply grieved that I consider it my duty to call upon the Muslims to temper their sentiments with reason.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1028, statement of 24 August 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194708241202-narrator",
+   "t": "1947-08-24T12:02:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "The killing did not go one way. In West Punjab, Hindus and Sikhs were massacred too, and Mountbatten, Nehru and Gandhi made appeals in India just like this one. Gandhi went on a fast in Calcutta to stop the riots there."
+  },
+  {
+   "id": "194709121200-jinnah",
+   "t": "1947-09-12T12:00:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "The sufferings that have been inflicted on our people in the East Punjab, Delhi and various other parts of the Dominion of India have few parallels in their extent. They have confronted Pakistan on the morrow of its birth with problems of gigantic dimensions.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1030, appeal for the Quaid-i-Azam's Relief Fund for refugees, Karachi, 12 September 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194709121201-narrator",
+   "t": "1947-09-12T12:01:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Karachi, a city of about 450,000 people, takes in hundreds of thousands of refugees. Government offices work from tents, barracks and borrowed buildings, short even of paper and pins."
+  },
+  {
+   "id": "194710302030-narrator",
+   "t": "1947-10-30T20:30:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Thursday 30 October. Jinnah has come to Lahore, where refugee camps are overflowing. At 8:30 pm he broadcasts from the Lahore station of the Pakistan Broadcasting Service."
+  },
+  {
+   "id": "194710302031-jinnah",
+   "t": "1947-10-30T20:31:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "I am speaking to you under deep distress and with a heavy heart.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1039, broadcast from Lahore, 30 October 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194710302032-jinnah",
+   "t": "1947-10-30T20:32:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "We have, undoubtedly, achieved Pakistan and that too without bloody war and practically peacefully by moral and intellectual force and with the power of pen which is no less mighty than the sword and so our righteous cause has triumphed. Are we now going to besmear and tarnish this greatest achievement for which there is no parallel in the whole history of the world by resorting to frenzy, savagery and butchery?",
+   "original": "We have, undoubtedly, achieved Pakistan and that too without bloody war and practically peacefully by moral and intellectual force and with the power of pen which is no less mighty than the sword and so our righteous cause has triumphed. Are we now going to besmear and tarnish this greatest achievement for which there is no parallel in the whole history of the world by resorting to frenzy, savagely and butchery?",
+   "fixes": [
+    [
+     "savagely",
+     "savagery"
+    ]
+   ],
+   "highlight": true,
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1039, broadcast from Lahore, 30 October 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194710302033-jinnah",
+   "t": "1947-10-30T20:33:00",
+   "approx": false,
+   "from": "jinnah",
+   "type": "text",
+   "text": "Let us now plan to build and reconstruct and regenerate our great nation and our sovereign State of Pakistan.",
+   "source": {
+    "title": "Speeches, Statements & Messages of the Quaid-e-Azam, vol. IV (ed. Yusufi, 1996)",
+    "ref": "No. 1039, broadcast from Lahore, 30 October 1947",
+    "url": "https://archive.org/details/quaid-i-azam-speeches-statements-messages-vol-iv"
+   }
+  },
+  {
+   "id": "194710302034-narrator",
+   "t": "1947-10-30T20:34:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Jinnah lived less than a year more. He had been hiding from almost everyone that he had advanced tuberculosis. He died in Karachi on 11 September 1948, aged 71, and is buried there, in the city where he was born and where Pakistan began."
+  }
+ ]
+}
