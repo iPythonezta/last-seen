@@ -259,7 +259,7 @@ original: Reference your telegram No. 204. Answer is Yes. Agreed. KORDT
 from: narrator
 text: The talking goes on past midnight, with food and drink, while the documents are typed. The German note-taker writes it all down.
 
-== 1939-08-24 00:00 ~
+== 1939-08-24 00:00 ~ *
 from: minutes
 src: a053 | memorandum of the conversation, 23–24 August 1939, section 4, England
 text: Herr Stalin eagerly concurred and observed as follows: the British Army was weak; the British Navy no longer deserved its previous reputation. … It was ridiculous, for example, that a few hundred British should dominate India.
