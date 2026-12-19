@@ -2,7 +2,9 @@ import type { HistoryEvent } from "../engine/types";
 import { Avatar } from "./Avatar";
 
 /** Group info screen: who is in the chat, whose phone we're reading, and the sources. */
-export function GroupInfo({ event, colorOf, onClose }: { event: HistoryEvent; colorOf: (id: string) => number; onClose: () => void }) {
+export function GroupInfo({
+  event, colorOf, onClose, onProfile,
+}: { event: HistoryEvent; colorOf: (id: string) => number; onClose: () => void; onProfile: (id: string) => void }) {
   return (
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet group-info" role="dialog" aria-modal="true" aria-label="Group info" onClick={(e) => e.stopPropagation()}>
@@ -16,13 +18,28 @@ export function GroupInfo({ event, colorOf, onClose }: { event: HistoryEvent; co
         {event.povLabel && <p className="gi-pov">{event.povLabel}</p>}
         <h3 className="sheet-h">{event.members.length} members</h3>
         <ul className="gi-members">
+          {event.viewer && (
+            <li>
+              {event.viewer.avatar ? (
+                <img className="avatar" src={event.viewer.avatar.src} alt="" width={42} height={42} />
+              ) : (
+                <span className="avatar avatar-initials c2" style={{ width: 42, height: 42 }} aria-hidden>You</span>
+              )}
+              <span>
+                <strong>You <em className="gi-you">· reading as {event.viewer.name}</em></strong>
+                <small>{event.viewer.detail}</small>
+              </span>
+            </li>
+          )}
           {event.members.map((m) => (
             <li key={m.id}>
-              <Avatar member={m} colorIndex={colorOf(m.id)} size={42} />
-              <span>
-                <strong>{m.name}{event.pov?.includes(m.id) && <em className="gi-you"> · shown as sent</em>}</strong>
-                <small>{m.role}</small>
-              </span>
+              <button type="button" className="gi-member" onClick={() => onProfile(m.id)}>
+                <Avatar member={m} colorIndex={colorOf(m.id)} size={42} />
+                <span>
+                  <strong>{m.name}{event.pov?.includes(m.id) && <em className="gi-you"> · shown as sent</em>}</strong>
+                  <small>{m.role}</small>
+                </span>
+              </button>
             </li>
           ))}
           <li>

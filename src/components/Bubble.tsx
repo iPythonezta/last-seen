@@ -16,6 +16,8 @@ interface Props {
   read: boolean;
   onOpen: (m: Message) => void;
   onImage: (m: Message) => void;
+  /** Open the sender's profile. */
+  onProfile?: (memberId: string) => void;
 }
 
 function Ticks({ read }: { read: boolean }) {
@@ -35,7 +37,7 @@ function Meta({ msg, clock, mine, read, overlay = false }: { msg: Message; clock
   );
 }
 
-export function Bubble({ msg, member, colorIndex, clock, mine, first, read, onOpen, onImage }: Props) {
+export function Bubble({ msg, member, colorIndex, clock, mine, first, read, onOpen, onImage, onProfile }: Props) {
   if (msg.type === "join" || msg.type === "leave") {
     return (
       <div className="system-row">
@@ -65,7 +67,15 @@ export function Bubble({ msg, member, colorIndex, clock, mine, first, read, onOp
 
   return (
     <div className={`row row-${side}${first ? " row-first" : ""}`}>
-      {!mine && <div className="row-avatar">{first && <Avatar member={member} colorIndex={colorIndex} />}</div>}
+      {!mine && (
+        <div className="row-avatar">
+          {first && (
+            <button type="button" className="avatar-btn" onClick={() => onProfile?.(msg.from)} aria-label={`${member?.name ?? "Sender"}, view profile`}>
+              <Avatar member={member} colorIndex={colorIndex} />
+            </button>
+          )}
+        </div>
+      )}
       <div
         role="button"
         tabIndex={0}
@@ -76,7 +86,15 @@ export function Bubble({ msg, member, colorIndex, clock, mine, first, read, onOp
       >
         {first && !mine && (
           <span className={`sender ${nameColor}`}>
-            {member?.name}
+            <span
+              className="sender-name"
+              role="link"
+              tabIndex={0}
+              onClick={(e) => { e.stopPropagation(); onProfile?.(msg.from); }}
+              onKeyDown={(e) => { if (e.key === "Enter") { e.stopPropagation(); onProfile?.(msg.from); } }}
+            >
+              {member?.name}
+            </span>
             {member?.role && <span className="sender-role">{member.role}</span>}
           </span>
         )}

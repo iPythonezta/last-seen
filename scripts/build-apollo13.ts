@@ -275,15 +275,57 @@ const messages: Message[] = picks.map((p) => {
 });
 
 const avatar = (file: string, name: string) => media(file, `Official NASA portrait of ${name}`);
+// Profile "About" text is our own short background, sourced from the linked biography.
+const bio = (page: string, title: string) => ({ title, url: `https://en.wikipedia.org/wiki/${page}` });
 const members: Member[] = [
-  { id: "lovell", name: "Jim Lovell", role: "Commander", initials: "JL", avatar: avatar("lovell-avatar.jpg", "Jim Lovell") },
-  { id: "swigert", name: "Jack Swigert", role: "Command module pilot", initials: "JS", avatar: avatar("swigert-avatar.jpg", "Jack Swigert") },
-  { id: "haise", name: "Fred Haise", role: "Lunar module pilot", initials: "FH", avatar: avatar("haise-avatar.jpg", "Fred Haise") },
-  { id: "lousma", name: "Jack Lousma", role: "CAPCOM, Houston", initials: "JL", avatar: avatar("lousma-avatar.jpg", "Jack Lousma") },
-  { id: "brand", name: "Vance Brand", role: "CAPCOM, Houston", initials: "VB", avatar: avatar("brand-avatar.jpg", "Vance Brand") },
-  { id: "kerwin", name: "Joe Kerwin", role: "CAPCOM, Houston", initials: "JK", avatar: avatar("kerwin-avatar.jpg", "Joe Kerwin") },
-  { id: "houston", name: "Houston", role: "CAPCOM on duty (not named in this part of the record)", initials: "MC", avatar: media("houston-avatar.jpg", "Mission Control in Houston") },
-  { id: "recovery", name: "Recovery", role: "Helicopter, USS Iwo Jima", initials: "RC" },
+  {
+    id: "lovell", name: "Jim Lovell", role: "Commander", initials: "JL", avatar: avatar("lovell-avatar.jpg", "Jim Lovell"),
+    about: "Commander of Apollo 13. A US Navy test pilot, he had already flown three times, including Apollo 8, the first crewed flight around the Moon. Apollo 13 was his fourth and last spaceflight.",
+    facts: [["Born", "25 March 1928, Cleveland, Ohio"], ["Died", "7 August 2025"], ["Spaceflights", "Gemini 7, Gemini 12, Apollo 8, Apollo 13"]],
+    aboutSource: bio("Jim_Lovell", "Jim Lovell, Wikipedia"),
+  },
+  {
+    id: "swigert", name: "Jack Swigert", role: "Command module pilot", initials: "JS", avatar: avatar("swigert-avatar.jpg", "Jack Swigert"),
+    about: "Flew Odyssey, the command module. He joined the crew three days before launch, replacing Ken Mattingly, who had been exposed to German measles. Apollo 13 was his only spaceflight.",
+    facts: [["Born", "30 August 1931, Denver, Colorado"], ["Died", "27 December 1982"], ["Later", "Elected to the US House of Representatives in 1982, but died before taking office"]],
+    aboutSource: bio("Jack_Swigert", "Jack Swigert, Wikipedia"),
+  },
+  {
+    id: "haise", name: "Fred Haise", role: "Lunar module pilot", initials: "FH", avatar: avatar("haise-avatar.jpg", "Fred Haise"),
+    about: "Flew Aquarius, the lunar module. He and Lovell were meant to land at Fra Mauro and walk on the Moon. Apollo 13 was his only spaceflight.",
+    facts: [["Born", "14 November 1933, Biloxi, Mississippi"], ["Later", "Flew the Space Shuttle Enterprise in its 1977 approach and landing tests"]],
+    aboutSource: bio("Fred_Haise", "Fred Haise, Wikipedia"),
+  },
+  {
+    id: "lousma", name: "Jack Lousma", role: "CAPCOM, Houston", initials: "JL", avatar: avatar("lousma-avatar.jpg", "Jack Lousma"),
+    about: "An astronaut serving as CAPCOM, the one person in Mission Control who talks to the crew. He was on duty when the tank failed.",
+    facts: [["Born", "29 February 1936, Grand Rapids, Michigan"], ["Later", "Flew on Skylab 3 (1973) and commanded STS-3 (1982)"]],
+    aboutSource: bio("Jack_R._Lousma", "Jack R. Lousma, Wikipedia"),
+  },
+  {
+    id: "brand", name: "Vance Brand", role: "CAPCOM, Houston", initials: "VB", avatar: avatar("brand-avatar.jpg", "Vance Brand"),
+    about: "An astronaut who took turns as CAPCOM during the flight.",
+    facts: [["Born", "9 May 1931, Longmont, Colorado"], ["Later", "Flew on Apollo–Soyuz (1975) and commanded three Space Shuttle missions"]],
+    aboutSource: bio("Vance_D._Brand", "Vance D. Brand, Wikipedia"),
+  },
+  {
+    id: "kerwin", name: "Joe Kerwin", role: "CAPCOM, Houston", initials: "JK", avatar: avatar("kerwin-avatar.jpg", "Joe Kerwin"),
+    about: "A Navy doctor and astronaut who took turns as CAPCOM. He talked the crew through building the carbon dioxide filter and was on duty for splashdown.",
+    facts: [["Born", "19 February 1932, Oak Park, Illinois"], ["Later", "First American physician in space, on Skylab 2 (1973)"]],
+    aboutSource: bio("Joseph_P._Kerwin", "Joseph P. Kerwin, Wikipedia"),
+  },
+  {
+    id: "houston", name: "Houston", role: "CAPCOM on duty (not named in this part of the record)", initials: "MC", avatar: media("houston-avatar.jpg", "Mission Control in Houston"),
+    about: "Mission Control at the Manned Spacecraft Center in Houston, Texas. The transcript labels the ground only as CC (CAPCOM). Where the record doesn't show who was on shift, we don't guess a name.",
+    facts: [["Place", "Manned Spacecraft Center, Houston (now Johnson Space Center)"]],
+    aboutSource: bio("Christopher_C._Kraft_Jr._Mission_Control_Center", "Mission Control Center, Wikipedia"),
+  },
+  {
+    id: "recovery", name: "Recovery", role: "Helicopter, USS Iwo Jima", initials: "RC",
+    about: "A recovery helicopter from USS Iwo Jima, the ship waiting in the South Pacific to pick up the crew.",
+    facts: [["Ship", "USS Iwo Jima (LPH-2)"]],
+    aboutSource: bio("USS_Iwo_Jima_(LPH-2)", "USS Iwo Jima (LPH-2), Wikipedia"),
+  },
 ];
 
 const event: HistoryEvent & { order: number } = {
@@ -296,6 +338,11 @@ const event: HistoryEvent & { order: number } = {
   icon: media("patch.png", "Apollo 13 mission patch"),
   pov: ["lousma", "brand", "kerwin", "houston"],
   povLabel: "You're reading Mission Control's side of the radio. CAPCOM's messages appear as sent.",
+  viewer: {
+    name: "Mission Control",
+    detail: "Houston · CAPCOM desk",
+    avatar: media("houston-avatar.jpg", "Mission Control in Houston"),
+  },
   clocks: [
     { id: "cst", label: "Houston" },
     { id: "get", label: "Mission clock", elapsedFrom: "1970-04-11T13:13:00" },

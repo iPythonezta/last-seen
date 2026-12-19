@@ -70,6 +70,9 @@ export function validateEvent(e: HistoryEvent, fileSlug?: string): string[] {
 
   const memberIds = new Set(e.members.map((m) => m.id));
   for (const m of e.members) {
+    if ((m.about || m.facts?.length) && (!m.aboutSource?.title || !m.aboutSource?.url)) {
+      errs.push(`member ${m.id}: about/facts need aboutSource title and url`);
+    }
     if (m.avatar && (!m.avatar.src || !m.avatar.credit || !m.avatar.license || !m.avatar.sourceUrl)) {
       errs.push(`member ${m.id}: avatar needs src, credit, license and sourceUrl`);
     }

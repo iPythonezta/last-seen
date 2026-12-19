@@ -23,6 +23,12 @@ export interface Member {
   initials?: string;
   /** Profile photo (public domain or licensed), with credit. */
   avatar?: Media;
+  /** Profile "About": short background written by us (never presented as the person's words). */
+  about?: string;
+  /** Profile facts, e.g. ["Born", "25 March 1928, Cleveland, Ohio"]. */
+  facts?: [label: string, value: string][];
+  /** Where the About and facts come from. Required when either is present. */
+  aboutSource?: { title: string; url: string };
 }
 
 export interface Source {
@@ -99,6 +105,8 @@ export interface HistoryEvent {
   pov?: string[];
   /** One line explaining the point of view, e.g. "Mission Control's side of the radio". */
   povLabel?: string;
+  /** Who the reader is "logged in as": the side whose messages appear as sent. */
+  viewer?: { name: string; detail: string; avatar?: Media };
 }
 
 /** Library card data, generated into data/events/index.json by the validator. */

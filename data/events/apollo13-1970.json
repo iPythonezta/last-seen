@@ -19,6 +19,17 @@
     "houston"
   ],
   "povLabel": "You're reading Mission Control's side of the radio. CAPCOM's messages appear as sent.",
+  "viewer": {
+    "name": "Mission Control",
+    "detail": "Houston · CAPCOM desk",
+    "avatar": {
+      "src": "/media/apollo13/houston-avatar.jpg",
+      "alt": "Mission Control in Houston",
+      "credit": "NASA, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1970_Mission_Control_Apollo_13.jpg"
+    }
+  },
   "clocks": [
     {
       "id": "cst",
@@ -42,6 +53,25 @@
         "credit": "NASA, via Wikimedia Commons",
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Lovell.jpg"
+      },
+      "about": "Commander of Apollo 13. A US Navy test pilot, he had already flown three times, including Apollo 8, the first crewed flight around the Moon. Apollo 13 was his fourth and last spaceflight.",
+      "facts": [
+        [
+          "Born",
+          "25 March 1928, Cleveland, Ohio"
+        ],
+        [
+          "Died",
+          "7 August 2025"
+        ],
+        [
+          "Spaceflights",
+          "Gemini 7, Gemini 12, Apollo 8, Apollo 13"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Jim Lovell, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jim_Lovell"
       }
     },
     {
@@ -55,6 +85,25 @@
         "credit": "NASA, via Wikimedia Commons",
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Swigert.jpg"
+      },
+      "about": "Flew Odyssey, the command module. He joined the crew three days before launch, replacing Ken Mattingly, who had been exposed to German measles. Apollo 13 was his only spaceflight.",
+      "facts": [
+        [
+          "Born",
+          "30 August 1931, Denver, Colorado"
+        ],
+        [
+          "Died",
+          "27 December 1982"
+        ],
+        [
+          "Later",
+          "Elected to the US House of Representatives in 1982, but died before taking office"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Jack Swigert, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jack_Swigert"
       }
     },
     {
@@ -68,6 +117,21 @@
         "credit": "NASA, via Wikimedia Commons",
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fred_Haise.jpg"
+      },
+      "about": "Flew Aquarius, the lunar module. He and Lovell were meant to land at Fra Mauro and walk on the Moon. Apollo 13 was his only spaceflight.",
+      "facts": [
+        [
+          "Born",
+          "14 November 1933, Biloxi, Mississippi"
+        ],
+        [
+          "Later",
+          "Flew the Space Shuttle Enterprise in its 1977 approach and landing tests"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Fred Haise, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fred_Haise"
       }
     },
     {
@@ -81,6 +145,21 @@
         "credit": "NASA, via Wikimedia Commons",
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lousma.jpg"
+      },
+      "about": "An astronaut serving as CAPCOM, the one person in Mission Control who talks to the crew. He was on duty when the tank failed.",
+      "facts": [
+        [
+          "Born",
+          "29 February 1936, Grand Rapids, Michigan"
+        ],
+        [
+          "Later",
+          "Flew on Skylab 3 (1973) and commanded STS-3 (1982)"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Jack R. Lousma, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jack_R._Lousma"
       }
     },
     {
@@ -94,6 +173,21 @@
         "credit": "NASA, via Wikimedia Commons",
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:VanceDBrand.jpg"
+      },
+      "about": "An astronaut who took turns as CAPCOM during the flight.",
+      "facts": [
+        [
+          "Born",
+          "9 May 1931, Longmont, Colorado"
+        ],
+        [
+          "Later",
+          "Flew on Apollo–Soyuz (1975) and commanded three Space Shuttle missions"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Vance D. Brand, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vance_D._Brand"
       }
     },
     {
@@ -107,6 +201,21 @@
         "credit": "NASA, via Wikimedia Commons",
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astronaut_Joseph_Kerwin_portrait.jpg"
+      },
+      "about": "A Navy doctor and astronaut who took turns as CAPCOM. He talked the crew through building the carbon dioxide filter and was on duty for splashdown.",
+      "facts": [
+        [
+          "Born",
+          "19 February 1932, Oak Park, Illinois"
+        ],
+        [
+          "Later",
+          "First American physician in space, on Skylab 2 (1973)"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Joseph P. Kerwin, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joseph_P._Kerwin"
       }
     },
     {
@@ -120,13 +229,35 @@
         "credit": "NASA, via Wikimedia Commons",
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:1970_Mission_Control_Apollo_13.jpg"
+      },
+      "about": "Mission Control at the Manned Spacecraft Center in Houston, Texas. The transcript labels the ground only as CC (CAPCOM). Where the record doesn't show who was on shift, we don't guess a name.",
+      "facts": [
+        [
+          "Place",
+          "Manned Spacecraft Center, Houston (now Johnson Space Center)"
+        ]
+      ],
+      "aboutSource": {
+        "title": "Mission Control Center, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christopher_C._Kraft_Jr._Mission_Control_Center"
       }
     },
     {
       "id": "recovery",
       "name": "Recovery",
       "role": "Helicopter, USS Iwo Jima",
-      "initials": "RC"
+      "initials": "RC",
+      "about": "A recovery helicopter from USS Iwo Jima, the ship waiting in the South Pacific to pick up the crew.",
+      "facts": [
+        [
+          "Ship",
+          "USS Iwo Jima (LPH-2)"
+        ]
+      ],
+      "aboutSource": {
+        "title": "USS Iwo Jima (LPH-2), Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/USS_Iwo_Jima_(LPH-2)"
+      }
     }
   ],
   "messages": [

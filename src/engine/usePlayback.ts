@@ -15,6 +15,8 @@ export interface Playback {
   remainingMs: number;
   /** Real timestamp when the last message appeared (for ticking clocks). */
   lastShownAt: number;
+  /** Index (in the event's messages) of the last message read, or -1. Kept across mode switches. */
+  readIndex: number;
   play: () => void;
   pause: () => void;
   next: () => void;
@@ -25,10 +27,15 @@ export interface Playback {
 /**
  * Plays a schedule step by step. Changing mode keeps the reader's place:
  * playback resumes at the first step of the new schedule not already read.
+ * `resumeIndex` restores a saved place: everything up to it counts as read.
  */
-export function usePlayback(messages: Message[], mode: Mode): Playback {
+export function usePlayback(messages: Message[], mode: Mode, resumeIndex = -1): Playback {
   const steps = useMemo(() => buildSchedule(messages, mode), [messages, mode]);
-  const [shown, setShown] = useState(0);
+  const [shown, setShown] = useState(() => {
+    const i = steps.findIndex((s) => s.index > resumeIndex);
+    return i === -1 ? steps.length : i;
+  });
+  const [readIndex, setReadIndex] = useState(resumeIndex);
   const [typing, setTyping] = useState<string | null>(null);
   const [playing, setPlaying] = useState(true);
   const [speed, setSpeed] = useState(1);
@@ -37,7 +44,7 @@ export function usePlayback(messages: Message[], mode: Mode): Playback {
 
   // What is left (in 1x ms) of the wait for a given step, kept across pause and speed changes.
   const waitLeft = useRef<{ steps: Step[]; shown: number; ms: number } | null>(null);
-  const lastIndexRead = useRef(-1);
+  const lastIndexRead = useRef(resumeIndex);
 
   // Keep the reader's place across mode switches.
   const prevSteps = useRef(steps);
@@ -73,6 +80,7 @@ export function usePlayback(messages: Message[], mode: Mode): Playback {
       fired = true;
       waitLeft.current = null;
       lastIndexRead.current = step.index;
+      setReadIndex(step.index);
       setTyping(null);
       setLastShownAt(Date.now());
       setShown((n) => n + 1);
@@ -91,6 +99,7 @@ export function usePlayback(messages: Message[], mode: Mode): Playback {
     if (shown >= steps.length) return;
     waitLeft.current = null;
     lastIndexRead.current = steps[shown].index;
+    setReadIndex(steps[shown].index);
     setTyping(null);
     setLastShownAt(Date.now());
     setShown(shown + 1);
@@ -99,12 +108,13 @@ export function usePlayback(messages: Message[], mode: Mode): Playback {
   const restart = useCallback(() => {
     waitLeft.current = null;
     lastIndexRead.current = -1;
+    setReadIndex(-1);
     setShown(0);
     setPlaying(true);
   }, []);
 
   return {
-    steps, shown, typing, playing, speed, done, remainingMs, lastShownAt,
+    steps, shown, typing, playing, speed, done, remainingMs, lastShownAt, readIndex,
     play: () => setPlaying(true),
     pause: () => setPlaying(false),
     next,
