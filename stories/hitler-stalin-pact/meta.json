@@ -1,0 +1,108 @@
+{
+  "order": 2,
+  "slug": "hitler-stalin-pact",
+  "mediaDir": "pact1939",
+  "title": "Hitler & Stalin: The Pact",
+  "subtitle": "1939 to 1941: two dictators who swore to destroy each other make a deal, carve up Poland on a secret map, toast each other's health, and promise never to betray their partner. Read their own telegrams, captured from the German Foreign Office in 1945.",
+  "dateLabel": "1939 – 1941",
+  "tone": "tense",
+  "icon": "group.jpg | Stalin shakes hands with Ribbentrop in the Kremlin, 23 August 1939",
+  "wallpaper": "wall.jpg | The signing of the pact in the Kremlin, Moscow, 1939",
+  "clocks": [{ "id": "local", "label": "Local time" }],
+  "pov": ["schulenburg"],
+  "povLabel": "You're on the staff of Count von der Schulenburg, Germany's ambassador in Moscow. His telegrams appear on the right, as sent. Every message comes from German Foreign Office files captured by the Allies in 1945 and published in English by the US State Department in 1948. Times are local time where each message was written.",
+  "viewer": { "name": "An embassy aide", "detail": "German Embassy, Moscow, 1939" },
+  "members": [
+    {
+      "id": "schulenburg", "name": "Count von der Schulenburg", "short": "Schulenburg",
+      "role": "German Ambassador in Moscow, 1934–1941", "initials": "FS",
+      "about": "Friedrich-Werner Graf von der Schulenburg was an old-school aristocrat and career diplomat, not a Nazi by conviction. He believed Germany and Russia should never fight each other again, and worked to keep the peace between them until the last day.",
+      "facts": [["Born", "20 November 1875, Kemberg, Germany"], ["Ambassador in Moscow", "1934 – June 1941"], ["Died", "10 November 1944, Berlin"]],
+      "aboutSource": { "title": "Friedrich-Werner Graf von der Schulenburg, Wikipedia", "url": "https://en.wikipedia.org/wiki/Friedrich-Werner_Graf_von_der_Schulenburg" }
+    },
+    {
+      "id": "hitler", "name": "Adolf Hitler", "short": "Hitler", "role": "Führer (leader) of Nazi Germany", "initials": "AH",
+      "avatar": "hitler-avatar.jpg | Adolf Hitler in 1937",
+      "about": "Leader of the Nazi Party and dictator of Germany from 1933. In his book Mein Kampf (1925) he wrote that Germany's future lay in conquering 'living space' in Russia, and for years he called Soviet Communism the world's deadliest enemy.",
+      "facts": [["Born", "20 April 1889, Braunau am Inn, Austria"], ["Ruled Germany", "1933–1945"], ["Died", "30 April 1945, Berlin"]],
+      "aboutSource": { "title": "Adolf Hitler, Wikipedia", "url": "https://en.wikipedia.org/wiki/Adolf_Hitler" }
+    },
+    {
+      "id": "stalin", "name": "Joseph Stalin", "short": "Stalin", "role": "Ruler of the Soviet Union", "initials": "JS",
+      "avatar": "stalin-avatar.jpg | Joseph Stalin, about 1942",
+      "about": "Born Ioseb Jughashvili in Georgia, Stalin made himself sole ruler of the Soviet Union by the late 1920s. In the purges of 1936–38 his secret police killed hundreds of thousands of people, including most of the Red Army's senior commanders.",
+      "facts": [["Born", "18 December 1878, Gori, Georgia"], ["Ruled the Soviet Union", "about 1924–1953"], ["Died", "5 March 1953, near Moscow"]],
+      "aboutSource": { "title": "Joseph Stalin, Wikipedia", "url": "https://en.wikipedia.org/wiki/Joseph_Stalin" }
+    },
+    {
+      "id": "ribbentrop", "name": "Joachim von Ribbentrop", "short": "Ribbentrop", "role": "Reich Foreign Minister of Germany, 1938–1945", "initials": "JR",
+      "avatar": "ribbentrop-avatar.jpg | Joachim von Ribbentrop",
+      "about": "A former wine and champagne salesman who became Hitler's adviser on foreign affairs, then ambassador in London, then Foreign Minister in 1938. He flew to Moscow twice in 1939 to sign the pact and its follow-up treaty.",
+      "facts": [["Born", "30 April 1893, Wesel, Germany"], ["Foreign Minister", "February 1938 – April 1945"], ["Died", "16 October 1946, Nuremberg"]],
+      "aboutSource": { "title": "Joachim von Ribbentrop, Wikipedia", "url": "https://en.wikipedia.org/wiki/Joachim_von_Ribbentrop" }
+    },
+    {
+      "id": "molotov", "name": "Vyacheslav Molotov", "short": "Molotov", "role": "Soviet Prime Minister and Foreign Minister", "initials": "VM",
+      "avatar": "molotov-avatar.jpg | Vyacheslav Molotov, about 1947",
+      "about": "Stalin's closest aide for three decades. He became Foreign Minister (People's Commissar for Foreign Affairs) in May 1939, while also serving as head of the government. The 'Molotov cocktail' was named after him, as a joke, by Finnish soldiers in 1939.",
+      "facts": [["Born", "9 March 1890, Kukarka, Russia"], ["Foreign Minister", "1939–1949 and 1953–1956"], ["Died", "8 November 1986, Moscow"]],
+      "aboutSource": { "title": "Vyacheslav Molotov, Wikipedia", "url": "https://en.wikipedia.org/wiki/Vyacheslav_Molotov" }
+    },
+    {
+      "id": "weizsacker", "name": "Ernst von Weizsäcker", "short": "Weizsäcker", "role": "State Secretary, German Foreign Office", "initials": "EW",
+      "about": "The most senior civil servant in the German Foreign Office from 1938 to 1943, under Ribbentrop. He wrote a memo after every important meeting with foreign diplomats.",
+      "facts": [["Born", "25 May 1882, Stuttgart"], ["State Secretary", "1938–1943"], ["Died", "4 August 1951"]],
+      "aboutSource": { "title": "Ernst von Weizsäcker, Wikipedia", "url": "https://en.wikipedia.org/wiki/Ernst_von_Weizs%C3%A4cker" }
+    },
+    {
+      "id": "minutes", "name": "German minutes", "short": "Minutes", "role": "Official German notes of the meetings", "initials": "M",
+      "about": "German officials who sat in on the meetings wrote these notes: embassy counsellor Andor Hencke in Moscow in August 1939, and the interpreters Gustav Hilger and Paul Schmidt in Berlin in 1940 and 1941. They mostly report what was said rather than quoting it word for word.",
+      "aboutSource": { "title": "Nazi-Soviet Relations 1939–1941 (US Department of State, 1948)", "url": "https://archive.org/details/nazi-soviet-relations_202110" }
+    },
+    {
+      "id": "treaty", "name": "The treaty texts", "short": "Treaty", "role": "Signed by Ribbentrop and Molotov", "initials": "§",
+      "about": "The Treaty of Non-aggression of 23 August 1939, its Secret Additional Protocol, and the Boundary and Friendship Treaty of 28 September 1939 with its own secret protocols. The secret parts were kept hidden, and the Soviet Union denied them until 1989.",
+      "aboutSource": { "title": "The Avalon Project, Yale Law School: Nazi-Soviet Relations 1939–1941", "url": "https://avalon.law.yale.edu/subject_menus/nazsov.asp" }
+    },
+    {
+      "id": "berlin", "name": "Foreign Office, Berlin", "short": "Berlin", "role": "Telephone message from Berlin", "initials": "FO"
+    }
+  ],
+  "refs": {
+    "nsr": { "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)", "url": "https://archive.org/details/nazi-soviet-relations_202110" },
+    "a001": { "title": "Memorandum by the State Secretary (Weizsäcker), 17 April 1939", "url": "https://avalon.law.yale.edu/20th_century/ns001.asp" },
+    "a028": { "title": "Ribbentrop to Schulenburg, telegram No. 166, 3 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns028.asp" },
+    "a029": { "title": "Schulenburg to the Foreign Office, telegram No. 158, 3–4 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns029.asp" },
+    "a034": { "title": "Ribbentrop to Schulenburg, telegram No. 175, 14 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns034.asp" },
+    "a035": { "title": "Schulenburg to the Foreign Office, telegram No. 175, 16 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns035.asp" },
+    "a037": { "title": "Schulenburg to Weizsäcker, letter, 16 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns037.asp" },
+    "a041": { "title": "Schulenburg to the Foreign Office, telegram No. 187, 19 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns041.asp" },
+    "a044": { "title": "Hitler's telegram to Stalin, sent as Ribbentrop to Schulenburg No. 189, 20 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns044.asp" },
+    "a046": { "title": "Schulenburg to the Foreign Office, telegram No. 197, 21 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns046.asp" },
+    "a048": { "title": "Stalin's reply to Hitler, sent as Schulenburg's telegram No. 200, 21 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns048.asp" },
+    "a051": { "title": "Ribbentrop to the Foreign Office, telegram No. 204, 23 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns051.asp" },
+    "a052": { "title": "Foreign Office (Kordt) to Ribbentrop, telegram No. 205, 23 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns052.asp" },
+    "a053": { "title": "Memorandum of the conversation on the night of 23–24 August 1939 (Hencke)", "url": "https://avalon.law.yale.edu/20th_century/ns053.asp" },
+    "pact": { "title": "Treaty of Non-aggression between Germany and the USSR, 23 August 1939", "url": "https://avalon.law.yale.edu/20th_century/nonagres.asp" },
+    "secret": { "title": "Secret Additional Protocol, 23 August 1939", "url": "https://avalon.law.yale.edu/20th_century/addsepro.asp" },
+    "a057": { "title": "Letter from Hitler to Mussolini, 25 August 1939", "url": "https://avalon.law.yale.edu/20th_century/ns057.asp" },
+    "a061": { "title": "Ribbentrop to Schulenburg, telegram No. 253, 3 September 1939", "url": "https://avalon.law.yale.edu/20th_century/ns061.asp" },
+    "a065": { "title": "Schulenburg to the Foreign Office, telegram No. 300, 9 September 1939", "url": "https://avalon.law.yale.edu/20th_century/ns065.asp" },
+    "a069": { "title": "Schulenburg to the Foreign Office, telegram of 10 September 1939", "url": "https://avalon.law.yale.edu/20th_century/ns069.asp" },
+    "a073": { "title": "Schulenburg to the Foreign Office, telegram No. 371, 16 September 1939", "url": "https://avalon.law.yale.edu/20th_century/ns073.asp" },
+    "a074": { "title": "Schulenburg to the Foreign Office, telegram No. 372, 17 September 1939", "url": "https://avalon.law.yale.edu/20th_century/ns074.asp" },
+    "a077": { "title": "Schulenburg to the Foreign Office, telegram No. 385, 18 September 1939", "url": "https://avalon.law.yale.edu/20th_century/ns077.asp" },
+    "a082": { "title": "Schulenburg to the Foreign Office, telegram No. 442, 25 September 1939", "url": "https://avalon.law.yale.edu/20th_century/ns082.asp" },
+    "supp": { "title": "Secret Supplementary Protocol, 28 September 1939", "url": "https://avalon.law.yale.edu/20th_century/sesupp.asp" },
+    "decl": { "title": "Joint German-Soviet declaration, 28 September 1939", "url": "https://avalon.law.yale.edu/20th_century/dec939.asp" },
+    "a145": { "title": "Schulenburg to the Foreign Office, telegram No. 1167, 17–18 June 1940", "url": "https://avalon.law.yale.edu/20th_century/ns145.asp" }
+  },
+  "sources": [
+    { "title": "Nazi-Soviet Relations 1939–1941 (US Department of State, 1948)", "ref": "Documents from the archives of the German Foreign Office; a US government work in the public domain", "url": "https://archive.org/details/nazi-soviet-relations_202110" },
+    { "title": "The Avalon Project, Yale Law School", "ref": "Transcriptions of the same documents, 1939–1940, including the secret protocols", "url": "https://avalon.law.yale.edu/subject_menus/nazsov.asp" },
+    { "title": "Stalin's reply to Ribbentrop, December 1939", "ref": "Auckland Star, 26 December 1939, \"Cemented by blood, lasting and firm\"", "url": "https://paperspast.natlib.govt.nz/newspapers/AS19391226.2.59" },
+    { "title": "Photographs", "ref": "Wikimedia Commons, Bundesarchiv and the Lithuanian Central State Archives; see each photo's credit", "url": "https://commons.wikimedia.org/wiki/Category:Molotov%E2%80%93Ribbentrop_Pact" }
+  ],
+  "whatHappenedNext": "The war that began on 22 June 1941 became the deadliest in history. About 27 million Soviet citizens died, and about 6 million citizens of Poland, half of them Jews murdered in the Holocaust. The German army reached the edge of Moscow in December 1941, was beaten back, and was destroyed at Stalingrad in 1943. In April 1945 the Red Army fought its way into Berlin; Hitler shot himself in his bunker on 30 April. Ribbentrop was hanged at Nuremberg in 1946. Schulenburg, who had joined the plot to kill Hitler, was hanged in Berlin in November 1944. Stalin kept the land the pact had given him, and Poland's borders were moved west. For 50 years the Soviet Union called the secret protocol a forgery. On 23 August 1989 about two million people in Estonia, Latvia and Lithuania joined hands in a 675-kilometre human chain, the Baltic Way, to remember it. That December the Soviet parliament admitted the protocol was real. Within two years, all three Baltic states were independent again.",
+  "suggestedQuestions": []
+}

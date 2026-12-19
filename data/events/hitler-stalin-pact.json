@@ -1,0 +1,1966 @@
+{
+ "order": 2,
+ "slug": "hitler-stalin-pact",
+ "title": "Hitler & Stalin: The Pact",
+ "subtitle": "1939 to 1941: two dictators who swore to destroy each other make a deal, carve up Poland on a secret map, toast each other's health, and promise never to betray their partner. Read their own telegrams, captured from the German Foreign Office in 1945.",
+ "dateLabel": "1939 – 1941",
+ "tone": "tense",
+ "clocks": [
+  {
+   "id": "local",
+   "label": "Local time"
+  }
+ ],
+ "pov": [
+  "schulenburg"
+ ],
+ "povLabel": "You're on the staff of Count von der Schulenburg, Germany's ambassador in Moscow. His telegrams appear on the right, as sent. Every message comes from German Foreign Office files captured by the Allies in 1945 and published in English by the US State Department in 1948. Times are local time where each message was written.",
+ "sources": [
+  {
+   "title": "Nazi-Soviet Relations 1939–1941 (US Department of State, 1948)",
+   "ref": "Documents from the archives of the German Foreign Office; a US government work in the public domain",
+   "url": "https://archive.org/details/nazi-soviet-relations_202110"
+  },
+  {
+   "title": "The Avalon Project, Yale Law School",
+   "ref": "Transcriptions of the same documents, 1939–1940, including the secret protocols",
+   "url": "https://avalon.law.yale.edu/subject_menus/nazsov.asp"
+  },
+  {
+   "title": "Stalin's reply to Ribbentrop, December 1939",
+   "ref": "Auckland Star, 26 December 1939, \"Cemented by blood, lasting and firm\"",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/AS19391226.2.59"
+  },
+  {
+   "title": "Photographs",
+   "ref": "Wikimedia Commons, Bundesarchiv and the Lithuanian Central State Archives; see each photo's credit",
+   "url": "https://commons.wikimedia.org/wiki/Category:Molotov%E2%80%93Ribbentrop_Pact"
+  }
+ ],
+ "whatHappenedNext": "The war that began on 22 June 1941 became the deadliest in history. About 27 million Soviet citizens died, and about 6 million citizens of Poland, half of them Jews murdered in the Holocaust. The German army reached the edge of Moscow in December 1941, was beaten back, and was destroyed at Stalingrad in 1943. In April 1945 the Red Army fought its way into Berlin; Hitler shot himself in his bunker on 30 April. Ribbentrop was hanged at Nuremberg in 1946. Schulenburg, who had joined the plot to kill Hitler, was hanged in Berlin in November 1944. Stalin kept the land the pact had given him, and Poland's borders were moved west. For 50 years the Soviet Union called the secret protocol a forgery. On 23 August 1989 about two million people in Estonia, Latvia and Lithuania joined hands in a 675-kilometre human chain, the Baltic Way, to remember it. That December the Soviet parliament admitted the protocol was real. Within two years, all three Baltic states were independent again.",
+ "suggestedQuestions": [],
+ "icon": {
+  "src": "/media/pact1939/group.jpg",
+  "alt": "Stalin shakes hands with Ribbentrop in the Kremlin, 23 August 1939",
+  "credit": "Helmut Laux / Bundesarchiv, Bild 183-H27337 (cropped), via Wikimedia Commons",
+  "license": "CC BY-SA 3.0 de",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H27337,_Moskau,_Stalin_und_Ribbentrop_im_Kreml.jpg"
+ },
+ "wallpaper": {
+  "src": "/media/pact1939/wall.jpg",
+  "alt": "The signing of the pact in the Kremlin, Moscow, 1939",
+  "credit": "Unknown photographer, Moscow, 1939 (cropped), via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:MolotovRibbentropStalin.jpg"
+ },
+ "members": [
+  {
+   "id": "schulenburg",
+   "name": "Count von der Schulenburg",
+   "short": "Schulenburg",
+   "role": "German Ambassador in Moscow, 1934–1941",
+   "initials": "FS",
+   "about": "Friedrich-Werner Graf von der Schulenburg was an old-school aristocrat and career diplomat, not a Nazi by conviction. He believed Germany and Russia should never fight each other again, and worked to keep the peace between them until the last day.",
+   "facts": [
+    [
+     "Born",
+     "20 November 1875, Kemberg, Germany"
+    ],
+    [
+     "Ambassador in Moscow",
+     "1934 – June 1941"
+    ],
+    [
+     "Died",
+     "10 November 1944, Berlin"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Friedrich-Werner Graf von der Schulenburg, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Friedrich-Werner_Graf_von_der_Schulenburg"
+   }
+  },
+  {
+   "id": "hitler",
+   "name": "Adolf Hitler",
+   "short": "Hitler",
+   "role": "Führer (leader) of Nazi Germany",
+   "initials": "AH",
+   "avatar": {
+    "src": "/media/pact1939/hitler-avatar.jpg",
+    "alt": "Adolf Hitler in 1937",
+    "credit": "Bundesarchiv, Bild 183-S33882 (cropped), via Wikimedia Commons",
+    "license": "CC BY-SA 3.0 de",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S33882,_Adolf_Hitler_(cropped).jpg"
+   },
+   "about": "Leader of the Nazi Party and dictator of Germany from 1933. In his book Mein Kampf (1925) he wrote that Germany's future lay in conquering 'living space' in Russia, and for years he called Soviet Communism the world's deadliest enemy.",
+   "facts": [
+    [
+     "Born",
+     "20 April 1889, Braunau am Inn, Austria"
+    ],
+    [
+     "Ruled Germany",
+     "1933–1945"
+    ],
+    [
+     "Died",
+     "30 April 1945, Berlin"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Adolf Hitler, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adolf_Hitler"
+   }
+  },
+  {
+   "id": "stalin",
+   "name": "Joseph Stalin",
+   "short": "Stalin",
+   "role": "Ruler of the Soviet Union",
+   "initials": "JS",
+   "avatar": {
+    "src": "/media/pact1939/stalin-avatar.jpg",
+    "alt": "Joseph Stalin, about 1942",
+    "credit": "Unknown Soviet government photographer (cropped), via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Stalin,_circa_1942.jpg"
+   },
+   "about": "Born Ioseb Jughashvili in Georgia, Stalin made himself sole ruler of the Soviet Union by the late 1920s. In the purges of 1936–38 his secret police killed hundreds of thousands of people, including most of the Red Army's senior commanders.",
+   "facts": [
+    [
+     "Born",
+     "18 December 1878, Gori, Georgia"
+    ],
+    [
+     "Ruled the Soviet Union",
+     "about 1924–1953"
+    ],
+    [
+     "Died",
+     "5 March 1953, near Moscow"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Joseph Stalin, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+   }
+  },
+  {
+   "id": "ribbentrop",
+   "name": "Joachim von Ribbentrop",
+   "short": "Ribbentrop",
+   "role": "Reich Foreign Minister of Germany, 1938–1945",
+   "initials": "JR",
+   "avatar": {
+    "src": "/media/pact1939/ribbentrop-avatar.jpg",
+    "alt": "Joachim von Ribbentrop",
+    "credit": "US National Archives (cropped), via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GERibbentrop.jpg"
+   },
+   "about": "A former wine and champagne salesman who became Hitler's adviser on foreign affairs, then ambassador in London, then Foreign Minister in 1938. He flew to Moscow twice in 1939 to sign the pact and its follow-up treaty.",
+   "facts": [
+    [
+     "Born",
+     "30 April 1893, Wesel, Germany"
+    ],
+    [
+     "Foreign Minister",
+     "February 1938 – April 1945"
+    ],
+    [
+     "Died",
+     "16 October 1946, Nuremberg"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Joachim von Ribbentrop, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Joachim_von_Ribbentrop"
+   }
+  },
+  {
+   "id": "molotov",
+   "name": "Vyacheslav Molotov",
+   "short": "Molotov",
+   "role": "Soviet Prime Minister and Foreign Minister",
+   "initials": "VM",
+   "avatar": {
+    "src": "/media/pact1939/molotov-avatar.jpg",
+    "alt": "Vyacheslav Molotov, about 1947",
+    "credit": "G. Weil for TASS (cropped), via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:V.M._Molotov_TASS_Portrait.jpg"
+   },
+   "about": "Stalin's closest aide for three decades. He became Foreign Minister (People's Commissar for Foreign Affairs) in May 1939, while also serving as head of the government. The 'Molotov cocktail' was named after him, as a joke, by Finnish soldiers in 1939.",
+   "facts": [
+    [
+     "Born",
+     "9 March 1890, Kukarka, Russia"
+    ],
+    [
+     "Foreign Minister",
+     "1939–1949 and 1953–1956"
+    ],
+    [
+     "Died",
+     "8 November 1986, Moscow"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Vyacheslav Molotov, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vyacheslav_Molotov"
+   }
+  },
+  {
+   "id": "weizsacker",
+   "name": "Ernst von Weizsäcker",
+   "short": "Weizsäcker",
+   "role": "State Secretary, German Foreign Office",
+   "initials": "EW",
+   "about": "The most senior civil servant in the German Foreign Office from 1938 to 1943, under Ribbentrop. He wrote a memo after every important meeting with foreign diplomats.",
+   "facts": [
+    [
+     "Born",
+     "25 May 1882, Stuttgart"
+    ],
+    [
+     "State Secretary",
+     "1938–1943"
+    ],
+    [
+     "Died",
+     "4 August 1951"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Ernst von Weizsäcker, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ernst_von_Weizs%C3%A4cker"
+   }
+  },
+  {
+   "id": "minutes",
+   "name": "German minutes",
+   "short": "Minutes",
+   "role": "Official German notes of the meetings",
+   "initials": "M",
+   "about": "German officials who sat in on the meetings wrote these notes: embassy counsellor Andor Hencke in Moscow in August 1939, and the interpreters Gustav Hilger and Paul Schmidt in Berlin in 1940 and 1941. They mostly report what was said rather than quoting it word for word.",
+   "aboutSource": {
+    "title": "Nazi-Soviet Relations 1939–1941 (US Department of State, 1948)",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "treaty",
+   "name": "The treaty texts",
+   "short": "Treaty",
+   "role": "Signed by Ribbentrop and Molotov",
+   "initials": "§",
+   "about": "The Treaty of Non-aggression of 23 August 1939, its Secret Additional Protocol, and the Boundary and Friendship Treaty of 28 September 1939 with its own secret protocols. The secret parts were kept hidden, and the Soviet Union denied them until 1989.",
+   "aboutSource": {
+    "title": "The Avalon Project, Yale Law School: Nazi-Soviet Relations 1939–1941",
+    "url": "https://avalon.law.yale.edu/subject_menus/nazsov.asp"
+   }
+  },
+  {
+   "id": "berlin",
+   "name": "Foreign Office, Berlin",
+   "short": "Berlin",
+   "role": "Telephone message from Berlin",
+   "initials": "FO"
+  }
+ ],
+ "viewer": {
+  "name": "An embassy aide",
+  "detail": "German Embassy, Moscow, 1939"
+ },
+ "keyMoments": [
+  "193904171704-weizsacker",
+  "193908201635-hitler",
+  "193908211930-stalin",
+  "193908240011-stalin",
+  "193908240105-treaty",
+  "193909102141-schulenburg",
+  "193909170230-schulenburg",
+  "194011132140-minutes",
+  "194011132350-minutes",
+  "194012181201-hitler",
+  "194104132101-stalin",
+  "194106211502-hitler",
+  "194106220130-ribbentrop",
+  "194106220315-narrator",
+  "198908231900-narrator"
+ ],
+ "messages": [
+  {
+   "id": "193904170800-narrator",
+   "t": "1939-04-17T08:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Spring 1939. Two dictators who have spent years calling each other the greatest danger on earth."
+  },
+  {
+   "id": "193904170801-narrator",
+   "t": "1939-04-17T08:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Adolf Hitler, the Führer (leader) of Nazi Germany, wrote in his book Mein Kampf that Germany's future lay in seizing land in Russia. Joseph Stalin, ruler of the Soviet Union, leads world Communism, the movement Hitler has sworn to wipe out. Their newspapers trade insults every day."
+  },
+  {
+   "id": "193904170802-narrator",
+   "t": "1939-04-17T08:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Within five months they will sign a deal that stuns the world. Within two years one will try to destroy the other. And one page of their deal is so secret that the Soviet Union will deny it exists for fifty years."
+  },
+  {
+   "id": "193904170803-narrator",
+   "t": "1939-04-17T08:03:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "You can read it all because German soldiers failed to burn their Foreign Office's files in 1945. The Allies captured them. Every message here comes from those files."
+  },
+  {
+   "id": "193904170804-narrator",
+   "t": "1939-04-17T08:04:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "It starts quietly, in Berlin, with a meeting about an arms contract. Ernst von Weizsäcker is the most senior official in the German Foreign Office. Alexei Merekalov is the Soviet ambassador."
+  },
+  {
+   "id": "193904171700-weizsacker",
+   "t": "1939-04-17T17:00:00",
+   "approx": true,
+   "from": "weizsacker",
+   "type": "text",
+   "text": "The Russian Ambassador visited me today—for the first time since he took up his post here … He dwelt at length on a subject which he said was of particular interest to him: namely, the fulfillment of certain contracts for war materiel by the Skoda Works.",
+   "original": "The Russian Ambassador visited me today—for the first time since he took up his post here (1) for a conversation on practical matters. He dwelt at length on a subject which he said was of particular interest to him: namely, the fulfillment of certain contracts for war materiel by the Skoda Works.",
+   "source": {
+    "title": "Memorandum by the State Secretary (Weizsäcker), 17 April 1939",
+    "ref": "memorandum St. S. Nr. 339, 17 April 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns001.asp"
+   }
+  },
+  {
+   "id": "193904171701-narrator",
+   "t": "1939-04-17T17:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Skoda is a giant Czech arms factory. Germany seized it a month ago, when Hitler's army marched into Prague."
+  },
+  {
+   "id": "193904171702-weizsacker",
+   "t": "1939-04-17T17:02:00",
+   "approx": true,
+   "from": "weizsacker",
+   "type": "text",
+   "text": "Herr Merekalov seized on these words to take up political matters.",
+   "source": {
+    "title": "Memorandum by the State Secretary (Weizsäcker), 17 April 1939",
+    "ref": "memorandum, 17 April 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns001.asp"
+   }
+  },
+  {
+   "id": "193904171703-weizsacker",
+   "t": "1939-04-17T17:03:00",
+   "approx": true,
+   "from": "weizsacker",
+   "type": "text",
+   "text": "The Russian asked me frankly what I thought of German-Russian relations.",
+   "original": "After I had denied the latter-and made some rather restrained comments on German-Polish relations, the Russian asked me frankly [unverblumt] what I thought of German-Russian relations.",
+   "source": {
+    "title": "Memorandum by the State Secretary (Weizsäcker), 17 April 1939",
+    "ref": "memorandum, 17 April 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns001.asp"
+   }
+  },
+  {
+   "id": "193904171704-weizsacker",
+   "t": "1939-04-17T17:04:00",
+   "approx": true,
+   "from": "weizsacker",
+   "type": "text",
+   "text": "There exists for Russia no reason why she should not live with us on a normal footing. And from normal, the relations might become better and better.",
+   "highlight": true,
+   "source": {
+    "title": "Memorandum by the State Secretary (Weizsäcker), 17 April 1939",
+    "ref": "memorandum, 17 April 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns001.asp"
+   }
+  },
+  {
+   "id": "193905031200-narrator",
+   "t": "1939-05-03T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "3 May 1939. Stalin sacks his foreign minister, Maxim Litvinov, who is Jewish and has spent years trying to build an alliance with Britain and France against Hitler. In his place: Vyacheslav Molotov, Stalin's closest aide. In Berlin, people notice."
+  },
+  {
+   "id": "193907301200-narrator",
+   "t": "1939-07-30T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "All summer, Britain and France negotiate with Moscow for an alliance to stop Hitler. Secretly, Germany is talking to Moscow too. Hitler has ordered his generals to be ready to invade Poland at the end of August."
+  },
+  {
+   "id": "193908031546-narrator",
+   "t": "1939-08-03T15:46:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "3 August. Hitler's foreign minister, Joachim von Ribbentrop, a former champagne salesman, has just met the Soviet chargé d'affaires (the embassy's number two) in Berlin. He wires the ambassador in Moscow, Count Friedrich-Werner von der Schulenburg: your boss."
+  },
+  {
+   "id": "193908031547-ribbentrop",
+   "t": "1939-08-03T15:47:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "If Moscow took a negative attitude, we would know where we stood and how to act. If the reverse were the case there was no problem from the Baltic to the Black Sea that could not be solved between the two of us.",
+   "original": "If Moscow took a [negative] (1) attitude, we would know where we stood and how to act. If the reverse were the case there was no problem from the Baltic to the Black Sea that could not be solved between the two of us.",
+   "source": {
+    "title": "Ribbentrop to Schulenburg, telegram No. 166, 3 August 1939",
+    "ref": "telegram No. 166, Berlin, 3 August 1939, 3:47 p.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns028.asp"
+   }
+  },
+  {
+   "id": "193908031548-ribbentrop",
+   "t": "1939-08-03T15:48:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "In case of provocation on the part of Poland, we would settle matters with Poland in the space of a week. For this contingency, I dropped a gentle hint at coming to an agreement with Russia on the fate of Poland.",
+   "highlight": true,
+   "source": {
+    "title": "Ribbentrop to Schulenburg, telegram No. 166, 3 August 1939",
+    "ref": "telegram No. 166, 3 August 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns028.asp"
+   }
+  },
+  {
+   "id": "193908031549-ribbentrop",
+   "t": "1939-08-03T15:49:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "I conducted the conversation without showing any haste.",
+   "source": {
+    "title": "Ribbentrop to Schulenburg, telegram No. 166, 3 August 1939",
+    "ref": "telegram No. 166, note for Count Schulenburg",
+    "url": "https://avalon.law.yale.edu/20th_century/ns028.asp"
+   }
+  },
+  {
+   "id": "193908040020-schulenburg",
+   "t": "1939-08-04T00:20:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "In a conference of 1 1/4 hours today, Molotov abandoned his usual reserve and appeared unusually open.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 158, 3–4 August 1939",
+    "ref": "telegram No. 158, Moscow, 4 August 1939, 12:20 a.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns029.asp"
+   }
+  },
+  {
+   "id": "193908040021-schulenburg",
+   "t": "1939-08-04T00:21:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "My over-all impression is that the Soviet Government is at present determined to sign with England and France if they fulfill all Soviet wishes.",
+   "highlight": true,
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 158, 3–4 August 1939",
+    "ref": "telegram No. 158, 4 August 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns029.asp"
+   }
+  },
+  {
+   "id": "193908121200-narrator",
+   "t": "1939-08-12T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "12 August. The British and French military mission finally reaches Moscow. It came by slow passenger ship, and its leader, a British admiral, has no written authority to sign anything."
+  },
+  {
+   "id": "193908142253-ribbentrop",
+   "t": "1939-08-14T22:53:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "For the Ambassador personally. I request that you call upon Herr Molotov personally and communicate to him the following:",
+   "source": {
+    "title": "Ribbentrop to Schulenburg, telegram No. 175, 14 August 1939",
+    "ref": "telegram No. 175, Berlin, 14 August 1939, 10:53 p.m. \"Most urgent\"",
+    "url": "https://avalon.law.yale.edu/20th_century/ns034.asp"
+   }
+  },
+  {
+   "id": "193908142254-ribbentrop",
+   "t": "1939-08-14T22:54:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "There exist no real conflicts of interest between Germany and the U.S.S.R. … Germany has no aggressive intentions against the U.S.S.R.",
+   "original": "There exist no real conflicts of interest between Germany and the U.S.S.R. The living spaces of Germany and the U.S.S.R. touch each other, but in their natural requirements they do not conflict. Thus there is lacking all cause for an aggressive attitude on the part of one country against the other. Germany has no aggressive intentions against the U.S.S.R.",
+   "source": {
+    "title": "Ribbentrop to Schulenburg, telegram No. 175, 14 August 1939",
+    "ref": "telegram No. 175, point 2",
+    "url": "https://avalon.law.yale.edu/20th_century/ns034.asp"
+   }
+  },
+  {
+   "id": "193908142255-narrator",
+   "t": "1939-08-14T22:55:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "U.S.S.R. is the Union of Soviet Socialist Republics: the official name of the Soviet Union."
+  },
+  {
+   "id": "193908142256-ribbentrop",
+   "t": "1939-08-14T22:56:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "On those decisions will depend whether the two peoples will some day again and without any compelling reason take up arms against each other or whether they pass again into a friendly relationship. It has gone well with both countries previously when they were friends and badly when they were enemies.",
+   "highlight": true,
+   "source": {
+    "title": "Ribbentrop to Schulenburg, telegram No. 175, 14 August 1939",
+    "ref": "telegram No. 175, point 3",
+    "url": "https://avalon.law.yale.edu/20th_century/ns034.asp"
+   }
+  },
+  {
+   "id": "193908142257-ribbentrop",
+   "t": "1939-08-14T22:57:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "A great deal of rubbish which has accumulated will have to be cleared away.",
+   "source": {
+    "title": "Ribbentrop to Schulenburg, telegram No. 175, 14 August 1939",
+    "ref": "telegram No. 175, point 4",
+    "url": "https://avalon.law.yale.edu/20th_century/ns034.asp"
+   }
+  },
+  {
+   "id": "193908142258-ribbentrop",
+   "t": "1939-08-14T22:58:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "Reich Foreign Minister von Ribbentrop is prepared to make a short visit to Moscow in order, in the name of the Führer, to set forth the Führer's views to Herr Stalin.",
+   "original": "Since, however, according to previous experience this clarification can be achieved only slowly through the usual diplomatic channels, Reich Foreign Minister von Ribbentrop is prepared to make a short visit to Moscow in order, in the name of the Führer, to set forth the Führer's views to Herr Stalin.",
+   "source": {
+    "title": "Ribbentrop to Schulenburg, telegram No. 175, 14 August 1939",
+    "ref": "telegram No. 175, final paragraph",
+    "url": "https://avalon.law.yale.edu/20th_century/ns034.asp"
+   }
+  },
+  {
+   "id": "193908160230-schulenburg",
+   "t": "1939-08-16T02:30:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Molotov received with greatest interest the information I had been authorized to convey, designated it as extremely important, and declared that he would report it to his Government at once and give me an answer shortly.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 175, 16 August 1939",
+    "ref": "telegram No. 175, Moscow, 16 August 1939, 2:30 a.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns035.asp"
+   }
+  },
+  {
+   "id": "193908160231-schulenburg",
+   "t": "1939-08-16T02:31:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "In this connection, he was interested in the question of how the German Government was disposed to the idea of concluding a non-aggression pact with the Soviet Union",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 175, 16 August 1939",
+    "ref": "telegram No. 175, 16 August 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns035.asp"
+   }
+  },
+  {
+   "id": "193908161200-schulenburg",
+   "t": "1939-08-16T12:00:00",
+   "approx": true,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Herr Molotov was quite unusually compliant and candid.",
+   "source": {
+    "title": "Schulenburg to Weizsäcker, letter, 16 August 1939",
+    "ref": "letter to Weizsäcker, Moscow, 16 August 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns037.asp"
+   }
+  },
+  {
+   "id": "193908161201-schulenburg",
+   "t": "1939-08-16T12:01:00",
+   "approx": true,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "It actually looks at the moment as if we would achieve the desired results in the negotiations here.",
+   "source": {
+    "title": "Schulenburg to Weizsäcker, letter, 16 August 1939",
+    "ref": "letter to Weizsäcker, 16 August 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns037.asp"
+   }
+  },
+  {
+   "id": "193908191750-schulenburg",
+   "t": "1939-08-19T17:50:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "The Soviet Government agrees to the Reich Foreign Minister's coming to Moscow one week after proclamation of the signing of the economic agreement. Molotov stated that if the conclusion of the economic agreement is proclaimed tomorrow, the Reich Foreign Minister might arrive in Moscow on August 26 or 27.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 187, 19 August 1939",
+    "ref": "telegram No. 187, Moscow, 19 August 1939, 5:50 p.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns041.asp"
+   }
+  },
+  {
+   "id": "193908191751-schulenburg",
+   "t": "1939-08-19T17:51:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Molotov delivered to me a draft of a non-aggression pact.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 187, 19 August 1939",
+    "ref": "telegram No. 187, 19 August 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns041.asp"
+   }
+  },
+  {
+   "id": "193908201200-narrator",
+   "t": "1939-08-20T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "26 or 27 August is too late for Hitler. His invasion of Poland is set for 26 August. So he does something he has never done: he writes to Stalin himself."
+  },
+  {
+   "id": "193908201635-hitler",
+   "t": "1939-08-20T16:35:00",
+   "approx": false,
+   "from": "hitler",
+   "type": "text",
+   "text": "Herr Stalin, Moscow. 1) I sincerely welcome the signing of the new German-Soviet Commercial Agreement as the first step in the reordering of German-Soviet relations.",
+   "highlight": true,
+   "source": {
+    "title": "Hitler's telegram to Stalin, sent as Ribbentrop to Schulenburg No. 189, 20 August 1939",
+    "ref": "telegram No. 189, Berlin, 20 August 1939, 4:35 p.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns044.asp"
+   }
+  },
+  {
+   "id": "193908201636-hitler",
+   "t": "1939-08-20T16:36:00",
+   "approx": false,
+   "from": "hitler",
+   "type": "text",
+   "text": "The conclusion of a non-aggression pact with the Soviet Union means to me the establishment of a long-range German policy.",
+   "source": {
+    "title": "Hitler's telegram to Stalin, sent as Ribbentrop to Schulenburg No. 189, 20 August 1939",
+    "ref": "Hitler to Stalin, point 2",
+    "url": "https://avalon.law.yale.edu/20th_century/ns044.asp"
+   }
+  },
+  {
+   "id": "193908201637-hitler",
+   "t": "1939-08-20T16:37:00",
+   "approx": false,
+   "from": "hitler",
+   "type": "text",
+   "text": "The supplementary protocol desired by the Government of the Soviet Union can, I am convinced, be substantially clarified in the shortest possible time if a responsible German statesman can come to Moscow himself to negotiate.",
+   "source": {
+    "title": "Hitler's telegram to Stalin, sent as Ribbentrop to Schulenburg No. 189, 20 August 1939",
+    "ref": "Hitler to Stalin, point 4",
+    "url": "https://avalon.law.yale.edu/20th_century/ns044.asp"
+   }
+  },
+  {
+   "id": "193908201638-hitler",
+   "t": "1939-08-20T16:38:00",
+   "approx": false,
+   "from": "hitler",
+   "type": "text",
+   "text": "The tension between Germany and Poland has become intolerable. Polish demeanor toward a great power is such that a crisis may arise any day.",
+   "highlight": true,
+   "source": {
+    "title": "Hitler's telegram to Stalin, sent as Ribbentrop to Schulenburg No. 189, 20 August 1939",
+    "ref": "Hitler to Stalin, point 5",
+    "url": "https://avalon.law.yale.edu/20th_century/ns044.asp"
+   }
+  },
+  {
+   "id": "193908201639-hitler",
+   "t": "1939-08-20T16:39:00",
+   "approx": false,
+   "from": "hitler",
+   "type": "text",
+   "text": "I therefore again propose that you receive my Foreign Minister on Tuesday, August 22, but at the latest on Wednesday, August 23. … I should be glad to receive your early answer. Adolf Hitler.",
+   "original": "I therefore again propose that you receive my Foreign Minister on Tuesday, August 22, but at the latest on Wednesday, August 23. The Reich Foreign Minister has full powers to draw up and sign the non-aggression pact as well as the protocol. A longer stay by the Reich Foreign Minister in Moscow than one to two days at most is impossible in view of the international situation. I should be glad to receive your early answer. Adolf Hitler.",
+   "source": {
+    "title": "Hitler's telegram to Stalin, sent as Ribbentrop to Schulenburg No. 189, 20 August 1939",
+    "ref": "Hitler to Stalin, point 6",
+    "url": "https://avalon.law.yale.edu/20th_century/ns044.asp"
+   }
+  },
+  {
+   "id": "193908201640-ribbentrop",
+   "t": "1939-08-20T16:40:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "Please deliver to Herr Molotov the above telegram of the Führer to Stalin in writing, on a sheet of paper without letterhead.",
+   "source": {
+    "title": "Hitler's telegram to Stalin, sent as Ribbentrop to Schulenburg No. 189, 20 August 1939",
+    "ref": "telegram No. 189, closing instruction",
+    "url": "https://avalon.law.yale.edu/20th_century/ns044.asp"
+   }
+  },
+  {
+   "id": "193908211500-narrator",
+   "t": "1939-08-21T15:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "The telegram takes eight hours to reach Moscow. Schulenburg is in Molotov's office by 3 p.m. the next day."
+  },
+  {
+   "id": "193908211530-schulenburg",
+   "t": "1939-08-21T15:30:00",
+   "approx": true,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "I delivered to Herr Molotov at 3 p. m. the Führer's message to Stalin, with a translation. M. read the document through and was evidently deeply impressed.",
+   "original": "Strongly stressing the extraordinary importance of, and exceptional need for haste, I delivered to Herr Molotov at 3 p. m. the Führer's message to Stalin, with a translation. M. read the document through and was evidently deeply impressed.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 197, 21 August 1939",
+    "ref": "telegram No. 197, Moscow, 21 August 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns046.asp"
+   }
+  },
+  {
+   "id": "193908211531-schulenburg",
+   "t": "1939-08-21T15:31:00",
+   "approx": true,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "I closed with the request that, under any circumstances, I be given an answer today.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 197, 21 August 1939",
+    "ref": "telegram No. 197, 21 August 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns046.asp"
+   }
+  },
+  {
+   "id": "193908211700-narrator",
+   "t": "1939-08-21T17:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Two hours later Molotov calls him back. Stalin has replied."
+  },
+  {
+   "id": "193908211930-stalin",
+   "t": "1939-08-21T19:30:00",
+   "approx": false,
+   "from": "stalin",
+   "type": "text",
+   "text": "To the Chancellor of the German Reich A. Hitler. I thank you for the letter. I hope that the German-Soviet non-aggression pact will mark a decided turn for the better in the political relations between our countries.",
+   "original": "August 21, 1939. To the Chancellor of the German Reich A. Hitler. I thank you for the letter. I hope that the German-Soviet non-aggression pact will mark a decided turn for the better in the political relations between our countries.",
+   "highlight": true,
+   "source": {
+    "title": "Stalin's reply to Hitler, sent as Schulenburg's telegram No. 200, 21 August 1939",
+    "ref": "telegram No. 200, Moscow, 21 August 1939, 7:30 p.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns048.asp"
+   }
+  },
+  {
+   "id": "193908211931-stalin",
+   "t": "1939-08-21T19:31:00",
+   "approx": false,
+   "from": "stalin",
+   "type": "text",
+   "text": "The people of our countries need peaceful relations with each other.",
+   "source": {
+    "title": "Stalin's reply to Hitler, sent as Schulenburg's telegram No. 200, 21 August 1939",
+    "ref": "Stalin's reply",
+    "url": "https://avalon.law.yale.edu/20th_century/ns048.asp"
+   }
+  },
+  {
+   "id": "193908211932-stalin",
+   "t": "1939-08-21T19:32:00",
+   "approx": false,
+   "from": "stalin",
+   "type": "text",
+   "text": "The Soviet Government has authorized me to inform you that it agrees to Herr von Ribbentrop's arriving in Moscow on August 23. J. Stalin.",
+   "source": {
+    "title": "Stalin's reply to Hitler, sent as Schulenburg's telegram No. 200, 21 August 1939",
+    "ref": "Stalin's reply",
+    "url": "https://avalon.law.yale.edu/20th_century/ns048.asp"
+   }
+  },
+  {
+   "id": "193908212300-narrator",
+   "t": "1939-08-21T23:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Late that night German radio interrupts its programmes: Ribbentrop is flying to Moscow to sign a non-aggression pact. London and Paris are stunned. Communists around the world, told for years that fascism was their deadliest enemy, cannot believe it."
+  },
+  {
+   "id": "193908231300-narrator",
+   "t": "1939-08-23T13:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Wednesday 23 August, 1 p.m. Ribbentrop's plane lands in Moscow. By late afternoon he is in the Kremlin, facing Stalin himself."
+  },
+  {
+   "id": "193908232005-ribbentrop",
+   "t": "1939-08-23T20:05:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "Please advise the Führer at once that the first three-hour conference with Stalin and Molotov has just ended.",
+   "source": {
+    "title": "Ribbentrop to the Foreign Office, telegram No. 204, 23 August 1939",
+    "ref": "telegram No. 204, Moscow, 23 August 1939, 8:05 p.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns051.asp"
+   }
+  },
+  {
+   "id": "193908232006-ribbentrop",
+   "t": "1939-08-23T20:06:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "The decisive point for the final result is the demand of the Russians that we recognize the ports of Libau and Windau as within their sphere of influence.",
+   "original": "At the discussion- which, moreover, proceeded affirmatively in our sense-it transpired that the decisive point for the final result is the demand of the Russians that we recognize the ports of Libau and Windau as within their sphere of influence.",
+   "source": {
+    "title": "Ribbentrop to the Foreign Office, telegram No. 204, 23 August 1939",
+    "ref": "telegram No. 204, 23 August 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns051.asp"
+   }
+  },
+  {
+   "id": "193908232007-ribbentrop",
+   "t": "1939-08-23T20:07:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "The signing of a secret protocol on delimitation of mutual spheres of influence in the whole eastern area is contemplated, for which I declared myself ready in principle.",
+   "highlight": true,
+   "source": {
+    "title": "Ribbentrop to the Foreign Office, telegram No. 204, 23 August 1939",
+    "ref": "telegram No. 204, 23 August 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns051.asp"
+   }
+  },
+  {
+   "id": "193908232008-narrator",
+   "t": "1939-08-23T20:08:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Libau and Windau are ports in Latvia, today Liepāja and Ventspils. A \"sphere of influence\" is a polite phrase: a country the other side promises not to interfere in. In plain words, yours to take."
+  },
+  {
+   "id": "193908232300-berlin",
+   "t": "1939-08-23T23:00:00",
+   "approx": false,
+   "from": "berlin",
+   "type": "text",
+   "text": "Answer is Yes. Agreed.",
+   "original": "Reference your telegram No. 204. Answer is Yes. Agreed. KORDT",
+   "source": {
+    "title": "Foreign Office (Kordt) to Ribbentrop, telegram No. 205, 23 August 1939",
+    "ref": "telegram No. 205, telephoned from Berlin, received in Moscow 11 p.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns052.asp"
+   }
+  },
+  {
+   "id": "193908232330-narrator",
+   "t": "1939-08-23T23:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The talking goes on past midnight, with food and drink, while the documents are typed. The German note-taker writes it all down."
+  },
+  {
+   "id": "193908240000-minutes",
+   "t": "1939-08-24T00:00:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "Herr Stalin eagerly concurred and observed as follows: the British Army was weak; the British Navy no longer deserved its previous reputation. … It was ridiculous, for example, that a few hundred British should dominate India.",
+   "original": "HERR STALIN eagerly concurred and observed as follows: the British Army was weak; the British Navy no longer deserved its previous reputation. England's air arm was being increased, to be sure, but there was a lack of pilots. If England dominates the world in spite of this, this was due to the stupidity of the other countries that always let themselves be bluffed. It was ridiculous, for example, that a few hundred British should dominate India.",
+   "source": {
+    "title": "Memorandum of the conversation on the night of 23–24 August 1939 (Hencke)",
+    "ref": "memorandum of the conversation, 23–24 August 1939, section 4, England",
+    "url": "https://avalon.law.yale.edu/20th_century/ns053.asp"
+   }
+  },
+  {
+   "id": "193908240001-narrator",
+   "t": "1939-08-24T00:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "British India then included today's Pakistan and Bangladesh. In fact about 150,000 Europeans lived there, ruling nearly 380 million people."
+  },
+  {
+   "id": "193908240005-narrator",
+   "t": "1939-08-24T00:05:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The Anti-Comintern Pact is the alliance Germany signed with Japan in 1936 against the Comintern (Communist International): Moscow's worldwide network of Communist parties. Right now Japanese and Soviet troops are fighting a border war in Mongolia."
+  },
+  {
+   "id": "193908240006-minutes",
+   "t": "1939-08-24T00:06:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "What the German people thought of this matter is evident from a joke which had originated with the Berliners, well known for their wit and humor, and which had been going the rounds for several months, namely, \"Stalin will yet join the Anti-Comintern Pact.\"",
+   "highlight": true,
+   "source": {
+    "title": "Memorandum of the conversation on the night of 23–24 August 1939 (Hencke)",
+    "ref": "memorandum, section 6, Anti-Comintern Pact",
+    "url": "https://avalon.law.yale.edu/20th_century/ns053.asp"
+   }
+  },
+  {
+   "id": "193908240010-minutes",
+   "t": "1939-08-24T00:10:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "In the course of the conversation, Herr Stalin spontaneously proposed a toast to the Führer, as follows:",
+   "source": {
+    "title": "Memorandum of the conversation on the night of 23–24 August 1939 (Hencke)",
+    "ref": "memorandum, section 8, Toasts",
+    "url": "https://avalon.law.yale.edu/20th_century/ns053.asp"
+   }
+  },
+  {
+   "id": "193908240011-stalin",
+   "t": "1939-08-24T00:11:00",
+   "approx": true,
+   "from": "stalin",
+   "type": "text",
+   "text": "I know how much the German nation loves its Führer; I should therefore like to drink to his health.",
+   "highlight": true,
+   "source": {
+    "title": "Memorandum of the conversation on the night of 23–24 August 1939 (Hencke)",
+    "ref": "memorandum, section 8, Toasts",
+    "url": "https://avalon.law.yale.edu/20th_century/ns053.asp"
+   }
+  },
+  {
+   "id": "193908240012-minutes",
+   "t": "1939-08-24T00:12:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "Herren Molotov and Stalin drank repeatedly to the Non-aggression Pact, the new era of German-Russian relations, and to the German nation.",
+   "source": {
+    "title": "Memorandum of the conversation on the night of 23–24 August 1939 (Hencke)",
+    "ref": "memorandum, section 8, Toasts",
+    "url": "https://avalon.law.yale.edu/20th_century/ns053.asp"
+   }
+  },
+  {
+   "id": "193908240100-narrator",
+   "t": "1939-08-24T01:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Some time after midnight, Molotov and Ribbentrop sign. The treaty is dated 23 August.",
+   "media": {
+    "src": "/media/pact1939/signing.jpg",
+    "alt": "Molotov signs at a desk while Ribbentrop and a smiling Stalin stand behind him",
+    "caption": "Molotov signs. Behind him stand Ribbentrop (centre) and Stalin. Moscow, 1939.",
+    "credit": "Unknown photographer, Moscow, 1939, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MolotovRibbentropStalin.jpg"
+   }
+  },
+  {
+   "id": "193908240101-treaty",
+   "t": "1939-08-24T01:01:00",
+   "approx": true,
+   "from": "treaty",
+   "type": "text",
+   "text": "Both High Contracting Parties obligate, themselves to desist from any act of violence, any aggressive action, and any attack on each other, either individually or jointly with other powers.",
+   "source": {
+    "title": "Treaty of Non-aggression between Germany and the USSR, 23 August 1939",
+    "ref": "Article I",
+    "url": "https://avalon.law.yale.edu/20th_century/nonagres.asp"
+   }
+  },
+  {
+   "id": "193908240102-treaty",
+   "t": "1939-08-24T01:02:00",
+   "approx": true,
+   "from": "treaty",
+   "type": "text",
+   "text": "The present treaty is concluded for a period of ten years",
+   "highlight": true,
+   "source": {
+    "title": "Treaty of Non-aggression between Germany and the USSR, 23 August 1939",
+    "ref": "Article VI",
+    "url": "https://avalon.law.yale.edu/20th_century/nonagres.asp"
+   }
+  },
+  {
+   "id": "193908240103-narrator",
+   "t": "1939-08-24T01:03:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "That is the part the world will read in the newspapers. There is a second document. It will not be published."
+  },
+  {
+   "id": "193908240104-treaty",
+   "t": "1939-08-24T01:04:00",
+   "approx": true,
+   "from": "treaty",
+   "type": "text",
+   "text": "On the occasion of the signature of the Nonaggression Pact between the German Reich and the Union of Socialist Soviet Republics the undersigned plenipotentiaries of each of the two parties discussed in strictly confidential conversations the question of the boundary of their respective spheres of influence in Eastern Europe.",
+   "source": {
+    "title": "Secret Additional Protocol, 23 August 1939",
+    "ref": "Secret Additional Protocol, preamble",
+    "url": "https://avalon.law.yale.edu/20th_century/addsepro.asp"
+   }
+  },
+  {
+   "id": "193908240105-treaty",
+   "t": "1939-08-24T01:05:00",
+   "approx": true,
+   "from": "treaty",
+   "type": "text",
+   "text": "In the event of a territorial and political rearrangement of the areas belonging to the Polish state the spheres of influence of Germany and the U.S.S.R. shall be bounded approximately by the line of the rivers Narew, Vistula, and San.",
+   "highlight": true,
+   "source": {
+    "title": "Secret Additional Protocol, 23 August 1939",
+    "ref": "Secret Additional Protocol, item 2",
+    "url": "https://avalon.law.yale.edu/20th_century/addsepro.asp"
+   }
+  },
+  {
+   "id": "193908240106-treaty",
+   "t": "1939-08-24T01:06:00",
+   "approx": true,
+   "from": "treaty",
+   "type": "text",
+   "text": "The question of whether the interests of both parties make desirable the maintenance of an independent Polish state and how such a state should be bounded can only be definitely determined in the course of further political developments.",
+   "source": {
+    "title": "Secret Additional Protocol, 23 August 1939",
+    "ref": "Secret Additional Protocol, item 2",
+    "url": "https://avalon.law.yale.edu/20th_century/addsepro.asp"
+   }
+  },
+  {
+   "id": "193908240107-treaty",
+   "t": "1939-08-24T01:07:00",
+   "approx": true,
+   "from": "treaty",
+   "type": "text",
+   "text": "This protocol shall be treated by both parties as strictly secret.",
+   "highlight": true,
+   "source": {
+    "title": "Secret Additional Protocol, 23 August 1939",
+    "ref": "Secret Additional Protocol, closing line",
+    "url": "https://avalon.law.yale.edu/20th_century/addsepro.asp"
+   }
+  },
+  {
+   "id": "193908240108-narrator",
+   "t": "1939-08-24T01:08:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Poland, a country of 35 million people, has not been asked. Nor have Finland, Estonia and Latvia, now marked as Stalin's sphere, or Lithuania, marked as Hitler's. Romania's province of Bessarabia is handed to Stalin too.",
+   "media": {
+    "src": "/media/pact1939/map-europe.png",
+    "alt": "Map of Central and Eastern Europe showing the planned German and Soviet spheres of influence",
+    "caption": "The spheres of influence agreed in 1939 and the changes that followed in 1939–40.",
+    "credit": "Kpalion, Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ribbentrop-Molotov.PNG"
+   }
+  },
+  {
+   "id": "193908240130-minutes",
+   "t": "1939-08-24T01:30:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "When they took their leave, Herr Stalin addressed to the Reich Foreign Minister words to this effect: The Soviet Government takes the new Pact very seriously. He could guarantee on his word of honor that the Soviet Union would not betray its partner.",
+   "original": "When they took their leave, HERR STALIN addressed to the Reich Foreign Minister words to this effect: The Soviet Government takes the new Pact very seriously. He could guarantee on his word of honor that the Soviet Union would not betray its partner.",
+   "source": {
+    "title": "Memorandum of the conversation on the night of 23–24 August 1939 (Hencke)",
+    "ref": "memorandum, section 9",
+    "url": "https://avalon.law.yale.edu/20th_century/ns053.asp"
+   }
+  },
+  {
+   "id": "193908251500-narrator",
+   "t": "1939-08-25T15:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "25 August. Hitler writes to his ally Benito Mussolini, the Duce (\"leader\") of Fascist Italy."
+  },
+  {
+   "id": "193908251501-hitler",
+   "t": "1939-08-25T15:01:00",
+   "approx": true,
+   "from": "hitler",
+   "type": "text",
+   "text": "I believe I may say to you, Duce, that through the negotiations with Soviet Russia a completely new situation in world politics has been produced which must be regarded as the greatest possible gain for the Axis.",
+   "original": "But I repeat once more, that Rumania is no longer in a situation to take part in a conflict against the Axis! I believe I may say to you, Duce, that through the negotiations with Soviet Russia a completely new situation in world politics has been produced which must be regarded as the greatest possible gain for the Axis.",
+   "source": {
+    "title": "Letter from Hitler to Mussolini, 25 August 1939",
+    "ref": "letter to Mussolini, 25 August 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns057.asp"
+   }
+  },
+  {
+   "id": "193909010445-narrator",
+   "t": "1939-09-01T04:45:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Friday 1 September 1939, 4:45 a.m. Germany invades Poland from the west, north and south. On 3 September Britain and France declare war on Germany. The Second World War has begun.",
+   "highlight": true
+  },
+  {
+   "id": "193909031850-ribbentrop",
+   "t": "1939-09-03T18:50:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "Very Urgent! Exclusively for Ambassador. Strictly secret! For Chief of Mission or his representative personally. Top secret. To be decoded by himself. Strictest secrecy!",
+   "source": {
+    "title": "Ribbentrop to Schulenburg, telegram No. 253, 3 September 1939",
+    "ref": "telegram No. 253, Berlin, 3 September 1939, 6:50 p.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns061.asp"
+   }
+  },
+  {
+   "id": "193909031851-ribbentrop",
+   "t": "1939-09-03T18:51:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "We definitely expect to have beaten the Polish Army decisively in a few weeks.",
+   "source": {
+    "title": "Ribbentrop to Schulenburg, telegram No. 253, 3 September 1939",
+    "ref": "telegram No. 253, 3 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns061.asp"
+   }
+  },
+  {
+   "id": "193909031852-ribbentrop",
+   "t": "1939-09-03T18:52:00",
+   "approx": false,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "Please discuss this at once with Molotov and see if the Soviet Union does not consider it desirable for Russian forces to move at the proper time against Polish forces in the Russian sphere of interest and, for their part, to occupy this territory.",
+   "highlight": true,
+   "source": {
+    "title": "Ribbentrop to Schulenburg, telegram No. 253, 3 September 1939",
+    "ref": "telegram No. 253, 3 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns061.asp"
+   }
+  },
+  {
+   "id": "193909090056-schulenburg",
+   "t": "1939-09-09T00:56:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "I have just received the following telephone message from Molotov:",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 300, 9 September 1939",
+    "ref": "telegram No. 300, Moscow, 9 September 1939, 12:56 a.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns065.asp"
+   }
+  },
+  {
+   "id": "193909090057-molotov",
+   "t": "1939-09-09T00:57:00",
+   "approx": false,
+   "from": "molotov",
+   "type": "text",
+   "text": "I have received your communication regarding the entry of German troops into Warsaw. Please convey my congratulations and greetings to the German Reich Government. Molotov.",
+   "highlight": true,
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 300, 9 September 1939",
+    "ref": "telephone message quoted in Schulenburg's telegram No. 300",
+    "url": "https://avalon.law.yale.edu/20th_century/ns065.asp"
+   }
+  },
+  {
+   "id": "193909090058-narrator",
+   "t": "1939-09-09T00:58:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "One problem: German troops had not taken Warsaw. They had only reached its edge. Under bombing and shellfire, the city would hold out for nearly three more weeks."
+  },
+  {
+   "id": "193909102140-schulenburg",
+   "t": "1939-09-10T21:40:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Molotov came to the political side of the matter and stated that the Soviet Government had intended to take the occasion of the further advance of German troops to declare that Poland was falling apart and that it was necessary for the Soviet Union, in consequence, to come to the aid of the Ukrainians and the White Russians \"threatened\" by Germany.",
+   "original": "Then Molotov came to the political side of the matter and stated that the Soviet Government had intended to take the occasion of the further advance of German troops to declare that Poland was falling apart and that it was necessary for the Soviet Union, in consequence, to come to the aid of the Ukrainians and the White Russians \"threatened\" by Germany.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram of 10 September 1939",
+    "ref": "telegram, Moscow, 10 September 1939, 9:40 p.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns069.asp"
+   }
+  },
+  {
+   "id": "193909102141-schulenburg",
+   "t": "1939-09-10T21:41:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "This argument was to make the intervention of the Soviet Union plausible to the masses and at the same time avoid giving the Soviet Union the appearance of an aggressor.",
+   "highlight": true,
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram of 10 September 1939",
+    "ref": "telegram, 10 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns069.asp"
+   }
+  },
+  {
+   "id": "193909102142-narrator",
+   "t": "1939-09-10T21:42:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"White Russians\" here means Belarusians. Millions of Ukrainians and Belarusians lived in eastern Poland."
+  },
+  {
+   "id": "193909161900-schulenburg",
+   "t": "1939-09-16T19:00:00",
+   "approx": true,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Molotov declared that military intervention by the Soviet Union was imminent-perhaps even tomorrow or the day after.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 371, 16 September 1939",
+    "ref": "telegram No. 371, Moscow, 16 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns073.asp"
+   }
+  },
+  {
+   "id": "193909161901-schulenburg",
+   "t": "1939-09-16T19:01:00",
+   "approx": true,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Molotov conceded that the projected argument of the Soviet Government contained a note that was jarring to German sensibilities but asked that in view of the difficult situation of the Soviet Government we not let a trifle like this stand in our way.",
+   "highlight": true,
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 371, 16 September 1939",
+    "ref": "telegram No. 371, 16 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns073.asp"
+   }
+  },
+  {
+   "id": "193909170230-schulenburg",
+   "t": "1939-09-17T02:30:00",
+   "approx": true,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Stalin received me at 2 o'clock at night in the presence of Molotov and Voroshilov and declared that the Red Army would cross the Soviet border this morning at 6 o'clock along the whole line from Polozk to Kamenetz-Podolsk.",
+   "highlight": true,
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 372, 17 September 1939",
+    "ref": "telegram No. 372, Moscow, 17 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns074.asp"
+   }
+  },
+  {
+   "id": "193909170231-schulenburg",
+   "t": "1939-09-17T02:31:00",
+   "approx": true,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Soviet planes would begin today to bomb the district east of Lemberg.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 372, 17 September 1939",
+    "ref": "telegram No. 372, 17 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns074.asp"
+   }
+  },
+  {
+   "id": "193909170600-narrator",
+   "t": "1939-09-17T06:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "6 a.m. The Red Army crosses into Poland from the east, while the Polish army is still fighting the Germans in the west. Lemberg is the Polish city of Lwów, today Lviv in Ukraine. Kliment Voroshilov is Stalin's defence minister."
+  },
+  {
+   "id": "193909181559-schulenburg",
+   "t": "1939-09-18T15:59:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Stalin said, somewhat suddenly, that on the Soviet side there were certain doubts as to whether the German High Command at the appropriate time would stand by the Moscow agreement and would withdraw to the line that had been agreed upon",
+   "original": "In the course of the conversation which I had this evening with Stalin about the dispatch of a Soviet commission to Bialystok, as well as the publication of a joint communiqué, Stalin said, somewhat suddenly, that on the Soviet side there were certain doubts as to whether the German High Command at the appropriate time would stand by the Moscow agreement and would withdraw to the line that had been agreed upon (Pissa-Narew-Vistula-San).",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 385, 18 September 1939",
+    "ref": "telegram No. 385, Moscow, 18 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns077.asp"
+   }
+  },
+  {
+   "id": "193909181600-schulenburg",
+   "t": "1939-09-18T16:00:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "His concern was based on the well-known fact that all military men are loath to give up occupied territories.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 385, 18 September 1939",
+    "ref": "telegram No. 385, 18 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns077.asp"
+   }
+  },
+  {
+   "id": "193909221200-narrator",
+   "t": "1939-09-22T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "22 September. At Brest-Litovsk the two armies meet. Before the Germans hand the town over to the Red Army, their generals watch a parade together.",
+   "media": {
+    "src": "/media/pact1939/parade.png",
+    "alt": "German and Soviet officers stand together on a reviewing stand in Brest-Litovsk",
+    "caption": "Brest-Litovsk, 22 September 1939. German general Heinz Guderian and Soviet officers watch troops parade as the town is handed over to the Red Army. Colourised.",
+    "credit": "Colourised by Cassowary Colorizations, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heinz_Guderian_presides_the_German%E2%80%93Soviet_military_parade_in_Brest-Litovsk,_1939_(50692303581).png"
+   }
+  },
+  {
+   "id": "193909252258-schulenburg",
+   "t": "1939-09-25T22:58:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Stalin stated the following: In the final settlement of the Polish question anything that in the future might create friction between Germany and the Soviet Union must be avoided. From this point of view, he considered it wrong to leave an independent Polish rump state.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 442, 25 September 1939",
+    "ref": "telegram No. 442, Moscow, 25 September 1939, 10:58 p.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns082.asp"
+   }
+  },
+  {
+   "id": "193909252259-schulenburg",
+   "t": "1939-09-25T22:59:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "In return, we should waive our claim to Lithuania.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 442, 25 September 1939",
+    "ref": "telegram No. 442, 25 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/ns082.asp"
+   }
+  },
+  {
+   "id": "193909271800-narrator",
+   "t": "1939-09-27T18:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "27 September. Warsaw surrenders. The same day Ribbentrop flies back to Moscow to settle the new border, and stays up until 5 a.m. with Stalin."
+  },
+  {
+   "id": "193909290500-narrator",
+   "t": "1939-09-29T05:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "The Boundary and Friendship Treaty is dated 28 September 1939. Poland is wiped off the map.",
+   "media": {
+    "src": "/media/pact1939/map-signed.png",
+    "alt": "A map of Poland with a heavy line drawn down it and two large signatures",
+    "caption": "The map attached to the new treaty, with the line through Poland signed by Stalin and by Ribbentrop.",
+    "credit": "Map attached to the Boundary and Friendship Treaty, 28 September 1939, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Molotov-Ribbentrop_Pact_showing_the_new_German-Soviet_border_Sept_28_1939.png"
+   }
+  },
+  {
+   "id": "193909290501-treaty",
+   "t": "1939-09-29T05:01:00",
+   "approx": true,
+   "from": "treaty",
+   "type": "text",
+   "text": "The Secret Supplementary Protocol signed on August 23,1939, shall be amended in item to the effect that the territory of the Lithuanian State falls to the sphere of influence of the U.S.S.R., while, on the other hand, the province of Lublin and parts of the province of Warsaw fall to the sphere of influence of Germany",
+   "source": {
+    "title": "Secret Supplementary Protocol, 28 September 1939",
+    "ref": "Secret Supplementary Protocol, 28 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/sesupp.asp"
+   }
+  },
+  {
+   "id": "193909290502-treaty",
+   "t": "1939-09-29T05:02:00",
+   "approx": true,
+   "from": "treaty",
+   "type": "text",
+   "text": "they mutually express their conviction that it would serve the true interest of all peoples to put an end to the state of war existing a present between Germany on the one side and England and France on the other.",
+   "original": "After the Government of the German Reich and the Government of the U.S.S.R. have, by means of the treaty signed today, definitively settled the problems arising from the collapse of the Polish state and have thereby created a sure foundation for a lasting peace in Eastern Europe, they mutually express their conviction that it would serve the true interest of all peoples to put an end to the state of war existing a present between Germany on the one side and England and France on the other.",
+   "source": {
+    "title": "Joint German-Soviet declaration, 28 September 1939",
+    "ref": "joint declaration, 28 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/dec939.asp"
+   }
+  },
+  {
+   "id": "193909290503-treaty",
+   "t": "1939-09-29T05:03:00",
+   "approx": true,
+   "from": "treaty",
+   "type": "text",
+   "text": "Should, however, the efforts of the two Governments remain fruitless, this would demonstrate the fact that England and France are responsible for the continuation of the war",
+   "highlight": true,
+   "source": {
+    "title": "Joint German-Soviet declaration, 28 September 1939",
+    "ref": "joint declaration, 28 September 1939",
+    "url": "https://avalon.law.yale.edu/20th_century/dec939.asp"
+   }
+  },
+  {
+   "id": "193910151200-narrator",
+   "t": "1939-10-15T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "In both halves of Poland, terror begins. In the German zone, Nazi squads shoot Polish teachers, priests and community leaders, and Jews are forced into ghettos. In the Soviet zone, the NKVD (Stalin's secret police) arrests and deports hundreds of thousands of Poles to Siberia and Kazakhstan.",
+   "media": {
+    "src": "/media/pact1939/sept28.jpg",
+    "alt": "Ribbentrop signs a document at a desk while Stalin and Soviet officials stand behind him",
+    "caption": "Ribbentrop signs the Boundary and Friendship Treaty in the Kremlin. Stalin stands behind him.",
+    "credit": "Bundesarchiv, Bild 183-S52480, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0 de",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S52480,_Dtsch.-Sowjet._Grenz-_u._Freundschaftsvertrag.jpg"
+   }
+  },
+  {
+   "id": "193911301200-narrator",
+   "t": "1939-11-30T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "30 November. The Red Army invades Finland. The Finns fight back so fiercely that it takes until March to force a peace, and the world sees how badly Stalin's purges have weakened his army. Hitler takes note."
+  },
+  {
+   "id": "193912251200-narrator",
+   "t": "1939-12-25T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "December 1939. Stalin turns 60. Hitler and Ribbentrop send warm congratulations. In his published reply to Ribbentrop, Stalin calls the friendship of the German and Soviet peoples \"cemented by blood\"."
+  },
+  {
+   "id": "194002111200-narrator",
+   "t": "1940-02-11T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "February 1940. A huge trade deal: Soviet trains will carry grain, oil, cotton and metals to Germany in return for machines and weapons. Britain's navy is blockading Germany. Stalin's supplies help it get round the blockade."
+  },
+  {
+   "id": "194004051200-narrator",
+   "t": "1940-04-05T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Spring 1940. Out of sight, the NKVD shoots about 22,000 captured Polish officers, police and others, many in the Katyn forest near Smolensk. The Soviet Union will blame the Germans for the killings until 1990."
+  },
+  {
+   "id": "194006141200-narrator",
+   "t": "1940-06-14T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "June 1940. In six weeks Hitler's armies conquer the Netherlands, Belgium and France. On 14 June German troops march into Paris. Stalin's army moves into Lithuania, Latvia and Estonia."
+  },
+  {
+   "id": "194006180110-schulenburg",
+   "t": "1940-06-18T01:10:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Molotov summoned me this evening to his office and expressed the warmest congratulations of the Soviet Government on the splendid success of the German Armed Forces.",
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 1167, 17–18 June 1940",
+    "ref": "telegram No. 1167, Moscow, 18 June 1940, 1:10 a.m.",
+    "url": "https://avalon.law.yale.edu/20th_century/ns145.asp"
+   }
+  },
+  {
+   "id": "194006180111-schulenburg",
+   "t": "1940-06-18T01:11:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Thereupon, Molotov informed me of the Soviet action against the Baltic States.",
+   "highlight": true,
+   "source": {
+    "title": "Schulenburg to the Foreign Office, telegram No. 1167, 17–18 June 1940",
+    "ref": "telegram No. 1167, 18 June 1940",
+    "url": "https://avalon.law.yale.edu/20th_century/ns145.asp"
+   }
+  },
+  {
+   "id": "194007311200-narrator",
+   "t": "1940-07-31T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "But each side now frightens the other. Stalin did not expect France to fall so fast. Hitler did not like Stalin grabbing the Baltic states and Romanian land. On 31 July 1940, at his mountain house, Hitler tells his generals to prepare an attack on the Soviet Union for the following spring."
+  },
+  {
+   "id": "194011121100-narrator",
+   "t": "1940-11-12T11:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "12 November 1940. Molotov comes to Berlin to talk to Hitler. Germany wants the Soviet Union to join its alliance with Italy and Japan, and to look south, towards India, instead of west.",
+   "media": {
+    "src": "/media/pact1939/molotov-berlin.jpg",
+    "alt": "Molotov, raising his hat, is seen off by Ribbentrop and German officers at a Berlin station at night",
+    "caption": "Molotov (raising his hat) leaves Berlin on 14 November 1940, seen off by German officials.",
+    "credit": "Bundesarchiv, Bild 183-1984-1206-523, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0 de",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-1206-523,_Berlin,_Verabschiedung_Molotows.jpg"
+   }
+  },
+  {
+   "id": "194011131500-minutes",
+   "t": "1940-11-13T15:00:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "After the conquest of England the British Empire would be apportioned as a gigantic world-wide estate in bankruptcy of 40 million square kilometers. In this bankrupt estate there would be for Russia access to the ice-free and really open ocean.",
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "memorandum of the conversation between Hitler and Molotov, Berlin, 13 November 1940, pp. 242–243",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194011131501-minutes",
+   "t": "1940-11-13T15:01:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "Thus far, a minority of 45 million Englishmen had ruled 600 million inhabitants of the British Empire. He was about to crush this minority.",
+   "highlight": true,
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "memorandum of 13 November 1940, p. 242",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194011132140-minutes",
+   "t": "1940-11-13T21:40:00",
+   "approx": false,
+   "from": "minutes",
+   "type": "text",
+   "text": "Because of the air raid alert that had been ordered, Reich Minister for Foreign Affairs von Ribbentrop and Herr Molotov went into the Reich Foreign Minister's air raid shelter after the supper at the Embassy of the U.S.S.R. at 9:40 p. m. on November 13, 1940, in order to conduct the final conversation.",
+   "highlight": true,
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "memorandum of the final conversation between Ribbentrop and Molotov, 13 November 1940, p. 247",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194011132141-narrator",
+   "t": "1940-11-13T21:41:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "British bombers are over Berlin. Ribbentrop carries on, in the shelter, explaining that Britain is finished."
+  },
+  {
+   "id": "194011132350-minutes",
+   "t": "1940-11-13T23:50:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "In his reply Molotov stated that the Germans were assuming that the war against England had already actually been won. If, therefore, as had been said in another connection, Germany was waging a life and death struggle against England, he could only construe this as meaning that Germany was fighting \"for life\" and England \"for death.\"",
+   "highlight": true,
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "memorandum of 13 November 1940, p. 254",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194011132359-minutes",
+   "t": "1940-11-13T23:59:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "Herr Molotov cordially bade farewell to the Reich Foreign Minister, stressing that he did not regret the air raid alarm, because he owed to it such an exhaustive conversation with the Reich Foreign Minister.",
+   "original": "Thereupon Herr Molotov cordially bade farewell to the Reich Foreign Minister, stressing that he did not regret the air raid alarm, because he owed to it such an exhaustive conversation with the Reich Foreign Minister.",
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "memorandum of 13 November 1940, p. 254",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194011141200-narrator",
+   "t": "1940-11-14T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Years later, Stalin told Winston Churchill a sharper version: Molotov had asked why, if England was finished, they were sitting in a shelter, and whose bombs were falling."
+  },
+  {
+   "id": "194012181200-narrator",
+   "t": "1940-12-18T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "18 December 1940. Hitler signs Directive No. 21. Only nine copies are made. Barbarossa (\"Red Beard\") was the nickname of a medieval German emperor who died on crusade."
+  },
+  {
+   "id": "194012181201-hitler",
+   "t": "1940-12-18T12:01:00",
+   "approx": false,
+   "from": "hitler",
+   "type": "text",
+   "text": "The German Armed Forces must be prepared to crush Soviet Russia in a quick campaign (Operation Barbarossa) even before the conclusion of the war against England.",
+   "highlight": true,
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "Directive No. 21, Operation Barbarossa, Führer's Headquarters, 18 December 1940, p. 260",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194103151200-narrator",
+   "t": "1941-03-15T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Spring 1941. Stalin receives warning after warning: from his own spies, from Britain, from the United States. He waves them away as tricks to drag him into war. The trains of Soviet grain and oil keep rolling into Germany."
+  },
+  {
+   "id": "194104131700-narrator",
+   "t": "1941-04-13T17:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "13 April 1941. At a Moscow railway station, Japan's foreign minister Matsuoka is leaving after signing a neutrality pact with Stalin. Then Stalin himself appears on the platform."
+  },
+  {
+   "id": "194104132100-schulenburg",
+   "t": "1941-04-13T21:00:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Then Stalin publicly asked for me, and when he found me he came up to me and threw his arm around my shoulders:",
+   "highlight": true,
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "telegram No. 884, Moscow, April 1941, p. 324",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194104132101-stalin",
+   "t": "1941-04-13T21:01:00",
+   "approx": false,
+   "from": "stalin",
+   "type": "text",
+   "text": "We must remain friends and you must now do everything to that end!",
+   "highlight": true,
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "quoted in Schulenburg's telegram No. 884, p. 324",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194104132102-schulenburg",
+   "t": "1941-04-13T21:02:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "Somewhat later Stalin turned to the German Acting Military Attaché, Colonel Krebs, first made sure that he was a German, and then said to him: \"We will remain friends with you—in any event [auf jeden Fall]!\"",
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "telegram No. 884, p. 324",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194106132200-narrator",
+   "t": "1941-06-13T22:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "13 June 1941. On Stalin's orders, the Soviet news agency TASS publishes a statement that rumours of war between Germany and the Soviet Union are false, spread by enemies of both. Along the border, more than three million German and allied soldiers wait."
+  },
+  {
+   "id": "194106211500-narrator",
+   "t": "1941-06-21T15:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Saturday 21 June 1941. Hitler writes to Mussolini."
+  },
+  {
+   "id": "194106211501-hitler",
+   "t": "1941-06-21T15:01:00",
+   "approx": true,
+   "from": "hitler",
+   "type": "text",
+   "text": "I am writing this letter to you at a moment when months of anxious deliberation and continuous nerve-racking waiting are ending in the hardest decision of my life.",
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "letter from Hitler to Mussolini, 21 June 1941, p. 349",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194106211502-hitler",
+   "t": "1941-06-21T15:02:00",
+   "approx": true,
+   "from": "hitler",
+   "type": "text",
+   "text": "Since I struggled through to this decision, I again feel spiritually free. The partnership with the Soviet Union … was nevertheless often very irksome to me, for in some way or other it seemed to me to be a break with my whole origin, my concepts, and my former obligations. I am happy now to be relieved of these mental agonies.",
+   "original": "Since I struggled through to this decision, I again feel spiritually free. The partnership with the Soviet Union, in spite of the complete sincerity of the efforts to bring about a final conciliation, was nevertheless often very irksome to me, for in some way or other it seemed to me to be a break with my whole origin, my concepts, and my former obligations. I am happy now to be relieved of these mental agonies.",
+   "highlight": true,
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "letter to Mussolini, 21 June 1941, p. 353",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194106212130-narrator",
+   "t": "1941-06-21T21:30:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "9:30 p.m., Moscow. Molotov, worried, calls Schulenburg to the Kremlin."
+  },
+  {
+   "id": "194106220117-schulenburg",
+   "t": "1941-06-22T01:17:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "There were a number of indications that the German Government was dissatisfied with the Soviet Government. Rumors were even current that a war was impending between Germany and the Soviet Union.",
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "telegram No. 1424, Moscow, 22 June 1941, 1:17 a.m., p. 355",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194106220118-schulenburg",
+   "t": "1941-06-22T01:18:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "The Soviet Government was unable to understand the reasons for Germany's dissatisfaction.",
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "telegram No. 1424, p. 355",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194106220119-schulenburg",
+   "t": "1941-06-22T01:19:00",
+   "approx": false,
+   "from": "schulenburg",
+   "type": "text",
+   "text": "He would appreciate it if I could tell him what had brought about the present situation in German-Soviet Russian relations. I replied that I could not answer his question, as I lacked the pertinent information; that I would, however, transmit his communication to Berlin.",
+   "original": "He would appreciate it if I could tell him what had brought about the present situation in German-Soviet Russian relations. I replied that I could not answer his question, as I lacked the pertinent information; that I would, however, transmit his communication to Berlin.",
+   "highlight": true,
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "telegram No. 1424, pp. 355–356",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194106220130-ribbentrop",
+   "t": "1941-06-22T01:30:00",
+   "approx": true,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "For the Ambassador personally. 1) Upon receipt of this telegram, all of the cipher material still there is to be destroyed. The radio set is to be put out of commission.",
+   "highlight": true,
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "telegram to Schulenburg, Berlin, 21 June 1941, \"State Secret, by radio\", p. 347",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194106220131-ribbentrop",
+   "t": "1941-06-22T01:31:00",
+   "approx": true,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "Thereby the Soviet Government has broken its treaties with Germany and is about to attack Germany from the rear, in its struggle for life. The Führer has therefore ordered the German Armed Forces to oppose this threat with all the means at their disposal.",
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "telegram of 21 June 1941, p. 349",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194106220132-ribbentrop",
+   "t": "1941-06-22T01:32:00",
+   "approx": true,
+   "from": "ribbentrop",
+   "type": "text",
+   "text": "Please do not enter into any discussion of this communication.",
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "telegram of 21 June 1941, p. 349",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194106220315-narrator",
+   "t": "1941-06-22T03:15:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "image",
+   "text": "Sunday 22 June 1941, 3:15 a.m. Operation Barbarossa begins: the largest invasion in history, along a front from the Baltic to the Black Sea.",
+   "highlight": true,
+   "media": {
+    "src": "/media/pact1939/barbarossa.jpg",
+    "alt": "German soldiers resting beside a road during the invasion of the Soviet Union",
+    "caption": "German troops in the Soviet Union, June 1941.",
+    "credit": "Götze / Bundesarchiv, Bild 183-L24894, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0 de",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L24894,_Russland,_%22Unternehmen_Barbarossa%22,_Rast.jpg"
+   }
+  },
+  {
+   "id": "194106220400-minutes",
+   "t": "1941-06-22T04:00:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "It had, however, unfortunately transpired that the ideological conflict between the two countries had become stronger than common sense, upon which he, the Reich Foreign Minister, had pinned his hopes.",
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "memorandum of the conversation between Ribbentrop and the Soviet ambassador Dekanosov, Berlin, 22 June 1941, p. 356",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194106220401-minutes",
+   "t": "1941-06-22T04:01:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "Dekanosov replied briefly that, for his part too, he exceedingly regretted this development, which was based on a completely erroneous conception on the part of the German Government",
+   "source": {
+    "title": "Nazi-Soviet Relations 1939–1941: Documents from the Archives of the German Foreign Office (US Department of State, 1948)",
+    "ref": "memorandum of 22 June 1941, p. 357",
+    "url": "https://archive.org/details/nazi-soviet-relations_202110"
+   }
+  },
+  {
+   "id": "194106220530-narrator",
+   "t": "1941-06-22T05:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "In Moscow, at about 5:30 a.m., Schulenburg reads the declaration of war to Molotov. He had argued against this war for months. According to the embassy interpreter, Gustav Hilger, Molotov heard him out in silence, then asked whether Germany really believed the Soviet Union had deserved this."
+  },
+  {
+   "id": "194106221215-narrator",
+   "t": "1941-06-22T12:15:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "At noon Molotov speaks to the Soviet people on the radio. Stalin will not speak to them for eleven days."
+  },
+  {
+   "id": "194106221216-narrator",
+   "t": "1941-06-22T12:16:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The pact Stalin promised on his word of honor never to betray, signed for ten years, has lasted 22 months."
+  },
+  {
+   "id": "194106221217-narrator",
+   "t": "1941-06-22T12:17:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Count von der Schulenburg went home to Germany. He joined the secret plot to kill Hitler, and after the bomb at Hitler's headquarters failed on 20 July 1944 he was arrested. He was hanged in Berlin on 10 November 1944."
+  },
+  {
+   "id": "198908231900-narrator",
+   "t": "1989-08-23T19:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "image",
+   "text": "For fifty years the Soviet Union called the secret protocol a forgery. On 23 August 1989, its 50th anniversary, about two million people joined hands in a chain 675 kilometres long across Estonia, Latvia and Lithuania. That December, the Soviet parliament finally admitted the protocol was real.",
+   "highlight": true,
+   "media": {
+    "src": "/media/pact1939/baltic-way.jpg",
+    "alt": "Thousands of people holding hands in a line across a bridge in Vilnius",
+    "caption": "The Baltic Way, 23 August 1989: about two million people joined hands across Estonia, Latvia and Lithuania on the pact's 50th anniversary.",
+    "credit": "Jonas Kernagis / Lithuanian Central State Archives, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_segment_of_the_Baltic_Way_at_the_Green_Bridge_in_Vilnius.jpg"
+   }
+  }
+ ]
+}
