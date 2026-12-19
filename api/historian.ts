@@ -16,6 +16,8 @@ import { docsOf, rank, type Doc } from "../src/lib/historianSearch.js";
 
 export const LIMITS = { perDay: 20, perIpDay: 60, perMinute: 5, totalDay: 1500 };
 const MAX_QUESTION = 400;
+/** Bump when the prompt or context changes, so cached answers are rebuilt. */
+const VERSION = 3;
 const NARRATOR = "narrator";
 
 // ---------- stories ----------
@@ -393,7 +395,7 @@ export async function POST(req: Request) {
   }
 
   // Cached answers to the same first question cost nothing.
-  const cacheKey = history ? null : `h:c:${createHash("sha256").update(JSON.stringify([slug, fwd, question.toLowerCase()])).digest("hex").slice(0, 32)}`;
+  const cacheKey = history ? null : `h:c:${createHash("sha256").update(JSON.stringify([VERSION, slug, fwd, question.toLowerCase()])).digest("hex").slice(0, 32)}`;
   if (cacheKey) {
     try {
       const [hit] = await redis([["GET", cacheKey]]);
