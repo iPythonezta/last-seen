@@ -239,6 +239,7 @@ async function complete(user: string): Promise<{ text: string; model: string }> 
         max_tokens: 900,
       };
       if (model.startsWith("openai/gpt-oss")) body.reasoning_effort = "low";
+      if (p.name === "groq") body.response_format = { type: "json_object" };
       let r: Response;
       try {
         r = await fetch(p.url, {
@@ -285,7 +286,18 @@ function parse(raw: string): { answer: string; cite: string[]; followups: string
       /* fall through */
     }
   }
-  return { answer: s.trim(), cite: [], followups: [] };
+  // Not JSON: recover inline citations like [r4], 【r4】 or (r4, r7) and a trailing list of follow-ups.
+  const cite = [...s.matchAll(/r(\d{1,2})\b/g)].map((m) => `r${m[1]}`);
+  const [main, rest = ""] = s.split(/\n\s*(?:\*\*)?follow[- ]?ups?(?: questions)?:?(?:\*\*)?\s*\n/i);
+  const followups = rest.split("\n").map((l) => l.replace(/^[-*•\d.)\s]+/, "").trim()).filter((l) => l.endsWith("?"));
+  const answer = main
+    .replace(/[【\[(]\s*r\d{1,2}(?:\s*[,;]\s*r\d{1,2})*\s*[】\])]/g, "")
+    .split("\n")
+    .filter((l) => !/^\s*(cite|citations?|sources?)\s*:/i.test(l))
+    .join("\n")
+    .replace(/[ \t]+([.,;:])/g, "$1")
+    .trim();
+  return { answer, cite, followups };
 }
 
 /** Quotation marks in the answer must not present anything as someone's words: strip them. */

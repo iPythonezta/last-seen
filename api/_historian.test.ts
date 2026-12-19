@@ -72,3 +72,15 @@ describe("historian", () => {
     expect(r.remaining).toBe(LIMITS.perDay - 1);
   });
 });
+
+describe("historian: replies that ignore the JSON format", () => {
+  it("recovers inline citations and follow-ups", async () => {
+    const ctx = context("Mohenjo-daro stupa Banerji", undefined, undefined, "");
+    expect(ctx.refs.length).toBeGreaterThan(2);
+    mockModel("Banerji dug below the stupa【r1】 and found seals [r2, r3].\n\nFollow-up questions\n- What did he find?\n- Who announced it?");
+    const r = await (await ask({ question: "Mohenjo-daro stupa Banerji" }, "device-ffff6666")).json();
+    expect(r.answer).toBe("Banerji dug below the stupa and found seals.");
+    expect(r.quotes).toHaveLength(3);
+    expect(r.followups).toEqual(["What did he find?", "Who announced it?"]);
+  });
+});
