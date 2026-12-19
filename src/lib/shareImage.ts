@@ -1,10 +1,22 @@
-import type { HistoryEvent } from "../engine/types";
+import type { HistoryEvent, Member, Message } from "../engine/types";
 import { NARRATOR } from "../engine/types";
+import { dayKey, formatDate, formatTime } from "../engine/clocks";
 
+// A 4:5 portrait card (fits Instagram, WhatsApp status and X) drawn like a screenshot of the chat,
+// in the app's light theme and brand green.
 const W = 1080;
 const H = 1350;
+const BRAND = "#0F5E52";
+const BRAND_LIGHT = "#4ADE80";
+const C = {
+  head: "#ffffff", ink: "#111b21", meta: "#667781", wall: "#efeae2", doodle: "rgba(84,101,111,0.07)",
+  in: "#ffffff", out: "#d9fdd3", notice: "#ffeecd", noticeInk: "#54656f", tick: "#53bdeb",
+};
+const SENDER = ["#1b6ae0", "#c4357d", "#12866b", "#b5520f", "#7b3ec9", "#b8302a"];
+const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
+const MONO = 'ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace';
 
-function wrap(ctx: CanvasRenderingContext2D, text: string, maxWidth: number): string[] {
+function wrap(ctx: CanvasRenderingContext2D, text: string, maxWidth: number, maxLines: number): string[] {
   const lines: string[] = [];
   let line = "";
   for (const word of text.split(/\s+/)) {
@@ -15,62 +27,304 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, maxWidth: number): st
     } else line = test;
   }
   if (line) lines.push(line);
+  if (lines.length > maxLines) {
+    const kept = lines.slice(0, maxLines);
+    kept[maxLines - 1] = kept[maxLines - 1].replace(/\s*\S*$/, "") + " …";
+    return kept;
+  }
   return lines;
 }
 
-/** Draws the event's key moments as a portrait card and returns a PNG blob. */
+function loadImage(src: string): Promise<HTMLImageElement | null> {
+  return new Promise((resolve) => {
+    const img = new Image();
+    img.onload = () => resolve(img);
+    img.onerror = () => resolve(null);
+    img.src = src;
+  });
+}
+
+/** Draws an image cropped to fill a circle (or rounded square). */
+function drawRound(ctx: CanvasRenderingContext2D, img: HTMLImageElement, x: number, y: number, size: number, radius = size / 2) {
+  ctx.save();
+  ctx.beginPath();
+  ctx.roundRect(x, y, size, size, radius);
+  ctx.clip();
+  const s = Math.min(img.naturalWidth, img.naturalHeight);
+  ctx.drawImage(img, (img.naturalWidth - s) / 2, (img.naturalHeight - s) / 2, s, s, x, y, size, size);
+  ctx.restore();
+}
+
+function initials(m: Member): string {
+  return m.initials ?? m.name.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
+}
+
+/** Candidate lines for the card: the event's key moments (or its highlights), preferring short ones. */
+function momentsOf(event: HistoryEvent): Message[] {
+  const byId = new Map(event.messages.map((m) => [m.id, m]));
+  const keys = (event.keyMoments ?? []).map((id) => byId.get(id)).filter((m): m is Message => !!m?.text);
+  const picked = keys.length ? keys : event.messages.filter((m) => m.highlight && m.text);
+  // People's own words make the card; narrator lines only if there aren't enough of those.
+  const words = picked.filter((m) => m.from !== NARRATOR);
+  const all = words.length >= 3 ? words : picked;
+  const short = all.filter((m) => m.text!.length <= 150);
+  return short.length >= 3 ? short : all;
+}
+
+/** `count` items spread evenly from first to last, in order. */
+function spread<T>(items: T[], count: number): T[] {
+  if (count >= items.length) return items;
+  if (count === 1) return [items[items.length - 1]];
+  return Array.from({ length: count }, (_, i) => items[Math.round((i * (items.length - 1)) / (count - 1))]);
+}
+
+type Block = { h: number; draw: (y: number) => void };
+
+/** Draws the event's key moments as a chat screenshot and returns a PNG blob. */
 export async function renderShareImage(event: HistoryEvent): Promise<Blob> {
   const canvas = document.createElement("canvas");
   canvas.width = W;
   canvas.height = H;
   const ctx = canvas.getContext("2d")!;
-  const css = getComputedStyle(document.documentElement);
-  const serif = css.getPropertyValue("--font-serif") || "Georgia, serif";
-  const sans = css.getPropertyValue("--font-sans") || "system-ui, sans-serif";
+  const clock = event.clocks[0];
+  const members = new Map(event.members.map((m, i) => [m.id, { m, color: SENDER[i % SENDER.length] }]));
+  const pov = new Set(event.pov ?? []);
 
-  ctx.fillStyle = "#16140f";
+  const avatarSrcs = new Set<string>();
+  for (const msg of momentsOf(event)) {
+    const src = members.get(msg.from)?.m.avatar?.src;
+    if (src) avatarSrcs.add(src);
+  }
+  const [logo, icon, ...avatarImgs] = await Promise.all([
+    loadImage("/favicon.svg"),
+    event.icon ? loadImage(event.icon.src) : Promise.resolve(null),
+    ...[...avatarSrcs].map(loadImage),
+  ]);
+  const avatars = new Map([...avatarSrcs].map((src, i) => [src, avatarImgs[i]]));
+
+  // ---- Brand frame ----
+  ctx.fillStyle = BRAND;
   ctx.fillRect(0, 0, W, H);
-  ctx.fillStyle = "#c9a96a";
-  ctx.font = `600 30px ${sans}`;
-  ctx.fillText("LAST SEEN", 80, 110);
-  ctx.fillStyle = "#f1e9d8";
-  ctx.font = `600 68px ${serif}`;
-  let y = 200;
-  for (const l of wrap(ctx, event.title, W - 160)) {
-    ctx.fillText(l, 80, y);
-    y += 78;
-  }
-  ctx.fillStyle = "#a59a85";
-  ctx.font = `400 32px ${sans}`;
-  ctx.fillText(event.dateLabel, 80, y + 6);
-  y += 80;
+  if (logo) ctx.drawImage(logo, 64, 44, 76, 76);
+  ctx.fillStyle = "#ffffff";
+  ctx.font = `700 46px ${FONT}`;
+  ctx.fillText("Last Seen", 160, 92);
+  ctx.fillStyle = "rgba(255,255,255,0.72)";
+  ctx.font = `400 26px ${FONT}`;
+  ctx.fillText("History, replayed as a group chat", 160, 128);
 
-  const members = new Map(event.members.map((m) => [m.id, m]));
-  const byId = new Map(event.messages.map((m) => [m.id, m]));
-  const moments = (event.keyMoments?.map((id) => byId.get(id)).filter((m) => m !== undefined) ??
-    event.messages.filter((m) => m.highlight && m.from !== NARRATOR && m.text)).slice(0, 4);
-  for (const m of moments) {
-    if (y > H - 260) break;
-    ctx.font = `500 40px ${serif}`;
-    const lines = wrap(ctx, `“${m.text}”`, W - 220).slice(0, 4);
-    const boxH = lines.length * 52 + 90;
-    ctx.fillStyle = "#24211a";
-    ctx.beginPath();
-    ctx.roundRect(80, y, W - 160, boxH, 28);
-    ctx.fill();
-    ctx.fillStyle = "#c9a96a";
-    ctx.font = `600 28px ${sans}`;
-    ctx.fillText(members.get(m.from)?.name ?? "", 110, y + 50);
-    ctx.fillStyle = "#f1e9d8";
-    ctx.font = `500 40px ${serif}`;
-    lines.forEach((l, i) => ctx.fillText(l, 110, y + 104 + i * 52));
-    y += boxH + 28;
+  // ---- Chat card ----
+  const cx = 56, cy = 166, cw = W - 112, ch = 1010, headH = 124;
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.28)";
+  ctx.shadowBlur = 40;
+  ctx.shadowOffsetY = 12;
+  ctx.fillStyle = C.wall;
+  ctx.beginPath();
+  ctx.roundRect(cx, cy, cw, ch, 36);
+  ctx.fill();
+  ctx.restore();
+
+  ctx.save();
+  ctx.beginPath();
+  ctx.roundRect(cx, cy, cw, ch, 36);
+  ctx.clip();
+  // Wallpaper dots
+  ctx.fillStyle = C.doodle;
+  for (let yy = cy + headH + 18; yy < cy + ch; yy += 44) {
+    for (let xx = cx + ((yy / 44) % 2 ? 22 : 0) + 12; xx < cx + cw; xx += 44) {
+      ctx.beginPath();
+      ctx.arc(xx, yy, 3, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+  // Header
+  ctx.fillStyle = C.head;
+  ctx.fillRect(cx, cy, cw, headH);
+  ctx.fillStyle = "#e9edef";
+  ctx.fillRect(cx, cy + headH - 2, cw, 2);
+  const iconSize = 80;
+  if (icon) drawRound(ctx, icon, cx + 32, cy + (headH - iconSize) / 2, iconSize);
+  ctx.fillStyle = C.ink;
+  ctx.font = `600 38px ${FONT}`;
+  const titleX = cx + 32 + iconSize + 24;
+  ctx.fillText(wrap(ctx, event.title, cw - (titleX - cx) - 32, 1)[0], titleX, cy + 56);
+  ctx.fillStyle = C.meta;
+  ctx.font = `400 26px ${FONT}`;
+  ctx.fillText(`${event.dateLabel} · ${event.members.length} members`, titleX, cy + 94);
+
+  // ---- Messages: as many key moments as fit, spread across the story ----
+  const padX = 28, avatarSize = 56, bubbleMax = cw - padX * 2 - avatarSize - 90;
+  const top = cy + headH + 12, bottom = cy + ch - 24;
+  const candidates = momentsOf(event);
+  let blocks: Block[] = [];
+  for (let n = Math.min(6, candidates.length); n >= 1; n--) {
+    blocks = layout(spread(candidates, n));
+    if (blocks.reduce((sum, b) => sum + b.h, 0) <= bottom - top) break;
+  }
+  function layout(moments: Message[]): Block[] {
+  const blocks: Block[] = [];
+  let lastDay = "";
+  for (const msg of moments) {
+    const day = dayKey(msg.t);
+    if (day !== lastDay) {
+      lastDay = day;
+      const label = formatDate(msg.t, clock);
+      blocks.push({
+        h: 64,
+        draw: (y) => {
+          ctx.font = `500 22px ${FONT}`;
+          const w = ctx.measureText(label).width + 36;
+          ctx.fillStyle = "#ffffff";
+          ctx.beginPath();
+          ctx.roundRect(cx + (cw - w) / 2, y + 12, w, 40, 12);
+          ctx.fill();
+          ctx.fillStyle = C.noticeInk;
+          ctx.textAlign = "center";
+          ctx.fillText(label, cx + cw / 2, y + 40);
+          ctx.textAlign = "left";
+        },
+      });
+    }
+    const time = formatTime(msg.t, clock, msg.approx);
+
+    if (msg.from === NARRATOR || msg.type === "note") {
+      const label = msg.from === NARRATOR ? "NARRATOR" : `${members.get(msg.from)?.m.name ?? ""} log`.toUpperCase();
+      ctx.font = msg.type === "note" ? `400 26px ${MONO}` : `400 27px ${FONT}`;
+      const lines = wrap(ctx, msg.text!, cw - 180, 4);
+      const h = 58 + lines.length * 36 + 18;
+      blocks.push({
+        h: h + 16,
+        draw: (y) => {
+          const w = cw - 120;
+          ctx.fillStyle = msg.type === "note" ? "#ffffff" : C.notice;
+          ctx.beginPath();
+          ctx.roundRect(cx + 60, y + 8, w, h, 16);
+          ctx.fill();
+          ctx.textAlign = "center";
+          ctx.fillStyle = C.meta;
+          ctx.font = `700 19px ${FONT}`;
+          ctx.fillText(label, cx + cw / 2, y + 46);
+          ctx.fillStyle = msg.type === "note" ? C.ink : C.noticeInk;
+          ctx.font = msg.type === "note" ? `400 26px ${MONO}` : `400 27px ${FONT}`;
+          lines.forEach((l, i) => ctx.fillText(l, cx + cw / 2, y + 86 + i * 36));
+          ctx.textAlign = "left";
+        },
+      });
+      continue;
+    }
+
+    const who = members.get(msg.from);
+    const mine = pov.has(msg.from);
+    ctx.font = `400 31px ${FONT}`;
+    const lines = wrap(ctx, msg.text!, bubbleMax - 44, 6);
+    const nameH = mine ? 0 : 38;
+    const textW = Math.max(...lines.map((l) => ctx.measureText(l).width));
+    ctx.font = `600 24px ${FONT}`;
+    const nameW = mine || !who ? 0 : ctx.measureText(who.m.name).width;
+    const bw = Math.min(bubbleMax, Math.max(textW, nameW, 180) + 44);
+    const bh = 22 + nameH + lines.length * 42 + 40;
+    blocks.push({
+      h: bh + 14,
+      draw: (y) => {
+        const bx = mine ? cx + cw - padX - bw : cx + padX + avatarSize + 14;
+        if (!mine && who) {
+          const img = who.m.avatar ? avatars.get(who.m.avatar.src) : null;
+          if (img) drawRound(ctx, img, cx + padX, y, avatarSize);
+          else {
+            ctx.fillStyle = who.color;
+            ctx.beginPath();
+            ctx.arc(cx + padX + avatarSize / 2, y + avatarSize / 2, avatarSize / 2, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = "#ffffff";
+            ctx.font = `600 20px ${FONT}`;
+            ctx.textAlign = "center";
+            ctx.fillText(initials(who.m), cx + padX + avatarSize / 2, y + avatarSize / 2 + 7);
+            ctx.textAlign = "left";
+          }
+        }
+        ctx.save();
+        ctx.shadowColor = "rgba(11,20,26,0.13)";
+        ctx.shadowOffsetY = 2;
+        ctx.shadowBlur = 2;
+        ctx.fillStyle = mine ? C.out : C.in;
+        ctx.beginPath();
+        ctx.roundRect(bx, y, bw, bh, 18);
+        ctx.fill();
+        // Tail
+        ctx.beginPath();
+        if (mine) {
+          ctx.moveTo(bx + bw - 14, y);
+          ctx.lineTo(bx + bw + 14, y);
+          ctx.lineTo(bx + bw - 2, y + 20);
+        } else {
+          ctx.moveTo(bx + 14, y);
+          ctx.lineTo(bx - 14, y);
+          ctx.lineTo(bx + 2, y + 20);
+        }
+        ctx.fill();
+        ctx.restore();
+        let ty = y + 22;
+        if (!mine && who) {
+          ctx.fillStyle = who.color;
+          ctx.font = `600 24px ${FONT}`;
+          ctx.fillText(who.m.name, bx + 22, ty + 22);
+          ty += nameH;
+        }
+        ctx.fillStyle = C.ink;
+        ctx.font = `400 31px ${FONT}`;
+        lines.forEach((l, i) => ctx.fillText(l, bx + 22, ty + 30 + i * 42));
+        ctx.fillStyle = C.meta;
+        ctx.font = `400 20px ${FONT}`;
+        ctx.textAlign = "right";
+        ctx.fillText(time, bx + bw - (mine ? 52 : 18), y + bh - 14);
+        ctx.textAlign = "left";
+        if (mine) {
+          // Double tick
+          ctx.strokeStyle = C.tick;
+          ctx.lineWidth = 2.6;
+          ctx.lineCap = "round";
+          for (const dx of [0, 8]) {
+            ctx.beginPath();
+            ctx.moveTo(bx + bw - 44 + dx, y + bh - 22);
+            ctx.lineTo(bx + bw - 39 + dx, y + bh - 17);
+            ctx.lineTo(bx + bw - 30 + dx, y + bh - 28);
+            ctx.stroke();
+          }
+        }
+      },
+    });
   }
 
-  ctx.fillStyle = "#a59a85";
-  ctx.font = `400 28px ${sans}`;
-  ctx.fillText("Every word from the original record.", 80, H - 90);
-  ctx.fillText(location.host + "/e/" + event.slug, 80, H - 50);
+  return blocks;
+  }
+
+  // Draw what fits (the loop above normally makes it all fit); drop a trailing date pill.
+  const kept: Block[] = [];
+  let used = 0;
+  for (const b of blocks) {
+    if (top + used + b.h > bottom) break;
+    kept.push(b);
+    used += b.h;
+  }
+  if (kept.length > 1 && kept[kept.length - 1].h === 64) kept.pop();
+  let y = top;
+  for (const b of kept) {
+    b.draw(y);
+    y += b.h;
+  }
+  ctx.restore();
+
+  // ---- Footer ----
+  ctx.fillStyle = "rgba(255,255,255,0.86)";
+  ctx.font = `400 26px ${FONT}`;
+  ctx.fillText("Every word is from the original record.", 64, H - 104);
+  ctx.fillText("Tap any message in the app to see its source.", 64, H - 68);
+  ctx.fillStyle = BRAND_LIGHT;
+  ctx.font = `700 28px ${FONT}`;
+  ctx.textAlign = "right";
+  ctx.fillText(`${location.host}/e/${event.slug}`, W - 64, H - 68);
+  ctx.textAlign = "left";
 
   return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("no image"))), "image/png"));
 }
