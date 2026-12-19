@@ -1,0 +1,796 @@
+{
+ "order": 1,
+ "slug": "wright-1903",
+ "title": "The Wright Brothers",
+ "subtitle": "The first powered flights, 17 December 1903, from Orville's camp diary, the telegram home and the family's letters.",
+ "dateLabel": "14 Dec 1903 – 5 Jan 1904",
+ "tone": "triumphant",
+ "clocks": [
+  {
+   "id": "local",
+   "label": "Local time"
+  }
+ ],
+ "pov": [
+  "milton"
+ ],
+ "povLabel": "You're reading as Bishop Milton Wright, the brothers' father, at home in Dayton, Ohio. His own words appear on the right.",
+ "whatHappenedNext": "The 1903 Flyer never flew again. Back in Dayton, the brothers built new machines and learned to turn and circle over Huffman Prairie in 1904 and 1905. In 1908 Wilbur's public flights in France made them famous around the world, and in 1909 the US Army bought its first aeroplane from them. The 1903 Flyer has hung in the Smithsonian's National Air and Space Museum since 1948.",
+ "sources": [
+  {
+   "title": "Orville Wright's diary, 1903 (transcription on Wikisource)",
+   "ref": "Entries for 14–17 December 1903",
+   "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+  },
+  {
+   "title": "Telegram, Orville Wright to Bishop Milton Wright, 17 December 1903 (National Air and Space Museum)",
+   "ref": "Text as received in Dayton",
+   "url": "https://airandspace.si.edu/collection-objects/telegraph-key-wright-1903-flight/nasm_A19710854000"
+  },
+  {
+   "title": "Letter from Bishop Milton Wright to a journalist, 22 December 1903 (Smithsonian Education)",
+   "ref": "Excerpt",
+   "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/group_c.html"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 28 December 1903",
+   "ref": "Letter from Dayton",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1903/Dec28-1903.html"
+  },
+  {
+   "title": "Statement by the Wright brothers to the Associated Press, 5 January 1904 (Smithsonian Education)",
+   "ref": "Excerpt",
+   "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/first_flight.html"
+  },
+  {
+   "title": "Photographs: Library of Congress, via Wikimedia Commons (public domain)",
+   "ref": "Credited on each photo",
+   "url": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+  }
+ ],
+ "suggestedQuestions": [],
+ "icon": {
+  "src": "/media/wright1903/icon.jpg",
+  "alt": "The Wright Flyer lifting off, 17 December 1903",
+  "credit": "John T. Daniels, 17 December 1903, via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+ },
+ "members": [
+  {
+   "id": "orville",
+   "name": "Orville Wright",
+   "role": "At camp, Kill Devil Hills, N.C.",
+   "initials": "OW",
+   "avatar": {
+    "src": "/media/wright1903/orville-avatar.jpg",
+    "alt": "Orville Wright in 1905",
+    "credit": "Wright brothers, 1905, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orville_Wright_1905-crop.jpg"
+   },
+   "about": "The younger of the two brothers. He ran a printing business and then a bicycle shop in Dayton with Wilbur, and kept a diary at their camp on the North Carolina coast.",
+   "facts": [
+    [
+     "Born",
+     "19 August 1871, Dayton, Ohio"
+    ],
+    [
+     "Died",
+     "30 January 1948, Dayton"
+    ],
+    [
+     "17 Dec 1903",
+     "Piloted the first flight, 10:35 am"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Orville Wright, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Orville_Wright"
+   }
+  },
+  {
+   "id": "wilbur",
+   "name": "Wilbur Wright",
+   "role": "At camp, Kill Devil Hills, N.C.",
+   "initials": "WW",
+   "avatar": {
+    "src": "/media/wright1903/wilbur-avatar.jpg",
+    "alt": "Wilbur Wright in 1905",
+    "credit": "Wright brothers, 1905, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wilbur_Wright-crop.jpg"
+   },
+   "about": "The elder brother, and the one who first wrote to the Smithsonian in 1899 asking for everything it had published on flight. He wrote most of the brothers' letters to other engineers.",
+   "facts": [
+    [
+     "Born",
+     "16 April 1867, near Millville, Indiana"
+    ],
+    [
+     "Died",
+     "30 May 1912, Dayton"
+    ],
+    [
+     "17 Dec 1903",
+     "Flew the longest flight: 852 feet in 59 seconds"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Wilbur Wright, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wilbur_Wright"
+   }
+  },
+  {
+   "id": "brothers",
+   "name": "Wilbur & Orville",
+   "short": "Wilbur & Orville",
+   "role": "Joint statement to the press",
+   "initials": "W&O",
+   "about": "Messages here are statements the two brothers issued together, in both their names.",
+   "aboutSource": {
+    "title": "Wright brothers, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+   }
+  },
+  {
+   "id": "milton",
+   "name": "Bishop Milton Wright",
+   "short": "Milton",
+   "role": "Father · Dayton, Ohio",
+   "initials": "MW",
+   "avatar": {
+    "src": "/media/wright1903/milton-avatar.jpg",
+    "alt": "Milton Wright in 1889",
+    "credit": "Unknown photographer, 1889, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milton_Wright_1889.jpg"
+   },
+   "about": "A bishop of the Church of the United Brethren in Christ, and father of Reuchlin, Lorin, Wilbur, Orville and Katharine. He encouraged his children's curiosity; a toy helicopter he brought home in 1878 first got the boys interested in flight.",
+   "facts": [
+    [
+     "Born",
+     "17 November 1828, Rush County, Indiana"
+    ],
+    [
+     "Died",
+     "3 April 1917, Dayton"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Milton Wright (bishop), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Milton_Wright_(bishop)"
+   }
+  }
+ ],
+ "viewer": {
+  "name": "Bishop Milton Wright",
+  "detail": "7 Hawthorn Street, Dayton, Ohio",
+  "avatar": {
+   "src": "/media/wright1903/milton-avatar.jpg",
+   "alt": "Milton Wright",
+   "credit": "Unknown photographer, 1889, via Wikimedia Commons",
+   "license": "Public domain",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milton_Wright_1889.jpg"
+  }
+ },
+ "keyMoments": [
+  "190312171035-orville",
+  "190312171037-orville",
+  "190312171201-orville-2",
+  "190312171730-orville",
+  "190312221004-milton",
+  "190312281003-wilbur",
+  "190401051002-brothers"
+ ],
+ "messages": [
+  {
+   "id": "190312141300-narrator",
+   "t": "1903-12-14T13:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Kill Devil Hills, on the North Carolina coast. Wilbur and Orville Wright, bicycle makers from Dayton, Ohio, have spent three autumns here with their gliders. This year they've brought a machine with an engine."
+  },
+  {
+   "id": "190312141301-narrator",
+   "t": "1903-12-14T13:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "You're reading as their father, Bishop Milton Wright, at home in Dayton. Orville's messages are lines from the diary he kept at camp."
+  },
+  {
+   "id": "190312141410-orville",
+   "t": "1903-12-14T14:10:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "We tossed up coin to decide who should make first trial, and Will won.",
+   "highlight": true,
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "14 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312141420-orville",
+   "t": "1903-12-14T14:20:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "While I was signaling man at other end to leave go, but before I myself was ready, Will started machine. I grabbed the upright the best I could and off we went.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "14 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312141421-orville",
+   "t": "1903-12-14T14:21:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "The machine swung around and scraped the front skids … so deep in sand that one was broken",
+   "original": "The machine swung around and scraped the front skids (bows running out to front rudder) so deep in sand that one was broken, and twisted around until the main strut and brace were also broken",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "14 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312141422-orville",
+   "t": "1903-12-14T14:22:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "Time of flight from end of track was 3 ½ sec. for a distance of 105 ft.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "14 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312141423-narrator",
+   "t": "1903-12-14T14:23:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The machine climbed too steeply, stalled and dropped into the sand. Three and a half seconds doesn't count as a flight."
+  },
+  {
+   "id": "190312151200-narrator",
+   "t": "1903-12-15T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Wilbur telegraphs home: the start was misjudged, only the rudder is damaged, and success is assured. He asks the family to keep quiet about it."
+  },
+  {
+   "id": "190312151700-orville",
+   "t": "1903-12-15T17:00:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "Spent day in making repairs to front rudder and rudder frame.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "15 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312161600-orville",
+   "t": "1903-12-16T16:00:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "The wind was gradually dying … After waiting several hours to see whether it would breeze up again we took the machine in.",
+   "original": "The wind was gradually dying and by the time we were ready was blowing only about 4 to 5 meters per sec. After waiting several hours to see whether it would breeze up again we took the machine in.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "16 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312170700-orville",
+   "t": "1903-12-17T07:00:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "When we got up, a wind of between 20 and 25 miles was blowing from the north.",
+   "highlight": true,
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312170930-orville",
+   "t": "1903-12-17T09:30:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "We got the machine out early and put out the signal for the men at the station.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171015-orville",
+   "t": "1903-12-17T10:15:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "Before we were quite ready, John T. Daniels, W. S. Dough, A. D. Etheridge, W. C. Brinkley of Manteo, and Johnny Moore of Nags Head arrived.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171016-narrator",
+   "t": "1903-12-17T10:16:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Most of them are from the lifesaving station along the beach. Johnny Moore is a teenager who wandered over to watch."
+  },
+  {
+   "id": "190312171035-orville",
+   "t": "1903-12-17T10:35:00",
+   "approx": false,
+   "from": "orville",
+   "type": "text",
+   "text": "I got on the machine at 10:35 for the first trial.",
+   "highlight": true,
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171035-narrator",
+   "t": "1903-12-17T10:35:30",
+   "approx": false,
+   "from": "narrator",
+   "type": "image",
+   "text": "The brothers set up their camera on a tripod and asked Daniels to squeeze the bulb if the machine left the ground.",
+   "media": {
+    "src": "/media/wright1903/first-flight.jpg",
+    "alt": "The Wright Flyer a few feet above the sand, Orville lying at the controls and Wilbur running alongside",
+    "caption": "Orville at the controls, Wilbur alongside. Photo by John T. Daniels of the lifesaving station.",
+    "credit": "John T. Daniels, 17 December 1903, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+   }
+  },
+  {
+   "id": "190312171036-orville",
+   "t": "1903-12-17T10:36:00",
+   "approx": false,
+   "from": "orville",
+   "type": "text",
+   "text": "Mr. Daniels took a picture just as it left the tracks.",
+   "highlight": true,
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171037-orville",
+   "t": "1903-12-17T10:37:00",
+   "approx": false,
+   "from": "orville",
+   "type": "text",
+   "text": "A sudden dart when out about 100 feet from the end of the tracks ended the flight. Time about 12 seconds (not known exactly as watch was not promptly stopped).",
+   "highlight": true,
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171038-narrator",
+   "t": "1903-12-17T10:38:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Twelve seconds and 120 feet. It is the first time a person has flown a powered aeroplane that took off under its own power and was controlled in the air."
+  },
+  {
+   "id": "190312171120-orville",
+   "t": "1903-12-17T11:20:00",
+   "approx": false,
+   "from": "orville",
+   "type": "text",
+   "text": "After repairs, at 20 min. after 11 o'clock Will made the second trial.",
+   "highlight": true,
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171121-orville",
+   "t": "1903-12-17T11:21:00",
+   "approx": false,
+   "from": "orville",
+   "type": "text",
+   "text": "The course was about like mine, up and down but a little longer over the ground though about the same in time. Dist. not measured but about 175 ft.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171140-orville",
+   "t": "1903-12-17T11:40:00",
+   "approx": false,
+   "from": "orville",
+   "type": "text",
+   "text": "At about 20 minutes till 12 o'clock I made the third trial.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171141-orville",
+   "t": "1903-12-17T11:41:00",
+   "approx": false,
+   "from": "orville",
+   "type": "text",
+   "text": "I met with a strong gust from the left which raised the left wing and sidled the machine off to the right in a lively manner.",
+   "original": "When out about the same distance as Will's, I met with a strong gust from the left which raised the left wing and sidled the machine off to the right in a lively manner.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171200-orville",
+   "t": "1903-12-17T12:00:00",
+   "approx": false,
+   "from": "orville",
+   "type": "text",
+   "text": "At just 12 o'clock Will started on the fourth and last trip.",
+   "highlight": true,
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171201-orville",
+   "t": "1903-12-17T12:01:00",
+   "approx": false,
+   "from": "orville",
+   "type": "text",
+   "text": "By the time he had gone over three or four hundred feet he had it under much better control, and was traveling on a fairly even course.",
+   "original": "The machine started off with its ups and downs as it had before, but by the time he had gone over three or four hundred feet he had it under much better control, and was traveling on a fairly even course.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171201-orville-2",
+   "t": "1903-12-17T12:01:30",
+   "approx": false,
+   "from": "orville",
+   "type": "text",
+   "text": "The distance over the ground was 852 feet in 59 seconds.",
+   "highlight": true,
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171202-narrator",
+   "t": "1903-12-17T12:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "The longest flight of the day.",
+   "media": {
+    "src": "/media/wright1903/fourth-flight.jpg",
+    "alt": "The Wright Flyer resting on the sand far away, seen from the starting rail",
+    "caption": "The Flyer after landing, seen from the starting rail. Photo by the Wright brothers.",
+    "credit": "Wright brothers, 17 December 1903, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WrightFlyer4thFlight.jpg"
+   }
+  },
+  {
+   "id": "190312171220-orville",
+   "t": "1903-12-17T12:20:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "While standing about discussing the last flight, a sudden gust of wind struck the machine and started to turn it over. All rushed to stop it.",
+   "original": "We set the machine down a few feet west of the building, and while standing about discussing the last flight, a sudden gust of wind struck the machine and started to turn it over. All rushed to stop it.",
+   "highlight": true,
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171221-orville",
+   "t": "1903-12-17T12:21:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "Mr. Daniels … was knocked down and turned over and over with it as it went. His escape was miraculous, as he was in with the engine and chains.",
+   "original": "Mr. Daniels, having had no experience in handling a machine of this kind, hung on to it from the inside, and as a result was knocked down and turned over and over with it as it went. His escape was miraculous, as he was in with the engine and chains.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171222-narrator",
+   "t": "1903-12-17T12:22:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Daniels is bruised but unhurt. The machine is wrecked. It will never fly again."
+  },
+  {
+   "id": "190312171400-orville",
+   "t": "1903-12-17T14:00:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "After dinner we went to Kitty Hawk to send off telegram to M.W.",
+   "source": {
+    "title": "Orville Wright's diary, 1903 (Wikisource transcription)",
+    "ref": "17 December",
+    "url": "https://en.wikisource.org/wiki/Orville_Wright_diary/1903"
+   }
+  },
+  {
+   "id": "190312171401-narrator",
+   "t": "1903-12-17T14:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "M.W. is Milton Wright: you. The message goes from the Kitty Hawk weather station, through Norfolk, to Dayton."
+  },
+  {
+   "id": "190312171730-orville",
+   "t": "1903-12-17T17:30:00",
+   "approx": true,
+   "from": "orville",
+   "type": "text",
+   "text": "Success four flights Thursday morning all against twenty-one mile per hour wind started from level with engine power alone average speed through air thirty-one miles longest 57 seconds inform press home Christmas. Orevelle Wright.",
+   "highlight": true,
+   "source": {
+    "title": "Telegram, Orville Wright to Bishop Milton Wright, 17 December 1903 (National Air and Space Museum)",
+    "ref": "Text as received in Dayton",
+    "url": "https://airandspace.si.edu/collection-objects/telegraph-key-wright-1903-flight/nasm_A19710854000"
+   }
+  },
+  {
+   "id": "190312171731-narrator",
+   "t": "1903-12-17T17:31:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Two mistakes crept in on the wire: the longest flight was 59 seconds, not 57, and Orville's name is misspelled. \"Inform press\": their brother Lorin takes the news to the Dayton papers."
+  },
+  {
+   "id": "190312180800-narrator",
+   "t": "1903-12-18T08:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The private telegram has been leaked from the Norfolk telegraph office. Newspapers print an invented story of a three-mile flight, with quotes the brothers never said."
+  },
+  {
+   "id": "190312221000-narrator",
+   "t": "1903-12-22T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Five days later, the Bishop writes to a journalist."
+  },
+  {
+   "id": "190312221001-milton",
+   "t": "1903-12-22T10:01:00",
+   "approx": true,
+   "from": "milton",
+   "type": "text",
+   "text": "My sons Wilbur and Orville are expected under the parental roof—always their home—within a few days.",
+   "original": "My sons Wilbur and Orville are expected under the parental roof—always their home—within a few days. . . . The Norfolk dispatch was evidently a friendly, though incorrect report.",
+   "source": {
+    "title": "Letter from Bishop Milton Wright to a journalist, 22 December 1903 (Smithsonian Education)",
+    "ref": "Letter of 22 December 1903",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/group_c.html"
+   }
+  },
+  {
+   "id": "190312221002-milton",
+   "t": "1903-12-22T10:02:00",
+   "approx": true,
+   "from": "milton",
+   "type": "text",
+   "text": "The Norfolk dispatch was evidently a friendly, though incorrect report. My sons say their four successful flights . . . were “from the level.”",
+   "highlight": true,
+   "source": {
+    "title": "Letter from Bishop Milton Wright to a journalist, 22 December 1903 (Smithsonian Education)",
+    "ref": "Letter of 22 December 1903",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/group_c.html"
+   }
+  },
+  {
+   "id": "190312221003-milton",
+   "t": "1903-12-22T10:03:00",
+   "approx": true,
+   "from": "milton",
+   "type": "text",
+   "text": "All reported as to what Orville or Wilbur said is not so unlikely, but probably mythical.",
+   "source": {
+    "title": "Letter from Bishop Milton Wright to a journalist, 22 December 1903 (Smithsonian Education)",
+    "ref": "Letter of 22 December 1903",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/group_c.html"
+   }
+  },
+  {
+   "id": "190312221004-milton",
+   "t": "1903-12-22T10:04:00",
+   "approx": true,
+   "from": "milton",
+   "type": "text",
+   "text": "P.S. Wilbur is 36, Orville 32, and they are as inseparable as twins.",
+   "highlight": true,
+   "source": {
+    "title": "Letter from Bishop Milton Wright to a journalist, 22 December 1903 (Smithsonian Education)",
+    "ref": "Letter of 22 December 1903, postscript",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/group_c.html"
+   }
+  },
+  {
+   "id": "190312221005-milton",
+   "t": "1903-12-22T10:05:00",
+   "approx": true,
+   "from": "milton",
+   "type": "text",
+   "text": "Natural workmen, they have invented, constructed, and operated their gliders, and finally their “Wright Flyer,” jointly, all at their own personal expense. About equal credit is due each.",
+   "source": {
+    "title": "Letter from Bishop Milton Wright to a journalist, 22 December 1903 (Smithsonian Education)",
+    "ref": "Letter of 22 December 1903, postscript",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/group_c.html"
+   }
+  },
+  {
+   "id": "190312232000-narrator",
+   "t": "1903-12-23T20:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The brothers arrive home in Dayton, two days before Christmas, as the telegram promised."
+  },
+  {
+   "id": "190312281000-narrator",
+   "t": "1903-12-28T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Wilbur writes to Octave Chanute, the engineer and glider pioneer who has encouraged them since 1900."
+  },
+  {
+   "id": "190312281001-wilbur",
+   "t": "1903-12-28T10:01:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "Your telegram of congratulation and the Christmas remembrances have reached us, and, of course, we are deeply gratified at your kindness.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 28 December 1903",
+    "ref": "Dayton, 28 December 1903",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1903/Dec28-1903.html"
+   }
+  },
+  {
+   "id": "190312281002-wilbur",
+   "t": "1903-12-28T10:02:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "Nevertheless as we had set our minds on being home by Christmas, we determined to go ahead. Four flights were made, the first lasting about 12 seconds and the last 59 seconds.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 28 December 1903",
+    "ref": "Dayton, 28 December 1903",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1903/Dec28-1903.html"
+   }
+  },
+  {
+   "id": "190312281003-wilbur",
+   "t": "1903-12-28T10:03:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "Those who understand the real significance of the conditions under which we worked will be surprised rather at the length than the shortness of the flights made with an unfamiliar machine after less than one minute's practice.",
+   "highlight": true,
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 28 December 1903",
+    "ref": "Dayton, 28 December 1903",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1903/Dec28-1903.html"
+   }
+  },
+  {
+   "id": "190312281004-wilbur",
+   "t": "1903-12-28T10:04:00",
+   "approx": true,
+   "from": "wilbur",
+   "type": "text",
+   "text": "Orville and I alternated in the flights according to our usual custom.",
+   "source": {
+    "title": "Wilbur Wright to Octave Chanute, 28 December 1903",
+    "ref": "Dayton, 28 December 1903",
+    "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1903/Dec28-1903.html"
+   }
+  },
+  {
+   "id": "190401051000-narrator",
+   "t": "1904-01-05T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Tired of the false stories, the brothers send their own account to the Associated Press."
+  },
+  {
+   "id": "190401051001-brothers",
+   "t": "1904-01-05T10:01:00",
+   "approx": true,
+   "from": "brothers",
+   "type": "text",
+   "text": "Since the contents of a private telegram, announcing to our folks at home the success of our trials, was dishonestly communicated to the newspapermen at the Norfolk office … we feel impelled to make some correction.",
+   "original": "It had not been our intention to make any detailed public statement concerning the private trials of our power “Flyer” on the 17th of December last; but since the contents of a private telegram, announcing to our folks at home the success of our trials, was dishonestly communicated to the newspapermen at the Norfolk office, and led to the imposition upon the public, by persons who never saw the “Flyer” or its flights, of a fictitious story incorrect in almost every detail; and since this story together with several pretended interviews or statements, which were fakes pure and simple, have been very widely disseminated, we feel impelled to make some correction.",
+   "source": {
+    "title": "Statement by the Wright brothers to the Associated Press, 5 January 1904 (Smithsonian Education)",
+    "ref": "Statement of 5 January 1904",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/first_flight.html"
+   }
+  },
+  {
+   "id": "190401051002-brothers",
+   "t": "1904-01-05T10:02:00",
+   "approx": true,
+   "from": "brothers",
+   "type": "text",
+   "text": "Into the teeth of a December gale the “Flyer” made its way forward with a speed of ten miles an hour over the ground and thirty to thirty-five miles an hour through the air.",
+   "highlight": true,
+   "source": {
+    "title": "Statement by the Wright brothers to the Associated Press, 5 January 1904 (Smithsonian Education)",
+    "ref": "Statement of 5 January 1904",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/first_flight.html"
+   }
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+# The Wright brothers, December 1903. Format: docs/STORY_FORMAT.md
+# Orville wrote his diary up at the end of each day; his lines sit at the moments they describe, marked ~ unless he gives the time.
+
+== 1903-12-14 13:00 ~
+from: narrator
+text: Kill Devil Hills, on the North Carolina coast. Wilbur and Orville Wright, bicycle makers from Dayton, Ohio, have spent three autumns here with their gliders. This year they've brought a machine with an engine.
+
+== 1903-12-14 13:01 ~
+from: narrator
+text: You're reading as their father, Bishop Milton Wright, at home in Dayton. Orville's messages are lines from the diary he kept at camp.
+
+== 1903-12-14 14:10 ~ *
+from: orville
+src: diary | 14 December
+text: We tossed up coin to decide who should make first trial, and Will won.
+
+== 1903-12-14 14:20 ~
+from: orville
+src: diary | 14 December
+text: While I was signaling man at other end to leave go, but before I myself was ready, Will started machine. I grabbed the upright the best I could and off we went.
+
+== 1903-12-14 14:21 ~
+from: orville
+src: diary | 14 December
+text: The machine swung around and scraped the front skids … so deep in sand that one was broken
+original: The machine swung around and scraped the front skids (bows running out to front rudder) so deep in sand that one was broken, and twisted around until the main strut and brace were also broken
+
+== 1903-12-14 14:22 ~
+from: orville
+src: diary | 14 December
+text: Time of flight from end of track was 3 ½ sec. for a distance of 105 ft.
+
+== 1903-12-14 14:23 ~
+from: narrator
+text: The machine climbed too steeply, stalled and dropped into the sand. Three and a half seconds doesn't count as a flight.
+
+== 1903-12-15 12:00 ~
+from: narrator
+text: Wilbur telegraphs home: the start was misjudged, only the rudder is damaged, and success is assured. He asks the family to keep quiet about it.
+
+== 1903-12-15 17:00 ~
+from: orville
+src: diary | 15 December
+text: Spent day in making repairs to front rudder and rudder frame.
+
+== 1903-12-16 16:00 ~
+from: orville
+src: diary | 16 December
+text: The wind was gradually dying … After waiting several hours to see whether it would breeze up again we took the machine in.
+original: The wind was gradually dying and by the time we were ready was blowing only about 4 to 5 meters per sec. After waiting several hours to see whether it would breeze up again we took the machine in.
+
+== 1903-12-17 07:00 ~ *
+from: orville
+src: diary | 17 December
+text: When we got up, a wind of between 20 and 25 miles was blowing from the north.
+
+== 1903-12-17 09:30 ~
+from: orville
+src: diary | 17 December
+text: We got the machine out early and put out the signal for the men at the station.
+
+== 1903-12-17 10:15 ~
+from: orville
+src: diary | 17 December
+text: Before we were quite ready, John T. Daniels, W. S. Dough, A. D. Etheridge, W. C. Brinkley of Manteo, and Johnny Moore of Nags Head arrived.
+
+== 1903-12-17 10:16 ~
+from: narrator
+text: Most of them are from the lifesaving station along the beach. Johnny Moore is a teenager who wandered over to watch.
+
+== 1903-12-17 10:35 key
+from: orville
+src: diary | 17 December
+text: I got on the machine at 10:35 for the first trial.
+
+== 1903-12-17 10:35:30
+from: narrator
+image: first-flight.jpg | The Wright Flyer a few feet above the sand, Orville lying at the controls and Wilbur running alongside
+caption: Orville at the controls, Wilbur alongside. Photo by John T. Daniels of the lifesaving station.
+text: The brothers set up their camera on a tripod and asked Daniels to squeeze the bulb if the machine left the ground.
+
+== 1903-12-17 10:36 *
+from: orville
+src: diary | 17 December
+text: Mr. Daniels took a picture just as it left the tracks.
+
+== 1903-12-17 10:37 key
+from: orville
+src: diary | 17 December
+text: A sudden dart when out about 100 feet from the end of the tracks ended the flight. Time about 12 seconds (not known exactly as watch was not promptly stopped).
+
+== 1903-12-17 10:38
+from: narrator
+text: Twelve seconds and 120 feet. It is the first time a person has flown a powered aeroplane that took off under its own power and was controlled in the air.
+
+== 1903-12-17 11:20 *
+from: orville
+src: diary | 17 December
+text: After repairs, at 20 min. after 11 o'clock Will made the second trial.
+
+== 1903-12-17 11:21
+from: orville
+src: diary | 17 December
+text: The course was about like mine, up and down but a little longer over the ground though about the same in time. Dist. not measured but about 175 ft.
+
+== 1903-12-17 11:40
+from: orville
+src: diary | 17 December
+text: At about 20 minutes till 12 o'clock I made the third trial.
+
+== 1903-12-17 11:41
+from: orville
+src: diary | 17 December
+text: I met with a strong gust from the left which raised the left wing and sidled the machine off to the right in a lively manner.
+original: When out about the same distance as Will's, I met with a strong gust from the left which raised the left wing and sidled the machine off to the right in a lively manner.
+
+== 1903-12-17 12:00 *
+from: orville
+src: diary | 17 December
+text: At just 12 o'clock Will started on the fourth and last trip.
+
+== 1903-12-17 12:01
+from: orville
+src: diary | 17 December
+text: By the time he had gone over three or four hundred feet he had it under much better control, and was traveling on a fairly even course.
+original: The machine started off with its ups and downs as it had before, but by the time he had gone over three or four hundred feet he had it under much better control, and was traveling on a fairly even course.
+
+== 1903-12-17 12:01:30 key
+from: orville
+src: diary | 17 December
+text: The distance over the ground was 852 feet in 59 seconds.
+
+== 1903-12-17 12:02 ~
+from: narrator
+image: fourth-flight.jpg | The Wright Flyer resting on the sand far away, seen from the starting rail
+caption: The Flyer after landing, seen from the starting rail. Photo by the Wright brothers.
+text: The longest flight of the day.
+
+== 1903-12-17 12:20 ~ *
+from: orville
+src: diary | 17 December
+text: While standing about discussing the last flight, a sudden gust of wind struck the machine and started to turn it over. All rushed to stop it.
+original: We set the machine down a few feet west of the building, and while standing about discussing the last flight, a sudden gust of wind struck the machine and started to turn it over. All rushed to stop it.
+
+== 1903-12-17 12:21 ~
+from: orville
+src: diary | 17 December
+text: Mr. Daniels … was knocked down and turned over and over with it as it went. His escape was miraculous, as he was in with the engine and chains.
+original: Mr. Daniels, having had no experience in handling a machine of this kind, hung on to it from the inside, and as a result was knocked down and turned over and over with it as it went. His escape was miraculous, as he was in with the engine and chains.
+
+== 1903-12-17 12:22 ~
+from: narrator
+text: Daniels is bruised but unhurt. The machine is wrecked. It will never fly again.
+
+== 1903-12-17 14:00 ~
+from: orville
+src: diary | 17 December
+text: After dinner we went to Kitty Hawk to send off telegram to M.W.
+
+== 1903-12-17 14:01 ~
+from: narrator
+text: M.W. is Milton Wright: you. The message goes from the Kitty Hawk weather station, through Norfolk, to Dayton.
+
+== 1903-12-17 17:30 ~ key
+from: orville
+src: telegram | Text as received in Dayton
+text: Success four flights Thursday morning all against twenty-one mile per hour wind started from level with engine power alone average speed through air thirty-one miles longest 57 seconds inform press home Christmas. Orevelle Wright.
+
+== 1903-12-17 17:31 ~
+from: narrator
+text: Two mistakes crept in on the wire: the longest flight was 59 seconds, not 57, and Orville's name is misspelled. "Inform press": their brother Lorin takes the news to the Dayton papers.
+
+== 1903-12-18 08:00 ~
+from: narrator
+text: The private telegram has been leaked from the Norfolk telegraph office. Newspapers print an invented story of a three-mile flight, with quotes the brothers never said.
+
+== 1903-12-22 10:00 ~
+from: narrator
+text: Five days later, the Bishop writes to a journalist.
+
+== 1903-12-22 10:01 ~
+from: milton
+src: milton | Letter of 22 December 1903
+text: My sons Wilbur and Orville are expected under the parental roof—always their home—within a few days.
+original: My sons Wilbur and Orville are expected under the parental roof—always their home—within a few days. . . . The Norfolk dispatch was evidently a friendly, though incorrect report.
+
+== 1903-12-22 10:02 ~ *
+from: milton
+src: milton | Letter of 22 December 1903
+text: The Norfolk dispatch was evidently a friendly, though incorrect report. My sons say their four successful flights . . . were “from the level.”
+
+== 1903-12-22 10:03 ~
+from: milton
+src: milton | Letter of 22 December 1903
+text: All reported as to what Orville or Wilbur said is not so unlikely, but probably mythical.
+
+== 1903-12-22 10:04 ~ key
+from: milton
+src: milton | Letter of 22 December 1903, postscript
+text: P.S. Wilbur is 36, Orville 32, and they are as inseparable as twins.
+
+== 1903-12-22 10:05 ~
+from: milton
+src: milton | Letter of 22 December 1903, postscript
+text: Natural workmen, they have invented, constructed, and operated their gliders, and finally their “Wright Flyer,” jointly, all at their own personal expense. About equal credit is due each.
+
+== 1903-12-23 20:00 ~
+from: narrator
+text: The brothers arrive home in Dayton, two days before Christmas, as the telegram promised.
+
+== 1903-12-28 10:00 ~
+from: narrator
+text: Wilbur writes to Octave Chanute, the engineer and glider pioneer who has encouraged them since 1900.
+
+== 1903-12-28 10:01 ~
+from: wilbur
+src: chanute | Dayton, 28 December 1903
+text: Your telegram of congratulation and the Christmas remembrances have reached us, and, of course, we are deeply gratified at your kindness.
+
+== 1903-12-28 10:02 ~
+from: wilbur
+src: chanute | Dayton, 28 December 1903
+text: Nevertheless as we had set our minds on being home by Christmas, we determined to go ahead. Four flights were made, the first lasting about 12 seconds and the last 59 seconds.
+
+== 1903-12-28 10:03 ~ key
+from: wilbur
+src: chanute | Dayton, 28 December 1903
+text: Those who understand the real significance of the conditions under which we worked will be surprised rather at the length than the shortness of the flights made with an unfamiliar machine after less than one minute's practice.
+
+== 1903-12-28 10:04 ~
+from: wilbur
+src: chanute | Dayton, 28 December 1903
+text: Orville and I alternated in the flights according to our usual custom.
+
+== 1904-01-05 10:00 ~
+from: narrator
+text: Tired of the false stories, the brothers send their own account to the Associated Press.
+
+== 1904-01-05 10:01 ~
+from: brothers
+src: ap | Statement of 5 January 1904
+text: Since the contents of a private telegram, announcing to our folks at home the success of our trials, was dishonestly communicated to the newspapermen at the Norfolk office … we feel impelled to make some correction.
+original: It had not been our intention to make any detailed public statement concerning the private trials of our power “Flyer” on the 17th of December last; but since the contents of a private telegram, announcing to our folks at home the success of our trials, was dishonestly communicated to the newspapermen at the Norfolk office, and led to the imposition upon the public, by persons who never saw the “Flyer” or its flights, of a fictitious story incorrect in almost every detail; and since this story together with several pretended interviews or statements, which were fakes pure and simple, have been very widely disseminated, we feel impelled to make some correction.
+
+== 1904-01-05 10:02 ~ key
+from: brothers
+src: ap | Statement of 5 January 1904
+text: Into the teeth of a December gale the “Flyer” made its way forward with a speed of ten miles an hour over the ground and thirty to thirty-five miles an hour through the air.

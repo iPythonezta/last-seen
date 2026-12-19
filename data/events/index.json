@@ -1,5 +1,35 @@
 [
   {
+    "slug": "wright-1903",
+    "title": "The Wright Brothers",
+    "subtitle": "The first powered flights, 17 December 1903, from Orville's camp diary, the telegram home and the family's letters.",
+    "dateLabel": "14 Dec 1903 – 5 Jan 1904",
+    "tone": "triumphant",
+    "memberCount": 4,
+    "messageCount": 50,
+    "historySpanMinutes": 31502,
+    "iconSrc": "/media/wright1903/icon.jpg",
+    "preview": {
+      "from": "Orville",
+      "text": "A sudden dart when out about 100 feet from the end of the tracks ended the flight. Time about 12 seconds (not known exactly as watch was not promptly stopped)."
+    }
+  },
+  {
+    "slug": "titanic-1912",
+    "title": "Titanic",
+    "subtitle": "The last night of Titanic, heard over the wireless by the ships around her. From the Mount Temple's log and the 1912 inquiries.",
+    "dateLabel": "14–15 April 1912",
+    "tone": "tragic",
+    "memberCount": 11,
+    "messageCount": 53,
+    "historySpanMinutes": 1530,
+    "iconSrc": "/media/titanic1912/titanic-avatar.jpg",
+    "preview": {
+      "from": "Titanic",
+      "text": "Can not read you, old man, but here my position, 41.46 N., 50.14 W. Come at once. Have struck berg."
+    }
+  },
+  {
     "slug": "apollo13-1970",
     "title": "Apollo 13",
     "subtitle": "Three astronauts, one bang, and four days to get home. Told from Mission Control's side of the radio.",
