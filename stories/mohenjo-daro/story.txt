@@ -1,0 +1,411 @@
+# Finding Mohenjo-daro, 1829–1931. Format: docs/STORY_FORMAT.md
+# Most dates are known only to the month or the season, so most times are marked ~.
+# Reports are placed at the moment they describe; the src line says when and where they were printed.
+# Banerji's own 1920s report ("Mohenjodaro: A Forgotten Report") was first published in 1984, so it is mentioned only by the narrator.
+
+== 1829-04-10 09:00 ~
+from: narrator
+text: Spring 1829, in the Punjab, between the Ravi river and the Sutlej. A young Englishman calling himself Charles Masson is travelling with a caravan towards Lahore, the capital of Maharaja Ranjit Singh. He is really James Lewis, a soldier who ran away from the East India Company's army two years earlier.
+
+== 1829-04-10 09:01 ~
+from: narrator
+text: You're reading as Sir John Marshall, who will run the Archaeological Survey of India a lifetime later. Over the next hundred years you'll see what travellers, scholars and diggers wrote about two great mounds, Harappa in Punjab and Mohenjo-daro in Sindh, in the order they wrote it.
+
+== 1829-04-10 18:00 ~
+from: masson
+src: masson | vol. I, p. 452, "Arrival at Haripah"
+text: A long march preceded our arrival at Haripah, through jangal of the closest description.
+original: A long march preceded our arrival at Haripah, through jangal of the closest description. East of the village was an abundance of luxuriant grass, where, along with many others, I went to allow my nag to graze.
+
+== 1829-04-10 18:01 ~
+from: narrator
+text: Haripah is Masson's spelling of Harappa, a village in today's Sahiwal District of Punjab, Pakistan. Jangal is jungle: thick scrub.
+
+== 1829-04-10 18:05 ~ *
+from: masson
+src: masson | vol. I, p. 452
+text: When I joined the camp I found it in front of the village and ruinous brick castle. Behind us was a large circular mound, or eminence, and to the west was an irregular rocky height, crowned with remains of buildings, in fragments of walls, with niches, after the eastern manner.
+
+== 1829-04-10 18:10 ~
+from: masson
+src: masson | vol. I, p. 453
+text: The entire neighbourhood is embellished with numerous pipal trees, some of them in the last stage of lingering existence; bespeaking a great antiquity, when we remember their longevity.
+
+== 1829-04-10 18:15 ~
+from: masson
+src: masson | vol. I, p. 453
+text: Tradition affirms the existence here of a city, so considerable that it extended to Chicha Watni, thirteen cosses distant, and that it was destroyed by a particular visitation of Providence, brought down by the lust and crimes of the sovereign.
+original: Tradition affirms the existence here of a city, so considerable that it extended to Chicha Watni, thirteen tosses distant, and that it was destroyed by a particular visitation of Providence, brought down by the lust and crimes of the sovereign.
+fix: tosses -> cosses
+
+== 1829-04-10 18:16 ~
+from: narrator
+text: A coss (kos) is an old Indian measure of distance, about two miles, so thirteen cosses is roughly 25 miles. Chicha Watni is today's Chichawatni. "A particular visitation of Providence" means a punishment from God.
+
+== 1829-04-10 20:00 ~
+from: masson
+src: masson | vol. I, p. 453
+text: It was impossible to survey the scene before us, and to look upon the ground on which we stood, without perceiving that every condition of Arrian's Sangala was here fulfilled.
+original: It was impossible to survey the scene before us, and to look upon the ground on which we stood, without perceiving that every condition of Arrian's Sangala was here fulfilled, — the brick fortress, with a lake, or rather swamp, at the north-eastern angle
+
+== 1829-04-10 20:01 ~
+from: narrator
+text: Masson guesses wrong. He thinks this is Sangala, a town Alexander the Great attacked in 326 BC, described by the Greek historian Arrian. The mounds are in fact more than 2,000 years older than Alexander.
+
+== 1829-04-10 21:00 ~
+from: masson
+src: masson | vol. I, p. 454
+text: Our precautions were vain against the swarms of our tiny antagonists, the gnats, and at sunset they so annoyed us, and particularly the horses, which became absolutely frantic, that we had no alternative but to decamp, and march throughout the night.
+
+== 1829-04-10 21:01 ~
+from: narrator
+text: So the first European to describe Harappa is chased off by mosquitoes after one evening. His book came out in 1842. He also made a sketch of the old fort, but later wrote that he had lost it.
+
+== 1831-06-20 12:00 ~
+from: narrator
+text: June 1831. Alexander Burnes, a Scottish officer, is travelling up the rivers towards Lahore. He is bringing Maharaja Ranjit Singh a gift from the King of England: five huge cart horses and a carriage.
+
+== 1831-06-20 15:00 ~
+from: burnes
+src: burnes | vol. III, p. 137, "Ruins of Harapa"
+text: About fifty miles eastward of Toolumba, I passed inland for four miles to examine the ruins of an ancient city, called Harapa. The remains are extensive, and the place, which has been built of brick, is about three miles in circumference.
+
+== 1831-06-20 15:05 ~
+from: burnes
+src: burnes | vol. III, p. 137
+text: There is a ruined citadel on the river side of the town but otherwise Harapa is a perfect chaos, and has not an entire building the bricks have been removed to build a small place of the old name hard by.
+
+== 1831-06-20 15:06 ~
+from: narrator
+text: A citadel is a fortified high point inside a city. Toolumba is the town of Tulamba, near Multan. Already the bricks are being carried off: the village of Harappa is built from them.
+
+== 1831-06-20 15:10 ~
+from: burnes
+src: burnes | vol. III, p. 137
+text: I found some coins in these ruins, both Persian and Hindoo, but I cannot fix its era from any of them.
+
+== 1853-02-01 12:00 ~
+from: narrator
+text: 1853. The British have taken the Punjab from the Sikhs (in 1849). Alexander Cunningham, an army engineer obsessed with ancient sites, visits Harappa for the first time. He comes back in 1856.
+
+== 1856-06-01 12:00 ~
+from: narrator
+text: In the 1850s British engineers build the railway between Lahore and Multan. Ballast, the broken stone that holds railway sleepers in place, is hard to find on the Punjab plains. Contractors find a cheap supply of baked bricks: the mounds at Harappa.
+
+== 1873-01-15 12:00 ~
+from: narrator
+text: Winter 1872–73. Cunningham is now head of the Archaeological Survey of India (ASI), which he founded. He returns to Harappa to dig, and is shocked by what has happened to it.
+
+== 1873-01-15 12:05 ~ *
+from: cunningham
+src: cunningham | Report for 1872–73, published 1875
+text: Perhaps the best idea of the extent of the ruined brick mounds of Harapa may be formed from the fact that they have more than sufficed to furnish brick ballast for about 100 miles of the Lahore and Multan Railway.
+
+== 1873-01-15 12:10 ~
+from: cunningham
+src: cunningham | Report for 1872–73, published 1875
+text: I made several excavations at Harapa, but the whole surface had been so completely cleared out by the Railway contractors that I found very little worth preserving.
+
+== 1873-01-15 12:15 ~
+from: narrator
+image: cunningham-sketch.jpg | Cunningham's sketch plan of the mounds at Harappa
+caption: Cunningham's plan of Harappa. His letters for the mounds (A–B, C, D and E) are still used today.
+text: He draws the first plan of the site.
+
+== 1873-01-15 12:20 ~ key
+from: cunningham
+src: cunningham | Report for 1872–73, published 1875
+text: The most curious object discovered at Harapa is a seal, belonging to Major Clark. On it is engraved very deeply a bull, without hump, looking to the right, with two stars under the neck. Above the bull there is an inscription in six characters, which are quite unknown to me.
+original: The most curious object discovered at Harapa is a seal, belonging to Major Clark, which was found along with two small objects like chess pawns, made of a dark brown jasper. All these are shewn in the accompanying plate. The seal is a smooth black stone without polish. On it is engraved very deeply a bull, without hump, looking to the right, with two stars under the neck. Above the bull there is an inscription in six characters, which are quite unknown to me.
+
+== 1873-01-15 12:21 ~
+from: cunningham
+src: cunningham | Report for 1872–73, published 1875
+text: They are certainly not Indian letters; and as the bull which accompanies them is without a hump, I conclude that the seal is foreign to India.
+
+== 1873-01-15 12:22 ~
+from: narrator
+text: The first Indus seal ever published. Cunningham is wrong: the seal is very Indian, just far older than anything he knows. Indian cattle have a hump on their shoulders, which is why the humpless bull confuses him.
+
+== 1912-06-01 12:00 ~
+from: narrator
+text: Nearly 40 years pass. A few more of these strange seals turn up at Harappa and end up in the British Museum in London.
+
+== 1912-06-01 12:05 ~
+from: fleet
+src: fleet | 'Seals from Harappa', JRAS 1912
+text: The place is now of no importance : but extensive ruins and mounds, one of which rises to the height of sixty feet, indicate that the case was otherwise in ancient times.
+original: The place is now of no importance : but extensive ruins and mounds, one of which rises to the height of sixty feet, indicate that the case was otherwise in ancient times and it has yielded thousands of coins of the 'Indo-Scythians' and their successors.
+
+== 1912-06-01 12:06 ~
+from: narrator
+text: Fleet publishes three of the seals side by side in the Journal of the Royal Asiatic Society (JRAS). You, Marshall, have already seen them in the British Museum, and have started the paperwork to dig at Harappa.
+
+== 1917-02-22 12:00 ~
+from: narrator
+text: 20–22 February 1917. Daya Ram Sahni, an archaeologist of the Survey born in Bhera in the Punjab, spends three days at Harappa.
+
+== 1917-02-22 12:05 ~
+from: sahni
+src: sahni | Northern Circle progress report, year ending 31 March 1917, p. 7
+text: The ancient remains of Harappa in the Montgomery District are one of the most ancient and extensive city sites in the Punjab, but unfortunately they continue to be used as a quarry for building materials up till now.
+
+== 1917-02-22 12:10 ~ *
+from: sahni
+src: sahni | Northern Circle progress report, year ending 31 March 1917, p. 7
+text: The principal interest of these remains centres in the fact that they have yielded about half a dozen miniature tablets bearing inscriptions in an unknown script which has not yet been deciphered.
+
+== 1917-02-22 12:11 ~
+from: narrator
+text: Montgomery District is today's Sahiwal District. "Deciphered" means read and understood. More than a hundred years later, nobody has managed it.
+
+== 1920-12-15 12:00 ~
+from: narrator
+text: Late 1920. After years of paperwork, Sahni is about to start the first real excavation at Harappa, in January 1921.
+
+== 1920-12-15 12:05 ~
+from: sahni
+src: sahni | ASI report written before the 1920–21 season
+text: A site like the one at Harappa would have yielded countless dwelling houses, religious buildings, and other valuable material relating to the culture and arts of the ancient Panjab.
+original: A site like the one at Harappa would have yielded countless dwelling houses, religious buildings, and other valuable material relating 'to the culture and arts of the ancient Panjab.
+
+== 1920-12-15 12:06 ~
+from: sahni
+src: sahni | ASI report written before the 1920–21 season
+text: But alas ! the ruins have been subjected to continued exploitation for bricks by thoughtless Railway contractors and villagers.
+
+== 1921-01-10 09:00 ~
+from: narrator
+image: harappa.jpg | Excavated brick walls on a mound at Harappa
+caption: Harappa today: the brick foundations on Mound F, first dug in Sahni's trenches.
+text: January 1921. Sahni's diggers open trenches at Harappa. Money is short and the work lasts only a few weeks, but they find more seals, painted pottery and good baked-brick walls, layer upon layer.
+
+== 1922-12-01 09:00 ~
+from: narrator
+image: banerji.jpg | R. D. Banerji
+caption: Rakhal Das Banerji.
+text: Winter 1922–23, 400 miles south-west, in the Larkana District of Sindh. Rakhal Das Banerji, the Survey's superintendent for western India, is digging a great mound the local people call Mohenjo-daro: "the mound of the dead".
+
+== 1922-12-01 09:01 ~
+from: narrator
+image: stupa.jpg | A ruined brick stupa on top of a mound
+caption: The Buddhist stupa on the highest mound at Mohenjo-daro.
+text: Banerji first surveyed the site in 1919. He came for the Buddhist stupa on top, a solid dome-shaped shrine from around the 2nd century AD. Digging below and around it, he finds older brick buildings, and then seals with the same unknown writing as Harappa's.
+
+== 1922-12-01 09:02 ~
+from: narrator
+text: In 1923 Banerji writes to you that the site must be far older than the stupa: the first person to say so. His full report reaches you too. You hold it for years, the two of you disagree, and in 1930 it is sent back to him. Banerji dies that year, aged 45. His report was not published until 1984.
+
+== 1923-03-01 12:00 ~
+from: narrator
+text: Banerji falls ill, and in 1924 he moves to the Survey's eastern circle in Bengal. In the winter of 1923–24 Madho Sarup Vats takes over at Mohenjo-daro, and Sahni goes back to Harappa.
+
+== 1924-03-01 12:00 ~
+from: vats
+src: asi2324 | Annual Report 1923–24, p. 52 (Western Circle)
+text: The site of Mohenjo-daro is proving very rich in finds and the present year's excavations have been particularly prolific in certain classes of minor antiquities.
+
+== 1924-03-01 12:05 ~
+from: vats
+src: asi2324 | Annual Report 1923–24, p. 51 (Western Circle)
+text: In a second trench sunk at right angles to the first one and running north and south a well with a system of connected masonry drains and water channels was exhumed.
+
+== 1924-03-01 12:06 ~
+from: narrator
+image: excavations-1924.jpg | Excavated brick walls at Mohenjo-daro, 1924
+caption: Brick buildings uncovered at Mohenjo-daro, 1924.
+text: Wells and drains: this city had planned plumbing, 4,500 years ago.
+
+== 1924-03-15 12:00 ~
+from: sahni
+src: asi2324 | Annual Report 1923–24, p. 52 (Northern Circle)
+text: The exploration of the ancient mounds at Harappa was resumed again in the season under review and good headway was made with it. It is evident, however, that a great deal of further excavation will be necessary before we can hope to gain anything like a clear understanding of the unfamiliar monuments with which we are dealing.
+
+== 1924-07-01 12:00 ~ *
+from: marshall
+src: asi2324 | Annual Report 1923–24, p. 48
+text: It was not until the summer of 1924 that an opportunity was given me of seeing the collection of antiquities recovered by him, which I then ordered to be brought to headquarters and compared with the finds from Harappa.
+original: But owing to his continued illness no official account of his operations could be published in the Report for that year; and indeed, it was not until the summer of 1924 that an opportunity was given me of seeing the collection of antiquities recovered by him, which I then ordered to be brought to headquarters and compared with the finds from Harappa.
+
+== 1924-07-01 12:05 ~ key
+from: marshall
+src: asi2324 | Annual Report 1923–24, p. 48
+text: That the finds from the two sites belonged to the same stage of culture and approximately to the same age, and that they were totally distinct from anything previously known to us in India was at once evident.
+
+== 1924-07-01 12:06 ~
+from: narrator
+image: seal.jpg | A square stone seal carved with a unicorn and a line of signs
+caption: An Indus seal: a "unicorn" above a line of the unknown script.
+text: Two cities 400 miles apart, with the same seals, the same script, the same bricks. This is not a local town. It is a whole civilisation nobody knew existed.
+
+== 1924-07-01 12:10 ~
+from: marshall
+src: asi2324 | Annual Report 1923–24, p. 48
+text: So impressed indeed was I by their novel character that I lost no time in publishing an account of them in the Illustrated London News, my hope being that through the medium of that widely read journal I might succeed in getting some light thrown on their age and character by archaeologists in other countries.
+
+== 1924-09-20 08:00
+from: narrator
+text: Saturday 20 September 1924. The Illustrated London News (ILN) comes out with your article and four pages of photographs.
+
+== 1924-09-20 08:01 key
+from: marshall
+src: iln1 | The Illustrated London News, 20 September 1924, p. 528
+text: Not often has it been given to archaeologists, as it was given to Schliemann at Tiryns and Mycenae, or to Stein in the deserts of Turkestan, to light upon the remains of a long-forgotten civilisation. It looks, however, at this moment, as if we were on the threshold of such a discovery in the plains of the Indus.
+original: NOT often has it been given to archeologists, as it was given to Schliemann at Tiryns and Mycenae, or to Stein in the deserts of Turkestan, to light upon the remains of a long-forgotten civilisation. It looks, however, at this moment, as if we were on the threshold of such a discovery in the plains of the Indus.
+fix: archeologists -> archaeologists
+
+== 1924-09-20 08:02
+from: narrator
+text: Heinrich Schliemann dug up Troy and Mycenae in Greece in the 1870s. Aurel Stein found lost Buddhist cities in the deserts of Central Asia.
+
+== 1924-09-20 08:03
+from: marshall
+src: iln1 | The Illustrated London News, 20 September 1924
+text: Up to the present our knowledge of Indian antiquities has carried us back hardly further than the third century before Christ.
+
+== 1924-09-20 08:04
+from: marshall
+src: iln1 | The Illustrated London News, 20 September 1924
+text: The two sites where these somewhat startling remains have been discovered are some 400 miles apart—the one being at Harappa in the Montgomery District of the Panjab; the other at Mohenjo-Daro, in the Larkana District of Sind.
+
+== 1924-09-20 08:05
+from: marshall
+src: iln1 | The Illustrated London News, 20 September 1924
+text: Of all these antiquities the most valuable are the stone seals, not only because they are inscribed with legends in an unknown pictographic script, but because the figures engraved on them, and the style of the engraving, are different from anything of the kind hitherto met with in Indian art.
+
+== 1924-09-20 08:06
+from: narrator
+text: Pictographic means writing made of little pictures, like early Egyptian hieroglyphs. Legends here means the short inscriptions on the seals.
+
+== 1924-09-20 08:07 *
+from: marshall
+src: iln1 | The Illustrated London News, 20 September 1924
+text: What seems prima facie more probably is that this forgotten civilisation, of which the excavations of Harappa and Mohenjo-Daro have now given us a first glimpse, was developed in the Indus valley itself, and just as distinctive of that region as the civilisation of the Pharoahs was distinctive of the Nile.
+
+== 1924-09-20 08:08
+from: narrator
+text: Prima facie means "at first sight". But how old is it? You can only say it ended before the 3rd century BC. You're hoping someone abroad will recognise the seals.
+
+== 1924-09-27 08:00
+from: narrator
+text: Saturday 27 September 1924, one week later. The next issue of the ILN prints a letter.
+
+== 1924-09-27 08:01
+from: iln
+src: iln2 | The Illustrated London News, 27 September 1924
+text: Professor A. H. Sayce, D.Litt. LL.D., D.D., the famous Assyriologist, writes to us as follows.
+original: Professor A. H. Sayce, D.Litt. LL.D., D.D., the famous Assyriologist, writes to us as follows :-—
+
+== 1924-09-27 08:02 key
+from: sayce
+src: iln2 | The Illustrated London News, 27 September 1924
+text: The remarkable discoveries in the Panjab and Sind, of which Sir John Marshall has given an account in "The Illustrated London News," September 20, are even more remarkable and startling than he supposes.
+
+== 1924-09-27 08:03 *
+from: sayce
+src: iln2 | The Illustrated London News, 27 September 1924
+text: The inscribed "seals" or plaques found at Harappa and Mohenjo-Daro are practically identical with the Proto-Elamite "tablettes de comptabilité" discovered by De Morgan at Susa. The identity is such that the "seals" and tablets might have come from the same hand.
+original: The inscribed "seals "' or plaques found at Harappa and Mohenjo-Daro are practically identical with the Proto-Elamite ‘‘ tablettes de comptabilité" discovered by De Morgan at Susa. The form and size of the plaques are the same, the “unicorns" are the same, and the pictographs and numerals are also the same. The identity is such that the “seals"’ and tablets might have come from the same hand.
+
+== 1924-09-27 08:04
+from: narrator
+image: susa-seal.jpg | A seal impression found at Susa, with Indus signs marked above it
+caption: A seal found at Susa in Iran that carries Indus signs.
+text: Susa is an ancient city in south-west Iran. An Assyriologist studies ancient Mesopotamia (today's Iraq). Proto-Elamite is the earliest writing of the Iranian kingdom of Elam. "Tablettes de comptabilité" is French for "accounting tablets".
+
+== 1924-09-27 08:05 key
+from: sayce
+src: iln2 | The Illustrated London News, 27 September 1924
+text: They belong to the third millennium B.C. It is evident, therefore, that as far back as the third millennium B.C. there was intercourse between Susa and the North-West of India. The discovery opens up a new historical vista, and is likely to revolutionise our ideas of the age and origin of Indian civilisation.
+original: They belong to the third millennium B.C., and extend from the age of the Babylonian King Manistusu (B.C. 2600) to that of the Third Dynasty of Ur (B.C. 2300). A native king a little later has added a text in the same pictographs to a cuneiform inscription. It is evident, therefore, that as far back as the third millennium B.C. there was intercourse between Susa and the North-West of India. The discovery opens up a new historical vista, and is likely to revolutionise our ideas of the age and origin of Indian civilisation.
+
+== 1924-09-27 08:06
+from: narrator
+text: The third millennium BC means 3000 to 2000 BC. In a single week, the story of Indian civilisation has been pushed back by more than 2,000 years, to the time of the pyramids. "Intercourse" here means trade and contact.
+
+== 1924-10-04 08:00
+from: narrator
+text: Saturday 4 October. Two British Museum experts, C. J. Gadd and Sidney Smith, write a longer article in the ILN comparing the Indus signs with early Mesopotamian writing. Then a letter arrives from Ernest Mackay, digging at Kish in Iraq: an Indus-style seal has been found there too, under a temple from around 2100 BC.
+
+== 1924-10-05 12:00 ~
+from: marshall
+src: asi2324 | Annual Report 1923–24, p. 48
+text: This hope, I am glad to say, was at once fulfilled.
+
+== 1924-10-05 12:05 ~
+from: marshall
+src: asi2324 | Annual Report 1923–24, p. 48
+text: There can now no longer be any doubt that the Punjab and Sind antiquities are closely connected and roughly contemporary with the Sumerian antiquities of Mesopotamia dating from the 3rd or 4th millennium before Christ.
+original: Some of the analogies suggested by these two writers are fanciful, but most of them are undoubtedly correct and there can now no longer be any doubt that the Punjab and Sind antiquities are closely connected and roughly contemporary with the Sumerian antiquities of Mesopotamia dating from the 3rd or 4th millennium before Christ.
+
+== 1924-10-05 12:06 ~
+from: narrator
+text: The Sumerians built the first cities of Mesopotamia, in today's Iraq. "Contemporary" means living at the same time.
+
+== 1925-01-15 12:00 ~
+from: marshall
+src: asi2324 | Annual Report 1923–24, p. 48
+text: Now that these important facts of their age and affinities have been established, much interest is naturally concentrated on the discoveries at Harappa and Mohenjo-daro, and there has been not a little wild writing in the Press on the subject.
+
+== 1925-01-15 12:05 ~
+from: marshall
+src: asi2324 | Annual Report 1923–24, p. 50
+text: Let it be added that the funds available this year have been so meagre that the excavators have been able to do little more than dig a few more trial trenches on the surface of the vast mounds at Harappa and Mohenjo-daro.
+
+== 1925-01-15 12:06 ~
+from: marshall
+src: asi2324 | Annual Report 1923–24, p. 51
+text: From a digger's point of view, Mohenjo-daro is an almost ideal site, and when adequate funds are forthcoming for its excavation there is no doubt that it will prove a rival to that or any other site of the prehistoric age.
+original: Knossos. From a digger's point of view, Mohenjo-daro is an almost ideal site, and when adequate funds are forthcoming for its excavation there is no doubt that it will prove a rival to that or any other site of the prehistoric age.
+
+== 1925-12-01 09:00 ~
+from: narrator
+text: The money comes. In the winter of 1925–26 you go to Mohenjo-daro yourself, with hundreds of workmen. On the mound beside the stupa, your team uncovers a large building with a sunken pool in its middle.
+
+== 1926-02-15 12:00 ~ key
+from: marshall
+src: asi2526 | Annual Report 1925–26, p. 77, area Sd
+text: The tank itself measures 39 feet by 23 feet and is sunk about 8 feet below the surrounding floor level. At either end is a descending flight of steps.
+original: The tank itself measures 39 feet by 23 feet and is sunk about 8 feet below the surrounding floor level. At either end is a descending flight of steps with 9 treads and at the foot of the steps stretching from side to side of the tank is a landing.
+
+== 1926-02-15 12:05 ~
+from: marshall
+src: asi2526 | Annual Report 1925–26, pp. 77–78
+text: In order to render them watertight the face of the inner wall was laid in finely rubbed brick laid in gypsum mortar and the back was coated with an inch thick layer of bitumen.
+original: but in order to render them watertight the face of the inner wall was laid like the floor of the bath in finely rubbed brick laid in gypsum mortar and the back was coated with an inch thick layer of bitumen supported at the back by an extra course of kiln burnt brick.
+
+== 1926-02-15 12:06 ~
+from: marshall
+src: asi2526 | Annual Report 1925–26, p. 78
+text: The whole construction of this edifice evidences a surprising degree of skill and knowledge on the part of the architects.
+original: The manner in which this bitumen has been turned to account here as a damp proof course and indeed the whole construction of this edifice evidences a surprising degree of skill and knowledge on the part of the architects
+
+== 1926-02-15 12:07 ~
+from: narrator
+image: great-bath.jpg | A large rectangular brick pool with steps at each end
+caption: The Great Bath of Mohenjo-daro today.
+text: Bitumen is natural tar. Lined with it, the pool held water 4,500 years ago, and it still holds its shape. It became known as the Great Bath. You guess it was used for religious bathing, as temple tanks in India are today.
+
+== 1926-03-01 12:00 ~
+from: narrator
+image: dancing-girl.jpg | A small bronze statue of a slim standing girl, one hand on her hip
+caption: The "Dancing Girl", a bronze about 10 cm tall, found at Mohenjo-daro in 1926.
+text: The finds keep coming: houses with bathrooms, streets laid out in a grid, covered drains. In 1926 Ernest Mackay, now working with you, finds a small bronze figure of a girl, one hand on her hip. She becomes known as the Dancing Girl.
+
+== 1926-03-01 12:01 ~
+from: narrator
+image: priest-king.jpg | A stone bust of a bearded man wearing a robe patterned with trefoils
+caption: The "Priest-King", about 17.5 cm tall. Nobody knows who he was.
+text: In the same digs, in 1925 or 1926, comes a carved stone bust of a bearded man in a patterned robe. It is nicknamed the "Priest-King", though nobody knows whether he was either.
+
+== 1927-03-01 12:00 ~
+from: narrator
+text: After Partition in 1947 the finds were divided between the two new countries. The Priest-King is in the National Museum of Pakistan in Karachi; the Dancing Girl is in the National Museum in New Delhi.
+
+== 1931-01-01 12:00 ~
+from: narrator
+text: 1931. Your three-volume book, Mohenjo-daro and the Indus Civilization, is published. The forgotten civilisation of the Indus now has a name, and a place next to Egypt and Mesopotamia as one of the first civilisations on Earth.
+
+== 1931-01-01 12:01 ~
+from: narrator
+text: Nobody yet knows what the Indus people called themselves, what language they spoke, or why their cities emptied around 1900 BC. A hundred years on, their writing still cannot be read.

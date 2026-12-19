@@ -1,0 +1,295 @@
+{
+ "order": 3,
+ "slug": "mohenjo-daro",
+ "mediaDir": "mohenjo",
+ "title": "Finding Mohenjo-daro",
+ "subtitle": "How a forgotten civilisation was found under the plains of Punjab and Sindh: from a deserter's notes in 1829 to the 1924 announcement that stunned the world, in the explorers' and archaeologists' own words.",
+ "dateLabel": "1829 – 1931",
+ "tone": "triumphant",
+ "icon": "priest-king.jpg | The 'Priest-King' statue from Mohenjo-daro",
+ "clocks": [
+  {
+   "id": "local",
+   "label": "Local time"
+  }
+ ],
+ "pov": [
+  "marshall"
+ ],
+ "povLabel": "You're reading as Sir John Marshall, head of the Archaeological Survey of India from 1902 to 1928. Reports reach your desk from the field; your own words appear on the right.",
+ "viewer": {
+  "name": "Sir John Marshall",
+  "detail": "Director-General of Archaeology in India, Simla"
+ },
+ "members": [
+  {
+   "id": "masson",
+   "name": "Charles Masson",
+   "role": "Traveller and runaway soldier, 1820s",
+   "initials": "CM",
+   "about": "Born James Lewis in London, he deserted from the East India Company's Bengal Artillery in 1827 and wandered through Punjab, Balochistan and Afghanistan under a false name, posing as an American. He became a famous coin collector, and was the first European to describe the mounds at Harappa.",
+   "facts": [
+    [
+     "Lived",
+     "1800 – 1853"
+    ],
+    [
+     "Book",
+     "Narrative of Various Journeys in Balochistan, Afghanistan and the Panjab (1842)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Charles Masson, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Charles_Masson"
+   }
+  },
+  {
+   "id": "burnes",
+   "name": "Alexander Burnes",
+   "role": "Explorer, on his way to Lahore, 1831",
+   "initials": "AB",
+   "about": "A Scottish officer of the East India Company who travelled up the Indus in 1831 carrying gifts to Maharaja Ranjit Singh in Lahore, and later through Afghanistan to Bukhara. He was killed in Kabul in 1841.",
+   "facts": [
+    [
+     "Lived",
+     "1805 – 1841"
+    ],
+    [
+     "Book",
+     "Travels into Bokhara (1834)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Alexander Burnes, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Burnes"
+   }
+  },
+  {
+   "id": "cunningham",
+   "name": "Alexander Cunningham",
+   "role": "Founder of the Archaeological Survey of India",
+   "initials": "AC",
+   "avatar": "cunningham-avatar.jpg | Sir Alexander Cunningham",
+   "about": "A British army engineer who spent his life mapping India's ancient sites and founded the Archaeological Survey of India (ASI) in 1861. He visited Harappa three times and published the first Indus seal in 1875, without knowing how old it was.",
+   "facts": [
+    [
+     "Lived",
+     "1814 – 1893"
+    ],
+    [
+     "Visits to Harappa",
+     "1853, 1856, 1872–73"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Alexander Cunningham, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Cunningham"
+   }
+  },
+  {
+   "id": "fleet",
+   "name": "John Faithfull Fleet",
+   "role": "Scholar of ancient Indian inscriptions, London",
+   "initials": "JF",
+   "about": "A retired Indian Civil Service officer and expert in ancient inscriptions. In 1912 he published three Harappa seals from the British Museum side by side in the Journal of the Royal Asiatic Society.",
+   "facts": [
+    [
+     "Lived",
+     "1847 – 1917"
+    ]
+   ],
+   "aboutSource": {
+    "title": "John Faithfull Fleet, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/John_Faithfull_Fleet"
+   }
+  },
+  {
+   "id": "sahni",
+   "name": "Daya Ram Sahni",
+   "role": "Archaeologist · excavator of Harappa",
+   "initials": "DS",
+   "avatar": "sahni-avatar.jpg | Daya Ram Sahni",
+   "about": "Rai Bahadur Daya Ram Sahni was born in Bhera, in today's Sargodha District of Punjab. As an archaeologist with the ASI he began the first proper excavations at Harappa in January 1921. In 1931 he became the first Indian Director-General of the Survey.",
+   "facts": [
+    [
+     "Lived",
+     "1879 – 1939"
+    ],
+    [
+     "Born",
+     "Bhera, Punjab"
+    ],
+    [
+     "Dug at Harappa",
+     "1920–21, 1923–24"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Daya Ram Sahni, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Daya_Ram_Sahni"
+   }
+  },
+  {
+   "id": "vats",
+   "name": "Madho Sarup Vats",
+   "role": "Archaeologist · Mohenjo-daro, 1923–24",
+   "initials": "MV",
+   "about": "An ASI archaeologist who took over the digging at Mohenjo-daro in 1923–24 and later led many seasons at Harappa. His two-volume Excavations at Harappa (1940) is still a standard work.",
+   "facts": [
+    [
+     "Lived",
+     "1896 – 1955"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Madho Sarup Vats, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Madho_Sarup_Vats"
+   }
+  },
+  {
+   "id": "marshall",
+   "name": "Sir John Marshall",
+   "short": "Marshall",
+   "role": "Director-General of Archaeology in India",
+   "initials": "JM",
+   "about": "John Hubert Marshall ran the Archaeological Survey of India from 1902 to 1928. He excavated Taxila for over twenty years, announced the Indus civilisation to the world in 1924 and led the big excavations at Mohenjo-daro in 1925–27.",
+   "facts": [
+    [
+     "Lived",
+     "1876 – 1958"
+    ],
+    [
+     "Announced",
+     "20 September 1924, The Illustrated London News"
+    ]
+   ],
+   "aboutSource": {
+    "title": "John Marshall (archaeologist), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/John_Marshall_(archaeologist)"
+   }
+  },
+  {
+   "id": "iln",
+   "name": "The Illustrated London News",
+   "short": "ILN",
+   "role": "Weekly picture newspaper, London",
+   "initials": "ILN",
+   "about": "A weekly British newspaper famous for its photographs and drawings, read around the world. Marshall chose it to announce the Indus discoveries so that experts in other countries would see the pictures.",
+   "aboutSource": {
+    "title": "The Illustrated London News, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Illustrated_London_News"
+   }
+  },
+  {
+   "id": "sayce",
+   "name": "Prof. A. H. Sayce",
+   "short": "Sayce",
+   "role": "Assyriologist, Oxford",
+   "initials": "AS",
+   "avatar": "sayce-avatar.jpg | Archibald Henry Sayce",
+   "about": "Archibald Henry Sayce, Professor of Assyriology at Oxford, an expert on the ancient languages and peoples of Mesopotamia and Iran. A week after Marshall's announcement he wrote in to say he had seen the same seals before: at Susa, in Iran.",
+   "facts": [
+    [
+     "Lived",
+     "1845 – 1933"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Archibald Sayce, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Archibald_Sayce"
+   }
+  }
+ ],
+ "whatHappenedNext": "Marshall's team dug at Mohenjo-daro until 1927 and found the Great Bath, streets laid out in a grid, covered drains, the 'Priest-King' and the bronze 'Dancing Girl'. His three-volume Mohenjo-daro and the Indus Civilization came out in 1931. Excavation went on at Harappa under Madho Sarup Vats, and in 1947 both cities became part of Pakistan. Mohenjo-daro was made a UNESCO World Heritage Site in 1980. Over 1,000 Indus sites are now known, from Balochistan to Gujarat, and the people who lived there are thought to have numbered up to five million. Their script has still not been deciphered.",
+ "sources": [
+  {
+   "title": "Charles Masson, Narrative of Various Journeys in Balochistan, Afghanistan and the Panjab (1842), vol. I, pp. 452–454",
+   "ref": "Arrival at Haripah",
+   "url": "https://www.harappa.com/content/charles-masson-1826"
+  },
+  {
+   "title": "Alexander Burnes, Travels into Bokhara (1834), vol. III, p. 137",
+   "ref": "Ruins of Harapa",
+   "url": "https://www.harappa.com/content/sir-alexander-burnes-1831"
+  },
+  {
+   "title": "Alexander Cunningham, Archaeological Survey of India Report for 1872–73 (1875)",
+   "ref": "Harapa",
+   "url": "https://www.harappa.com/content/sir-alexander-cunningham-1853-1873"
+  },
+  {
+   "title": "J. F. Fleet, 'Seals from Harappa', Journal of the Royal Asiatic Society (1912)",
+   "ref": "",
+   "url": "https://www.harappa.com/content/john-f-fleet-1912"
+  },
+  {
+   "title": "D. R. Sahni, ASI Northern Circle progress reports, 1917 and 1920",
+   "ref": "Exploration: Punjab",
+   "url": "https://www.harappa.com/content/daya-ram-sahni-1917"
+  },
+  {
+   "title": "Annual Report of the Archaeological Survey of India 1923–24 (1926)",
+   "ref": "Exploration: Harappa and Mohenjo-daro",
+   "url": "https://archive.org/details/dli.ministry.09383"
+  },
+  {
+   "title": "Annual Report of the Archaeological Survey of India 1925–26 (1928)",
+   "ref": "Mohenjo-daro, area Sd",
+   "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+  },
+  {
+   "title": "John Marshall, 'First Light on a Long-forgotten Civilisation', The Illustrated London News, 20 September 1924",
+   "ref": "Transcribed by Harappa.com",
+   "url": "https://www.harappa.com/content/first-light-long-forgotten-civilization"
+  },
+  {
+   "title": "A. H. Sayce, letter to The Illustrated London News, 27 September 1924",
+   "ref": "Transcribed by Harappa.com",
+   "url": "https://www.harappa.com/slide/prof-ah-sayce-remarkable-discoveries-india"
+  },
+  {
+   "title": "Photographs: Wikimedia Commons",
+   "ref": "Credited on each photo",
+   "url": "https://commons.wikimedia.org/wiki/Category:Mohenjo-daro"
+  }
+ ],
+ "refs": {
+  "masson": {
+   "title": "Charles Masson, Narrative of Various Journeys (1842), vol. I, via Harappa.com",
+   "url": "https://www.harappa.com/content/charles-masson-1826"
+  },
+  "burnes": {
+   "title": "Alexander Burnes, Travels into Bokhara (1834), vol. III, via Harappa.com",
+   "url": "https://www.harappa.com/content/sir-alexander-burnes-1831"
+  },
+  "cunningham": {
+   "title": "Alexander Cunningham, ASI Report for 1872–73 (1875), via Harappa.com",
+   "url": "https://www.harappa.com/content/sir-alexander-cunningham-1853-1873"
+  },
+  "fleet": {
+   "title": "J. F. Fleet, 'Seals from Harappa', JRAS 1912, via Harappa.com",
+   "url": "https://www.harappa.com/content/john-f-fleet-1912"
+  },
+  "sahni": {
+   "title": "D. R. Sahni, ASI Northern Circle progress reports 1917 and 1920, via Harappa.com",
+   "url": "https://www.harappa.com/content/daya-ram-sahni-1917"
+  },
+  "asi2324": {
+   "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+   "url": "https://archive.org/details/dli.ministry.09383"
+  },
+  "asi2526": {
+   "title": "Annual Report of the Archaeological Survey of India 1925–26 (published 1928)",
+   "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+  },
+  "iln1": {
+   "title": "John Marshall, 'First Light on a Long-forgotten Civilisation', The Illustrated London News, 20 September 1924",
+   "url": "https://www.harappa.com/content/first-light-long-forgotten-civilization"
+  },
+  "iln2": {
+   "title": "A. H. Sayce, letter, The Illustrated London News, 27 September 1924",
+   "url": "https://www.harappa.com/slide/prof-ah-sayce-remarkable-discoveries-india"
+  }
+ },
+ "suggestedQuestions": []
+}

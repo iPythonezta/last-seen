@@ -43,5 +43,20 @@
       "from": "Fred",
       "text": "There she goes, gang. The Moon."
     }
+  },
+  {
+    "slug": "mohenjo-daro",
+    "title": "Finding Mohenjo-daro",
+    "subtitle": "How a forgotten civilisation was found under the plains of Punjab and Sindh: from a deserter's notes in 1829 to the 1924 announcement that stunned the world, in the explorers' and archaeologists' own words.",
+    "dateLabel": "1829 – 1931",
+    "tone": "triumphant",
+    "memberCount": 9,
+    "messageCount": 82,
+    "historySpanMinutes": 53503381,
+    "iconSrc": "/media/mohenjo/priest-king.jpg",
+    "preview": {
+      "from": "Marshall",
+      "text": "That the finds from the two sites belonged to the same stage of culture and approximately to the same age, and that they were totally distinct from anything previously known to us in India was at once evident."
+    }
   }
 ]

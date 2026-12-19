@@ -1,0 +1,1271 @@
+{
+ "order": 3,
+ "slug": "mohenjo-daro",
+ "title": "Finding Mohenjo-daro",
+ "subtitle": "How a forgotten civilisation was found under the plains of Punjab and Sindh: from a deserter's notes in 1829 to the 1924 announcement that stunned the world, in the explorers' and archaeologists' own words.",
+ "dateLabel": "1829 – 1931",
+ "tone": "triumphant",
+ "clocks": [
+  {
+   "id": "local",
+   "label": "Local time"
+  }
+ ],
+ "pov": [
+  "marshall"
+ ],
+ "povLabel": "You're reading as Sir John Marshall, head of the Archaeological Survey of India from 1902 to 1928. Reports reach your desk from the field; your own words appear on the right.",
+ "whatHappenedNext": "Marshall's team dug at Mohenjo-daro until 1927 and found the Great Bath, streets laid out in a grid, covered drains, the 'Priest-King' and the bronze 'Dancing Girl'. His three-volume Mohenjo-daro and the Indus Civilization came out in 1931. Excavation went on at Harappa under Madho Sarup Vats, and in 1947 both cities became part of Pakistan. Mohenjo-daro was made a UNESCO World Heritage Site in 1980. Over 1,000 Indus sites are now known, from Balochistan to Gujarat, and the people who lived there are thought to have numbered up to five million. Their script has still not been deciphered.",
+ "sources": [
+  {
+   "title": "Charles Masson, Narrative of Various Journeys in Balochistan, Afghanistan and the Panjab (1842), vol. I, pp. 452–454",
+   "ref": "Arrival at Haripah",
+   "url": "https://www.harappa.com/content/charles-masson-1826"
+  },
+  {
+   "title": "Alexander Burnes, Travels into Bokhara (1834), vol. III, p. 137",
+   "ref": "Ruins of Harapa",
+   "url": "https://www.harappa.com/content/sir-alexander-burnes-1831"
+  },
+  {
+   "title": "Alexander Cunningham, Archaeological Survey of India Report for 1872–73 (1875)",
+   "ref": "Harapa",
+   "url": "https://www.harappa.com/content/sir-alexander-cunningham-1853-1873"
+  },
+  {
+   "title": "J. F. Fleet, 'Seals from Harappa', Journal of the Royal Asiatic Society (1912)",
+   "ref": "",
+   "url": "https://www.harappa.com/content/john-f-fleet-1912"
+  },
+  {
+   "title": "D. R. Sahni, ASI Northern Circle progress reports, 1917 and 1920",
+   "ref": "Exploration: Punjab",
+   "url": "https://www.harappa.com/content/daya-ram-sahni-1917"
+  },
+  {
+   "title": "Annual Report of the Archaeological Survey of India 1923–24 (1926)",
+   "ref": "Exploration: Harappa and Mohenjo-daro",
+   "url": "https://archive.org/details/dli.ministry.09383"
+  },
+  {
+   "title": "Annual Report of the Archaeological Survey of India 1925–26 (1928)",
+   "ref": "Mohenjo-daro, area Sd",
+   "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+  },
+  {
+   "title": "John Marshall, 'First Light on a Long-forgotten Civilisation', The Illustrated London News, 20 September 1924",
+   "ref": "Transcribed by Harappa.com",
+   "url": "https://www.harappa.com/content/first-light-long-forgotten-civilization"
+  },
+  {
+   "title": "A. H. Sayce, letter to The Illustrated London News, 27 September 1924",
+   "ref": "Transcribed by Harappa.com",
+   "url": "https://www.harappa.com/slide/prof-ah-sayce-remarkable-discoveries-india"
+  },
+  {
+   "title": "Photographs: Wikimedia Commons",
+   "ref": "Credited on each photo",
+   "url": "https://commons.wikimedia.org/wiki/Category:Mohenjo-daro"
+  }
+ ],
+ "suggestedQuestions": [],
+ "icon": {
+  "src": "/media/mohenjo/priest-king.jpg",
+  "alt": "The 'Priest-King' statue from Mohenjo-daro",
+  "credit": "Mamoon Mengal, via Wikimedia Commons",
+  "license": "CC BY-SA 1.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro_Priesterk%C3%B6nig.jpeg"
+ },
+ "members": [
+  {
+   "id": "masson",
+   "name": "Charles Masson",
+   "role": "Traveller and runaway soldier, 1820s",
+   "initials": "CM",
+   "about": "Born James Lewis in London, he deserted from the East India Company's Bengal Artillery in 1827 and wandered through Punjab, Balochistan and Afghanistan under a false name, posing as an American. He became a famous coin collector, and was the first European to describe the mounds at Harappa.",
+   "facts": [
+    [
+     "Lived",
+     "1800 – 1853"
+    ],
+    [
+     "Book",
+     "Narrative of Various Journeys in Balochistan, Afghanistan and the Panjab (1842)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Charles Masson, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Charles_Masson"
+   }
+  },
+  {
+   "id": "burnes",
+   "name": "Alexander Burnes",
+   "role": "Explorer, on his way to Lahore, 1831",
+   "initials": "AB",
+   "about": "A Scottish officer of the East India Company who travelled up the Indus in 1831 carrying gifts to Maharaja Ranjit Singh in Lahore, and later through Afghanistan to Bukhara. He was killed in Kabul in 1841.",
+   "facts": [
+    [
+     "Lived",
+     "1805 – 1841"
+    ],
+    [
+     "Book",
+     "Travels into Bokhara (1834)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Alexander Burnes, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Burnes"
+   }
+  },
+  {
+   "id": "cunningham",
+   "name": "Alexander Cunningham",
+   "role": "Founder of the Archaeological Survey of India",
+   "initials": "AC",
+   "avatar": {
+    "src": "/media/mohenjo/cunningham-avatar.jpg",
+    "alt": "Sir Alexander Cunningham",
+    "credit": "Unknown photographer, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Cunningham_of_the_ASI_02.jpg"
+   },
+   "about": "A British army engineer who spent his life mapping India's ancient sites and founded the Archaeological Survey of India (ASI) in 1861. He visited Harappa three times and published the first Indus seal in 1875, without knowing how old it was.",
+   "facts": [
+    [
+     "Lived",
+     "1814 – 1893"
+    ],
+    [
+     "Visits to Harappa",
+     "1853, 1856, 1872–73"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Alexander Cunningham, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Cunningham"
+   }
+  },
+  {
+   "id": "fleet",
+   "name": "John Faithfull Fleet",
+   "role": "Scholar of ancient Indian inscriptions, London",
+   "initials": "JF",
+   "about": "A retired Indian Civil Service officer and expert in ancient inscriptions. In 1912 he published three Harappa seals from the British Museum side by side in the Journal of the Royal Asiatic Society.",
+   "facts": [
+    [
+     "Lived",
+     "1847 – 1917"
+    ]
+   ],
+   "aboutSource": {
+    "title": "John Faithfull Fleet, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/John_Faithfull_Fleet"
+   }
+  },
+  {
+   "id": "sahni",
+   "name": "Daya Ram Sahni",
+   "role": "Archaeologist · excavator of Harappa",
+   "initials": "DS",
+   "avatar": {
+    "src": "/media/mohenjo/sahni-avatar.jpg",
+    "alt": "Daya Ram Sahni",
+    "credit": "Unknown photographer, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daya_Ram_Sahni.jpg"
+   },
+   "about": "Rai Bahadur Daya Ram Sahni was born in Bhera, in today's Sargodha District of Punjab. As an archaeologist with the ASI he began the first proper excavations at Harappa in January 1921. In 1931 he became the first Indian Director-General of the Survey.",
+   "facts": [
+    [
+     "Lived",
+     "1879 – 1939"
+    ],
+    [
+     "Born",
+     "Bhera, Punjab"
+    ],
+    [
+     "Dug at Harappa",
+     "1920–21, 1923–24"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Daya Ram Sahni, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Daya_Ram_Sahni"
+   }
+  },
+  {
+   "id": "vats",
+   "name": "Madho Sarup Vats",
+   "role": "Archaeologist · Mohenjo-daro, 1923–24",
+   "initials": "MV",
+   "about": "An ASI archaeologist who took over the digging at Mohenjo-daro in 1923–24 and later led many seasons at Harappa. His two-volume Excavations at Harappa (1940) is still a standard work.",
+   "facts": [
+    [
+     "Lived",
+     "1896 – 1955"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Madho Sarup Vats, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Madho_Sarup_Vats"
+   }
+  },
+  {
+   "id": "marshall",
+   "name": "Sir John Marshall",
+   "short": "Marshall",
+   "role": "Director-General of Archaeology in India",
+   "initials": "JM",
+   "about": "John Hubert Marshall ran the Archaeological Survey of India from 1902 to 1928. He excavated Taxila for over twenty years, announced the Indus civilisation to the world in 1924 and led the big excavations at Mohenjo-daro in 1925–27.",
+   "facts": [
+    [
+     "Lived",
+     "1876 – 1958"
+    ],
+    [
+     "Announced",
+     "20 September 1924, The Illustrated London News"
+    ]
+   ],
+   "aboutSource": {
+    "title": "John Marshall (archaeologist), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/John_Marshall_(archaeologist)"
+   }
+  },
+  {
+   "id": "iln",
+   "name": "The Illustrated London News",
+   "short": "ILN",
+   "role": "Weekly picture newspaper, London",
+   "initials": "ILN",
+   "about": "A weekly British newspaper famous for its photographs and drawings, read around the world. Marshall chose it to announce the Indus discoveries so that experts in other countries would see the pictures.",
+   "aboutSource": {
+    "title": "The Illustrated London News, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Illustrated_London_News"
+   }
+  },
+  {
+   "id": "sayce",
+   "name": "Prof. A. H. Sayce",
+   "short": "Sayce",
+   "role": "Assyriologist, Oxford",
+   "initials": "AS",
+   "avatar": {
+    "src": "/media/mohenjo/sayce-avatar.jpg",
+    "alt": "Archibald Henry Sayce",
+    "credit": "Unknown photographer, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archibald_Sayce.jpg"
+   },
+   "about": "Archibald Henry Sayce, Professor of Assyriology at Oxford, an expert on the ancient languages and peoples of Mesopotamia and Iran. A week after Marshall's announcement he wrote in to say he had seen the same seals before: at Susa, in Iran.",
+   "facts": [
+    [
+     "Lived",
+     "1845 – 1933"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Archibald Sayce, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Archibald_Sayce"
+   }
+  }
+ ],
+ "viewer": {
+  "name": "Sir John Marshall",
+  "detail": "Director-General of Archaeology in India, Simla"
+ },
+ "keyMoments": [
+  "187301151220-cunningham",
+  "192407011205-marshall",
+  "192409200801-marshall",
+  "192409270802-sayce",
+  "192409270805-sayce",
+  "192602151200-marshall"
+ ],
+ "messages": [
+  {
+   "id": "182904100900-narrator",
+   "t": "1829-04-10T09:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Spring 1829, in the Punjab, between the Ravi river and the Sutlej. A young Englishman calling himself Charles Masson is travelling with a caravan towards Lahore, the capital of Maharaja Ranjit Singh. He is really James Lewis, a soldier who ran away from the East India Company's army two years earlier."
+  },
+  {
+   "id": "182904100901-narrator",
+   "t": "1829-04-10T09:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "You're reading as Sir John Marshall, who will run the Archaeological Survey of India a lifetime later. Over the next hundred years you'll see what travellers, scholars and diggers wrote about two great mounds, Harappa in Punjab and Mohenjo-daro in Sindh, in the order they wrote it."
+  },
+  {
+   "id": "182904101800-masson",
+   "t": "1829-04-10T18:00:00",
+   "approx": true,
+   "from": "masson",
+   "type": "text",
+   "text": "A long march preceded our arrival at Haripah, through jangal of the closest description.",
+   "original": "A long march preceded our arrival at Haripah, through jangal of the closest description. East of the village was an abundance of luxuriant grass, where, along with many others, I went to allow my nag to graze.",
+   "source": {
+    "title": "Charles Masson, Narrative of Various Journeys (1842), vol. I, via Harappa.com",
+    "ref": "vol. I, p. 452, \"Arrival at Haripah\"",
+    "url": "https://www.harappa.com/content/charles-masson-1826"
+   }
+  },
+  {
+   "id": "182904101801-narrator",
+   "t": "1829-04-10T18:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Haripah is Masson's spelling of Harappa, a village in today's Sahiwal District of Punjab, Pakistan. Jangal is jungle: thick scrub."
+  },
+  {
+   "id": "182904101805-masson",
+   "t": "1829-04-10T18:05:00",
+   "approx": true,
+   "from": "masson",
+   "type": "text",
+   "text": "When I joined the camp I found it in front of the village and ruinous brick castle. Behind us was a large circular mound, or eminence, and to the west was an irregular rocky height, crowned with remains of buildings, in fragments of walls, with niches, after the eastern manner.",
+   "highlight": true,
+   "source": {
+    "title": "Charles Masson, Narrative of Various Journeys (1842), vol. I, via Harappa.com",
+    "ref": "vol. I, p. 452",
+    "url": "https://www.harappa.com/content/charles-masson-1826"
+   }
+  },
+  {
+   "id": "182904101810-masson",
+   "t": "1829-04-10T18:10:00",
+   "approx": true,
+   "from": "masson",
+   "type": "text",
+   "text": "The entire neighbourhood is embellished with numerous pipal trees, some of them in the last stage of lingering existence; bespeaking a great antiquity, when we remember their longevity.",
+   "source": {
+    "title": "Charles Masson, Narrative of Various Journeys (1842), vol. I, via Harappa.com",
+    "ref": "vol. I, p. 453",
+    "url": "https://www.harappa.com/content/charles-masson-1826"
+   }
+  },
+  {
+   "id": "182904101815-masson",
+   "t": "1829-04-10T18:15:00",
+   "approx": true,
+   "from": "masson",
+   "type": "text",
+   "text": "Tradition affirms the existence here of a city, so considerable that it extended to Chicha Watni, thirteen cosses distant, and that it was destroyed by a particular visitation of Providence, brought down by the lust and crimes of the sovereign.",
+   "original": "Tradition affirms the existence here of a city, so considerable that it extended to Chicha Watni, thirteen tosses distant, and that it was destroyed by a particular visitation of Providence, brought down by the lust and crimes of the sovereign.",
+   "fixes": [
+    [
+     "tosses",
+     "cosses"
+    ]
+   ],
+   "source": {
+    "title": "Charles Masson, Narrative of Various Journeys (1842), vol. I, via Harappa.com",
+    "ref": "vol. I, p. 453",
+    "url": "https://www.harappa.com/content/charles-masson-1826"
+   }
+  },
+  {
+   "id": "182904101816-narrator",
+   "t": "1829-04-10T18:16:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A coss (kos) is an old Indian measure of distance, about two miles, so thirteen cosses is roughly 25 miles. Chicha Watni is today's Chichawatni. \"A particular visitation of Providence\" means a punishment from God."
+  },
+  {
+   "id": "182904102000-masson",
+   "t": "1829-04-10T20:00:00",
+   "approx": true,
+   "from": "masson",
+   "type": "text",
+   "text": "It was impossible to survey the scene before us, and to look upon the ground on which we stood, without perceiving that every condition of Arrian's Sangala was here fulfilled.",
+   "original": "It was impossible to survey the scene before us, and to look upon the ground on which we stood, without perceiving that every condition of Arrian's Sangala was here fulfilled, — the brick fortress, with a lake, or rather swamp, at the north-eastern angle",
+   "source": {
+    "title": "Charles Masson, Narrative of Various Journeys (1842), vol. I, via Harappa.com",
+    "ref": "vol. I, p. 453",
+    "url": "https://www.harappa.com/content/charles-masson-1826"
+   }
+  },
+  {
+   "id": "182904102001-narrator",
+   "t": "1829-04-10T20:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Masson guesses wrong. He thinks this is Sangala, a town Alexander the Great attacked in 326 BC, described by the Greek historian Arrian. The mounds are in fact more than 2,000 years older than Alexander."
+  },
+  {
+   "id": "182904102100-masson",
+   "t": "1829-04-10T21:00:00",
+   "approx": true,
+   "from": "masson",
+   "type": "text",
+   "text": "Our precautions were vain against the swarms of our tiny antagonists, the gnats, and at sunset they so annoyed us, and particularly the horses, which became absolutely frantic, that we had no alternative but to decamp, and march throughout the night.",
+   "source": {
+    "title": "Charles Masson, Narrative of Various Journeys (1842), vol. I, via Harappa.com",
+    "ref": "vol. I, p. 454",
+    "url": "https://www.harappa.com/content/charles-masson-1826"
+   }
+  },
+  {
+   "id": "182904102101-narrator",
+   "t": "1829-04-10T21:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "So the first European to describe Harappa is chased off by mosquitoes after one evening. His book came out in 1842. He also made a sketch of the old fort, but later wrote that he had lost it."
+  },
+  {
+   "id": "183106201200-narrator",
+   "t": "1831-06-20T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "June 1831. Alexander Burnes, a Scottish officer, is travelling up the rivers towards Lahore. He is bringing Maharaja Ranjit Singh a gift from the King of England: five huge cart horses and a carriage."
+  },
+  {
+   "id": "183106201500-burnes",
+   "t": "1831-06-20T15:00:00",
+   "approx": true,
+   "from": "burnes",
+   "type": "text",
+   "text": "About fifty miles eastward of Toolumba, I passed inland for four miles to examine the ruins of an ancient city, called Harapa. The remains are extensive, and the place, which has been built of brick, is about three miles in circumference.",
+   "source": {
+    "title": "Alexander Burnes, Travels into Bokhara (1834), vol. III, via Harappa.com",
+    "ref": "vol. III, p. 137, \"Ruins of Harapa\"",
+    "url": "https://www.harappa.com/content/sir-alexander-burnes-1831"
+   }
+  },
+  {
+   "id": "183106201505-burnes",
+   "t": "1831-06-20T15:05:00",
+   "approx": true,
+   "from": "burnes",
+   "type": "text",
+   "text": "There is a ruined citadel on the river side of the town but otherwise Harapa is a perfect chaos, and has not an entire building the bricks have been removed to build a small place of the old name hard by.",
+   "source": {
+    "title": "Alexander Burnes, Travels into Bokhara (1834), vol. III, via Harappa.com",
+    "ref": "vol. III, p. 137",
+    "url": "https://www.harappa.com/content/sir-alexander-burnes-1831"
+   }
+  },
+  {
+   "id": "183106201506-narrator",
+   "t": "1831-06-20T15:06:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A citadel is a fortified high point inside a city. Toolumba is the town of Tulamba, near Multan. Already the bricks are being carried off: the village of Harappa is built from them."
+  },
+  {
+   "id": "183106201510-burnes",
+   "t": "1831-06-20T15:10:00",
+   "approx": true,
+   "from": "burnes",
+   "type": "text",
+   "text": "I found some coins in these ruins, both Persian and Hindoo, but I cannot fix its era from any of them.",
+   "source": {
+    "title": "Alexander Burnes, Travels into Bokhara (1834), vol. III, via Harappa.com",
+    "ref": "vol. III, p. 137",
+    "url": "https://www.harappa.com/content/sir-alexander-burnes-1831"
+   }
+  },
+  {
+   "id": "185302011200-narrator",
+   "t": "1853-02-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "1853. The British have taken the Punjab from the Sikhs (in 1849). Alexander Cunningham, an army engineer obsessed with ancient sites, visits Harappa for the first time. He comes back in 1856."
+  },
+  {
+   "id": "185606011200-narrator",
+   "t": "1856-06-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "In the 1850s British engineers build the railway between Lahore and Multan. Ballast, the broken stone that holds railway sleepers in place, is hard to find on the Punjab plains. Contractors find a cheap supply of baked bricks: the mounds at Harappa."
+  },
+  {
+   "id": "187301151200-narrator",
+   "t": "1873-01-15T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Winter 1872–73. Cunningham is now head of the Archaeological Survey of India (ASI), which he founded. He returns to Harappa to dig, and is shocked by what has happened to it."
+  },
+  {
+   "id": "187301151205-cunningham",
+   "t": "1873-01-15T12:05:00",
+   "approx": true,
+   "from": "cunningham",
+   "type": "text",
+   "text": "Perhaps the best idea of the extent of the ruined brick mounds of Harapa may be formed from the fact that they have more than sufficed to furnish brick ballast for about 100 miles of the Lahore and Multan Railway.",
+   "highlight": true,
+   "source": {
+    "title": "Alexander Cunningham, ASI Report for 1872–73 (1875), via Harappa.com",
+    "ref": "Report for 1872–73, published 1875",
+    "url": "https://www.harappa.com/content/sir-alexander-cunningham-1853-1873"
+   }
+  },
+  {
+   "id": "187301151210-cunningham",
+   "t": "1873-01-15T12:10:00",
+   "approx": true,
+   "from": "cunningham",
+   "type": "text",
+   "text": "I made several excavations at Harapa, but the whole surface had been so completely cleared out by the Railway contractors that I found very little worth preserving.",
+   "source": {
+    "title": "Alexander Cunningham, ASI Report for 1872–73 (1875), via Harappa.com",
+    "ref": "Report for 1872–73, published 1875",
+    "url": "https://www.harappa.com/content/sir-alexander-cunningham-1853-1873"
+   }
+  },
+  {
+   "id": "187301151215-narrator",
+   "t": "1873-01-15T12:15:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "He draws the first plan of the site.",
+   "media": {
+    "src": "/media/mohenjo/cunningham-sketch.jpg",
+    "alt": "Cunningham's sketch plan of the mounds at Harappa",
+    "caption": "Cunningham's plan of Harappa. His letters for the mounds (A–B, C, D and E) are still used today.",
+    "credit": "Alexander Cunningham, 1875, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harappa_Sketch_Alexander_Cunningham_1872.jpg"
+   }
+  },
+  {
+   "id": "187301151220-cunningham",
+   "t": "1873-01-15T12:20:00",
+   "approx": true,
+   "from": "cunningham",
+   "type": "text",
+   "text": "The most curious object discovered at Harapa is a seal, belonging to Major Clark. On it is engraved very deeply a bull, without hump, looking to the right, with two stars under the neck. Above the bull there is an inscription in six characters, which are quite unknown to me.",
+   "original": "The most curious object discovered at Harapa is a seal, belonging to Major Clark, which was found along with two small objects like chess pawns, made of a dark brown jasper. All these are shewn in the accompanying plate. The seal is a smooth black stone without polish. On it is engraved very deeply a bull, without hump, looking to the right, with two stars under the neck. Above the bull there is an inscription in six characters, which are quite unknown to me.",
+   "highlight": true,
+   "source": {
+    "title": "Alexander Cunningham, ASI Report for 1872–73 (1875), via Harappa.com",
+    "ref": "Report for 1872–73, published 1875",
+    "url": "https://www.harappa.com/content/sir-alexander-cunningham-1853-1873"
+   }
+  },
+  {
+   "id": "187301151221-cunningham",
+   "t": "1873-01-15T12:21:00",
+   "approx": true,
+   "from": "cunningham",
+   "type": "text",
+   "text": "They are certainly not Indian letters; and as the bull which accompanies them is without a hump, I conclude that the seal is foreign to India.",
+   "source": {
+    "title": "Alexander Cunningham, ASI Report for 1872–73 (1875), via Harappa.com",
+    "ref": "Report for 1872–73, published 1875",
+    "url": "https://www.harappa.com/content/sir-alexander-cunningham-1853-1873"
+   }
+  },
+  {
+   "id": "187301151222-narrator",
+   "t": "1873-01-15T12:22:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The first Indus seal ever published. Cunningham is wrong: the seal is very Indian, just far older than anything he knows. Indian cattle have a hump on their shoulders, which is why the humpless bull confuses him."
+  },
+  {
+   "id": "191206011200-narrator",
+   "t": "1912-06-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Nearly 40 years pass. A few more of these strange seals turn up at Harappa and end up in the British Museum in London."
+  },
+  {
+   "id": "191206011205-fleet",
+   "t": "1912-06-01T12:05:00",
+   "approx": true,
+   "from": "fleet",
+   "type": "text",
+   "text": "The place is now of no importance : but extensive ruins and mounds, one of which rises to the height of sixty feet, indicate that the case was otherwise in ancient times.",
+   "original": "The place is now of no importance : but extensive ruins and mounds, one of which rises to the height of sixty feet, indicate that the case was otherwise in ancient times and it has yielded thousands of coins of the 'Indo-Scythians' and their successors.",
+   "source": {
+    "title": "J. F. Fleet, 'Seals from Harappa', JRAS 1912, via Harappa.com",
+    "ref": "'Seals from Harappa', JRAS 1912",
+    "url": "https://www.harappa.com/content/john-f-fleet-1912"
+   }
+  },
+  {
+   "id": "191206011206-narrator",
+   "t": "1912-06-01T12:06:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Fleet publishes three of the seals side by side in the Journal of the Royal Asiatic Society (JRAS). You, Marshall, have already seen them in the British Museum, and have started the paperwork to dig at Harappa."
+  },
+  {
+   "id": "191702221200-narrator",
+   "t": "1917-02-22T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "20–22 February 1917. Daya Ram Sahni, an archaeologist of the Survey born in Bhera in the Punjab, spends three days at Harappa."
+  },
+  {
+   "id": "191702221205-sahni",
+   "t": "1917-02-22T12:05:00",
+   "approx": true,
+   "from": "sahni",
+   "type": "text",
+   "text": "The ancient remains of Harappa in the Montgomery District are one of the most ancient and extensive city sites in the Punjab, but unfortunately they continue to be used as a quarry for building materials up till now.",
+   "source": {
+    "title": "D. R. Sahni, ASI Northern Circle progress reports 1917 and 1920, via Harappa.com",
+    "ref": "Northern Circle progress report, year ending 31 March 1917, p. 7",
+    "url": "https://www.harappa.com/content/daya-ram-sahni-1917"
+   }
+  },
+  {
+   "id": "191702221210-sahni",
+   "t": "1917-02-22T12:10:00",
+   "approx": true,
+   "from": "sahni",
+   "type": "text",
+   "text": "The principal interest of these remains centres in the fact that they have yielded about half a dozen miniature tablets bearing inscriptions in an unknown script which has not yet been deciphered.",
+   "highlight": true,
+   "source": {
+    "title": "D. R. Sahni, ASI Northern Circle progress reports 1917 and 1920, via Harappa.com",
+    "ref": "Northern Circle progress report, year ending 31 March 1917, p. 7",
+    "url": "https://www.harappa.com/content/daya-ram-sahni-1917"
+   }
+  },
+  {
+   "id": "191702221211-narrator",
+   "t": "1917-02-22T12:11:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Montgomery District is today's Sahiwal District. \"Deciphered\" means read and understood. More than a hundred years later, nobody has managed it."
+  },
+  {
+   "id": "192012151200-narrator",
+   "t": "1920-12-15T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Late 1920. After years of paperwork, Sahni is about to start the first real excavation at Harappa, in January 1921."
+  },
+  {
+   "id": "192012151205-sahni",
+   "t": "1920-12-15T12:05:00",
+   "approx": true,
+   "from": "sahni",
+   "type": "text",
+   "text": "A site like the one at Harappa would have yielded countless dwelling houses, religious buildings, and other valuable material relating to the culture and arts of the ancient Panjab.",
+   "original": "A site like the one at Harappa would have yielded countless dwelling houses, religious buildings, and other valuable material relating 'to the culture and arts of the ancient Panjab.",
+   "source": {
+    "title": "D. R. Sahni, ASI Northern Circle progress reports 1917 and 1920, via Harappa.com",
+    "ref": "ASI report written before the 1920–21 season",
+    "url": "https://www.harappa.com/content/daya-ram-sahni-1917"
+   }
+  },
+  {
+   "id": "192012151206-sahni",
+   "t": "1920-12-15T12:06:00",
+   "approx": true,
+   "from": "sahni",
+   "type": "text",
+   "text": "But alas ! the ruins have been subjected to continued exploitation for bricks by thoughtless Railway contractors and villagers.",
+   "source": {
+    "title": "D. R. Sahni, ASI Northern Circle progress reports 1917 and 1920, via Harappa.com",
+    "ref": "ASI report written before the 1920–21 season",
+    "url": "https://www.harappa.com/content/daya-ram-sahni-1917"
+   }
+  },
+  {
+   "id": "192101100900-narrator",
+   "t": "1921-01-10T09:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "January 1921. Sahni's diggers open trenches at Harappa. Money is short and the work lasts only a few weeks, but they find more seals, painted pottery and good baked-brick walls, layer upon layer.",
+   "media": {
+    "src": "/media/mohenjo/harappa.jpg",
+    "alt": "Excavated brick walls on a mound at Harappa",
+    "caption": "Harappa today: the brick foundations on Mound F, first dug in Sahni's trenches.",
+    "credit": "Muhammad Bin Naveed, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Granary_and_Great_Hall_on_Mound_F_-_Archaeological_site_of_Harappa.jpg"
+   }
+  },
+  {
+   "id": "192212010900-narrator",
+   "t": "1922-12-01T09:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Winter 1922–23, 400 miles south-west, in the Larkana District of Sindh. Rakhal Das Banerji, the Survey's superintendent for western India, is digging a great mound the local people call Mohenjo-daro: \"the mound of the dead\".",
+   "media": {
+    "src": "/media/mohenjo/banerji.jpg",
+    "alt": "R. D. Banerji",
+    "caption": "Rakhal Das Banerji.",
+    "credit": "Unknown photographer, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rakhaldas_Benerjee.jpg"
+   }
+  },
+  {
+   "id": "192212010901-narrator",
+   "t": "1922-12-01T09:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Banerji first surveyed the site in 1919. He came for the Buddhist stupa on top, a solid dome-shaped shrine from around the 2nd century AD. Digging below and around it, he finds older brick buildings, and then seals with the same unknown writing as Harappa's.",
+   "media": {
+    "src": "/media/mohenjo/stupa.jpg",
+    "alt": "A ruined brick stupa on top of a mound",
+    "caption": "The Buddhist stupa on the highest mound at Mohenjo-daro.",
+    "credit": "Saqib Qayyum, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjodaro_-_view_of_the_stupa_mound.JPG"
+   }
+  },
+  {
+   "id": "192212010902-narrator",
+   "t": "1922-12-01T09:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "In 1923 Banerji writes to you that the site must be far older than the stupa: the first person to say so. His full report reaches you too. You hold it for years, the two of you disagree, and in 1930 it is sent back to him. Banerji dies that year, aged 45. His report was not published until 1984."
+  },
+  {
+   "id": "192303011200-narrator",
+   "t": "1923-03-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Banerji falls ill, and in 1924 he moves to the Survey's eastern circle in Bengal. In the winter of 1923–24 Madho Sarup Vats takes over at Mohenjo-daro, and Sahni goes back to Harappa."
+  },
+  {
+   "id": "192403011200-vats",
+   "t": "1924-03-01T12:00:00",
+   "approx": true,
+   "from": "vats",
+   "type": "text",
+   "text": "The site of Mohenjo-daro is proving very rich in finds and the present year's excavations have been particularly prolific in certain classes of minor antiquities.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 52 (Western Circle)",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192403011205-vats",
+   "t": "1924-03-01T12:05:00",
+   "approx": true,
+   "from": "vats",
+   "type": "text",
+   "text": "In a second trench sunk at right angles to the first one and running north and south a well with a system of connected masonry drains and water channels was exhumed.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 51 (Western Circle)",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192403011206-narrator",
+   "t": "1924-03-01T12:06:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Wells and drains: this city had planned plumbing, 4,500 years ago.",
+   "media": {
+    "src": "/media/mohenjo/excavations-1924.jpg",
+    "alt": "Excavated brick walls at Mohenjo-daro, 1924",
+    "caption": "Brick buildings uncovered at Mohenjo-daro, 1924.",
+    "credit": "Archaeological Survey of India, 1924, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenja-daro_excavations_1924.jpg"
+   }
+  },
+  {
+   "id": "192403151200-sahni",
+   "t": "1924-03-15T12:00:00",
+   "approx": true,
+   "from": "sahni",
+   "type": "text",
+   "text": "The exploration of the ancient mounds at Harappa was resumed again in the season under review and good headway was made with it. It is evident, however, that a great deal of further excavation will be necessary before we can hope to gain anything like a clear understanding of the unfamiliar monuments with which we are dealing.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 52 (Northern Circle)",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192407011200-marshall",
+   "t": "1924-07-01T12:00:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "It was not until the summer of 1924 that an opportunity was given me of seeing the collection of antiquities recovered by him, which I then ordered to be brought to headquarters and compared with the finds from Harappa.",
+   "original": "But owing to his continued illness no official account of his operations could be published in the Report for that year; and indeed, it was not until the summer of 1924 that an opportunity was given me of seeing the collection of antiquities recovered by him, which I then ordered to be brought to headquarters and compared with the finds from Harappa.",
+   "highlight": true,
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 48",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192407011205-marshall",
+   "t": "1924-07-01T12:05:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "That the finds from the two sites belonged to the same stage of culture and approximately to the same age, and that they were totally distinct from anything previously known to us in India was at once evident.",
+   "highlight": true,
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 48",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192407011206-narrator",
+   "t": "1924-07-01T12:06:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Two cities 400 miles apart, with the same seals, the same script, the same bricks. This is not a local town. It is a whole civilisation nobody knew existed.",
+   "media": {
+    "src": "/media/mohenjo/seal.jpg",
+    "alt": "A square stone seal carved with a unicorn and a line of signs",
+    "caption": "An Indus seal: a \"unicorn\" above a line of the unknown script.",
+    "credit": "SpeakingArch, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seal,_3rd-2nd_Millennium_BCE_Mohenjodaro_Harappa,_Indian_Museum_Kolkata.jpg"
+   }
+  },
+  {
+   "id": "192407011210-marshall",
+   "t": "1924-07-01T12:10:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "So impressed indeed was I by their novel character that I lost no time in publishing an account of them in the Illustrated London News, my hope being that through the medium of that widely read journal I might succeed in getting some light thrown on their age and character by archaeologists in other countries.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 48",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192409200800-narrator",
+   "t": "1924-09-20T08:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Saturday 20 September 1924. The Illustrated London News (ILN) comes out with your article and four pages of photographs."
+  },
+  {
+   "id": "192409200801-marshall",
+   "t": "1924-09-20T08:01:00",
+   "approx": false,
+   "from": "marshall",
+   "type": "text",
+   "text": "Not often has it been given to archaeologists, as it was given to Schliemann at Tiryns and Mycenae, or to Stein in the deserts of Turkestan, to light upon the remains of a long-forgotten civilisation. It looks, however, at this moment, as if we were on the threshold of such a discovery in the plains of the Indus.",
+   "original": "NOT often has it been given to archeologists, as it was given to Schliemann at Tiryns and Mycenae, or to Stein in the deserts of Turkestan, to light upon the remains of a long-forgotten civilisation. It looks, however, at this moment, as if we were on the threshold of such a discovery in the plains of the Indus.",
+   "fixes": [
+    [
+     "archeologists",
+     "archaeologists"
+    ]
+   ],
+   "highlight": true,
+   "source": {
+    "title": "John Marshall, 'First Light on a Long-forgotten Civilisation', The Illustrated London News, 20 September 1924",
+    "ref": "The Illustrated London News, 20 September 1924, p. 528",
+    "url": "https://www.harappa.com/content/first-light-long-forgotten-civilization"
+   }
+  },
+  {
+   "id": "192409200802-narrator",
+   "t": "1924-09-20T08:02:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Heinrich Schliemann dug up Troy and Mycenae in Greece in the 1870s. Aurel Stein found lost Buddhist cities in the deserts of Central Asia."
+  },
+  {
+   "id": "192409200803-marshall",
+   "t": "1924-09-20T08:03:00",
+   "approx": false,
+   "from": "marshall",
+   "type": "text",
+   "text": "Up to the present our knowledge of Indian antiquities has carried us back hardly further than the third century before Christ.",
+   "source": {
+    "title": "John Marshall, 'First Light on a Long-forgotten Civilisation', The Illustrated London News, 20 September 1924",
+    "ref": "The Illustrated London News, 20 September 1924",
+    "url": "https://www.harappa.com/content/first-light-long-forgotten-civilization"
+   }
+  },
+  {
+   "id": "192409200804-marshall",
+   "t": "1924-09-20T08:04:00",
+   "approx": false,
+   "from": "marshall",
+   "type": "text",
+   "text": "The two sites where these somewhat startling remains have been discovered are some 400 miles apart—the one being at Harappa in the Montgomery District of the Panjab; the other at Mohenjo-Daro, in the Larkana District of Sind.",
+   "source": {
+    "title": "John Marshall, 'First Light on a Long-forgotten Civilisation', The Illustrated London News, 20 September 1924",
+    "ref": "The Illustrated London News, 20 September 1924",
+    "url": "https://www.harappa.com/content/first-light-long-forgotten-civilization"
+   }
+  },
+  {
+   "id": "192409200805-marshall",
+   "t": "1924-09-20T08:05:00",
+   "approx": false,
+   "from": "marshall",
+   "type": "text",
+   "text": "Of all these antiquities the most valuable are the stone seals, not only because they are inscribed with legends in an unknown pictographic script, but because the figures engraved on them, and the style of the engraving, are different from anything of the kind hitherto met with in Indian art.",
+   "source": {
+    "title": "John Marshall, 'First Light on a Long-forgotten Civilisation', The Illustrated London News, 20 September 1924",
+    "ref": "The Illustrated London News, 20 September 1924",
+    "url": "https://www.harappa.com/content/first-light-long-forgotten-civilization"
+   }
+  },
+  {
+   "id": "192409200806-narrator",
+   "t": "1924-09-20T08:06:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Pictographic means writing made of little pictures, like early Egyptian hieroglyphs. Legends here means the short inscriptions on the seals."
+  },
+  {
+   "id": "192409200807-marshall",
+   "t": "1924-09-20T08:07:00",
+   "approx": false,
+   "from": "marshall",
+   "type": "text",
+   "text": "What seems prima facie more probably is that this forgotten civilisation, of which the excavations of Harappa and Mohenjo-Daro have now given us a first glimpse, was developed in the Indus valley itself, and just as distinctive of that region as the civilisation of the Pharoahs was distinctive of the Nile.",
+   "highlight": true,
+   "source": {
+    "title": "John Marshall, 'First Light on a Long-forgotten Civilisation', The Illustrated London News, 20 September 1924",
+    "ref": "The Illustrated London News, 20 September 1924",
+    "url": "https://www.harappa.com/content/first-light-long-forgotten-civilization"
+   }
+  },
+  {
+   "id": "192409200808-narrator",
+   "t": "1924-09-20T08:08:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Prima facie means \"at first sight\". But how old is it? You can only say it ended before the 3rd century BC. You're hoping someone abroad will recognise the seals."
+  },
+  {
+   "id": "192409270800-narrator",
+   "t": "1924-09-27T08:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Saturday 27 September 1924, one week later. The next issue of the ILN prints a letter."
+  },
+  {
+   "id": "192409270801-iln",
+   "t": "1924-09-27T08:01:00",
+   "approx": false,
+   "from": "iln",
+   "type": "text",
+   "text": "Professor A. H. Sayce, D.Litt. LL.D., D.D., the famous Assyriologist, writes to us as follows.",
+   "original": "Professor A. H. Sayce, D.Litt. LL.D., D.D., the famous Assyriologist, writes to us as follows :-—",
+   "source": {
+    "title": "A. H. Sayce, letter, The Illustrated London News, 27 September 1924",
+    "ref": "The Illustrated London News, 27 September 1924",
+    "url": "https://www.harappa.com/slide/prof-ah-sayce-remarkable-discoveries-india"
+   }
+  },
+  {
+   "id": "192409270802-sayce",
+   "t": "1924-09-27T08:02:00",
+   "approx": false,
+   "from": "sayce",
+   "type": "text",
+   "text": "The remarkable discoveries in the Panjab and Sind, of which Sir John Marshall has given an account in \"The Illustrated London News,\" September 20, are even more remarkable and startling than he supposes.",
+   "highlight": true,
+   "source": {
+    "title": "A. H. Sayce, letter, The Illustrated London News, 27 September 1924",
+    "ref": "The Illustrated London News, 27 September 1924",
+    "url": "https://www.harappa.com/slide/prof-ah-sayce-remarkable-discoveries-india"
+   }
+  },
+  {
+   "id": "192409270803-sayce",
+   "t": "1924-09-27T08:03:00",
+   "approx": false,
+   "from": "sayce",
+   "type": "text",
+   "text": "The inscribed \"seals\" or plaques found at Harappa and Mohenjo-Daro are practically identical with the Proto-Elamite \"tablettes de comptabilité\" discovered by De Morgan at Susa. The identity is such that the \"seals\" and tablets might have come from the same hand.",
+   "original": "The inscribed \"seals \"' or plaques found at Harappa and Mohenjo-Daro are practically identical with the Proto-Elamite ‘‘ tablettes de comptabilité\" discovered by De Morgan at Susa. The form and size of the plaques are the same, the “unicorns\" are the same, and the pictographs and numerals are also the same. The identity is such that the “seals\"’ and tablets might have come from the same hand.",
+   "highlight": true,
+   "source": {
+    "title": "A. H. Sayce, letter, The Illustrated London News, 27 September 1924",
+    "ref": "The Illustrated London News, 27 September 1924",
+    "url": "https://www.harappa.com/slide/prof-ah-sayce-remarkable-discoveries-india"
+   }
+  },
+  {
+   "id": "192409270804-narrator",
+   "t": "1924-09-27T08:04:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "image",
+   "text": "Susa is an ancient city in south-west Iran. An Assyriologist studies ancient Mesopotamia (today's Iraq). Proto-Elamite is the earliest writing of the Iranian kingdom of Elam. \"Tablettes de comptabilité\" is French for \"accounting tablets\".",
+   "media": {
+    "src": "/media/mohenjo/susa-seal.jpg",
+    "alt": "A seal impression found at Susa, with Indus signs marked above it",
+    "caption": "A seal found at Susa in Iran that carries Indus signs.",
+    "credit": "ALFGRN, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Susa_seal_with_Indus_signs.jpg"
+   }
+  },
+  {
+   "id": "192409270805-sayce",
+   "t": "1924-09-27T08:05:00",
+   "approx": false,
+   "from": "sayce",
+   "type": "text",
+   "text": "They belong to the third millennium B.C. It is evident, therefore, that as far back as the third millennium B.C. there was intercourse between Susa and the North-West of India. The discovery opens up a new historical vista, and is likely to revolutionise our ideas of the age and origin of Indian civilisation.",
+   "original": "They belong to the third millennium B.C., and extend from the age of the Babylonian King Manistusu (B.C. 2600) to that of the Third Dynasty of Ur (B.C. 2300). A native king a little later has added a text in the same pictographs to a cuneiform inscription. It is evident, therefore, that as far back as the third millennium B.C. there was intercourse between Susa and the North-West of India. The discovery opens up a new historical vista, and is likely to revolutionise our ideas of the age and origin of Indian civilisation.",
+   "highlight": true,
+   "source": {
+    "title": "A. H. Sayce, letter, The Illustrated London News, 27 September 1924",
+    "ref": "The Illustrated London News, 27 September 1924",
+    "url": "https://www.harappa.com/slide/prof-ah-sayce-remarkable-discoveries-india"
+   }
+  },
+  {
+   "id": "192409270806-narrator",
+   "t": "1924-09-27T08:06:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "The third millennium BC means 3000 to 2000 BC. In a single week, the story of Indian civilisation has been pushed back by more than 2,000 years, to the time of the pyramids. \"Intercourse\" here means trade and contact."
+  },
+  {
+   "id": "192410040800-narrator",
+   "t": "1924-10-04T08:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Saturday 4 October. Two British Museum experts, C. J. Gadd and Sidney Smith, write a longer article in the ILN comparing the Indus signs with early Mesopotamian writing. Then a letter arrives from Ernest Mackay, digging at Kish in Iraq: an Indus-style seal has been found there too, under a temple from around 2100 BC."
+  },
+  {
+   "id": "192410051200-marshall",
+   "t": "1924-10-05T12:00:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "This hope, I am glad to say, was at once fulfilled.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 48",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192410051205-marshall",
+   "t": "1924-10-05T12:05:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "There can now no longer be any doubt that the Punjab and Sind antiquities are closely connected and roughly contemporary with the Sumerian antiquities of Mesopotamia dating from the 3rd or 4th millennium before Christ.",
+   "original": "Some of the analogies suggested by these two writers are fanciful, but most of them are undoubtedly correct and there can now no longer be any doubt that the Punjab and Sind antiquities are closely connected and roughly contemporary with the Sumerian antiquities of Mesopotamia dating from the 3rd or 4th millennium before Christ.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 48",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192410051206-narrator",
+   "t": "1924-10-05T12:06:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The Sumerians built the first cities of Mesopotamia, in today's Iraq. \"Contemporary\" means living at the same time."
+  },
+  {
+   "id": "192501151200-marshall",
+   "t": "1925-01-15T12:00:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "Now that these important facts of their age and affinities have been established, much interest is naturally concentrated on the discoveries at Harappa and Mohenjo-daro, and there has been not a little wild writing in the Press on the subject.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 48",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192501151205-marshall",
+   "t": "1925-01-15T12:05:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "Let it be added that the funds available this year have been so meagre that the excavators have been able to do little more than dig a few more trial trenches on the surface of the vast mounds at Harappa and Mohenjo-daro.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 50",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192501151206-marshall",
+   "t": "1925-01-15T12:06:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "From a digger's point of view, Mohenjo-daro is an almost ideal site, and when adequate funds are forthcoming for its excavation there is no doubt that it will prove a rival to that or any other site of the prehistoric age.",
+   "original": "Knossos. From a digger's point of view, Mohenjo-daro is an almost ideal site, and when adequate funds are forthcoming for its excavation there is no doubt that it will prove a rival to that or any other site of the prehistoric age.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1923–24 (published 1926)",
+    "ref": "Annual Report 1923–24, p. 51",
+    "url": "https://archive.org/details/dli.ministry.09383"
+   }
+  },
+  {
+   "id": "192512010900-narrator",
+   "t": "1925-12-01T09:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The money comes. In the winter of 1925–26 you go to Mohenjo-daro yourself, with hundreds of workmen. On the mound beside the stupa, your team uncovers a large building with a sunken pool in its middle."
+  },
+  {
+   "id": "192602151200-marshall",
+   "t": "1926-02-15T12:00:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "The tank itself measures 39 feet by 23 feet and is sunk about 8 feet below the surrounding floor level. At either end is a descending flight of steps.",
+   "original": "The tank itself measures 39 feet by 23 feet and is sunk about 8 feet below the surrounding floor level. At either end is a descending flight of steps with 9 treads and at the foot of the steps stretching from side to side of the tank is a landing.",
+   "highlight": true,
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1925–26 (published 1928)",
+    "ref": "Annual Report 1925–26, p. 77, area Sd",
+    "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+   }
+  },
+  {
+   "id": "192602151205-marshall",
+   "t": "1926-02-15T12:05:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "In order to render them watertight the face of the inner wall was laid in finely rubbed brick laid in gypsum mortar and the back was coated with an inch thick layer of bitumen.",
+   "original": "but in order to render them watertight the face of the inner wall was laid like the floor of the bath in finely rubbed brick laid in gypsum mortar and the back was coated with an inch thick layer of bitumen supported at the back by an extra course of kiln burnt brick.",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1925–26 (published 1928)",
+    "ref": "Annual Report 1925–26, pp. 77–78",
+    "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+   }
+  },
+  {
+   "id": "192602151206-marshall",
+   "t": "1926-02-15T12:06:00",
+   "approx": true,
+   "from": "marshall",
+   "type": "text",
+   "text": "The whole construction of this edifice evidences a surprising degree of skill and knowledge on the part of the architects.",
+   "original": "The manner in which this bitumen has been turned to account here as a damp proof course and indeed the whole construction of this edifice evidences a surprising degree of skill and knowledge on the part of the architects",
+   "source": {
+    "title": "Annual Report of the Archaeological Survey of India 1925–26 (published 1928)",
+    "ref": "Annual Report 1925–26, p. 78",
+    "url": "https://archive.org/details/in.ernet.dli.2015.35492"
+   }
+  },
+  {
+   "id": "192602151207-narrator",
+   "t": "1926-02-15T12:07:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Bitumen is natural tar. Lined with it, the pool held water 4,500 years ago, and it still holds its shape. It became known as the Great Bath. You guess it was used for religious bathing, as temple tanks in India are today.",
+   "media": {
+    "src": "/media/mohenjo/great-bath.jpg",
+    "alt": "A large rectangular brick pool with steps at each end",
+    "caption": "The Great Bath of Mohenjo-daro today.",
+    "credit": "Saqib Qayyum, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG"
+   }
+  },
+  {
+   "id": "192603011200-narrator",
+   "t": "1926-03-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "The finds keep coming: houses with bathrooms, streets laid out in a grid, covered drains. In 1926 Ernest Mackay, now working with you, finds a small bronze figure of a girl, one hand on her hip. She becomes known as the Dancing Girl.",
+   "media": {
+    "src": "/media/mohenjo/dancing-girl.jpg",
+    "alt": "A small bronze statue of a slim standing girl, one hand on her hip",
+    "caption": "The \"Dancing Girl\", a bronze about 10 cm tall, found at Mohenjo-daro in 1926.",
+    "credit": "Alfred Nawrath, 1938, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Dancing_Girl,_in_a_photogravure_by_Alfred_Nawrath,1938.jpg"
+   }
+  },
+  {
+   "id": "192603011201-narrator",
+   "t": "1926-03-01T12:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "In the same digs, in 1925 or 1926, comes a carved stone bust of a bearded man in a patterned robe. It is nicknamed the \"Priest-King\", though nobody knows whether he was either.",
+   "media": {
+    "src": "/media/mohenjo/priest-king.jpg",
+    "alt": "A stone bust of a bearded man wearing a robe patterned with trefoils",
+    "caption": "The \"Priest-King\", about 17.5 cm tall. Nobody knows who he was.",
+    "credit": "Mamoon Mengal, via Wikimedia Commons",
+    "license": "CC BY-SA 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro_Priesterk%C3%B6nig.jpeg"
+   }
+  },
+  {
+   "id": "192703011200-narrator",
+   "t": "1927-03-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "After Partition in 1947 the finds were divided between the two new countries. The Priest-King is in the National Museum of Pakistan in Karachi; the Dancing Girl is in the National Museum in New Delhi."
+  },
+  {
+   "id": "193101011200-narrator",
+   "t": "1931-01-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "1931. Your three-volume book, Mohenjo-daro and the Indus Civilization, is published. The forgotten civilisation of the Indus now has a name, and a place next to Egypt and Mesopotamia as one of the first civilisations on Earth."
+  },
+  {
+   "id": "193101011201-narrator",
+   "t": "1931-01-01T12:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Nobody yet knows what the Indus people called themselves, what language they spoke, or why their cities emptied around 1900 BC. A hundred years on, their writing still cannot be read."
+  }
+ ]
+}
