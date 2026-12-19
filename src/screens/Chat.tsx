@@ -3,7 +3,7 @@ import type { HistoryEvent, Message } from "../engine/types";
 import { NARRATOR } from "../engine/types";
 import { historyRate, toMs, type Mode } from "../engine/timeline";
 import { usePlayback } from "../engine/usePlayback";
-import { dayKey, formatDate, formatOnClock } from "../engine/clocks";
+import { dayKey, formatDate, formatOnClock, formatTime } from "../engine/clocks";
 import { loadEvent } from "../lib/events";
 import { navigate } from "../lib/router";
 import { pop, setSoundOn, soundOn } from "../lib/sound";
@@ -108,12 +108,27 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
     });
   }, [pb.readIndex, pb.done, mode, event]);
 
+  // Where the reader left off, when we resumed part-way through. Cleared when they start over.
+  const [resumeAt, setResumeAt] = useState(() => (resumeIndex >= 0 && !saved?.finished ? resumeIndex : -1));
   const restart = () => {
     clearProgress(event.slug);
+    setResumeAt(-1);
     pb.restart();
   };
-  // Mark where the reader left off when we resumed part-way through.
-  const resumedMid = resumeIndex >= 0 && !saved?.finished;
+  const resumeNext = resumeAt >= 0 ? event.messages[resumeAt + 1] : undefined;
+  const resumeMarker = resumeNext && (
+    <div className="resume-row" key="resume">
+      <div className="resume-card" role="note">
+        <strong>You left off here</strong>
+        <span>
+          Last time you read {resumeAt + 1} of {event.messages.length} messages. The chat carries on below from{" "}
+          {formatTime(resumeNext.t, primary, resumeNext.approx)}, {formatDate(resumeNext.t, primary)}.
+        </span>
+        <button type="button" onClick={restart}>Start from the beginning</button>
+      </div>
+    </div>
+  );
+  const markerInList = resumeAt >= 0 && visible.some((v) => v.index > resumeAt);
 
   const now = useNow(pb.playing && !pb.done);
   const lastMsg = visible[visible.length - 1]?.msg ?? event.messages[0];
@@ -240,9 +255,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
             const read = mine && visible.slice(i + 1).some((v) => !pov.has(v.msg.from) && v.msg.from !== NARRATOR);
             return (
               <div key={msg.id} className="msg-wrap">
-                {resumedMid && index > resumeIndex && (visible[i - 1]?.index ?? -1) <= resumeIndex && (
-                  <div className="system-row"><span className="unread-divider">You left off here</span></div>
-                )}
+                {resumeAt >= 0 && index > resumeAt && (visible[i - 1]?.index ?? -1) <= resumeAt && resumeMarker}
                 {newDay && <div className="system-row"><span className="day-pill">{formatDate(msg.t, primary)}</span></div>}
                 <Bubble
                   msg={msg}
@@ -259,6 +272,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
               </div>
             );
           })}
+          {!markerInList && visible.length > 0 && resumeMarker}
           {pb.typing && (
             <TypingBubble member={typingMember} colorIndex={colorOf(pb.typing)} mine={pov.has(pb.typing)} recording={recording} />
           )}
