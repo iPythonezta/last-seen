@@ -1,0 +1,297 @@
+# Titanic, 14–15 April 1912. Format: docs/STORY_FORMAT.md
+# Times are New York time, as the Mount Temple logged them. Titanic's clocks were 1 h 50 min ahead.
+# Daytime ice warnings: Titanic times from the British report, minus 1 h 50 min.
+
+== 1912-04-14 07:00
+from: narrator
+text: Sunday 14 April 1912. RMS Titanic is four days into her maiden voyage, Southampton to New York, with more than 2,200 people on board. You're listening in on the ships' wireless from the radio room of the liner Mount Temple.
+
+== 1912-04-14 07:01
+from: narrator
+image: titanic.jpg | RMS Titanic leaving Southampton
+caption: Titanic leaving Southampton on 10 April 1912.
+text: Times here are New York time. Titanic's own clocks were 1 hour 50 minutes ahead; both are shown at the top.
+
+== 1912-04-14 07:10 *
+from: caronia
+src: botrep | 9 a.m. Titanic time (Turnbull, 16099)
+text: Captain, 'Titanic.' - Westbound steamers report bergs, growlers and field ice in 42° N. from 49° to 51° W., 12th April. Compliments. - Barr.
+
+== 1912-04-14 11:52
+from: baltic
+src: botrep | 1.42 p.m. Titanic time (16176)
+text: Captain Smith, 'Titanic.' - Have had moderate, variable winds and clear, fine weather since leaving. Greek steamer 'Athenai' reports passing icebergs and large quantities of field ice to-day in lat. 41° 51' N., long. 49° 52' W. … Wish you and 'Titanic' all success. - Commander.
+original: Captain Smith, 'Titanic.' - Have had moderate, variable winds and clear, fine weather since leaving. Greek steamer 'Athenai' reports passing icebergs and large quantities of field ice to-day in lat. 41° 51' N., long. 49° 52' W. Last night we spoke German oiltank steamer 'Deutschland ,' Stettin to Philadelphia, not under control, short of coal, lat. 40° 42' N., long. 55° 11' W. Wishes to be reported to New York and other steamers. Wish you and 'Titanic' all success. - Commander.
+
+== 1912-04-14 11:55 ~
+from: amerika
+src: botrep | about 1.45 p.m. Titanic time (16122)
+text: "Amerika" passed two large icebergs in 41° 27' N., 50° 8' W., on the 14th April.
+
+== 1912-04-14 11:56 ~
+from: narrator
+text: A private message for the US Hydrographic Office in Washington. It passed through Titanic because she was the ship nearest Cape Race.
+
+== 1912-04-14 17:40 ~
+from: californian
+src: botrep | the Californian's ice report, overheard by Titanic about 7.30 p.m. (Evans, 8943)
+text: To Captain, 'Antillian,' 6.30 p.m. apparent ship's time; lat. 42° 3' N., long. 49° 9' W. Three large bergs five miles to southward of us. Regards. - Lord.
+
+== 1912-04-14 17:45 ~
+from: titanic
+src: evans | 8972, Cyril Evans recalling Titanic's reply
+text: It is all right. I heard you sending it to the 'Antillian,' and I have got it.
+
+== 1912-04-14 19:50 *
+from: mesaba
+src: botrep | 9.40 p.m. Titanic time (Turnbull, 16221)
+text: From 'Mesaba' to 'Titanic' and all east-bound ships. Ice report in lat. 42° N. to 41° 25' N., long. 49° to long. 50° 30' W. Saw much heavy pack ice and great number large icebergs. Also field ice. Weather good, clear.
+
+== 1912-04-14 19:52
+from: narrator
+text: The British inquiry found that this warning does not appear to have reached Titanic's captain or officers. Her operator was busy sending passengers' messages to Cape Race.
+
+== 1912-04-14 21:05 *
+from: californian
+src: evans | 8990–8992, 9.5 p.m. New York time, 11 p.m. on the Californian
+text: We are stopped and surrounded by ice.
+
+== 1912-04-14 21:05:30 key
+from: titanic
+src: evans | 8993
+text: Keep out.
+
+== 1912-04-14 21:06
+from: narrator
+text: Titanic's operator was in the middle of messages from Cape Race and didn't want to be interrupted. Not long after, the Californian's only wireless operator went off duty for the night.
+
+== 1912-04-14 21:50 *
+from: narrator
+text: 11:40 pm on Titanic's clock. Titanic strikes an iceberg.
+
+== 1912-04-14 22:25
+from: mounttemple
+type: note
+src: mtlog | 10.25 p.m.
+text: Titanic sending C.Q.D.
+original: Titanic sending C.Q.D. Answer him, but he replies: "Can not read you, old man, but here my position, 41.46 N., 50.14 W. Come at once. Have struck berg." Informed captain.
+
+== 1912-04-14 22:25:30 key
+from: titanic
+src: mtlog | 10.25 p.m.
+text: Can not read you, old man, but here my position, 41.46 N., 50.14 W. Come at once. Have struck berg.
+original: Titanic sending C.Q.D. Answer him, but he replies: "Can not read you, old man, but here my position, 41.46 N., 50.14 W. Come at once. Have struck berg." Informed captain.
+
+== 1912-04-14 22:26
+from: narrator
+text: CQD was the wireless call for a ship in distress.
+
+== 1912-04-14 22:35
+from: mounttemple
+type: note
+src: mtlog | 10.35 p.m.
+text: Carpathia answers M.G.Y.
+original: Carpathia answers M.G.Y. M.G.Y. says: "Struck iceberg; come to our assistance at once." Sends position.
+
+== 1912-04-14 22:35:20 *
+from: titanic
+src: mtlog | 10.35 p.m.
+text: Struck iceberg; come to our assistance at once.
+original: Carpathia answers M.G.Y. M.G.Y. says: "Struck iceberg; come to our assistance at once." Sends position.
+
+== 1912-04-14 22:36 ~
+from: narrator
+text: Carpathia's operator, Harold Cottam, had only called to say that messages were waiting for Titanic at Cape Cod. He later told the US Senate what came back.
+
+== 1912-04-14 22:36:30 ~
+from: titanic
+src: cottamus | Harold Cottam's testimony, 19 April 1912
+text: Come at once. It is a distress message; C. Q. D.
+original: He said, "Come at once. It is a distress message; C. Q. D."
+
+== 1912-04-14 22:40
+from: mounttemple
+type: note
+src: mtlog | 10.40 p.m.
+text: M.G.Y. still calling C.Q.D. Our captain reverses ship and steams for M.G.Y. We are about 50 miles off.
+
+== 1912-04-14 22:48
+from: mounttemple
+type: note
+src: mtlog | 10.48 p.m.
+text: Frankfurt answers M.G.Y.
+original: Frankfurt answers M.G.Y. M.G.Y. gives him his position and asks "Are you coming to our assistance?" D.F.T. asks: "What is the matter with you?" M.G.Y. replies: "We have struck iceberg and sinking; please tell captain to come." "O.K.; will tell the bridge right away." "O.K.; yes; quick."
+
+== 1912-04-14 22:48:20
+from: titanic
+src: mtlog | 10.48 p.m.
+text: Are you coming to our assistance?
+original: Frankfurt answers M.G.Y. M.G.Y. gives him his position and asks "Are you coming to our assistance?"
+
+== 1912-04-14 22:48:40
+from: frankfurt
+src: mtlog | 10.48 p.m.
+text: What is the matter with you?
+original: D.F.T. asks: "What is the matter with you?"
+
+== 1912-04-14 22:49 key
+from: titanic
+src: mtlog | 10.48 p.m.
+text: We have struck iceberg and sinking; please tell captain to come.
+original: M.G.Y. replies: "We have struck iceberg and sinking; please tell captain to come."
+
+== 1912-04-14 22:49:20
+from: frankfurt
+src: mtlog | 10.48 p.m.
+text: O.K.; will tell the bridge right away.
+original: "O.K.; will tell the bridge right away." "O.K.; yes; quick."
+
+== 1912-04-14 22:49:40
+from: titanic
+src: mtlog | 10.48 p.m.
+text: O.K.; yes; quick.
+original: "O.K.; will tell the bridge right away." "O.K.; yes; quick."
+
+== 1912-04-14 22:55 *
+from: mounttemple
+type: note
+src: mtlog | 10.55 p.m.
+text: M.G.Y. calling S.O.S.
+
+== 1912-04-14 22:56
+from: narrator
+text: SOS was the newer international distress call. Titanic is now sending both.
+
+== 1912-04-14 23:20
+from: mounttemple
+type: note
+src: mtlog | 11.20 p.m.
+text: M.G.Y. gets M.K.C.
+original: M.G.Y. gets M.K.C. and says "Captain says get your boats ready. Going down fast at the head."
+
+== 1912-04-14 23:20:20 *
+from: titanic
+src: mtlog | 11.20 p.m.
+text: Captain says get your boats ready. Going down fast at the head.
+original: M.G.Y. gets M.K.C. and says "Captain says get your boats ready. Going down fast at the head."
+
+== 1912-04-14 23:25
+from: frankfurt
+src: mtlog | 11.25 p.m.
+text: Our captain will go for you.
+original: D.F.T. says "Our captain will go for you."
+
+== 1912-04-14 23:35 *
+from: titanic
+src: mtlog | 11.35 p.m.
+text: We are putting the women off in the boats.
+original: M.K.C. sends M.S.G. to M.G.Y. M.G.Y. replies "We are putting the women off in the boats."
+
+== 1912-04-14 23:41
+from: mounttemple
+type: note
+src: mtlog | 11.41 p.m.
+text: M.G.Y. says C.Q.D. engine room flooded.
+
+== 1912-04-14 23:43
+from: mounttemple
+type: note
+src: mtlog | 11.43 p.m.
+text: M.G.Y. tells M.K.C. sea calm.
+
+== 1912-04-14 23:50 ~ key
+from: titanic
+src: cottambot | question 17141, Harold Cottam recalling Titanic's last message to Carpathia
+text: Come as quickly as possible, old man, the engine room is filling up to the boilers.
+original: He said: "Come as quickly as possible, old man, the engine room is filling up to the boilers."
+
+== 1912-04-14 23:55
+from: mounttemple
+type: note
+src: mtlog | 11.55 p.m.
+text: D.F.T. and S.B.A. (Russian liner Birma) calling M.G.Y. No reply.
+
+== 1912-04-15 00:10
+from: mounttemple
+type: note
+src: mtlog | 12.10 a.m.
+text: M.K.C., D. F. T and M.B.C. calling M.G.Y. No reply.
+
+== 1912-04-15 00:30 *
+from: narrator
+text: 2:20 am on Titanic's clock. Titanic sinks.
+
+== 1912-04-15 00:50 key
+from: mounttemple
+type: note
+src: mtlog | 12.50 a.m.
+text: All quiet now. M.G.Y. hasn't spoken since 11.47 p.m.
+
+== 1912-04-15 01:25 *
+from: carpathia
+src: mtlog | 1.25 a.m.
+text: If you are there, we are firing rockets.
+original: M.P.A. sends: "If you are there, we are firing rockets."
+
+== 1912-04-15 01:58 key
+from: birma
+src: mtlog | 1.58 a.m.
+text: Steaming full speed to you; shall arrive you 6 in the morning. Hope you are safe. We are only 50 miles now.
+original: S.B.A. thinks he hears M.G.Y., so sends "Steaming full speed to you; shall arrive you 6 in the morning. Hope you are safe. We are only 50 miles now."
+
+== 1912-04-15 02:20 ~ *
+from: narrator
+image: lifeboat.jpg | A Titanic lifeboat on a calm sea, crowded with people
+caption: One of Titanic's lifeboats, photographed from Carpathia by her passenger Louis Ogden.
+text: Shortly after 4 am on Titanic's clock, Carpathia reaches the first of the lifeboats.
+
+== 1912-04-15 03:00
+from: mounttemple
+type: note
+src: mtlog | 3.00 a.m.
+text: All quiet; we're stopped amongst pack ice.
+
+== 1912-04-15 03:25
+from: mounttemple
+type: note
+src: mtlog | 3.25 a.m.
+text: M.W.L. calls C.Q. I answer him and advise him of M.G.Y. and send him M.G.Y.'s position.
+
+== 1912-04-15 03:26
+from: narrator
+text: The Californian's operator is back at his set. This is how his ship learns what happened in the night.
+
+== 1912-04-15 06:40 ~
+from: narrator
+text: Dawn. Carpathia has spent the last four hours picking up Titanic's lifeboats.
+
+== 1912-04-15 06:45 *
+from: mounttemple
+type: note
+src: mtlog | 6.45 a.m.
+text: M.P.A. reports rescued 20 boatloads.
+
+== 1912-04-15 06:50 ~
+from: narrator
+image: iceberg.jpg | A large iceberg on a calm sea
+caption: An iceberg photographed near the site that morning by the chief steward of the liner Prinz Adalbert. It is often said to be the one Titanic struck.
+text: Daylight over the ice field.
+
+== 1912-04-15 07:40 key
+from: carpathia
+src: mtlog | 7.40 a.m.
+text: No need to stand by him; nothing more can be done.
+original: M.P.A. calls C.Q. and says: "No need to stand by him; nothing more can be done." Advise my captain, who has been cruising around the ice field with no result. Ship reversed. Standing by rest of day.
+
+== 1912-04-15 07:41
+from: mounttemple
+type: note
+src: mtlog | 7.40 a.m.
+text: Advise my captain, who has been cruising around the ice field with no result. Ship reversed.
+original: M.P.A. calls C.Q. and says: "No need to stand by him; nothing more can be done." Advise my captain, who has been cruising around the ice field with no result. Ship reversed. Standing by rest of day.
+
+== 1912-04-15 08:30 ~
+from: narrator
+image: carpathia-deck.jpg | Empty lifeboats on the deck of a ship
+caption: Titanic's empty lifeboats on Carpathia's deck.
+text: Carpathia turns for New York with the survivors.

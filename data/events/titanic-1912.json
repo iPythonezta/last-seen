@@ -1,0 +1,1034 @@
+{
+ "order": 2,
+ "slug": "titanic-1912",
+ "title": "Titanic",
+ "subtitle": "The last night of Titanic, heard over the wireless by the ships around her. From the Mount Temple's log and the 1912 inquiries.",
+ "dateLabel": "14–15 April 1912",
+ "tone": "tragic",
+ "clocks": [
+  {
+   "id": "ny",
+   "label": "New York"
+  },
+  {
+   "id": "ship",
+   "label": "Titanic",
+   "offsetMinutes": 110
+  }
+ ],
+ "pov": [
+  "mounttemple"
+ ],
+ "povLabel": "You're listening in on the wireless from the radio room of the Mount Temple, a Canadian Pacific liner about 50 miles away. Lines from her log appear in the middle of the chat.",
+ "whatHappenedNext": "Carpathia picked up about 700 survivors from Titanic's lifeboats and reached New York on the night of 18 April. More than 1,500 people died, among them the senior wireless operator, Jack Phillips. His junior, Harold Bride, survived. Inquiries in the United States and Britain followed, and the 1914 Safety of Life at Sea convention required lifeboat places for everyone on board and a wireless watch kept day and night.",
+ "sources": [
+  {
+   "title": "Mount Temple wireless log (procès-verbal), submitted to the US Senate inquiry, 1912",
+   "ref": "Night of 14–15 April 1912, New York time",
+   "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+  },
+  {
+   "title": "British Wreck Commissioner's Inquiry, Report (1912): Messages received",
+   "ref": "Account of the ship's journey",
+   "url": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepMessages.php"
+  },
+  {
+   "title": "British Wreck Commissioner's Inquiry, Day 8: Cyril Evans, Californian",
+   "ref": "Questions 8960–9003",
+   "url": "https://www.titanicinquiry.org/BOTInq/BOTInq08Evans01.php"
+  },
+  {
+   "title": "US Senate Inquiry, Day 1: Harold Cottam, Carpathia",
+   "ref": "Testimony of 19 April 1912",
+   "url": "https://www.titanicinquiry.org/USInq/AmInq01Cottam02.php"
+  },
+  {
+   "title": "British Wreck Commissioner's Inquiry, Day 15: Harold Cottam",
+   "ref": "Questions 17140–17145",
+   "url": "https://www.titanicinquiry.org/BOTInq/BOTInq15Cottam01.php"
+  },
+  {
+   "title": "Photographs: Wikimedia Commons (public domain)",
+   "ref": "Credited on each photo",
+   "url": "https://commons.wikimedia.org/wiki/Category:RMS_Titanic"
+  }
+ ],
+ "suggestedQuestions": [],
+ "icon": {
+  "src": "/media/titanic1912/titanic-avatar.jpg",
+  "alt": "RMS Titanic",
+  "credit": "F. G. O. Stuart, 1912, via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg"
+ },
+ "members": [
+  {
+   "id": "titanic",
+   "name": "Titanic (MGY)",
+   "role": "Wireless room: Jack Phillips and Harold Bride",
+   "initials": "MGY",
+   "avatar": {
+    "src": "/media/titanic1912/titanic-avatar.jpg",
+    "alt": "RMS Titanic leaving Southampton",
+    "credit": "F. G. O. Stuart, 1912, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg"
+   },
+   "about": "The White Star Line's new liner, on her maiden voyage from Southampton to New York. Her two Marconi wireless operators, Jack Phillips and Harold Bride, sent and received messages for the ship and her passengers.",
+   "facts": [
+    [
+     "Call sign",
+     "MGY"
+    ],
+    [
+     "Senior operator",
+     "Jack Phillips (died in the sinking)"
+    ],
+    [
+     "Junior operator",
+     "Harold Bride (survived)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Titanic, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Titanic"
+   }
+  },
+  {
+   "id": "carpathia",
+   "name": "Carpathia (MPA)",
+   "role": "Cunard liner · operator Harold Cottam",
+   "initials": "MPA",
+   "avatar": {
+    "src": "/media/titanic1912/carpathia-avatar.jpg",
+    "alt": "RMS Carpathia",
+    "credit": "Unknown photographer, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS-Carpathia.jpg"
+   },
+   "about": "A Cunard liner sailing from New York to the Mediterranean. Her wireless operator, Harold Cottam, heard Titanic's call, and her captain, Arthur Rostron, raced through the ice to the lifeboats.",
+   "facts": [
+    [
+     "Call sign",
+     "MPA"
+    ],
+    [
+     "Captain",
+     "Arthur Rostron"
+    ],
+    [
+     "Wireless operator",
+     "Harold Cottam"
+    ]
+   ],
+   "aboutSource": {
+    "title": "RMS Carpathia, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/RMS_Carpathia"
+   }
+  },
+  {
+   "id": "mounttemple",
+   "name": "Mount Temple",
+   "short": "Mount Temple",
+   "role": "Canadian Pacific liner · the log you're reading",
+   "initials": "MT",
+   "avatar": {
+    "src": "/media/titanic1912/mounttemple-avatar.jpg",
+    "alt": "The liner Mount Temple",
+    "credit": "Unknown photographer (postcard, 1907), via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ss_mount_temple.jpg"
+   },
+   "about": "A Canadian Pacific liner bound for Saint John, New Brunswick. She heard Titanic's distress call and turned towards her, but was stopped by pack ice. Her wireless log for the night was given to the US Senate inquiry by her captain, James Moore.",
+   "facts": [
+    [
+     "Captain",
+     "James Moore"
+    ]
+   ],
+   "aboutSource": {
+    "title": "SS Mount Temple, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/SS_Mount_Temple"
+   }
+  },
+  {
+   "id": "frankfurt",
+   "name": "Frankfurt (DFT)",
+   "role": "German liner",
+   "initials": "DFT",
+   "avatar": {
+    "src": "/media/titanic1912/frankfurt-avatar.jpg",
+    "alt": "The steamer Frankfurt",
+    "credit": "Unknown photographer, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SS-Frankfurt.jpg"
+   },
+   "about": "A North German Lloyd steamer that answered Titanic's distress call during the night.",
+   "facts": [
+    [
+     "Call sign",
+     "DFT"
+    ]
+   ],
+   "aboutSource": {
+    "title": "SS Frankfurt, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/SS_Frankfurt"
+   }
+  },
+  {
+   "id": "olympic",
+   "name": "Olympic (MKC)",
+   "role": "Titanic's sister ship",
+   "initials": "MKC",
+   "avatar": {
+    "src": "/media/titanic1912/olympic-avatar.jpg",
+    "alt": "RMS Olympic",
+    "credit": "Paul Thompson, 1911, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olympic_in_New_York_cropped.jpg"
+   },
+   "about": "Titanic's older sister ship, eastbound that night and too far away to reach her in time.",
+   "facts": [
+    [
+     "Call sign",
+     "MKC"
+    ]
+   ],
+   "aboutSource": {
+    "title": "RMS Olympic, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/RMS_Olympic"
+   }
+  },
+  {
+   "id": "birma",
+   "name": "Birma (SBA)",
+   "role": "Russian liner",
+   "initials": "SBA",
+   "avatar": {
+    "src": "/media/titanic1912/birma-avatar.jpg",
+    "alt": "The steamer Birma",
+    "credit": "Unknown (postcard, 1914), via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SS_Birma,_1914_postcard.jpg"
+   },
+   "about": "A steamer of the Russian American Line that steamed towards Titanic's position through the night.",
+   "facts": [
+    [
+     "Call sign",
+     "SBA"
+    ]
+   ],
+   "aboutSource": {
+    "title": "SS Birma, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/SS_Birma"
+   }
+  },
+  {
+   "id": "californian",
+   "name": "Californian (MWL)",
+   "role": "Leyland Line steamer · operator Cyril Evans",
+   "initials": "MWL",
+   "avatar": {
+    "src": "/media/titanic1912/californian-avatar.jpg",
+    "alt": "The steamer Californian",
+    "credit": "Louis Ogden, 1912, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Californian.jpg"
+   },
+   "about": "A Leyland Line steamer that stopped for the night in the ice, close to Titanic. Her only wireless operator, Cyril Evans, went off duty before Titanic called for help.",
+   "facts": [
+    [
+     "Call sign",
+     "MWL"
+    ],
+    [
+     "Wireless operator",
+     "Cyril Evans"
+    ]
+   ],
+   "aboutSource": {
+    "title": "SS Californian, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/SS_Californian"
+   }
+  },
+  {
+   "id": "baltic",
+   "name": "Baltic (MBC)",
+   "role": "White Star liner",
+   "initials": "MBC",
+   "avatar": {
+    "src": "/media/titanic1912/baltic-avatar.jpg",
+    "alt": "RMS Baltic",
+    "credit": "Robert Welch, 1904, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_3rd_Big_Four_liner_Baltic_(II).jpg"
+   },
+   "about": "A White Star liner, Titanic's fleet-mate, which sent her an ice warning that afternoon.",
+   "facts": [
+    [
+     "Call sign",
+     "MBC"
+    ]
+   ],
+   "aboutSource": {
+    "title": "RMS Baltic (1903), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/RMS_Baltic_(1903)"
+   }
+  },
+  {
+   "id": "caronia",
+   "name": "Caronia",
+   "role": "Cunard liner",
+   "initials": "CA",
+   "avatar": {
+    "src": "/media/titanic1912/caronia-avatar.jpg",
+    "alt": "RMS Caronia",
+    "credit": "Unknown photographer, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Caronia_Cunard_Line_Profile.jpg"
+   },
+   "about": "A Cunard liner whose captain, J. C. Barr, sent Titanic the first ice warning of the day.",
+   "aboutSource": {
+    "title": "RMS Caronia (1904), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/RMS_Caronia_(1904)"
+   }
+  },
+  {
+   "id": "amerika",
+   "name": "Amerika",
+   "role": "Hamburg America Line liner",
+   "initials": "AM",
+   "avatar": {
+    "src": "/media/titanic1912/amerika-avatar.jpg",
+    "alt": "SS Amerika",
+    "credit": "Unknown photographer, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SS-Amerika-Profile-Hapag.jpg"
+   },
+   "about": "A German liner whose ice report for the US Hydrographic Office was relayed through Titanic towards Cape Race.",
+   "aboutSource": {
+    "title": "SS Amerika (1905), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/SS_Amerika_(1905)"
+   }
+  },
+  {
+   "id": "mesaba",
+   "name": "Mesaba",
+   "role": "Atlantic Transport Line steamer",
+   "initials": "ME",
+   "about": "A steamer that warned Titanic of heavy pack ice and icebergs in the waters ahead, less than two hours before the collision.",
+   "aboutSource": {
+    "title": "SS Mesaba, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/SS_Mesaba"
+   }
+  }
+ ],
+ "viewer": {
+  "name": "Mount Temple",
+  "detail": "Wireless room, North Atlantic",
+  "avatar": {
+   "src": "/media/titanic1912/mounttemple-avatar.jpg",
+   "alt": "The liner Mount Temple",
+   "credit": "Unknown photographer (postcard, 1907), via Wikimedia Commons",
+   "license": "Public domain",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ss_mount_temple.jpg"
+  }
+ },
+ "keyMoments": [
+  "191204142105-titanic",
+  "191204142225-titanic",
+  "191204142249-titanic",
+  "191204142350-titanic",
+  "191204150050-mounttemple",
+  "191204150158-birma",
+  "191204150740-carpathia"
+ ],
+ "messages": [
+  {
+   "id": "191204140700-narrator",
+   "t": "1912-04-14T07:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Sunday 14 April 1912. RMS Titanic is four days into her maiden voyage, Southampton to New York, with more than 2,200 people on board. You're listening in on the ships' wireless from the radio room of the liner Mount Temple."
+  },
+  {
+   "id": "191204140701-narrator",
+   "t": "1912-04-14T07:01:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "image",
+   "text": "Times here are New York time. Titanic's own clocks were 1 hour 50 minutes ahead; both are shown at the top.",
+   "media": {
+    "src": "/media/titanic1912/titanic.jpg",
+    "alt": "RMS Titanic leaving Southampton",
+    "caption": "Titanic leaving Southampton on 10 April 1912.",
+    "credit": "F. G. O. Stuart, 1912, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg"
+   }
+  },
+  {
+   "id": "191204140710-caronia",
+   "t": "1912-04-14T07:10:00",
+   "approx": false,
+   "from": "caronia",
+   "type": "text",
+   "text": "Captain, 'Titanic.' - Westbound steamers report bergs, growlers and field ice in 42° N. from 49° to 51° W., 12th April. Compliments. - Barr.",
+   "highlight": true,
+   "source": {
+    "title": "British Wreck Commissioner's Inquiry, Report (1912): Messages received",
+    "ref": "9 a.m. Titanic time (Turnbull, 16099)",
+    "url": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepMessages.php"
+   }
+  },
+  {
+   "id": "191204141152-baltic",
+   "t": "1912-04-14T11:52:00",
+   "approx": false,
+   "from": "baltic",
+   "type": "text",
+   "text": "Captain Smith, 'Titanic.' - Have had moderate, variable winds and clear, fine weather since leaving. Greek steamer 'Athenai' reports passing icebergs and large quantities of field ice to-day in lat. 41° 51' N., long. 49° 52' W. … Wish you and 'Titanic' all success. - Commander.",
+   "original": "Captain Smith, 'Titanic.' - Have had moderate, variable winds and clear, fine weather since leaving. Greek steamer 'Athenai' reports passing icebergs and large quantities of field ice to-day in lat. 41° 51' N., long. 49° 52' W. Last night we spoke German oiltank steamer 'Deutschland ,' Stettin to Philadelphia, not under control, short of coal, lat. 40° 42' N., long. 55° 11' W. Wishes to be reported to New York and other steamers. Wish you and 'Titanic' all success. - Commander.",
+   "source": {
+    "title": "British Wreck Commissioner's Inquiry, Report (1912): Messages received",
+    "ref": "1.42 p.m. Titanic time (16176)",
+    "url": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepMessages.php"
+   }
+  },
+  {
+   "id": "191204141155-amerika",
+   "t": "1912-04-14T11:55:00",
+   "approx": true,
+   "from": "amerika",
+   "type": "text",
+   "text": "\"Amerika\" passed two large icebergs in 41° 27' N., 50° 8' W., on the 14th April.",
+   "source": {
+    "title": "British Wreck Commissioner's Inquiry, Report (1912): Messages received",
+    "ref": "about 1.45 p.m. Titanic time (16122)",
+    "url": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepMessages.php"
+   }
+  },
+  {
+   "id": "191204141156-narrator",
+   "t": "1912-04-14T11:56:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A private message for the US Hydrographic Office in Washington. It passed through Titanic because she was the ship nearest Cape Race."
+  },
+  {
+   "id": "191204141740-californian",
+   "t": "1912-04-14T17:40:00",
+   "approx": true,
+   "from": "californian",
+   "type": "text",
+   "text": "To Captain, 'Antillian,' 6.30 p.m. apparent ship's time; lat. 42° 3' N., long. 49° 9' W. Three large bergs five miles to southward of us. Regards. - Lord.",
+   "source": {
+    "title": "British Wreck Commissioner's Inquiry, Report (1912): Messages received",
+    "ref": "the Californian's ice report, overheard by Titanic about 7.30 p.m. (Evans, 8943)",
+    "url": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepMessages.php"
+   }
+  },
+  {
+   "id": "191204141745-titanic",
+   "t": "1912-04-14T17:45:00",
+   "approx": true,
+   "from": "titanic",
+   "type": "text",
+   "text": "It is all right. I heard you sending it to the 'Antillian,' and I have got it.",
+   "source": {
+    "title": "British Wreck Commissioner's Inquiry, Day 8: Cyril Evans (Californian)",
+    "ref": "8972, Cyril Evans recalling Titanic's reply",
+    "url": "https://www.titanicinquiry.org/BOTInq/BOTInq08Evans01.php"
+   }
+  },
+  {
+   "id": "191204141950-mesaba",
+   "t": "1912-04-14T19:50:00",
+   "approx": false,
+   "from": "mesaba",
+   "type": "text",
+   "text": "From 'Mesaba' to 'Titanic' and all east-bound ships. Ice report in lat. 42° N. to 41° 25' N., long. 49° to long. 50° 30' W. Saw much heavy pack ice and great number large icebergs. Also field ice. Weather good, clear.",
+   "highlight": true,
+   "source": {
+    "title": "British Wreck Commissioner's Inquiry, Report (1912): Messages received",
+    "ref": "9.40 p.m. Titanic time (Turnbull, 16221)",
+    "url": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepMessages.php"
+   }
+  },
+  {
+   "id": "191204141952-narrator",
+   "t": "1912-04-14T19:52:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "The British inquiry found that this warning does not appear to have reached Titanic's captain or officers. Her operator was busy sending passengers' messages to Cape Race."
+  },
+  {
+   "id": "191204142105-californian",
+   "t": "1912-04-14T21:05:00",
+   "approx": false,
+   "from": "californian",
+   "type": "text",
+   "text": "We are stopped and surrounded by ice.",
+   "highlight": true,
+   "source": {
+    "title": "British Wreck Commissioner's Inquiry, Day 8: Cyril Evans (Californian)",
+    "ref": "8990–8992, 9.5 p.m. New York time, 11 p.m. on the Californian",
+    "url": "https://www.titanicinquiry.org/BOTInq/BOTInq08Evans01.php"
+   }
+  },
+  {
+   "id": "191204142105-titanic",
+   "t": "1912-04-14T21:05:30",
+   "approx": false,
+   "from": "titanic",
+   "type": "text",
+   "text": "Keep out.",
+   "highlight": true,
+   "source": {
+    "title": "British Wreck Commissioner's Inquiry, Day 8: Cyril Evans (Californian)",
+    "ref": "8993",
+    "url": "https://www.titanicinquiry.org/BOTInq/BOTInq08Evans01.php"
+   }
+  },
+  {
+   "id": "191204142106-narrator",
+   "t": "1912-04-14T21:06:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Titanic's operator was in the middle of messages from Cape Race and didn't want to be interrupted. Not long after, the Californian's only wireless operator went off duty for the night."
+  },
+  {
+   "id": "191204142150-narrator",
+   "t": "1912-04-14T21:50:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "11:40 pm on Titanic's clock. Titanic strikes an iceberg.",
+   "highlight": true
+  },
+  {
+   "id": "191204142225-mounttemple",
+   "t": "1912-04-14T22:25:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "Titanic sending C.Q.D.",
+   "original": "Titanic sending C.Q.D. Answer him, but he replies: \"Can not read you, old man, but here my position, 41.46 N., 50.14 W. Come at once. Have struck berg.\" Informed captain.",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.25 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142225-titanic",
+   "t": "1912-04-14T22:25:30",
+   "approx": false,
+   "from": "titanic",
+   "type": "text",
+   "text": "Can not read you, old man, but here my position, 41.46 N., 50.14 W. Come at once. Have struck berg.",
+   "original": "Titanic sending C.Q.D. Answer him, but he replies: \"Can not read you, old man, but here my position, 41.46 N., 50.14 W. Come at once. Have struck berg.\" Informed captain.",
+   "highlight": true,
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.25 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142226-narrator",
+   "t": "1912-04-14T22:26:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "CQD was the wireless call for a ship in distress."
+  },
+  {
+   "id": "191204142235-mounttemple",
+   "t": "1912-04-14T22:35:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "Carpathia answers M.G.Y.",
+   "original": "Carpathia answers M.G.Y. M.G.Y. says: \"Struck iceberg; come to our assistance at once.\" Sends position.",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.35 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142235-titanic",
+   "t": "1912-04-14T22:35:20",
+   "approx": false,
+   "from": "titanic",
+   "type": "text",
+   "text": "Struck iceberg; come to our assistance at once.",
+   "original": "Carpathia answers M.G.Y. M.G.Y. says: \"Struck iceberg; come to our assistance at once.\" Sends position.",
+   "highlight": true,
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.35 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142236-narrator",
+   "t": "1912-04-14T22:36:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Carpathia's operator, Harold Cottam, had only called to say that messages were waiting for Titanic at Cape Cod. He later told the US Senate what came back."
+  },
+  {
+   "id": "191204142236-titanic",
+   "t": "1912-04-14T22:36:30",
+   "approx": true,
+   "from": "titanic",
+   "type": "text",
+   "text": "Come at once. It is a distress message; C. Q. D.",
+   "original": "He said, \"Come at once. It is a distress message; C. Q. D.\"",
+   "source": {
+    "title": "US Senate Inquiry, Day 1: Harold Cottam (Carpathia), 19 April 1912",
+    "ref": "Harold Cottam's testimony, 19 April 1912",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq01Cottam02.php"
+   }
+  },
+  {
+   "id": "191204142240-mounttemple",
+   "t": "1912-04-14T22:40:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "M.G.Y. still calling C.Q.D. Our captain reverses ship and steams for M.G.Y. We are about 50 miles off.",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.40 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142248-mounttemple",
+   "t": "1912-04-14T22:48:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "Frankfurt answers M.G.Y.",
+   "original": "Frankfurt answers M.G.Y. M.G.Y. gives him his position and asks \"Are you coming to our assistance?\" D.F.T. asks: \"What is the matter with you?\" M.G.Y. replies: \"We have struck iceberg and sinking; please tell captain to come.\" \"O.K.; will tell the bridge right away.\" \"O.K.; yes; quick.\"",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.48 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142248-titanic",
+   "t": "1912-04-14T22:48:20",
+   "approx": false,
+   "from": "titanic",
+   "type": "text",
+   "text": "Are you coming to our assistance?",
+   "original": "Frankfurt answers M.G.Y. M.G.Y. gives him his position and asks \"Are you coming to our assistance?\"",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.48 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142248-frankfurt",
+   "t": "1912-04-14T22:48:40",
+   "approx": false,
+   "from": "frankfurt",
+   "type": "text",
+   "text": "What is the matter with you?",
+   "original": "D.F.T. asks: \"What is the matter with you?\"",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.48 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142249-titanic",
+   "t": "1912-04-14T22:49:00",
+   "approx": false,
+   "from": "titanic",
+   "type": "text",
+   "text": "We have struck iceberg and sinking; please tell captain to come.",
+   "original": "M.G.Y. replies: \"We have struck iceberg and sinking; please tell captain to come.\"",
+   "highlight": true,
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.48 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142249-frankfurt",
+   "t": "1912-04-14T22:49:20",
+   "approx": false,
+   "from": "frankfurt",
+   "type": "text",
+   "text": "O.K.; will tell the bridge right away.",
+   "original": "\"O.K.; will tell the bridge right away.\" \"O.K.; yes; quick.\"",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.48 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142249-titanic-2",
+   "t": "1912-04-14T22:49:40",
+   "approx": false,
+   "from": "titanic",
+   "type": "text",
+   "text": "O.K.; yes; quick.",
+   "original": "\"O.K.; will tell the bridge right away.\" \"O.K.; yes; quick.\"",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.48 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142255-mounttemple",
+   "t": "1912-04-14T22:55:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "M.G.Y. calling S.O.S.",
+   "highlight": true,
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "10.55 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142256-narrator",
+   "t": "1912-04-14T22:56:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "SOS was the newer international distress call. Titanic is now sending both."
+  },
+  {
+   "id": "191204142320-mounttemple",
+   "t": "1912-04-14T23:20:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "M.G.Y. gets M.K.C.",
+   "original": "M.G.Y. gets M.K.C. and says \"Captain says get your boats ready. Going down fast at the head.\"",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "11.20 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142320-titanic",
+   "t": "1912-04-14T23:20:20",
+   "approx": false,
+   "from": "titanic",
+   "type": "text",
+   "text": "Captain says get your boats ready. Going down fast at the head.",
+   "original": "M.G.Y. gets M.K.C. and says \"Captain says get your boats ready. Going down fast at the head.\"",
+   "highlight": true,
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "11.20 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142325-frankfurt",
+   "t": "1912-04-14T23:25:00",
+   "approx": false,
+   "from": "frankfurt",
+   "type": "text",
+   "text": "Our captain will go for you.",
+   "original": "D.F.T. says \"Our captain will go for you.\"",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "11.25 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142335-titanic",
+   "t": "1912-04-14T23:35:00",
+   "approx": false,
+   "from": "titanic",
+   "type": "text",
+   "text": "We are putting the women off in the boats.",
+   "original": "M.K.C. sends M.S.G. to M.G.Y. M.G.Y. replies \"We are putting the women off in the boats.\"",
+   "highlight": true,
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "11.35 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142341-mounttemple",
+   "t": "1912-04-14T23:41:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "M.G.Y. says C.Q.D. engine room flooded.",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "11.41 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142343-mounttemple",
+   "t": "1912-04-14T23:43:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "M.G.Y. tells M.K.C. sea calm.",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "11.43 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204142350-titanic",
+   "t": "1912-04-14T23:50:00",
+   "approx": true,
+   "from": "titanic",
+   "type": "text",
+   "text": "Come as quickly as possible, old man, the engine room is filling up to the boilers.",
+   "original": "He said: \"Come as quickly as possible, old man, the engine room is filling up to the boilers.\"",
+   "highlight": true,
+   "source": {
+    "title": "British Wreck Commissioner's Inquiry, Day 15: Harold Cottam (Carpathia)",
+    "ref": "question 17141, Harold Cottam recalling Titanic's last message to Carpathia",
+    "url": "https://www.titanicinquiry.org/BOTInq/BOTInq15Cottam01.php"
+   }
+  },
+  {
+   "id": "191204142355-mounttemple",
+   "t": "1912-04-14T23:55:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "D.F.T. and S.B.A. (Russian liner Birma) calling M.G.Y. No reply.",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "11.55 p.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204150010-mounttemple",
+   "t": "1912-04-15T00:10:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "M.K.C., D. F. T and M.B.C. calling M.G.Y. No reply.",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "12.10 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204150030-narrator",
+   "t": "1912-04-15T00:30:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "2:20 am on Titanic's clock. Titanic sinks.",
+   "highlight": true
+  },
+  {
+   "id": "191204150050-mounttemple",
+   "t": "1912-04-15T00:50:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "All quiet now. M.G.Y. hasn't spoken since 11.47 p.m.",
+   "highlight": true,
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "12.50 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204150125-carpathia",
+   "t": "1912-04-15T01:25:00",
+   "approx": false,
+   "from": "carpathia",
+   "type": "text",
+   "text": "If you are there, we are firing rockets.",
+   "original": "M.P.A. sends: \"If you are there, we are firing rockets.\"",
+   "highlight": true,
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "1.25 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204150158-birma",
+   "t": "1912-04-15T01:58:00",
+   "approx": false,
+   "from": "birma",
+   "type": "text",
+   "text": "Steaming full speed to you; shall arrive you 6 in the morning. Hope you are safe. We are only 50 miles now.",
+   "original": "S.B.A. thinks he hears M.G.Y., so sends \"Steaming full speed to you; shall arrive you 6 in the morning. Hope you are safe. We are only 50 miles now.\"",
+   "highlight": true,
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "1.58 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204150220-narrator",
+   "t": "1912-04-15T02:20:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Shortly after 4 am on Titanic's clock, Carpathia reaches the first of the lifeboats.",
+   "highlight": true,
+   "media": {
+    "src": "/media/titanic1912/lifeboat.jpg",
+    "alt": "A Titanic lifeboat on a calm sea, crowded with people",
+    "caption": "One of Titanic's lifeboats, photographed from Carpathia by her passenger Louis Ogden.",
+    "credit": "Louis Ogden, from the Carpathia, 15 April 1912, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titanic_lifeboat.jpg"
+   }
+  },
+  {
+   "id": "191204150300-mounttemple",
+   "t": "1912-04-15T03:00:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "All quiet; we're stopped amongst pack ice.",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "3.00 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204150325-mounttemple",
+   "t": "1912-04-15T03:25:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "M.W.L. calls C.Q. I answer him and advise him of M.G.Y. and send him M.G.Y.'s position.",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "3.25 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204150326-narrator",
+   "t": "1912-04-15T03:26:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "The Californian's operator is back at his set. This is how his ship learns what happened in the night."
+  },
+  {
+   "id": "191204150640-narrator",
+   "t": "1912-04-15T06:40:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Dawn. Carpathia has spent the last four hours picking up Titanic's lifeboats."
+  },
+  {
+   "id": "191204150645-mounttemple",
+   "t": "1912-04-15T06:45:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "M.P.A. reports rescued 20 boatloads.",
+   "highlight": true,
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "6.45 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204150650-narrator",
+   "t": "1912-04-15T06:50:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Daylight over the ice field.",
+   "media": {
+    "src": "/media/titanic1912/iceberg.jpg",
+    "alt": "A large iceberg on a calm sea",
+    "caption": "An iceberg photographed near the site that morning by the chief steward of the liner Prinz Adalbert. It is often said to be the one Titanic struck.",
+    "credit": "Chief steward of the liner Prinz Adalbert, 15 April 1912, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titanic_iceberg.jpg"
+   }
+  },
+  {
+   "id": "191204150740-carpathia",
+   "t": "1912-04-15T07:40:00",
+   "approx": false,
+   "from": "carpathia",
+   "type": "text",
+   "text": "No need to stand by him; nothing more can be done.",
+   "original": "M.P.A. calls C.Q. and says: \"No need to stand by him; nothing more can be done.\" Advise my captain, who has been cruising around the ice field with no result. Ship reversed. Standing by rest of day.",
+   "highlight": true,
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "7.40 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204150741-mounttemple",
+   "t": "1912-04-15T07:41:00",
+   "approx": false,
+   "from": "mounttemple",
+   "type": "note",
+   "text": "Advise my captain, who has been cruising around the ice field with no result. Ship reversed.",
+   "original": "M.P.A. calls C.Q. and says: \"No need to stand by him; nothing more can be done.\" Advise my captain, who has been cruising around the ice field with no result. Ship reversed. Standing by rest of day.",
+   "source": {
+    "title": "Mount Temple wireless log (procès-verbal), US Senate inquiry, 1912",
+    "ref": "7.40 a.m.",
+    "url": "https://www.titanicinquiry.org/USInq/AmInq10PVMT01.php"
+   }
+  },
+  {
+   "id": "191204150830-narrator",
+   "t": "1912-04-15T08:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Carpathia turns for New York with the survivors.",
+   "media": {
+    "src": "/media/titanic1912/carpathia-deck.jpg",
+    "alt": "Empty lifeboats on the deck of a ship",
+    "caption": "Titanic's empty lifeboats on Carpathia's deck.",
+    "credit": "Unknown photographer, 1912, via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpathia_Deck.jpg"
+   }
+  }
+ ]
+}
