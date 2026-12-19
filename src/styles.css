@@ -1105,3 +1105,74 @@ a { color: var(--accent); }
   /* Press-and-hold selects a message, so don't pop up the text-selection menu. */
   .bubble, .narrator { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
 }
+
+/* ---------- Search inside a chat ---------- */
+/* Fixed cells (column too), so the search layers can share them without making new columns. */
+.chat > .chat-head { grid-area: 1 / 1; }
+.chat > .pinned { grid-area: 2 / 1; }
+.chat > .chat-body { grid-area: 3 / 1; }
+.chat > .dock { grid-area: 4 / 1; }
+/* The search bar sits over the header; results cover the clock strip and the messages. */
+.chat-search {
+  grid-row: 1;
+  grid-column: 1;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: calc(6px + var(--safe-t)) 12px 6px 2px;
+  background: var(--head);
+  border-bottom: 1px solid var(--line);
+}
+.web .chat-search { background: var(--bar); border-bottom: 0; padding: 8px 16px 8px 8px; }
+.chat-search input {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  border: 0;
+  border-radius: 20px;
+  padding: 0 16px;
+  font: inherit;
+  font-size: 16px;
+  background: var(--field);
+  color: var(--ink);
+  outline: none;
+}
+.chat-search input:focus-visible { box-shadow: 0 0 0 2px var(--accent); }
+.search-results {
+  grid-row: 2 / 4;
+  grid-column: 1;
+  z-index: 4;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--list);
+}
+.search-results ul { list-style: none; margin: 0; padding: 4px 0 16px; }
+.search-results li button {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  font: inherit;
+  padding: 11px 18px;
+  cursor: pointer;
+}
+.search-results li button:hover, .search-results li button:focus-visible { background: var(--field); outline: none; }
+.sr-top { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--meta); }
+.sr-top strong { color: var(--ink); font-weight: 600; font-size: 14.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sr-top span { flex: none; }
+.sr-text { font-size: 14.5px; color: var(--ink-2); line-height: 1.4; }
+.sr-text mark { background: rgb(37 211 102 / 0.32); color: var(--ink); border-radius: 3px; padding: 0 1px; }
+.sr-ahead { font-size: 12px; color: var(--accent); font-weight: 600; }
+.search-hint { margin: 0; padding: 22px 24px; color: var(--meta); font-size: 14.5px; line-height: 1.45; text-align: center; }
+
+/* A message reached from search: flash it so the eye finds it. */
+.msg-wrap.is-found > .row,
+.msg-wrap.is-found > .system-row { animation: found 2.2s ease-out; }
+@keyframes found { 0%, 35% { background: rgb(37 211 102 / 0.28); } 100% { background: transparent; } }
+/* Phones keep the header to four buttons; sharing is also in the end card and on every message. */
+@media (max-width: 479px) { .chat-head .head-share { display: none; } }

@@ -22,6 +22,8 @@ export interface Playback {
   next: () => void;
   setSpeed: (s: number) => void;
   restart: () => void;
+  /** Show everything up to and including this message index at once, and pause there. */
+  jumpTo: (index: number) => void;
 }
 
 /**
@@ -113,8 +115,19 @@ export function usePlayback(messages: Message[], mode: Mode, resumeIndex = -1): 
     setPlaying(true);
   }, []);
 
+  const jumpTo = useCallback((index: number) => {
+    waitLeft.current = null;
+    lastIndexRead.current = index;
+    setReadIndex(index);
+    setTyping(null);
+    setLastShownAt(Date.now());
+    const i = steps.findIndex((s) => s.index > index);
+    setShown(i === -1 ? steps.length : i);
+    setPlaying(false);
+  }, [steps]);
+
   return {
-    steps, shown, typing, playing, speed, done, remainingMs, lastShownAt, readIndex,
+    steps, shown, typing, playing, speed, done, remainingMs, lastShownAt, readIndex, jumpTo,
     play: () => setPlaying(true),
     pause: () => setPlaying(false),
     next,

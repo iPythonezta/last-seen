@@ -19,6 +19,7 @@ import { EndCard } from "./EndCard";
 import { ThemeToggle } from "../components/ThemeToggle";
 import { clearProgress, getProgress, saveProgress } from "../lib/progress";
 import { ContactInfo } from "../components/ContactInfo";
+import { ChatSearch } from "../components/ChatSearch";
 
 /** Profile key for the reader's own profile. */
 const YOU = "__you";
@@ -75,6 +76,10 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   const [toast, setToast] = useState("");
   const canHover = useMemo(() => matchMedia("(hover: hover)").matches, []);
   const [modeMenu, setModeMenu] = useState(false);
+  // Searching this chat's messages: null when the search bar is closed.
+  const [search, setSearch] = useState<string | null>(null);
+  // Message to scroll to and flash once it is on screen (after a search or a jump).
+  const [focusId, setFocusId] = useState<string | null>(null);
   const [sound, setSound] = useState(soundOn);
   const hasPlain = useMemo(() => event.messages.some((m) => m.plain), [event]);
   const [plain, setPlainState] = useState(plainOn);
@@ -127,6 +132,13 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
       setSelected(null);
     } catch {
       flash("Couldn't make the image. Try copying the text instead.");
+    }
+  };
+  const shareMoments = async () => {
+    try {
+      if ((await shareEvent(event)) === "downloaded") flash("Image of the key moments saved to your downloads");
+    } catch {
+      flash("Couldn't make the image.");
     }
   };
   const copyChosen = async (msgs: Message[]) => {
@@ -236,6 +248,33 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
     else if (added > 0) setUnseen((n) => n + added);
   }, [visible.length, pb.typing, pb.done, scrollToBottom]);
 
+  // Jump to a message: show everything up to it (pausing there) and scroll it into view.
+  const goTo = (index: number) => {
+    const msg = event.messages[index];
+    setSearch(null);
+    if (mode === "highlights" && !inSchedule.has(index)) setMode("catchup");
+    if (index > readUpTo) pb.jumpTo(index);
+    stick.current = false;
+    setFocusId(msg.id);
+  };
+  const showAll = () => {
+    pb.jumpTo(event.messages.length - 1);
+    stick.current = true;
+  };
+  useEffect(() => {
+    if (!focusId) return;
+    const list = listRef.current;
+    const center = () => list?.querySelector(`[data-mid="${CSS.escape(focusId)}"]`)?.lastElementChild?.scrollIntoView({ block: "center" });
+    center();
+    // Photos above the message load late and push it down: centre it again as each one arrives.
+    list?.addEventListener("load", center, true);
+    const t = window.setTimeout(() => setFocusId(null), 2200);
+    return () => {
+      list?.removeEventListener("load", center, true);
+      window.clearTimeout(t);
+    };
+  }, [focusId, visible.length]);
+
   const typingMember = pb.typing ? members.get(pb.typing) : undefined;
   const recording = !!pb.typing && nextMsg?.type === "audio";
   const waitingLong = !pb.done && pb.playing && pb.remainingMs > 15_000;
@@ -269,26 +308,35 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
             <span className="chat-status">{status}</span>
           </span>
         </button>
-        {!tragic && (
-          <button
-            type="button"
-            className="icon-btn"
-            onClick={() => { setSoundOn(!sound); setSound(!sound); }}
-            aria-label={sound ? "Mute message sounds" : "Turn on message sounds"}
-            aria-pressed={sound}
-          >
-            {sound ? (
-              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 9v6h4l5 4V5L8 9zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z" fill="currentColor" /></svg>
-            ) : (
-              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 9v6h4l5 4V5L8 9zm12.6 3 2.4-2.4-1.1-1.1-2.4 2.4-2.4-2.4-1.1 1.1 2.4 2.4-2.4 2.4 1.1 1.1 2.4-2.4 2.4 2.4 1.1-1.1z" fill="currentColor" /></svg>
-            )}
+        <button type="button" className="icon-btn" onClick={() => setSearch("")} aria-label="Search this chat" title="Search this chat">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M10.5 4a6.5 6.5 0 0 1 5.2 10.4l4.4 4.4-1.4 1.4-4.4-4.4A6.5 6.5 0 1 1 10.5 4zm0 2a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9z" fill="currentColor" /></svg>
+        </button>
+        {!pb.done && (
+          <button type="button" className="icon-btn" onClick={showAll} aria-label="Show the whole chat at once" title="Show the whole chat">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M4 6.5v11l8-5.5zM12 6.5v11l8-5.5zM20 6h2v12h-2z" fill="currentColor" /></svg>
           </button>
         )}
+        <button type="button" className="icon-btn head-share" onClick={shareMoments} aria-label="Share the key moments as an image" title="Share key moments">
+          <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z" fill="currentColor" /></svg>
+        </button>
         <ThemeToggle />
         <button type="button" className="icon-btn" onClick={() => setInfo(true)} aria-label="Group info and sources">
           <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="5" r="2" fill="currentColor" /><circle cx="12" cy="12" r="2" fill="currentColor" /><circle cx="12" cy="19" r="2" fill="currentColor" /></svg>
         </button>
       </header>
+
+      {search !== null && (
+        <ChatSearch
+          event={event}
+          query={search}
+          setQuery={setSearch}
+          readUpTo={readUpTo}
+          clock={primary}
+          nameOf={(id) => (id === NARRATOR ? "Narrator" : members.get(id)?.name ?? id)}
+          onPick={goTo}
+          onClose={() => setSearch(null)}
+        />
+      )}
 
       <div className="pinned" aria-label="Time in history">
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden><path d="M16 3l5 5-2 1-3 3 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 3-3z" fill="currentColor" /></svg>
@@ -335,7 +383,8 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
             return (
               <div
                 key={msg.id}
-                className={`msg-wrap${selected?.has(msg.id) ? " is-selected" : ""}`}
+                data-mid={msg.id}
+                className={`msg-wrap${selected?.has(msg.id) ? " is-selected" : ""}${focusId === msg.id ? " is-found" : ""}`}
                 onClickCapture={(e) => {
                   if (press.current?.fired) { e.stopPropagation(); e.preventDefault(); press.current = null; return; }
                   if (selected) { e.stopPropagation(); e.preventDefault(); toggleSelect(msg.id); }
@@ -443,7 +492,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
       {toast && <div className="toast" role="status">{toast}</div>}
 
       {modeMenu && <ModeSheet mode={mode} onPick={setMode} onClose={() => setModeMenu(false)} />}
-      {info && <GroupInfo event={event} colorOf={colorOf} plain={hasPlain ? { on: plain, set: setPlain } : undefined} wallpaper={event.wallpaper ? { on: wall, set: setWall } : undefined} onClose={() => setInfo(false)} onProfile={(id) => { setInfo(false); setProfile(id); }} />}
+      {info && <GroupInfo event={event} colorOf={colorOf} plain={hasPlain ? { on: plain, set: setPlain } : undefined} wallpaper={event.wallpaper ? { on: wall, set: setWall } : undefined} sound={tragic ? undefined : { on: sound, set: (on) => { setSoundOn(on); setSound(on); } }} onClose={() => setInfo(false)} onProfile={(id) => { setInfo(false); setProfile(id); }} />}
       {profile === YOU && youMember && event.viewer && (
         <ContactInfo
           member={youMember}
