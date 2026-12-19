@@ -80,18 +80,29 @@ function spread<T>(items: T[], count: number): T[] {
 
 type Block = { h: number; draw: (y: number) => void };
 
-/** Draws the event's key moments as a chat screenshot and returns a PNG blob. */
-export async function renderShareImage(event: HistoryEvent): Promise<Blob> {
+/** A message as it reads in the card: photos without a caption become a short text line. */
+function asCardLine(m: Message): Message {
+  return m.text ? m : { ...m, text: `Photo: ${m.media?.caption ?? m.media?.alt ?? ""}` };
+}
+
+/**
+ * Draws a chat screenshot and returns a PNG blob. With no `chosen` messages it shows the event's
+ * key moments on a fixed 4:5 card; with `chosen` (a reader's selection) it shows exactly those,
+ * and the card grows taller to fit them.
+ */
+export async function renderShareImage(event: HistoryEvent, chosen?: Message[]): Promise<Blob> {
   const canvas = document.createElement("canvas");
   canvas.width = W;
   canvas.height = H;
   const ctx = canvas.getContext("2d")!;
+  const picked = chosen?.map(asCardLine);
+  const lineCap = picked ? 3 : 1; // a reader's own selection shows messages in full (within reason)
   const clock = event.clocks[0];
   const members = new Map(event.members.map((m, i) => [m.id, { m, color: SENDER[i % SENDER.length] }]));
   const pov = new Set(event.pov ?? []);
 
   const avatarSrcs = new Set<string>();
-  for (const msg of momentsOf(event)) {
+  for (const msg of picked ?? momentsOf(event)) {
     const src = members.get(msg.from)?.m.avatar?.src;
     if (src) avatarSrcs.add(src);
   }
@@ -102,66 +113,26 @@ export async function renderShareImage(event: HistoryEvent): Promise<Blob> {
   ]);
   const avatars = new Map([...avatarSrcs].map((src, i) => [src, avatarImgs[i]]));
 
-  // ---- Brand frame ----
-  ctx.fillStyle = BRAND;
-  ctx.fillRect(0, 0, W, H);
-  if (logo) ctx.drawImage(logo, 64, 44, 76, 76);
-  ctx.fillStyle = "#ffffff";
-  ctx.font = `700 46px ${FONT}`;
-  ctx.fillText("Last Seen", 160, 92);
-  ctx.fillStyle = "rgba(255,255,255,0.72)";
-  ctx.font = `400 26px ${FONT}`;
-  ctx.fillText("History, replayed as a group chat", 160, 128);
-
-  // ---- Chat card ----
-  const cx = 56, cy = 166, cw = W - 112, ch = 1010, headH = 124;
-  ctx.save();
-  ctx.shadowColor = "rgba(0,0,0,0.28)";
-  ctx.shadowBlur = 40;
-  ctx.shadowOffsetY = 12;
-  ctx.fillStyle = C.wall;
-  ctx.beginPath();
-  ctx.roundRect(cx, cy, cw, ch, 36);
-  ctx.fill();
-  ctx.restore();
-
-  ctx.save();
-  ctx.beginPath();
-  ctx.roundRect(cx, cy, cw, ch, 36);
-  ctx.clip();
-  // Wallpaper dots
-  ctx.fillStyle = C.doodle;
-  for (let yy = cy + headH + 18; yy < cy + ch; yy += 44) {
-    for (let xx = cx + ((yy / 44) % 2 ? 22 : 0) + 12; xx < cx + cw; xx += 44) {
-      ctx.beginPath();
-      ctx.arc(xx, yy, 3, 0, Math.PI * 2);
-      ctx.fill();
+  // ---- Messages: as many key moments as fit, spread across the story ----
+  const cx = 56, cy = 166, cw = W - 112, headH = 124;
+  let ch = 1010;
+  const padX = 28, avatarSize = 56, bubbleMax = cw - padX * 2 - avatarSize - 90;
+  const top = cy + headH + 12;
+  let blocks: Block[] = [];
+  if (picked) {
+    blocks = layout(picked);
+    const need = blocks.reduce((sum, b) => sum + b.h, 0) + 12 + 24;
+    ch = Math.min(Math.max(ch, headH + need), 4200);
+    canvas.height = cy + ch + (H - 166 - 1010);
+  } else {
+    const candidates = momentsOf(event);
+    for (let n = Math.min(6, candidates.length); n >= 1; n--) {
+      blocks = layout(spread(candidates, n));
+      if (blocks.reduce((sum, b) => sum + b.h, 0) <= ch - headH - 36) break;
     }
   }
-  // Header
-  ctx.fillStyle = C.head;
-  ctx.fillRect(cx, cy, cw, headH);
-  ctx.fillStyle = "#e9edef";
-  ctx.fillRect(cx, cy + headH - 2, cw, 2);
-  const iconSize = 80;
-  if (icon) drawRound(ctx, icon, cx + 32, cy + (headH - iconSize) / 2, iconSize);
-  ctx.fillStyle = C.ink;
-  ctx.font = `600 38px ${FONT}`;
-  const titleX = cx + 32 + iconSize + 24;
-  ctx.fillText(wrap(ctx, event.title, cw - (titleX - cx) - 32, 1)[0], titleX, cy + 56);
-  ctx.fillStyle = C.meta;
-  ctx.font = `400 26px ${FONT}`;
-  ctx.fillText(`${event.dateLabel} · ${event.members.length} members`, titleX, cy + 94);
-
-  // ---- Messages: as many key moments as fit, spread across the story ----
-  const padX = 28, avatarSize = 56, bubbleMax = cw - padX * 2 - avatarSize - 90;
-  const top = cy + headH + 12, bottom = cy + ch - 24;
-  const candidates = momentsOf(event);
-  let blocks: Block[] = [];
-  for (let n = Math.min(6, candidates.length); n >= 1; n--) {
-    blocks = layout(spread(candidates, n));
-    if (blocks.reduce((sum, b) => sum + b.h, 0) <= bottom - top) break;
-  }
+  const bottom = cy + ch - 24;
+  const CH = canvas.height;
   function layout(moments: Message[]): Block[] {
   const blocks: Block[] = [];
   let lastDay = "";
@@ -191,7 +162,7 @@ export async function renderShareImage(event: HistoryEvent): Promise<Blob> {
     if (msg.from === NARRATOR || msg.type === "note") {
       const label = msg.from === NARRATOR ? "NARRATOR" : `${members.get(msg.from)?.m.name ?? ""} log`.toUpperCase();
       ctx.font = msg.type === "note" ? `400 26px ${MONO}` : `400 27px ${FONT}`;
-      const lines = wrap(ctx, msg.text!, cw - 180, 4);
+      const lines = wrap(ctx, msg.text!, cw - 180, 4 * lineCap);
       const h = 58 + lines.length * 36 + 18;
       blocks.push({
         h: h + 16,
@@ -217,7 +188,7 @@ export async function renderShareImage(event: HistoryEvent): Promise<Blob> {
     const who = members.get(msg.from);
     const mine = pov.has(msg.from);
     ctx.font = `400 31px ${FONT}`;
-    const lines = wrap(ctx, msg.text!, bubbleMax - 44, 6);
+    const lines = wrap(ctx, msg.text!, bubbleMax - 44, 6 * lineCap);
     const nameH = mine ? 0 : 38;
     const textW = Math.max(...lines.map((l) => ctx.measureText(l).width));
     ctx.font = `600 24px ${FONT}`;
@@ -299,6 +270,56 @@ export async function renderShareImage(event: HistoryEvent): Promise<Blob> {
   return blocks;
   }
 
+  // ---- Brand frame ----
+  ctx.fillStyle = BRAND;
+  ctx.fillRect(0, 0, W, CH);
+  if (logo) ctx.drawImage(logo, 64, 44, 76, 76);
+  ctx.fillStyle = "#ffffff";
+  ctx.font = `700 46px ${FONT}`;
+  ctx.fillText("Last Seen", 160, 92);
+  ctx.fillStyle = "rgba(255,255,255,0.72)";
+  ctx.font = `400 26px ${FONT}`;
+  ctx.fillText("History, replayed as a group chat", 160, 128);
+
+  // ---- Chat card ----
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.28)";
+  ctx.shadowBlur = 40;
+  ctx.shadowOffsetY = 12;
+  ctx.fillStyle = C.wall;
+  ctx.beginPath();
+  ctx.roundRect(cx, cy, cw, ch, 36);
+  ctx.fill();
+  ctx.restore();
+
+  ctx.save();
+  ctx.beginPath();
+  ctx.roundRect(cx, cy, cw, ch, 36);
+  ctx.clip();
+  // Wallpaper dots
+  ctx.fillStyle = C.doodle;
+  for (let yy = cy + headH + 18; yy < cy + ch; yy += 44) {
+    for (let xx = cx + ((yy / 44) % 2 ? 22 : 0) + 12; xx < cx + cw; xx += 44) {
+      ctx.beginPath();
+      ctx.arc(xx, yy, 3, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+  // Header
+  ctx.fillStyle = C.head;
+  ctx.fillRect(cx, cy, cw, headH);
+  ctx.fillStyle = "#e9edef";
+  ctx.fillRect(cx, cy + headH - 2, cw, 2);
+  const iconSize = 80;
+  if (icon) drawRound(ctx, icon, cx + 32, cy + (headH - iconSize) / 2, iconSize);
+  ctx.fillStyle = C.ink;
+  ctx.font = `600 38px ${FONT}`;
+  const titleX = cx + 32 + iconSize + 24;
+  ctx.fillText(wrap(ctx, event.title, cw - (titleX - cx) - 32, 1)[0], titleX, cy + 56);
+  ctx.fillStyle = C.meta;
+  ctx.font = `400 26px ${FONT}`;
+  ctx.fillText(`${event.dateLabel} · ${event.members.length} members`, titleX, cy + 94);
+
   // Draw what fits (the loop above normally makes it all fit); drop a trailing date pill.
   const kept: Block[] = [];
   let used = 0;
@@ -318,25 +339,43 @@ export async function renderShareImage(event: HistoryEvent): Promise<Blob> {
   // ---- Footer ----
   ctx.fillStyle = "rgba(255,255,255,0.86)";
   ctx.font = `400 26px ${FONT}`;
-  ctx.fillText("Every word is from the original record.", 64, H - 104);
-  ctx.fillText("Tap any message in the app to see its source.", 64, H - 68);
+  ctx.fillText("Every word is from the original record.", 64, CH - 104);
+  ctx.fillText("Tap any message in the app to see its source.", 64, CH - 68);
   ctx.fillStyle = BRAND_LIGHT;
   ctx.font = `700 28px ${FONT}`;
   ctx.textAlign = "right";
-  ctx.fillText(`${location.host}/e/${event.slug}`, W - 64, H - 68);
+  ctx.fillText(`${location.host}/e/${event.slug}`, W - 64, CH - 68);
   ctx.textAlign = "left";
 
   return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("no image"))), "image/png"));
 }
 
+/** The chosen messages as plain text, with who said them, when, their sources and a link back. */
+export function messagesAsText(event: HistoryEvent, msgs: Message[]): string {
+  const names = new Map(event.members.map((m) => [m.id, m.name]));
+  const clock = event.clocks[0];
+  const lines = msgs.map(asCardLine).map((m) =>
+    m.from === NARRATOR
+      ? `[Narrator] ${m.text}`
+      : `${names.get(m.from) ?? m.from}, ${formatDate(m.t, clock)} ${formatTime(m.t, clock, m.approx)}:\n“${m.text}”`,
+  );
+  const sources = [...new Set(msgs.filter((m) => m.source).map((m) => `${m.source!.title}${m.source!.ref ? `, ${m.source!.ref}` : ""}`))];
+  return [
+    lines.join("\n\n"),
+    sources.length ? `Source${sources.length > 1 ? "s" : ""}: ${sources.join("; ")}` : "",
+    `${event.title}, on Last Seen: ${location.origin}/e/${event.slug}`,
+  ].filter(Boolean).join("\n\n");
+}
+
 /** Shares through the native sheet when possible, otherwise downloads the PNG. */
-export async function shareEvent(event: HistoryEvent): Promise<"shared" | "downloaded"> {
-  const blob = await renderShareImage(event);
-  const file = new File([blob], `last-seen-${event.slug}.png`, { type: "image/png" });
+export async function shareEvent(event: HistoryEvent, chosen?: Message[]): Promise<"shared" | "downloaded"> {
+  const blob = await renderShareImage(event, chosen);
+  const file = new File([blob], `last-seen-${event.slug}${chosen ? "-messages" : ""}.png`, { type: "image/png" });
   const url = `${location.origin}/e/${event.slug}`;
+  const text = chosen ? messagesAsText(event, chosen) : `${event.title}: told in the words of the people who were there. ${url}`;
   if (navigator.canShare?.({ files: [file] })) {
     try {
-      await navigator.share({ files: [file], title: event.title, text: `${event.title}: told in the words of the people who were there. ${url}` });
+      await navigator.share({ files: [file], title: event.title, text });
       return "shared";
     } catch (e) {
       if ((e as Error).name === "AbortError") return "shared";

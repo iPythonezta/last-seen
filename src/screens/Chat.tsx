@@ -9,6 +9,7 @@ import { navigate } from "../lib/router";
 import { pop, setSoundOn, soundOn } from "../lib/sound";
 import { PLAIN_WHY, plainOn, setPlainOn } from "../lib/plain";
 import { setWallpaperOn, wallpaperOn } from "../lib/wallpaper";
+import { messagesAsText, shareEvent } from "../lib/shareImage";
 import { Bubble, TypingBubble } from "../components/Bubble";
 import { SourceSheet } from "../components/SourceSheet";
 import { Lightbox } from "../components/Lightbox";
@@ -69,6 +70,9 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   const [sheet, setSheet] = useState<Message | null>(null);
   const [photo, setPhoto] = useState<Message | null>(null);
   const [info, setInfo] = useState(false);
+  // Choosing messages to share: null when not selecting, else the chosen message ids.
+  const [selected, setSelected] = useState<Set<string> | null>(null);
+  const [toast, setToast] = useState("");
   const [modeMenu, setModeMenu] = useState(false);
   const [sound, setSound] = useState(soundOn);
   const hasPlain = useMemo(() => event.messages.some((m) => m.plain), [event]);
@@ -90,6 +94,36 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   }, [event]);
   const primary = event.clocks[0];
   const tragic = event.tone === "tragic";
+
+  const flash = (text: string) => { setToast(text); setTimeout(() => setToast(""), 2600); };
+  const chosenMessages = (ids: Set<string>) => event.messages.filter((m) => ids.has(m.id));
+  const startSelect = (m: Message) => { pb.pause(); setSheet(null); setSelected(new Set([m.id])); };
+  const toggleSelect = (id: string) =>
+    setSelected((cur) => {
+      const next = new Set(cur);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  const shareChosen = async (msgs: Message[]) => {
+    if (!msgs.length) return;
+    try {
+      const how = await shareEvent(event, msgs);
+      if (how === "downloaded") flash("Image saved to your downloads");
+      setSelected(null);
+    } catch {
+      flash("Couldn't make the image. Try copying the text instead.");
+    }
+  };
+  const copyChosen = async (msgs: Message[]) => {
+    try {
+      await navigator.clipboard.writeText(messagesAsText(event, msgs));
+      flash(msgs.length === 1 ? "Message copied, with its source" : `${msgs.length} messages copied, with sources`);
+      setSelected(null);
+    } catch {
+      flash("Couldn't copy on this device");
+    }
+  };
 
   const setMode = (m: Mode) => {
     setModeState(m);
@@ -285,7 +319,11 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
             const mine = pov.has(msg.from);
             const read = mine && visible.slice(i + 1).some((v) => !pov.has(v.msg.from) && v.msg.from !== NARRATOR);
             return (
-              <div key={msg.id} className="msg-wrap">
+              <div
+                key={msg.id}
+                className={`msg-wrap${selected?.has(msg.id) ? " is-selected" : ""}`}
+                onClickCapture={selected ? (e) => { e.stopPropagation(); e.preventDefault(); toggleSelect(msg.id); } : undefined}
+              >
                 {resumeAt >= 0 && index > resumeAt && (visible[i - 1]?.index ?? -1) <= resumeAt && resumeMarker}
                 {newDay && <div className="system-row"><span className="day-pill">{formatDate(msg.t, primary)}</span></div>}
                 <Bubble
@@ -326,6 +364,22 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
         )}
       </div>
 
+      {selected ? (
+        <footer className="dock select-bar" aria-label="Share selected messages">
+          <button type="button" className="dock-btn" onClick={() => setSelected(null)} aria-label="Cancel selection">
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
+          </button>
+          <span className="select-count" aria-live="polite">
+            {selected.size ? `${selected.size} selected` : "Tap messages to select"}
+          </span>
+          <button type="button" className="select-act" disabled={!selected.size} onClick={() => copyChosen(chosenMessages(selected))}>
+            Copy text
+          </button>
+          <button type="button" className="select-act select-share" disabled={!selected.size} onClick={() => shareChosen(chosenMessages(selected))}>
+            Share
+          </button>
+        </footer>
+      ) : (
       <footer className="dock">
         <div className="dock-field">
           <button type="button" className="dock-btn" onClick={() => setModeMenu(true)} aria-label={`Playback mode: ${modeLabel(mode)}. Change`} aria-haspopup="dialog">
@@ -362,6 +416,8 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
           )}
         </button>
       </footer>
+      )}
+      {toast && <div className="toast" role="status">{toast}</div>}
 
       {modeMenu && <ModeSheet mode={mode} onPick={setMode} onClose={() => setModeMenu(false)} />}
       {info && <GroupInfo event={event} colorOf={colorOf} plain={hasPlain ? { on: plain, set: setPlain } : undefined} wallpaper={event.wallpaper ? { on: wall, set: setWall } : undefined} onClose={() => setInfo(false)} onProfile={(id) => { setInfo(false); setProfile(id); }} />}
@@ -392,7 +448,16 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
       {photo && (
         <Lightbox msg={photo} member={members.get(photo.from)} clock={primary} onClose={() => setPhoto(null)} onInfo={() => { setSheet(photo); setPhoto(null); }} />
       )}
-      {sheet && <SourceSheet msg={sheet} member={members.get(sheet.from)} clocks={event.clocks} onClose={() => setSheet(null)} />}
+      {sheet && (
+        <SourceSheet
+          msg={sheet}
+          member={members.get(sheet.from)}
+          clocks={event.clocks}
+          onClose={() => setSheet(null)}
+          onShare={() => { const m = sheet; setSheet(null); shareChosen([m]); }}
+          onSelect={() => startSelect(sheet)}
+        />
+      )}
     </div>
   );
 }

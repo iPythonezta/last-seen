@@ -7,9 +7,13 @@ interface Props {
   member?: Member;
   clocks: Clock[];
   onClose: () => void;
+  /** Share just this message (image, with text and link). */
+  onShare?: () => void;
+  /** Start choosing several messages to share, beginning with this one. */
+  onSelect?: () => void;
 }
 
-export function SourceSheet({ msg, member, clocks, onClose }: Props) {
+export function SourceSheet({ msg, member, clocks, onClose, onShare, onSelect }: Props) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", onKey);
@@ -75,6 +79,22 @@ export function SourceSheet({ msg, member, clocks, onClose }: Props) {
               </>
             )}
           </>
+        )}
+        {(onShare || onSelect) && (
+          <div className="sheet-share">
+            {onShare && (
+              <button type="button" onClick={onShare}>
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z" fill="currentColor" /></svg>
+                Share this message
+              </button>
+            )}
+            {onSelect && (
+              <button type="button" onClick={onSelect}>
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden><path d="M4 6h10M4 12h10M4 18h7M16 16l2.5 2.5L23 14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                Select more to share
+              </button>
+            )}
+          </div>
         )}
         <button type="button" className="sheet-close" onClick={onClose}>Close</button>
       </div>

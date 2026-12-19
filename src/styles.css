@@ -1017,3 +1017,49 @@ a { color: var(--accent); }
 .contact-pov button { width: 100%; text-align: left; padding: 8px 0; border: 0; background: none; color: var(--ink); font: inherit; font-size: 14.5px; cursor: pointer; border-bottom: 1px solid var(--line); }
 .contact-pov li:last-child button { border-bottom: 0; }
 .contact-pov small { color: var(--meta); }
+
+/* Choosing messages to share: selected rows get a tinted band, like a messaging app. */
+.msg-wrap.is-selected > .row,
+.msg-wrap.is-selected > .system-row { background: rgb(0 168 132 / 0.18); }
+.select-bar { align-items: center; background: var(--bar); border-top: 1px solid var(--line); }
+.select-count { flex: 1; font-weight: 600; padding-left: 4px; }
+.select-act {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  background: var(--field);
+  font-weight: 600;
+  cursor: pointer;
+}
+.select-share { background: var(--brand); border-color: var(--brand); color: #fff; }
+.select-act:disabled { opacity: 0.45; cursor: default; }
+.sheet-share { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.sheet-share button {
+  flex: 1 1 140px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  background: var(--field);
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+.toast {
+  position: absolute;
+  left: 50%;
+  bottom: calc(76px + var(--safe-b));
+  transform: translateX(-50%);
+  max-width: calc(100% - 32px);
+  padding: 10px 16px;
+  border-radius: 20px;
+  background: rgb(17 27 33 / 0.92);
+  color: #fff;
+  font-size: 14px;
+  z-index: 5;
+  box-shadow: var(--shadow);
+}
