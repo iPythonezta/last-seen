@@ -2,7 +2,9 @@
 // model may use) and the app (to answer from the records when the Historian is offline).
 // Pure functions: no DOM, no Node APIs.
 import type { HistoryEvent, Message } from "../engine/types";
-import { NARRATOR } from "../engine/types";
+
+// Type-only imports above: this file also runs as plain Node ESM in the Historian function.
+const NARRATOR = "narrator";
 
 export interface Doc {
   slug: string;
