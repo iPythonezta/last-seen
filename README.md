@@ -8,7 +8,7 @@
 Join a conversation that happened decades or centuries ago. Messages arrive when they were really sent, in the words of the people who were there, and every one links back to the record it came from.</p>
 
 <p align="center">
-  <a href="https://wasapp-nine.vercel.app"><strong>Open WasApp →</strong></a>
+  <a href="https://wasappchat.vercel.app"><strong>Open WasApp →</strong></a>
   &nbsp;·&nbsp; <a href="#the-stories">The stories</a>
   &nbsp;·&nbsp; <a href="#how-we-make-sure-every-word-is-real">How we verify</a>
   &nbsp;·&nbsp; <a href="#whats-next">What's next</a>
