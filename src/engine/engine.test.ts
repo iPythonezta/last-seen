@@ -1,11 +1,27 @@
 import { describe, expect, it } from "vitest";
-import { buildSchedule, highlightIndices, MIN_READ_MS, CATCHUP_MAX_GAP_MS } from "./timeline";
+import { buildSchedule, highlightIndices, readMs, MIN_READ_MS, MAX_READ_MS, CATCHUP_MAX_GAP_MS } from "./timeline";
 import { isFaithful, validateEvent } from "./validate";
 import type { HistoryEvent, Message } from "./types";
 
 const src = { title: "Log", ref: "p. 1", url: "https://example.org" };
 const msg = (id: string, t: string, extra: Partial<Message> = {}): Message => ({
   id, t, approx: false, from: "a", type: "text", text: "Short line.", source: src, ...extra,
+});
+
+describe("readMs", () => {
+  const words = (n: number) => Array.from({ length: n }, () => "word").join(" ");
+  const media = { src: "x.jpg", alt: "x", credit: "c", license: "PD", sourceUrl: "https://example.org" };
+
+  it("gives a photo with a long narrator text time to read it, caption included", () => {
+    const bare = readMs(msg("p", "1947-08-14T00:00:00", { from: "narrator", type: "image", text: "", media }));
+    const long = readMs(msg("p", "1947-08-14T00:00:00", { from: "narrator", type: "image", text: words(40), media: { ...media, caption: words(20) } }));
+    expect(long).toBeGreaterThan(bare + 60 * 200); // every one of the 60 words counts
+  });
+
+  it("does not cut long context lines short", () => {
+    expect(readMs(msg("n", "1947-08-14T00:00:00", { from: "narrator", text: words(55) }))).toBeGreaterThan(14_000);
+    expect(readMs(msg("n", "1947-08-14T00:00:00", { text: words(500) }))).toBe(MAX_READ_MS);
+  });
 });
 
 describe("buildSchedule", () => {

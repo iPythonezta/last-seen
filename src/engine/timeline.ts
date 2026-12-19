@@ -13,16 +13,18 @@ export interface Step {
 }
 
 /**
- * Reading pace at 1x: a short pause plus about 240 words a minute, so short lines don't flash past and
- * long ones don't drag. In Catch up, a quiet stretch of history adds at most a few seconds of empty
+ * Reading pace at 1x: a short pause plus about 220 words a minute, counting every word on screen
+ * (narrator context, photo captions), so short lines don't flash past and long ones get their time. In Catch up, a quiet stretch of history adds at most a few seconds of empty
  * chat beyond the reading time; longer silences are shown by the clock and day dividers instead.
  */
 export const FIRST_WAIT_MS = 700;
 export const MIN_READ_MS = 2000;
-export const MAX_READ_MS = 11000;
+export const MAX_READ_MS = 22000;
 export const CATCHUP_MAX_GAP_MS = 6000;
 const PAUSE_MS = 1000;
-const MS_PER_WORD = 250;
+const MS_PER_WORD = 270;
+/** Extra time to look at a photo, on top of reading its text and caption. */
+const IMAGE_LOOK_MS = 2500;
 /** Catch up: 1 minute of reading = 1 hour of history. */
 export const CATCHUP_RATE = 60;
 
@@ -30,10 +32,10 @@ export const toMs = (t: string) => Date.parse(t + "Z");
 
 /** Time a reader needs for a message before the next one should arrive. */
 export function readMs(m: Message): number {
-  if (m.type === "image") return 4500;
   if (m.type === "audio") return Math.min(MAX_READ_MS, Math.max(MIN_READ_MS, (m.media?.durationSec ?? 3) * 1000));
-  const n = (m.text ?? "").split(/\s+/).filter(Boolean).length;
-  return Math.min(MAX_READ_MS, Math.max(MIN_READ_MS, PAUSE_MS + n * MS_PER_WORD));
+  const n = [m.text, m.media?.caption].filter(Boolean).join(" ").split(/\s+/).filter(Boolean).length;
+  const look = m.type === "image" ? IMAGE_LOOK_MS : 0;
+  return Math.min(MAX_READ_MS, Math.max(MIN_READ_MS, PAUSE_MS + look + n * MS_PER_WORD));
 }
 
 function typingFor(m: Message, waitMs: number): number {
