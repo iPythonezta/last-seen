@@ -35,7 +35,7 @@ function checkMessage(e: HistoryEvent, m: Message, memberIds: Set<string>): stri
   if (isPerson) {
     // The non-negotiable rule: every word from a real person must trace to a record.
     if (!m.source?.title || !m.source.ref || !m.source.url) errs.push(`${at}: needs source title, ref and url`);
-    if ((m.type === "text" || m.type === "audio") && !m.text) errs.push(`${at}: needs text`);
+    if ((m.type === "text" || m.type === "audio" || m.type === "note") && !m.text) errs.push(`${at}: needs text`);
     if (m.text && m.original && !isFaithful(m.text, m.original, m.fixes)) {
       errs.push(`${at}: text has words that are not in the original record`);
     }

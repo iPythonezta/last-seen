@@ -838,7 +838,9 @@ a { color: var(--accent); }
   border: 2px solid var(--rail);
 }
 .rail-gap { flex: 1; }
-.rail-logo { margin-top: 8px; border-radius: 50%; }
+.rail-logo { margin-top: 8px; border-radius: 8px; }
+.lib-bar h1 { display: flex; align-items: center; gap: 10px; }
+.lib-logo { border-radius: 7px; flex: none; }
 .web-side { min-width: 0; height: 100dvh; overflow-y: auto; border-right: 1px solid var(--line); background: var(--list); }
 /* Above the list pane, so sheets opened in a chat cover the whole window. */
 .web-main { min-width: 0; height: 100dvh; position: relative; z-index: 3; }
@@ -957,3 +959,7 @@ a { color: var(--accent); }
 .contact-card > .contact-note:first-of-type:last-child { margin-top: 0; }
 .contact-row { display: flex; align-items: center; justify-content: space-between; font-size: 15px; color: var(--ink); }
 .contact-row strong { font-weight: 600; color: var(--meta); }
+
+/* Log lines ("M.G.Y. calling S.O.S.") */
+.note-pill { display: grid; gap: 1px; max-width: min(88%, 420px); text-align: center; font-family: var(--mono); font-size: 12px; }
+.note-from { font-family: var(--font); font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--meta); }

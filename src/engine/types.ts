@@ -24,6 +24,8 @@ export interface Member {
   /** Profile photo (public domain or licensed), with credit. */
   avatar?: Media;
   /** Profile "About": short background written by us (never presented as the person's words). */
+  /** Short name for the header and chat-list preview. Defaults to the first word of name. */
+  short?: string;
   about?: string;
   /** Profile facts, e.g. ["Born", "25 March 1928, Cleveland, Ohio"]. */
   facts?: [label: string, value: string][];
@@ -49,7 +51,8 @@ export interface Media {
   durationSec?: number;
 }
 
-export type MessageType = "text" | "image" | "audio" | "join" | "leave";
+/** "note": a line from a log describing what happened (e.g. "M.G.Y. calling S.O.S."), shown as a centred system line. */
+export type MessageType = "text" | "image" | "audio" | "join" | "leave" | "note";
 
 export interface Message {
   id: string;

@@ -30,7 +30,7 @@ export function readMs(m: Message): number {
 }
 
 function typingFor(m: Message, waitMs: number): number {
-  if (m.from === NARRATOR || m.type === "join" || m.type === "leave") return 0;
+  if (m.from === NARRATOR || m.type === "join" || m.type === "leave" || m.type === "note") return 0;
   const len = (m.text ?? "").length;
   return Math.round(Math.min(2500, 500 + len * 25, waitMs * 0.7));
 }

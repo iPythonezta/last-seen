@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host",
     "validate": "tsx scripts/validate-events.ts",
-    "prebuild": "npm run validate",
+    "stories": "tsx scripts/build-story.ts",
+    "prebuild": "npm run stories && npm run validate",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run"

@@ -14,7 +14,8 @@ function previewOf(e: HistoryEvent): EventSummary["preview"] {
   const byId = new Map(e.messages.map((m) => [m.id, m]));
   const m = (e.keyMoments ?? []).map((id) => byId.get(id))[1] ?? e.messages.find((x) => x.highlight && x.text);
   if (!m?.text) return undefined;
-  const name = e.members.find((x) => x.id === m.from)?.name.split(" ")[0] ?? "Narrator";
+  const member = e.members.find((x) => x.id === m.from);
+  const name = member ? (member.short ?? member.name.split(" ")[0]) : "Narrator";
   return { from: name, text: m.text };
 }
 

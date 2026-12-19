@@ -38,6 +38,18 @@ function Meta({ msg, clock, mine, read, overlay = false }: { msg: Message; clock
 }
 
 export function Bubble({ msg, member, colorIndex, clock, mine, first, read, onOpen, onImage, onProfile }: Props) {
+  if (msg.type === "note") {
+    // A log line describing what happened, in the record's own words.
+    return (
+      <div className="system-row">
+        <button type="button" className="system-pill note-pill" onClick={() => onOpen(msg)}>
+          {member && <span className="note-from">{member.name} log</span>}
+          {msg.text}
+        </button>
+      </div>
+    );
+  }
+
   if (msg.type === "join" || msg.type === "leave") {
     return (
       <div className="system-row">
