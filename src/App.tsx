@@ -16,71 +16,45 @@ function share() {
   else navigator.clipboard?.writeText(data.url).catch(() => {});
 }
 
-const POINTS = [
-  { title: "Only their own words", text: "Every message is quoted from the original record. Tap one to see where it comes from." },
-  { title: "At the pace it happened", text: "Live, at the real speed. Catch up, an hour of history a minute. Or only the highlights." },
-  { title: "A narrator, clearly marked", text: "Who people are and what is going on. It is the only voice in the chat that is ours." },
-  { title: "Ask the Historian", text: "Unsure about something? Dastan answers from the same records and shows his sources." },
-];
+/** Three real lines from the stories, shown as the empty screen's picture. Each opens its chat. */
+const SAMPLES = ["titanic-1912", "alexander-porus", "pakistan-1947"];
 
 function WebEmpty() {
   const progress = useProgress();
   const next = library.find((e) => unreadOf(e.slug, e.messageCount, progress) > 0) ?? library[0];
   const started = next ? Boolean(progress[next.slug]) : false;
+  const samples = SAMPLES.map((slug) => library.find((e) => e.slug === slug)).filter((e) => e?.preview);
   return (
     <div className="web-empty">
       <div className="welcome">
-        <h1 className="welcome-title">History, replayed as a group chat.</h1>
-        <p className="welcome-lede">
-          Join a conversation that happened decades or centuries ago. Messages arrive when they were really sent, in
-          the words of the people who were there.
-        </p>
-
-        {next && (
-          <section className="welcome-card" aria-label={`${started ? "Continue" : "Start with"} ${next.title}`}>
-            <header className="welcome-card-head">
-              {next.iconSrc && <img src={next.iconSrc} width="44" height="44" alt="" />}
-              <div>
-                <span className="welcome-card-kicker">{started ? "Continue reading" : "Start here"}</span>
-                <strong>{next.title}</strong>
-                <span className="welcome-card-meta">
-                  {next.dateLabel} · {next.memberCount} people · {next.messageCount} messages
-                </span>
-              </div>
-            </header>
-            {next.preview && (
-              <figure className="welcome-bubble">
-                <figcaption>{next.preview.from}</figcaption>
-                <blockquote>{next.preview.text}</blockquote>
-              </figure>
-            )}
-            <button type="button" className="welcome-start" onClick={() => navigate(`/e/${next.slug}`)}>
-              {started ? "Continue" : "Open the chat"}
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+        <div className="welcome-art">
+          {samples.map((e) => (
+            <button key={e!.slug} type="button" className="welcome-msg" onClick={() => navigate(`/e/${e!.slug}`)} aria-label={`Open ${e!.title}`}>
+              {e!.iconSrc && <img src={e!.iconSrc} width="28" height="28" alt="" />}
+              <span className="welcome-msg-bubble">
+                <span className="welcome-msg-from">{e!.preview!.from}</span>
+                <span className="welcome-msg-text">{e!.preview!.text}</span>
+                <span className="welcome-msg-meta">{e!.dateLabel}</span>
+              </span>
             </button>
-          </section>
-        )}
-
-        <dl className="welcome-points">
-          {POINTS.map((pt) => (
-            <div key={pt.title}>
-              <dt>{pt.title}</dt>
-              <dd>{pt.text}</dd>
-            </div>
           ))}
-        </dl>
-
-        <div className="welcome-links">
-          <button type="button" onClick={share}>
-            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden><path d="M18 16a3 3 0 0 0-2.2 1l-7-4a3 3 0 0 0 0-2l7-4A3 3 0 1 0 15 5l-7 4a3 3 0 1 0 0 6l7 4a3 3 0 1 0 3-3z" fill="currentColor" /></svg>
-            Share WasApp
-          </button>
-          <a href={REPO} target="_blank" rel="noreferrer">
-            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden><path d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6z" fill="currentColor" /></svg>
-            Source code
-          </a>
         </div>
+        <h1 className="welcome-title">WasApp</h1>
+        <p className="welcome-lede">
+          Group chats from history, in the words of the people who were there. Pick a chat to start reading.
+        </p>
+        {next && (
+          <button type="button" className="welcome-start" onClick={() => navigate(`/e/${next.slug}`)}>
+            {started ? "Continue" : "Start with"} {next.title}
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          </button>
+        )}
       </div>
+      <footer className="welcome-links">
+        <button type="button" onClick={share}>Share WasApp</button>
+        <span aria-hidden>·</span>
+        <a href={REPO} target="_blank" rel="noreferrer">Source code</a>
+      </footer>
     </div>
   );
 }
