@@ -213,16 +213,7 @@ const PROVIDERS: Provider[] = [
     key: process.env.GROQ_API_KEY,
     url: "https://api.groq.com/openai/v1/chat/completions",
     // Free-tier limits are per model, so when one is rate-limited the next one usually still answers.
-    models: [
-      "openai/gpt-oss-120b",
-      "llama-3.3-70b-versatile",
-      "openai/gpt-oss-20b",
-      "meta-llama/llama-4-maverick-17b-128e-instruct",
-      "meta-llama/llama-4-scout-17b-16e-instruct",
-      "qwen/qwen3-32b",
-      "moonshotai/kimi-k2-instruct",
-      "llama-3.1-8b-instant",
-    ],
+    models: ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"],
   },
   {
     name: "gemini",
@@ -236,6 +227,9 @@ const PROVIDERS: Provider[] = [
       "gemini-flash-latest",
       "gemini-3.5-flash",
       "gemini-2.5-flash",
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash",
       "gemma-4-31b-it",
       "gemma-4-26b-a4b-it",
     ],
