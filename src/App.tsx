@@ -32,6 +32,11 @@ const POINTS = [
     text: "Who people are and what is happening. The Narrator is the only voice that is ours.",
     icon: "M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H8l-4 4V5a1 1 0 0 1 1-1zm7 3v2h2V7zm0 4v4h2v-4z",
   },
+  {
+    title: "Unsure? Ask Historian",
+    text: "Dastan, our AI Historian, answers from the records and shows you where each fact comes from.",
+    icon: "M12 2a7 7 0 0 0-4 12.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 2zM9 20h6v1a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z",
+  },
 ];
 
 function WebEmpty() {

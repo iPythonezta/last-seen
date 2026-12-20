@@ -157,8 +157,8 @@ async function searchRecords(question: string, slug?: string): Promise<Quote[]> 
     .filter((q): q is Quote => !!q);
 }
 
-function resetIn(iso?: string) {
-  const ms = iso ? Date.parse(iso) - Date.now() : 0;
+function resetIn(at?: string | number) {
+  const ms = at === undefined ? 0 : (typeof at === "number" ? at : Date.parse(at)) - Date.now();
   if (!(ms > 0)) return "soon";
   const h = Math.floor(ms / 3600000);
   const m = Math.round((ms % 3600000) / 60000);
