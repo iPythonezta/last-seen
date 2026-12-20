@@ -25,7 +25,7 @@ Join a conversation that happened decades or centuries ago. Messages arrive when
   <img src="docs/screenshots/historian.png" width="19%" alt="Dastan the Historian answering a question about a forwarded Jinnah quote, citing the record">
 </p>
 <p align="center">
-  <img src="docs/screenshots/desktop.png" width="94%" alt="WasApp on a desktop: the chat list beside the welcome panel">
+  <img src="docs/screenshots/desktop.png" width="94%" alt="WasApp on a desktop: the chat list beside the home screen, three real messages from the Titanic, Porus and Jinnah chats, and a button to start reading">
 </p>
 
 ## Why
