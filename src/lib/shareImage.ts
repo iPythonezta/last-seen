@@ -363,13 +363,11 @@ export async function renderShareImage(event: HistoryEvent, chosen?: Message[]):
   // ---- Footer ----
   ctx.fillStyle = "rgba(255,255,255,0.86)";
   ctx.font = `400 26px ${FONT}`;
-  ctx.fillText("Every word is from the original record.", 64, CH - 104);
-  ctx.fillText("Tap any message in the app to see its source.", 64, CH - 68);
+  // Two lines, both left-aligned: a right-aligned link ran into the second line on long slugs.
+  ctx.fillText("Every word is from the original record. Tap a message for its source:", 64, CH - 104, W - 128);
   ctx.fillStyle = BRAND_LIGHT;
   ctx.font = `700 28px ${FONT}`;
-  ctx.textAlign = "right";
-  ctx.fillText(`${location.host}/e/${event.slug}`, W - 64, CH - 68);
-  ctx.textAlign = "left";
+  ctx.fillText(`${location.host}/e/${event.slug}`, 64, CH - 64, W - 128);
 
   return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("no image"))), "image/png"));
 }

@@ -7,3 +7,6 @@ dist
 *.log
 .playwright-mcp
 demo/
+
+# Raw and edited demo videos (too large for the repo)
+vids/
