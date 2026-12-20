@@ -1,0 +1,157 @@
+{
+  "order": 7,
+  "slug": "indian-corps-1914",
+  "mediaDir": "indian-corps-1914",
+  "title": "Khudadad Khan & the Indian Corps",
+  "subtitle": "1914–1915: 24,000 soldiers from India, many from today's Pakistan, are sent to the trenches of France and Belgium. At Hollebeke a sepoy from Chakwal keeps firing his machine gun after every other man of his team is dead, and becomes the first Indian soldier to win the Victoria Cross. In the words of the men who led them and recorded them.",
+  "dateLabel": "1914 – 1915",
+  "tone": "tense",
+  "quietFrom": "1914-10-30T06:30",
+  "icon": "group.jpg | A painting of Sepoy Khudadad Khan firing his machine gun at Hollebeke, his comrades fallen around him",
+  "wallpaper": "wall.jpg | Indian soldiers of the 58th Rifles in a trench in France, 1915",
+  "clocks": [
+    {
+      "id": "local",
+      "label": "France and Belgium"
+    }
+  ],
+  "povLabel": "You're following the Indian Army Corps from India to the Western Front and home again. Most dates come from the official history; times of day are estimates unless the records give them, so they are marked ~.",
+  "viewer": {
+    "name": "A reader in 1915",
+    "detail": "Following the Indian Corps in France, 1914–1915"
+  },
+  "members": [
+    {
+      "id": "willcocks",
+      "name": "Sir James Willcocks",
+      "short": "Willcocks",
+      "role": "General · Commander of the Indian Army Corps in France",
+      "initials": "JW",
+      "avatar": "willcocks-avatar.jpg | General Sir James Willcocks in France, 1915",
+      "about": "James Willcocks spent 36 years with Indian troops, from the Afghan war of 1879 to the North-West Frontier. In September 1914 he was at Murree, in today's Pakistan, when he was given command of the Indian Corps in France. He spoke Hindustani and some Pashto, and wrote his memoir, With the Indians in France, in 1920.",
+      "facts": [
+        ["Lived", "1857 – 1926"],
+        ["Book", "With the Indians in France (1920)"]
+      ],
+      "aboutSource": {
+        "title": "James Willcocks, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/James_Willcocks"
+      }
+    },
+    {
+      "id": "corps",
+      "name": "Merewether & Smith",
+      "short": "Recording Officers",
+      "role": "Recording Officers of the Indian Corps · official historians",
+      "initials": "RO",
+      "about": "Lord Kitchener gave the Indian Corps its own 'Recording Officers' to write down what it did. F. E. Smith (later Lord Birkenhead) held the post until after Neuve Chapelle; Lieutenant-Colonel J. W. B. Merewether took over in April 1915. Together they wrote The Indian Corps in France (1917), the semi-official history of the Corps, from its war diaries and reports.",
+      "facts": [
+        ["Book", "The Indian Corps in France (1917; 2nd edition 1918)"]
+      ],
+      "aboutSource": {
+        "title": "Willcocks, With the Indians in France (1920), pp. 54 and 239",
+        "url": "https://archive.org/details/withindiansinfra00will"
+      }
+    },
+    {
+      "id": "viceroy",
+      "name": "The Viceroy of India",
+      "short": "Viceroy",
+      "role": "Lord Hardinge, head of the British government in India",
+      "initials": "VI",
+      "about": "Charles Hardinge, Lord Hardinge of Penshurst, was Viceroy of India from 1910 to 1916. On 8 September 1914 he telegraphed London a long list of the help offered for the war by India's princes, communities and associations.",
+      "facts": [
+        ["Viceroy", "1910 – 1916"]
+      ],
+      "aboutSource": {
+        "title": "Charles Hardinge, 1st Baron Hardinge of Penshurst, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_Hardinge,_1st_Baron_Hardinge_of_Penshurst"
+      }
+    },
+    {
+      "id": "roberts",
+      "name": "Lord Roberts",
+      "short": "Roberts",
+      "role": "Field Marshal · Colonel-in-Chief of the Indian Corps",
+      "initials": "FR",
+      "avatar": "roberts-avatar.jpg | Field Marshal Lord Roberts",
+      "about": "Frederick Roberts was born in Cawnpore and served 41 years in India, winning the Victoria Cross in 1858 and leading the march from Kabul to Kandahar in 1880. Indian soldiers knew him as 'Jangi Lat', the war lord. In 1914, aged 82, he was made Colonel-in-Chief of the Indian Corps.",
+      "facts": [
+        ["Lived", "1832 – 1914"]
+      ],
+      "aboutSource": {
+        "title": "Frederick Roberts, 1st Earl Roberts, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Frederick_Roberts,_1st_Earl_Roberts"
+      }
+    },
+    {
+      "id": "king",
+      "name": "King George V",
+      "short": "The King",
+      "role": "King of Britain and Emperor of India",
+      "initials": "GR",
+      "avatar": "king-avatar.jpg | King George V, painted by Luke Fildes about 1911",
+      "about": "George V was crowned Emperor of India at the Delhi Durbar in December 1911, the only British monarch to visit India for the purpose. There he promised that Indian soldiers could win the Victoria Cross, Britain's highest award for bravery, which until then only British and white Dominion soldiers could receive.",
+      "facts": [
+        ["Reigned", "1910 – 1936"]
+      ],
+      "aboutSource": {
+        "title": "George V, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/George_V"
+      }
+    },
+    {
+      "id": "gazette",
+      "name": "The London Gazette",
+      "short": "London Gazette",
+      "role": "The British government's official newspaper",
+      "initials": "LG",
+      "about": "The London Gazette has printed the government's official notices since 1665. Every award of the Victoria Cross is announced there, with a short 'citation' saying what the soldier did.",
+      "facts": [
+        ["Since", "1665"]
+      ],
+      "aboutSource": {
+        "title": "The Gazette",
+        "url": "https://www.thegazette.co.uk/"
+      }
+    }
+  ],
+  "refs": {
+    "corps": {
+      "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+      "url": "https://archive.org/details/indiancorpsinfra00ltco"
+    },
+    "willcocks": {
+      "title": "Sir James Willcocks, With the Indians in France (1920)",
+      "url": "https://archive.org/details/withindiansinfra00will"
+    },
+    "gazette": {
+      "title": "The London Gazette, Fourth Supplement, 7 December 1914, issue 28999, p. 10425",
+      "url": "https://www.thegazette.co.uk/London/issue/28999/supplement/10425"
+    }
+  },
+  "whatHappenedNext": "The Indian infantry left France at the end of 1915 for Mesopotamia and East Africa; the Indian cavalry stayed on the Western Front until 1918. About 1.3 million men from undivided India served in the First World War, and more than 74,000 died. Khudadad Khan recovered from his wounds, was promoted, and retired as a Subedar in 1929 to farm in the Punjab. He died in 1971, aged 82, and is buried in Mandi Bahauddin district; his Victoria Cross is shown at the Imperial War Museum in London. Mir Dast went home to the Frontier and died in Peshawar in 1945. The 129th Baluchis live on as the 11th Battalion of the Baloch Regiment of the Pakistan Army. At Neuve-Chapelle in France, the Indian Memorial, opened in 1927, carries the names of more than 4,700 Indian soldiers and labourers who died on the Western Front and have no known grave.",
+  "sources": [
+    {
+      "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+      "ref": "Chapters I–III, X, XII, XVI, XX, XXIV",
+      "url": "https://archive.org/details/indiancorpsinfra00ltco"
+    },
+    {
+      "title": "Sir James Willcocks, With the Indians in France (1920)",
+      "ref": "Chapters I–IV, VI–VII, XVIII, XXIII",
+      "url": "https://archive.org/details/withindiansinfra00will"
+    },
+    {
+      "title": "The London Gazette, 7 December 1914, p. 10425 (Victoria Cross citations)",
+      "ref": "issue 28999",
+      "url": "https://www.thegazette.co.uk/London/issue/28999/supplement/10425"
+    },
+    {
+      "title": "Images: Wikimedia Commons (H. D. Girdwood's 1915 photographs, British Library; Daily Mirror and Daily Sketch, 1915; paintings by E. A. Holloway and Douglas Fox-Pitt). All public domain",
+      "ref": "credits.json",
+      "url": "https://commons.wikimedia.org/wiki/Category:H._D._Girdwood"
+    }
+  ],
+  "suggestedQuestions": []
+}

@@ -351,7 +351,7 @@ const members: Member[] = [
 ];
 
 const event: HistoryEvent & { order: number } = {
-  order: 8,
+  order: 9,
   slug: "apollo13-1970",
   title: "Apollo 13",
   subtitle: "Three astronauts, one bang, and four days to get home. Told from Mission Control's side of the radio.",

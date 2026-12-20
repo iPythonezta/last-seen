@@ -90,6 +90,21 @@
     }
   },
   {
+    "slug": "indian-corps-1914",
+    "title": "Khudadad Khan & the Indian Corps",
+    "subtitle": "1914–1915: 24,000 soldiers from India, many from today's Pakistan, are sent to the trenches of France and Belgium. At Hollebeke a sepoy from Chakwal keeps firing his machine gun after every other man of his team is dead, and becomes the first Indian soldier to win the Victoria Cross. In the words of the men who led them and recorded them.",
+    "dateLabel": "1914 – 1915",
+    "tone": "tense",
+    "memberCount": 6,
+    "messageCount": 124,
+    "historySpanMinutes": 732302,
+    "iconSrc": "/media/indian-corps-1914/group.jpg",
+    "preview": {
+      "from": "London Gazette",
+      "text": "4050, Sepoy Khudadad, 129th Duke of Connaught's Own Baluchis. On 31st October, 1914, at Hollebeke, Belgium, the British Officer in charge of the detachment having been wounded, and the other gun put out of action by a shell, Sepoy Khudadad, though himself wounded, remained working his gun until all the other five men of the gun detachment had been killed."
+    }
+  },
+  {
     "slug": "titanic-1912",
     "title": "Titanic",
     "subtitle": "Titanic's maiden voyage, her last night as the ships around her heard it over the wireless, and the four days until the survivors reached New York. From the Mount Temple's log and the 1912 inquiries.",

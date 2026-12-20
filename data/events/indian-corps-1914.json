@@ -1,0 +1,1810 @@
+{
+ "order": 7,
+ "slug": "indian-corps-1914",
+ "title": "Khudadad Khan & the Indian Corps",
+ "subtitle": "1914–1915: 24,000 soldiers from India, many from today's Pakistan, are sent to the trenches of France and Belgium. At Hollebeke a sepoy from Chakwal keeps firing his machine gun after every other man of his team is dead, and becomes the first Indian soldier to win the Victoria Cross. In the words of the men who led them and recorded them.",
+ "dateLabel": "1914 – 1915",
+ "tone": "tense",
+ "quietFrom": "1914-10-30T06:30",
+ "clocks": [
+  {
+   "id": "local",
+   "label": "France and Belgium"
+  }
+ ],
+ "povLabel": "You're following the Indian Army Corps from India to the Western Front and home again. Most dates come from the official history; times of day are estimates unless the records give them, so they are marked ~.",
+ "whatHappenedNext": "The Indian infantry left France at the end of 1915 for Mesopotamia and East Africa; the Indian cavalry stayed on the Western Front until 1918. About 1.3 million men from undivided India served in the First World War, and more than 74,000 died. Khudadad Khan recovered from his wounds, was promoted, and retired as a Subedar in 1929 to farm in the Punjab. He died in 1971, aged 82, and is buried in Mandi Bahauddin district; his Victoria Cross is shown at the Imperial War Museum in London. Mir Dast went home to the Frontier and died in Peshawar in 1945. The 129th Baluchis live on as the 11th Battalion of the Baloch Regiment of the Pakistan Army. At Neuve-Chapelle in France, the Indian Memorial, opened in 1927, carries the names of more than 4,700 Indian soldiers and labourers who died on the Western Front and have no known grave.",
+ "sources": [
+  {
+   "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+   "ref": "Chapters I–III, X, XII, XVI, XX, XXIV",
+   "url": "https://archive.org/details/indiancorpsinfra00ltco"
+  },
+  {
+   "title": "Sir James Willcocks, With the Indians in France (1920)",
+   "ref": "Chapters I–IV, VI–VII, XVIII, XXIII",
+   "url": "https://archive.org/details/withindiansinfra00will"
+  },
+  {
+   "title": "The London Gazette, 7 December 1914, p. 10425 (Victoria Cross citations)",
+   "ref": "issue 28999",
+   "url": "https://www.thegazette.co.uk/London/issue/28999/supplement/10425"
+  },
+  {
+   "title": "Images: Wikimedia Commons (H. D. Girdwood's 1915 photographs, British Library; Daily Mirror and Daily Sketch, 1915; paintings by E. A. Holloway and Douglas Fox-Pitt). All public domain",
+   "ref": "credits.json",
+   "url": "https://commons.wikimedia.org/wiki/Category:H._D._Girdwood"
+  }
+ ],
+ "suggestedQuestions": [],
+ "icon": {
+  "src": "/media/indian-corps-1914/group.jpg",
+  "alt": "A painting of Sepoy Khudadad Khan firing his machine gun at Hollebeke, his comrades fallen around him",
+  "credit": "Edgar Alfred Holloway, via the Baloch Regimental Centre / Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Action_by_Sepoy_Khudadad_Khan_VC_Ypres.jpg"
+ },
+ "wallpaper": {
+  "src": "/media/indian-corps-1914/wall.jpg",
+  "alt": "Indian soldiers of the 58th Rifles in a trench in France, 1915",
+  "credit": "H. D. Girdwood, 1915. British Library, Photo 24/301",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_infantry_58th_Rifles_in_the_trenches_Fauquissart,_France_(Photo_24-301).jpg"
+ },
+ "members": [
+  {
+   "id": "willcocks",
+   "name": "Sir James Willcocks",
+   "short": "Willcocks",
+   "role": "General · Commander of the Indian Army Corps in France",
+   "initials": "JW",
+   "avatar": {
+    "src": "/media/indian-corps-1914/willcocks-avatar.jpg",
+    "alt": "General Sir James Willcocks in France, 1915",
+    "credit": "H. D. Girdwood, 1915. British Library, Photo 24/192",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gen_Sir_James_Willcocks_(Photo_24-192).jpg"
+   },
+   "about": "James Willcocks spent 36 years with Indian troops, from the Afghan war of 1879 to the North-West Frontier. In September 1914 he was at Murree, in today's Pakistan, when he was given command of the Indian Corps in France. He spoke Hindustani and some Pashto, and wrote his memoir, With the Indians in France, in 1920.",
+   "facts": [
+    [
+     "Lived",
+     "1857 – 1926"
+    ],
+    [
+     "Book",
+     "With the Indians in France (1920)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "James Willcocks, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/James_Willcocks"
+   }
+  },
+  {
+   "id": "corps",
+   "name": "Merewether & Smith",
+   "short": "Recording Officers",
+   "role": "Recording Officers of the Indian Corps · official historians",
+   "initials": "RO",
+   "about": "Lord Kitchener gave the Indian Corps its own 'Recording Officers' to write down what it did. F. E. Smith (later Lord Birkenhead) held the post until after Neuve Chapelle; Lieutenant-Colonel J. W. B. Merewether took over in April 1915. Together they wrote The Indian Corps in France (1917), the semi-official history of the Corps, from its war diaries and reports.",
+   "facts": [
+    [
+     "Book",
+     "The Indian Corps in France (1917; 2nd edition 1918)"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Willcocks, With the Indians in France (1920), pp. 54 and 239",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "viceroy",
+   "name": "The Viceroy of India",
+   "short": "Viceroy",
+   "role": "Lord Hardinge, head of the British government in India",
+   "initials": "VI",
+   "about": "Charles Hardinge, Lord Hardinge of Penshurst, was Viceroy of India from 1910 to 1916. On 8 September 1914 he telegraphed London a long list of the help offered for the war by India's princes, communities and associations.",
+   "facts": [
+    [
+     "Viceroy",
+     "1910 – 1916"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Charles Hardinge, 1st Baron Hardinge of Penshurst, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Charles_Hardinge,_1st_Baron_Hardinge_of_Penshurst"
+   }
+  },
+  {
+   "id": "roberts",
+   "name": "Lord Roberts",
+   "short": "Roberts",
+   "role": "Field Marshal · Colonel-in-Chief of the Indian Corps",
+   "initials": "FR",
+   "avatar": {
+    "src": "/media/indian-corps-1914/roberts-avatar.jpg",
+    "alt": "Field Marshal Lord Roberts",
+    "credit": "1916 recruiting poster, from a Bassano photograph. Library of Congress",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederick_Roberts,_1st_Earl_Roberts_-_British_general_(1832%E2%80%931914)_(cropped).jpg"
+   },
+   "about": "Frederick Roberts was born in Cawnpore and served 41 years in India, winning the Victoria Cross in 1858 and leading the march from Kabul to Kandahar in 1880. Indian soldiers knew him as 'Jangi Lat', the war lord. In 1914, aged 82, he was made Colonel-in-Chief of the Indian Corps.",
+   "facts": [
+    [
+     "Lived",
+     "1832 – 1914"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Frederick Roberts, 1st Earl Roberts, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Frederick_Roberts,_1st_Earl_Roberts"
+   }
+  },
+  {
+   "id": "king",
+   "name": "King George V",
+   "short": "The King",
+   "role": "King of Britain and Emperor of India",
+   "initials": "GR",
+   "avatar": {
+    "src": "/media/indian-corps-1914/king-avatar.jpg",
+    "alt": "King George V, painted by Luke Fildes about 1911",
+    "credit": "Luke Fildes, about 1911",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_George_V_1911_color-crop.jpg"
+   },
+   "about": "George V was crowned Emperor of India at the Delhi Durbar in December 1911, the only British monarch to visit India for the purpose. There he promised that Indian soldiers could win the Victoria Cross, Britain's highest award for bravery, which until then only British and white Dominion soldiers could receive.",
+   "facts": [
+    [
+     "Reigned",
+     "1910 – 1936"
+    ]
+   ],
+   "aboutSource": {
+    "title": "George V, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/George_V"
+   }
+  },
+  {
+   "id": "gazette",
+   "name": "The London Gazette",
+   "short": "London Gazette",
+   "role": "The British government's official newspaper",
+   "initials": "LG",
+   "about": "The London Gazette has printed the government's official notices since 1665. Every award of the Victoria Cross is announced there, with a short 'citation' saying what the soldier did.",
+   "facts": [
+    [
+     "Since",
+     "1665"
+    ]
+   ],
+   "aboutSource": {
+    "title": "The Gazette",
+    "url": "https://www.thegazette.co.uk/"
+   }
+  }
+ ],
+ "viewer": {
+  "name": "A reader in 1915",
+  "detail": "Following the Indian Corps in France, 1914–1915"
+ },
+ "keyMoments": [
+  "191410311231-willcocks",
+  "191412070903-gazette",
+  "191504262000-corps",
+  "191512261202-narrator"
+ ],
+ "messages": [
+  {
+   "id": "191408042300-narrator",
+   "t": "1914-08-04T23:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "4 August 1914, 11 p.m. in London. Britain declares war on Germany. Britain rules India, so India is at war too. Nobody asks India."
+  },
+  {
+   "id": "191408042301-narrator",
+   "t": "1914-08-04T23:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The Indian Army is made of volunteers, about 155,000 of them. A large share come from the Punjab and the North-West Frontier, today in Pakistan: Punjabi Muslims, Pathans, Sikhs and Dogras. Most have never left India, except to fight on its borders."
+  },
+  {
+   "id": "191408042302-narrator",
+   "t": "1914-08-04T23:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "One battalion matters in this story: the 129th Duke of Connaught's Own Baluchis. Despite the name, its soldiers are Punjabi Muslims, Mahsuds and other Pathans. Today it is the 11th Battalion of the Baloch Regiment of the Pakistan Army."
+  },
+  {
+   "id": "191409051000-willcocks",
+   "t": "1914-09-05T10:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "On the 5th September 1914 I was quartered at Murree in the Punjab… when the good news reached me that I was to proceed to France in command of the Indian Army Corps, then already on its way to take part in the Great War.",
+   "original": "On the 5th September 1914 I was quartered at Murree in the Punjab, and within a few days of finishing my four years' tenure of command of the Northern Army in India, when the good news reached me that I was to proceed to France in command of the Indian Army Corps, then already on its way to take part in the Great War.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 1",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191409051001-willcocks",
+   "t": "1914-09-05T10:01:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "My luck was once more \"In.\"",
+   "original": "My luck was once more \"In.\" I say \"once more,\" for I had had the good fortune to serve in fourteen campaigns or expeditions, and in all but two of these had been associated with or in command of British and Indian troops combined.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 1",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191409051002-narrator",
+   "t": "1914-09-05T10:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Murree is the hill station above Rawalpindi. Sir James Willcocks is 57. He has spent 36 years with Indian soldiers, from Afghanistan to Burma, and speaks their language. Now he will lead them somewhere no Indian army has ever fought: Europe."
+  },
+  {
+   "id": "191409081200-narrator",
+   "t": "1914-09-08T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "8 September 1914. In Delhi, the Viceroy, Lord Hardinge, sends London a long telegram about the offers of help pouring in from across India. The official history quotes it in full."
+  },
+  {
+   "id": "191409081201-viceroy",
+   "t": "1914-09-08T12:01:00",
+   "approx": true,
+   "from": "viceroy",
+   "type": "text",
+   "text": "The veteran, Sir Pratap Singh, would not be denied his right to serve the King-Emperor in spite of his 70 years, and his nephew, the Maharaja, who is but 16 years old, goes with him.",
+   "original": "From among the many Princes and Nobles who have volunteered for active service, the Viceroy has selected the Chiefs of Jodhpur, Bikanir, Kishangarh, Ratlam, Sachin, Patiala, Sir Pratap Singh, Regent of Jodhpur, the Heir-Apparent of Bhopal and a brother of the Maharaja of Cooch Behar, together with other cadets of noble families. The veteran, Sir Pratap Singh, would not be denied his right to serve the King-Emperor in spite of his 70 years, and his nephew, the Maharaja, who is but 16 years old, goes with him.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 4",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191409081202-viceroy",
+   "t": "1914-09-08T12:02:00",
+   "approx": true,
+   "from": "viceroy",
+   "type": "text",
+   "text": "From Loharu in the Punjab and Las Bela and Kelat in Baluchistan come offers of camels with drivers, to be supplied and maintained by the Chiefs and Sardars.",
+   "original": "From Loharu in the Punjab and Las Bela and Kelat in Baluchistan come offers of camels with drivers, to be supplied and maintained by the Chiefs and Sardars. Several Chiefs have offered to raise additional troops for military service should they be required, and donations to the Indian Relief Fund have poured in from all States.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 5",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191409081203-viceroy",
+   "t": "1914-09-08T12:03:00",
+   "approx": true,
+   "from": "viceroy",
+   "type": "text",
+   "text": "Loyal messages and offers have also been received from the Mehtar of Chitral and tribes of the Khyber Agency as well as the Khyber Rifles.",
+   "original": "Loyal messages and offers have also been received from the Mehtar of Chitral and tribes of the Khyber Agency as well as the Khyber Rifles.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 6",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191409081204-viceroy",
+   "t": "1914-09-08T12:04:00",
+   "approx": true,
+   "from": "viceroy",
+   "type": "text",
+   "text": "The following may be mentioned as typical examples: — The All-India Moslem League, the Bengal Presidency Moslem League… the Trustees of the Aligarh College… the Punjab Moslem League… Madras Provincial Congress… Chief Khalsa Diwan representing orthodox Sikhs… Parsee Community of Bombay.",
+   "original": "The following may be mentioned as typical examples: — The All-India Moslem League, the Bengal Presidency Moslem League, the Moslem Association of Rangoon, the Trustees of the Aligarh College, the Behar Provincial Moslem League, the Central National Mohammedan Association of Calcutta, the Khoja Community and other followers of Aga Khan, the Punjab Moslem League, Mohammedans of Eastern Bengal, the Citizens of Calcutta, Madras, Rangoon and many other Cities, Behar Landholders' Association, Madras Provincial Congress, Taluqdars of Oudh, Punjab Chiefs' Association, United Provinces Provincial Congress, Hindus of the Punjab Chief Khalsa Diwan representing orthodox Sikhs, Bohra Community of Bombay, Parsee Community of Bombay.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 7",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191409081205-narrator",
+   "t": "1914-09-08T12:05:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Many Indian leaders hope that loyalty in the war will be rewarded with self-government afterwards."
+  },
+  {
+   "id": "191409201200-narrator",
+   "t": "1914-09-20T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Two divisions, the Lahore and the Meerut, sail from Karachi and Bombay: about 24,000 men. They are sent first to Egypt. But the British army in France has lost thousands of men in its first weeks, and the ships are sent on to France."
+  },
+  {
+   "id": "191409260700-corps",
+   "t": "1914-09-26T07:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "The first convoy arrived on the morning of the 26th September with the Lahore Division and part of the Indian Cavalry Corps.",
+   "original": "The first convoy arrived on the morning of the 26th September with the Lahore Division and part of the Indian Cavalry Corps. Two of the earliest ships to be berthed were the British India Company's Mongara and Castilia, having on board elements so diverse as a battery of Royal Horse Artillery, a Signal Company, a Field Ambulance, part of a Mule Corps, and account details.",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 15",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191409260900-corps",
+   "t": "1914-09-26T09:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "Nobody understood any one else's language; parties of Indians could be seen gesticulating and illustrating their wants by vigorous pantomime to sympathetic but puzzled Frenchmen. However, all was good humour and an intense desire to help…",
+   "original": "The scene on the quays was bizarre and incongruous. Working parties of the Indian troops in their sombre but business-like khaki were mixed with assistants in the shape of French seamen, French labourers, stevedores, and our own Army Service Corps men. Nobody understood any one else's language; parties of Indians could be seen gesticulating and illustrating their wants by vigorous pantomime to sympathetic but puzzled Frenchmen. However, all was good humour and an intense desire to help, so matters soon arranged themselves.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 16",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191409261100-corps",
+   "t": "1914-09-26T11:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "On marching away from the docks to their camping-ground the troops met with a remarkable reception. Our warm-hearted Allies, men, women, and children, vied with each other in showing honour and kindness…",
+   "original": "On marching away from the docks to their camping-ground the troops met with a remarkable reception. Our warm-hearted Allies, men, women, and children, vied with each other in showing honour and kindness to the men who had traversed so many weary miles by land and sea to play their part in the World War at its most critical period.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 16",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191409271000-willcocks",
+   "t": "1914-09-27T10:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "The rifles were of a pattern which did not suit the latest class of ammunition with which the Army at home was supplied, and both rifles and ammunition had actually to be handed into store at Marseilles and fresh arms issued.",
+   "original": "The rifles were of a pattern which did not suit the latest class of ammunition with which the Army at home was supplied, and both rifles and ammunition had actually to be handed into store at Marseilles and fresh arms issued. To any one acquainted with the science of musketry, and that in the days when our infantry had to depend on this arm alone; when hand grenades and trench mortars were unknown; it will readily be understood that the handicap of going into action with brand new arms was a very real one.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 4",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191409271001-narrator",
+   "t": "1914-09-27T10:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "So the soldiers will go into their first battle with rifles they have only just been handed, in uniforms made for an Indian summer, in a country whose language none of them speaks."
+  },
+  {
+   "id": "191409301600-corps",
+   "t": "1914-09-30T16:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "On the 30th September, Lt-General Sir James Willcocks arrived with his Staff by the s.s. Malwa.",
+   "original": "On the 30th September, Lt-General Sir James Willcocks arrived with his Staff by the s.s. Malwa. His appointment as Corps Commander of the Indian troops in France had been announced on the 27th September, and was received with the greatest enthusiasm by all ranks.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 17",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191410021800-willcocks",
+   "t": "1914-10-02T18:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "Take a look at the race-course by the sea. Leaning on the rails are twenty or thirty French, men, women, and children, watching our Indian soldiers cooking their evening meal…",
+   "original": "Take a look at the race-course by the sea. Leaning on the rails are twenty or thirty French, men, women, and children, watching our Indian soldiers cooking their evening meal; these have doffed their khaki uniform and are now clothed in the scantiest of garments. They exchange words, French and Hindustani; a French child offers one of them a sweet, the Indian gives a chapatty in return; cigarettes are offered by a passer-by; a Mahomedan pulls out from his haversack a bamboo flute and plays a ditty; all laugh heartily.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 23",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191410021801-willcocks",
+   "t": "1914-10-02T18:01:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "They exchange words, French and Hindustani; a French child offers one of them a sweet, the Indian gives a chapatty in return; cigarettes are offered by a passer-by; a Mahomedan pulls out from his haversack a bamboo flute and plays a ditty; all laugh heartily.",
+   "original": "Take a look at the race-course by the sea. Leaning on the rails are twenty or thirty French, men, women, and children, watching our Indian soldiers cooking their evening meal; these have doffed their khaki uniform and are now clothed in the scantiest of garments. They exchange words, French and Hindustani; a French child offers one of them a sweet, the Indian gives a chapatty in return; cigarettes are offered by a passer-by; a Mahomedan pulls out from his haversack a bamboo flute and plays a ditty; all laugh heartily.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 23",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191410030900-willcocks",
+   "t": "1914-10-03T09:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "…a foreign paper, writing of the arrival of the Corps at Marseilles, solemnly announced that \"this Corps has been raised and equipped entirely at the expense of three great Indian Princes, who are now occupying the finest hotels in Marseilles. Their names are Prince Sikya (evidently a corruption of Sikh); Prince Gorok (Gurkhas); and Prince Balukin (meant for Baluchis).\"",
+   "original": "The artillery, which was composed of the finest British batteries in the Army, superbly horsed, was reported by one paper as consisting of \"mountain guns borne on Abyssinian mules\"; and a foreign paper, writing of the arrival of the Corps at Marseilles, solemnly announced that \"this Corps has been raised and equipped entirely at the expense of three great Indian Princes, who are now occupying the finest hotels in Marseilles. Their names are Prince Sikya (evidently a corruption of Sikh); Prince Gorok (Gurkhas); and Prince Balukin (meant for Baluchis).\"",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "pp. 2–3",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191410201200-narrator",
+   "t": "1914-10-20T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Mid-October. The Germans are trying to break through to the Channel ports around the Belgian town of Ypres. The British line is stretched so thin that the Indian battalions are fed into it as soon as they arrive, a few at a time, to plug the gaps between cavalry regiments."
+  },
+  {
+   "id": "191410221400-corps",
+   "t": "1914-10-22T14:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "Thence the 129th Baluchis, under Lt-Colonel W. M. Southey, proceeded by bus to St Eloi, where they were also attached to the 2nd Cavalry Division…",
+   "original": "Thence the 129th Baluchis, under Lt-Colonel W. M. Southey, proceeded by bus to St Eloi, where they were also attached to the 2nd Cavalry Division and placed at the disposal of General Vaughan, Commanding the 3rd Cavalry Brigade.",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 22",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191410221401-narrator",
+   "t": "1914-10-22T14:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Yes, by bus: London's double-deckers, shipped across the Channel for the army.",
+   "media": {
+    "src": "/media/indian-corps-1914/bus.jpg",
+    "alt": "A double-decker London motor bus full of Indian soldiers on a French road",
+    "caption": "Indian soldiers riding to the front in a London motor bus, 1915. Hundreds of London buses were shipped to France as troop transport.",
+    "credit": "H. D. Girdwood, 1915. British Library, Photo 24/322",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_London_motor_bus_carrying_Indian_soldiers_in_France_(Photo_24-322).jpg"
+   }
+  },
+  {
+   "id": "191410241200-corps",
+   "t": "1914-10-24T12:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "Sir John French had no illusions on the subject. In his despatch of the 14th November, he remarked, — \"… No more arduous task has ever been assigned to British soldiers…\"",
+   "original": "Sir John French had no illusions on the subject. In his despatch of the 14th November, he remarked, — \"I fully realized the difficult task which lay before us and the onerous rule which the British Army was called upon to fulfil. That success has been attained, and all the enemy's desperate attempts to break through our line frustrated, is due to the marvellous fighting power and the indomitable courage and tenacity of officers, non-commissioned officers and men. No more arduous task has ever been assigned to British soldiers; and in all their splendid history there is no instance of their having answered so magnificently to the desperate calls which of necessity were made upon them.\"",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 24",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191410260630-corps",
+   "t": "1914-10-26T06:30:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "The morning of the 26th October broke grey and misty. Rain had fallen throughout the night, and the trenches were deep in mud and water.",
+   "original": "The morning of the 26th October broke grey and misty. Rain had fallen throughout the night, and the trenches were deep in mud and water.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 25",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191410260631-corps",
+   "t": "1914-10-26T06:31:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "The trenches of those far-off days were very different from the elaborate field fortifications of the present time. As often as not they were merely ordinary ditches… Gaps existed everywhere, through which snipers crept at night and shot our men from the rear.",
+   "original": "The trenches of those far-off days were very different from the elaborate field fortifications of the present time. As often as not they were merely ordinary ditches, improved to the best of our ability, as time, means and opportunity might allow. The line of defence was not continuous. Gaps existed everywhere, through which snipers crept at night and shot our men from the rear.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 26",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191410281300-willcocks",
+   "t": "1914-10-28T13:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "A langri (cook) of a Sikh regiment whom I was talking to one day not far behind the firing-line said to me, \"We like cooking close up to the trenches, or otherwise the Government may refuse to give us a clasp to our medals,\" and being a bit of a wag, he added, \"and then in India they will call us the Marseilles walas (fellows).\"",
+   "original": "A langri (cook) of a Sikh regiment whom I was talking to one day not far behind the firing-line said to me, \"We like cooking close up to the trenches, or otherwise the Government may refuse to give us a clasp to our medals,\" and being a bit of a wag, he added, \"and then in India they will call us the Marseilles walas (fellows).\" At that time many men landed at Marseilles and never got beyond.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 62",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191410292000-narrator",
+   "t": "1914-10-29T20:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "29 October. The 129th Baluchis hold a line of trenches near the village of Hollebeke, south of Ypres, next to British cavalrymen fighting on foot. Opposite them, the Germans are about to attack with far more men and guns."
+  },
+  {
+   "id": "191410300630-corps",
+   "t": "1914-10-30T06:30:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "At about 6.30 a.m. the enemy opened a very heavy artillery fire on the whole of our position, Major Humphreys being mortally wounded in the reserve trenches; a number of other casualties also took place at this time.",
+   "original": "At about 6.30 a.m. the enemy opened a very heavy artillery fire on the whole of our position, Major Humphreys being mortally wounded in the reserve trenches; a number of other casualties also took place at this time.",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 32",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191410301215-corps",
+   "t": "1914-10-30T12:15:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "Shortly after noon, all available men of the battalion were ordered to reinforce the firing line, which was being hard pressed by artillery fire as well as by infantry with machine guns.",
+   "original": "Shortly after noon, all available men of the battalion were ordered to reinforce the firing line, which was being hard pressed by artillery fire as well as by infantry with machine guns. The Germans had chosen the moment for attack very skilfully.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 32",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191410310800-narrator",
+   "t": "1914-10-31T08:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "31 October. The worst day. Each battalion has just two machine guns, heavy Maxims that fire belts of bullets. Each gun needs a team of men to carry, load and fire it. The 129th's two guns are commanded by a British officer, Captain Dill."
+  },
+  {
+   "id": "191410311000-willcocks",
+   "t": "1914-10-31T10:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "With the team of one gun of the Baluchis were three men whose names deserve to be recorded: Naik Sar Mir, Lance-Naik Hobab Gul, and Sepoy Redi Gul. These men worked their gun until it was blown to bits by a shell…",
+   "original": "Each battalion had in those days two Maxim machine-guns. With the team of one gun of the Baluchis were three men whose names deserve to be recorded: Naik Sar Mir, Lance-Naik Hobab Gul, and Sepoy Redi Gul. These men worked their gun until it was blown to bits by a shell and only retired under orders of their commander Captain R. F. Dill, who, displaying splendid coolness, continued the fight with his other gun.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 43",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191410311100-corps",
+   "t": "1914-10-31T11:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "Captain Adair had shown himself to be a most gallant leader. When mortally wounded and lying under heavy fire, Havildar Zauf Khan and two men… attempted to get Captain Adair away. He refused to be an encumbrance to them, saying that he was mortally wounded.",
+   "original": "Captain Adair had shown himself to be a most gallant leader. When mortally wounded and lying under heavy fire, Havildar Zauf Khan and two men, with that devotion to their officers which has so often been shown, attempted to get Captain Adair away. He refused to be an encumbrance to them, saying that he was mortally wounded.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 40",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191410311200-willcocks",
+   "t": "1914-10-31T12:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "Dill had lost one gun but whilst the other remained he would remain with it. He was disabled by a splinter of shell in the head, his glorious team fell fast, but as each man fell another took his place.",
+   "original": "Dill had lost one gun but whilst the other remained he would remain with it. He was disabled by a splinter of shell in the head, his glorious team fell fast, but as each man fell another took his place.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 43",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191410311230-willcocks",
+   "t": "1914-10-31T12:30:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "Engrave these names in letters of gold for all time: 2524 Colour-Havildar Ghulam Mahomed, 2813 Sepoy Lal Sher, 4182 Sepoy Said Ahmad, 103 Sepoy Kassib, 3600 Sepoy Afsar Khan; and only one remained, severely wounded.",
+   "original": "Engrave these names in letters of gold for all time: 2524 Colour-Havildar Ghulam Mahomed, 2813 Sepoy Lai Sher, 4182 Sepoy Said Ahmad, 103 Sepoy Kassib, 3600 Sepoy Afsar Khan; and only one remained, severely wounded. He worked the gun till strength failed him and he lay unconscious and hence untouched by the enemy — No. 4050 Sepoy Khudadad!",
+   "fixes": [
+    [
+     "Lai",
+     "Lal"
+    ]
+   ],
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 43",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191410311231-willcocks",
+   "t": "1914-10-31T12:31:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "He worked the gun till strength failed him and he lay unconscious and hence untouched by the enemy — No. 4050 Sepoy Khudadad!",
+   "original": "Engrave these names in letters of gold for all time: 2524 Colour-Havildar Ghulam Mahomed, 2813 Sepoy Lai Sher, 4182 Sepoy Said Ahmad, 103 Sepoy Kassib, 3600 Sepoy Afsar Khan; and only one remained, severely wounded. He worked the gun till strength failed him and he lay unconscious and hence untouched by the enemy — No. 4050 Sepoy Khudadad!",
+   "highlight": true,
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 43",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191410311232-corps",
+   "t": "1914-10-31T12:32:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "His men remained in action until they were rushed by the enemy in overpowering numbers, and all died fighting to the last, except Sepoy Khudadad Khan, who, although grievously wounded and left by the enemy for dead, managed to crawl away and escaped with his life.",
+   "original": "His men remained in action until they were rushed by the enemy in overpowering numbers, and all died fighting to the last, except Sepoy Khudadad Khan, who, although grievously wounded and left by the enemy for dead, managed to crawl away and escaped with his life. For his very conspicuous bravery he was awarded the Victoria Cross, being the first Indian soldier to receive this great honour.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 40",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191410311233-narrator",
+   "t": "1914-10-31T12:33:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Khudadad Khan is 26 years old, from the village of Dab in Chakwal district. When the Germans reach the gun, they think he is dead and move on. Later he crawls back to his own lines.",
+   "media": {
+    "src": "/media/indian-corps-1914/khudadad-action.jpg",
+    "alt": "A painting of a turbaned soldier firing a machine gun from a trench while shells burst overhead and his comrades lie fallen around him",
+    "caption": "Sepoy Khudadad Khan at Hollebeke, painted by Edgar Alfred Holloway. Baloch Regimental Centre, Abbottabad.",
+    "credit": "Edgar Alfred Holloway, via the Baloch Regimental Centre / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Action_by_Sepoy_Khudadad_Khan_VC_Ypres.jpg"
+   }
+  },
+  {
+   "id": "191410311234-willcocks",
+   "t": "1914-10-31T12:34:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "His home is in the village of Chakwal near Jhelum's river. There I can see him in imagination, telling the children of the deeds of his regiment, but like all brave men saying little of his own share in it.",
+   "original": "and he has lived to wear the Victoria Cross, the first Indian soldier who ever won it. His home is in the village of Chakwal near Jhelum's river. There I can see him in imagination, telling the children of the deeds of his regiment, but like all brave men saying little of his own share in it.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "pp. 43–44",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411010300-corps",
+   "t": "1914-11-01T03:00:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "Colonel Southey then came up, and at about 3 a.m. on the 1st November, he attacked the left of the farm, while Major Potter attacked on the right. The 129th were thoroughly in their element in this kind of fighting, and chased the enemy from room to room of the building…",
+   "original": "Colonel Southey then came up, and at about 3 a.m. on the 1st November, he attacked the left of the farm, while Major Potter attacked on the right. The 129th were thoroughly in their element in this kind of fighting, and chased the enemy from room to room of the building, killing ten and wounding three. Those who had not bolted then surrendered, to the number of fourteen. As one of the 129th remarked, \"It was a very good game.\"",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 38",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191411010330-corps",
+   "t": "1914-11-01T03:30:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "Those who had not bolted then surrendered, to the number of fourteen. As one of the 129th remarked, \"It was a very good game.\"",
+   "original": "Colonel Southey then came up, and at about 3 a.m. on the 1st November, he attacked the left of the farm, while Major Potter attacked on the right. The 129th were thoroughly in their element in this kind of fighting, and chased the enemy from room to room of the building, killing ten and wounding three. Those who had not bolted then surrendered, to the number of fourteen. As one of the 129th remarked, \"It was a very good game.\"",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 38",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191411031200-corps",
+   "t": "1914-11-03T12:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "Thus ended their part in the famous First Battle of Ypres, the first serious engagement in which Indian troops fought in the war.",
+   "original": "Thus ended their part in the famous First Battle of Ypres, the first serious engagement in which Indian troops fought in the war.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 39",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191411031201-corps",
+   "t": "1914-11-03T12:01:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "The losses of the 129th Baluchis were Major G. G. P. Humphreys, Captains W. F. Adair and P. C. Hampe-Vincent killed… Of the Indian officers, three were killed and two wounded. Other ranks: 164 killed or wounded and 64 missing, of whom again the majority were probably killed.",
+   "original": "The losses of the 129th Baluchis were Major G. G. P. Humphreys, Captains W. F. Adair and P. C. Hampe-Vincent killed, while Captains F. A. Maclean and R. F. Dill, with Lieutenant H. V. Lewis were wounded. Of the Indian officers, three were killed and two wounded. Other ranks: 164 killed or wounded and 64 missing, of whom again the majority were probably killed.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 39",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191411031202-narrator",
+   "t": "1914-11-03T12:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "In two weeks, the 129th has lost more than a quarter of its men. But the line south of Ypres has held, and the Germans do not reach the sea."
+  },
+  {
+   "id": "191411101200-narrator",
+   "t": "1914-11-10T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The most famous old soldier of the British Indian Army, Field Marshal Lord Roberts, 82, has been made Colonel-in-Chief of the Indian Corps. He telegraphs General Willcocks."
+  },
+  {
+   "id": "191411101201-roberts",
+   "t": "1914-11-10T12:01:00",
+   "approx": true,
+   "from": "roberts",
+   "type": "text",
+   "text": "Allow me to welcome you and the Indian Expeditionary Force which has come to fight in Europe shoulder to shoulder in the cause of liberty and truth, and in upholding our great Empire. I am proud to be your Colonel-in-Chief. — Roberts.",
+   "original": "To Sir James Willcocks, Indian Expeditionary Force. — Allow me to welcome you and the Indian Expeditionary Force which has come to fight in Europe shoulder to shoulder in the cause of liberty and truth, and in upholding our great Empire. I am proud to be your Colonel-in-Chief. — Roberts.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 104",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411121100-willcocks",
+   "t": "1914-11-12T11:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "On November 12, Lord Roberts paid us his memorable visit. On the lawns, now deep in slush, in front of the Chateau of Hinges and whilst the roar of the guns shook the windows of the building, we drew up to receive the great Field-Marshal.",
+   "original": "On November 12, Lord Roberts paid us his memorable visit. On the lawns, now deep in slush, in front of the Chateau of Hinges and whilst the roar of the guns shook the windows of the building, we drew up to receive the great Field-Marshal.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 104",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411121101-willcocks",
+   "t": "1914-11-12T11:01:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "…there was not a man in that small gathering who did not know the name and the fame of India's greatest \"Jangi Lat\" (War Lord).",
+   "original": "It was a mixed body, but it was all I could muster at short notice; amongst them, however, were two Indian officers who knew Lord Roberts personally, and there was not a man in that small gathering who did not know the name and the fame of India's greatest \"Jangi Lat\" (War Lord).",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 104",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411121400-roberts",
+   "t": "1914-11-12T14:00:00",
+   "approx": true,
+   "from": "roberts",
+   "type": "text",
+   "text": "The fame of your doings will live for ever in India.",
+   "original": "Here he addressed the troops in a few words, bidding us do our duty and saying he would keenly follow our fortunes. His last words were, \"The fame of your doings will live for ever in India.\"",
+   "highlight": true,
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 106",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411121500-willcocks",
+   "t": "1914-11-12T15:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "During his short visit the sky was clear but a biting cold wind chilled us all, and no doubt this, combined with his insistence in pulling up and alighting at each spot where representatives of every Indian battalion… were collected along the route, helped to bring on the fatal illness which immediately followed.",
+   "original": "During his short visit the sky was clear but a biting cold wind chilled us all, and no doubt this, combined with his insistence in pulling up and alighting at each spot where representatives of every Indian battalion and Cavalry regiment of the Corps (straight from the trenches) were collected along the route, helped to bring on the fatal illness which immediately followed.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 105",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411142000-willcocks",
+   "t": "1914-11-14T20:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "And only two days later the great Field-Marshal passed away. An honoured guard of Indian soldiers watched over the house where rested his body…",
+   "original": "And only two days later the great Field-Marshal passed away. An honoured guard of Indian soldiers watched over the house where rested his body, and England had lost one of her most precious possessions and the Army of India its truest friend.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 106",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411142001-narrator",
+   "t": "1914-11-14T20:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Lord Roberts caught a chill on the visit, which turned to pneumonia. He died at Saint-Omer on 14 November 1914, among the soldiers he had led for most of his life."
+  },
+  {
+   "id": "191411151200-narrator",
+   "t": "1914-11-15T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "November 1914. The Ottoman Empire, whose Sultan is also the Caliph of Sunni Islam, has joined the war on Germany's side, and on 14 November he calls Muslims to holy war against Britain. Germany hopes Muslim soldiers in the Indian Army will refuse to fight, and tries to persuade them."
+  },
+  {
+   "id": "191411162200-willcocks",
+   "t": "1914-11-16T22:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "…such leaflets as were dropped over our lines from aeroplanes were their production, as well as an occasional call from their trenches shouted in Hindustani advising our men to desert and join the generous Huns.",
+   "original": "What use was made of them it is difficult to say, but probably such leaflets as were dropped over our lines from aeroplanes were their production, as well as an occasional call from their trenches shouted in Hindustani advising our men to desert and join the generous Huns.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 114",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411172300-willcocks",
+   "t": "1914-11-17T23:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "A sepoy, native of Rustam, was out on patrol duty in \"No Man's Land\" when a German searchlight caught and exposed him in a semi-kneeling position, and the enemy only fifty yards distant.",
+   "original": "A sepoy, native of Rustam, was out on patrol duty in \"No Man's Land\" when a German searchlight caught and exposed him in a semi-kneeling position, and the enemy only fifty yards distant.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 114",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411172301-willcocks",
+   "t": "1914-11-17T23:01:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "…his native wit came to his rescue, and immediately rising up he stood still and saluted his foes. Surprised by the apparition, the Huns ceased firing and the Indian, now salaaming, moved on and entered their trench.",
+   "original": "He had probably in his day taken part in uninvited nocturnal visits but not in quite similar circumstances; however, his native wit came to his rescue, and immediately rising up he stood still and saluted his foes. Surprised by the apparition, the Huns ceased firing and the Indian, now salaaming, moved on and entered their trench.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 114",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411180600-willcocks",
+   "t": "1914-11-18T06:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "…our sepoy, seeing he must now feign hatred of us or go under, by signs and gestures soon assured his captors that his one object in life was to cut the throats of the English…",
+   "original": "Be this as it may, our sepoy, seeing he must now feign hatred of us or go under, by signs and gestures soon assured his captors that his one object in life was to cut the throats of the English, and to give emphasis to his bloodthirsty proclivities he passed his hand across his throat, repeating with angry looks, \"English, English.\" This was enough to at once bring him a liberal supply of rations and other trench luxuries.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 114",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411180601-willcocks",
+   "t": "1914-11-18T06:01:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "Coffee followed this interesting bit of news, and after much palavering the sepoy was allowed to leave on his mission. Creeping carefully he rejoined his battalion and the Huns saw him no more.",
+   "original": "His next business was to discover some means of escape, and he managed by counting on his fingers and saying, \"Beiman\" (unfaithful) whilst pointing to our trenches, to impress his would-be friends that other scoundrels as black as he were willing to desert. Coffee followed this interesting bit of news, and after much palavering the sepoy was allowed to leave on his mission. Creeping carefully he rejoined his battalion and the Huns saw him no more.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 114",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411180602-narrator",
+   "t": "1914-11-18T06:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Rustam is a village in Mardan district, in today's Khyber Pakhtunkhwa. Remember this trick. Seven months later, a soldier of Khudadad Khan's own regiment will try something far bolder."
+  },
+  {
+   "id": "191411200800-willcocks",
+   "t": "1914-11-20T08:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "…then snow began and by the 20th the whole country was clothed in a deep mantle. In the midst of the sea of mud, with scant bedding for so bitter a climate, lying in foul and insanitary trenches, often frozen hard… dwelt in thousands men, to most of whom ice and snow were unknown…",
+   "original": "Cold and wet accompanied frequently by biting winds is a plain definition of the climatic conditions during the first two weeks; then snow began and by the 20th the whole country was clothed in a deep mantle. In the midst of the sea of mud, with scant bedding for so bitter a climate, lying in foul and insanitary trenches, often frozen hard, practically underground dwelt in thousands men, to most of whom ice and snow were unknown, their only knowledge of it being the distant views some had obtained of the mighty Himalayas, peopled with a myriad gods, towering like Titan sentinels over their plains and valleys.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 113",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411200801-willcocks",
+   "t": "1914-11-20T08:01:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "A Gurkha officer whom I asked one day what he thought of it all replied; \"What can I say? We live in a well and look up at God's sky by day, and at German flares by night, but we are going to win.\"",
+   "original": "A Gurkha officer whom I asked one day what he thought of it all replied; \"What can I say? We live in a well and look up at God's sky by day, and at German flares by night, but we are going to win.\"",
+   "highlight": true,
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 113",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191411240600-narrator",
+   "t": "1914-11-24T06:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "23–24 November. At Festubert, in France, Indian troops retake a line of trenches the Germans have captured, fighting along them one bend at a time with bombs and bayonets. A Garhwali corporal from the Himalayas, Darwan Singh Negi, leads the way."
+  },
+  {
+   "id": "191412011000-corps",
+   "t": "1914-12-01T10:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "On the 1st December, 1914, the Corps had the honour of receiving the King-Emperor. The event was a most memorable one, for this was the first occasion on which a British Sovereign had appeared in the field with his troops since George II headed his forces at the battle of Dettingen.",
+   "original": "On the 1st December, 1914, the Corps had the honour of receiving the King-Emperor. The event was a most memorable one, for this was the first occasion on which a British Sovereign had appeared in the field with his troops since George II headed his forces at the battle of Dettingen.",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 137",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191412011001-corps",
+   "t": "1914-12-01T10:01:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "Just before the King arrived, a German aeroplane appeared, making straight for the place of parade. Our guns at once opened fire on it, and after one or two ineffectual attempts to approach, it was driven off…",
+   "original": "Just before the King arrived, a German aeroplane appeared, making straight for the place of parade. Our guns at once opened fire on it, and after one or two ineffectual attempts to approach, it was driven off to the north and was seen no more.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 138",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191412011030-corps",
+   "t": "1914-12-01T10:30:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "To many of the Indians it recalled the last occasion on which they had seen His Majesty, which was during the visit to India in 1911. Every man to whom the King spoke was a hero in the billets at night…",
+   "original": "The troops were delighted at the sight of their King. To many of the Indians it recalled the last occasion on which they had seen His Majesty, which was during the visit to India in 1911. Every man to whom the King spoke was a hero in the billets at night, and the Royal words were retailed and pondered over for long afterwards.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 138",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191412070900-narrator",
+   "t": "1914-12-07T09:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "At the Delhi Durbar in 1911, the King had promised that Indian soldiers could win the Victoria Cross, Britain's highest award for bravery. No Indian soldier ever had. On 7 December 1914 the government's official newspaper prints this."
+  },
+  {
+   "id": "191412070901-gazette",
+   "t": "1914-12-07T09:01:00",
+   "approx": true,
+   "from": "gazette",
+   "type": "text",
+   "text": "His Majesty the KING-EMPEROR has been graciously pleased to approve of the grant of the Victoria Cross to the undermentioned soldiers of the Indian Army for conspicuous bravery whilst serving with the Indian Army Corps, British Expeditionary Force: —",
+   "original": "War Office, 7th December, 1914. His Majesty the KING-EMPEROR has been graciously pleased to approve of the grant of the Victoria Cross to the undermentioned soldiers of the Indian Army for conspicuous bravery whilst serving with the Indian Army Corps, British Expeditionary Force: —",
+   "source": {
+    "title": "The London Gazette, Fourth Supplement, 7 December 1914, issue 28999, p. 10425",
+    "ref": "p. 10425",
+    "url": "https://www.thegazette.co.uk/London/issue/28999/supplement/10425"
+   }
+  },
+  {
+   "id": "191412070902-gazette",
+   "t": "1914-12-07T09:02:00",
+   "approx": true,
+   "from": "gazette",
+   "type": "text",
+   "text": "1909, Naik Darwan Sing Negi, 1st Battalion, 39th Garhwal Rifles. For great gallantry on the night of the 23rd-24th November, near Festubert, France, when the regiment was engaged in retaking and clearing the enemy out of our trenches, and, although wounded in two places in the head, and also in the arm, being one of the first to push round each successive traverse, in the face of severe fire from bombs and rifles at the closest range.",
+   "original": "1909, Naik Darwan Sing Negi, 1st Battalion, 39th Garhwal Rifles. For great gallantry on the night of the 23rd-24th November, near Festubert, France, when the regiment was engaged in retaking and clearing the enemy out of our trenches, and, although wounded in two places in the head, and also in the arm, being one of the first to push round each successive traverse, in the face of severe fire from bombs and rifles at the closest range.",
+   "source": {
+    "title": "The London Gazette, Fourth Supplement, 7 December 1914, issue 28999, p. 10425",
+    "ref": "p. 10425",
+    "url": "https://www.thegazette.co.uk/London/issue/28999/supplement/10425"
+   }
+  },
+  {
+   "id": "191412070903-gazette",
+   "t": "1914-12-07T09:03:00",
+   "approx": true,
+   "from": "gazette",
+   "type": "text",
+   "text": "4050, Sepoy Khudadad, 129th Duke of Connaught's Own Baluchis. On 31st October, 1914, at Hollebeke, Belgium, the British Officer in charge of the detachment having been wounded, and the other gun put out of action by a shell, Sepoy Khudadad, though himself wounded, remained working his gun until all the other five men of the gun detachment had been killed.",
+   "original": "4050, Sepoy Khudadad, 129th Duke of Connaught's Own Baluchis. On 31st October, 1914, at Hollebeke, Belgium, the British Officer in charge of the detachment having been wounded, and the other gun put out of action by a shell, Sepoy Khudadad, though himself wounded, remained working his gun until all the other five men of the gun detachment had been killed.",
+   "highlight": true,
+   "source": {
+    "title": "The London Gazette, Fourth Supplement, 7 December 1914, issue 28999, p. 10425",
+    "ref": "p. 10425",
+    "url": "https://www.thegazette.co.uk/London/issue/28999/supplement/10425"
+   }
+  },
+  {
+   "id": "191412070904-narrator",
+   "t": "1914-12-07T09:04:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Both men's awards are printed together, and Darwan Singh Negi is decorated first. But Khudadad Khan's deed came first, on 31 October. So he is remembered as the first Indian soldier to win the Victoria Cross."
+  },
+  {
+   "id": "191501260800-narrator",
+   "t": "1915-01-26T08:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "January 1915. Khudadad Khan's face is in the London papers.",
+   "media": {
+    "src": "/media/indian-corps-1914/khudadad-news.jpg",
+    "alt": "A newspaper page headed \"The first Indian to win the Victoria Cross\", with a photograph of Khudadad Khan in uniform and turban",
+    "caption": "The Daily Mirror, London, 26 January 1915.",
+    "credit": "Newspaper report, January 1915",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khudadad_khan_vc1915.jpg"
+   }
+  },
+  {
+   "id": "191501260801-narrator",
+   "t": "1915-01-26T08:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Thousands of wounded Indian soldiers are sent to hospitals in the south of England. The most famous is in Brighton, inside the Royal Pavilion, a former royal palace built in an Indian style.",
+   "media": {
+    "src": "/media/indian-corps-1914/brighton.jpg",
+    "alt": "A painting of rows of hospital beds with Indian patients under a great ornate dome",
+    "caption": "Indian Army wounded in the Dome of the Royal Pavilion, Brighton. Douglas Fox-Pitt, 1919. Imperial War Museum.",
+    "credit": "Douglas Fox-Pitt, 1919. Imperial War Museum (IWM ART 323)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Douglas_Fox-Pitt_(1864-1922)_-_Indian_Army_Wounded_in_Hospital_in_the_Dome,_Brighton_-_IWM_ART_323_-_Imperial_War_Museum_London.jpg"
+   }
+  },
+  {
+   "id": "191503100630-narrator",
+   "t": "1915-03-10T06:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "10 March 1915. Neuve Chapelle, France. The British army's first planned attack of the war. Half of the attacking troops are from the Indian Corps."
+  },
+  {
+   "id": "191503100631-corps",
+   "t": "1915-03-10T06:31:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "The morning of the 10th March broke cold and misty, low-lying clouds rendering aerial reconnaissance both difficult and dangerous.",
+   "original": "The morning of the 10th March broke cold and misty, low-lying clouds rendering aerial reconnaissance both difficult and dangerous. At the first streak of dawn our guns began a final registration on their objectives, and although there was nothing to differentiate the fire of that morning from the usual \"morning hate,\" the suspicions of the enemy appear to have been aroused.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 217",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191503100730-corps",
+   "t": "1915-03-10T07:30:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "At 7.30 a.m. our bombardment broke out in all its fury… The length of the front to be attacked was little more than two miles, and against this the British had massed nearly 480 guns and howitzers…",
+   "original": "At 7.30 a.m. our bombardment broke out in all its fury. The experience gained from the French operations round Perthes had been utilized to good purpose by Sir John French. The length of the front to be attacked was little more than two miles, and against this the British had massed nearly 480 guns and howitzers, while the supply of ammunition for a 35 minutes' bombardment was said to have been greater than the amount used by the French at Perthes in a week.",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 218",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191503100731-corps",
+   "t": "1915-03-10T07:31:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "An officer who was in the front line describes his own sensation as the shells passed overhead as one of semi-stupefaction, coupled with an intense desire to hold on to something in order to keep on his feet.",
+   "original": "To obtain a slight idea of what such a bombardment means to the enemy, one need go no further than to our own troops. An officer who was in the front line describes his own sensation as the shells passed overhead as one of semi-stupefaction, coupled with an intense desire to hold on to something in order to keep on his feet.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 218",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191503100805-narrator",
+   "t": "1915-03-10T08:05:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "At 8.05 the guns lift and the infantry go over. The village of Neuve Chapelle is taken that morning by British troops and the Indian Garhwal Brigade. Then the advance stalls, and three days of fighting win little more.",
+   "media": {
+    "src": "/media/indian-corps-1914/neuve.jpg",
+    "alt": "A painting of Indian soldiers with fixed bayonets charging across shattered ground towards a burning village",
+    "caption": "Indian troops charging German positions at Neuve Chapelle. Official British war artist, 1916.",
+    "credit": "Official British war artist, 1916",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_troops_charging_German_positions_at_Neuve_Chapelle_1915.jpg"
+   }
+  },
+  {
+   "id": "191504221700-corps",
+   "t": "1915-04-22T17:00:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "The actual commencement of the second battle of Ypres would appear to date from the evening of the 22nd April, when, at about 5 p.m., after a terrific bombardment, the enemy attacked the French Colonial Division… Previous to the assault, it was reported that thick yellow smoke was issuing from the German trenches.",
+   "original": "The actual commencement of the second battle of Ypres would appear to date from the evening of the 22nd April, when, at about 5 p.m., after a terrific bombardment, the enemy attacked the French Colonial Division holding the line from Steenstraate to the east of Langemarck. Previous to the assault, it was reported that thick yellow smoke was issuing from the German trenches.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 283",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191504221705-corps",
+   "t": "1915-04-22T17:05:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "…the smoke was rapidly borne down upon the French line by the north-easterly breeze, and in a short time hundreds of men were writhing in agony from the effects of the poisonous fumes of asphyxiating gas, now employed for the first time.",
+   "original": "The meaning of this phenomenon was not at once grasped, but the smoke was rapidly borne down upon the French line by the north-easterly breeze, and in a short time hundreds of men were writhing in agony from the effects of the poisonous fumes of asphyxiating gas, now employed for the first time.",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 283",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191504241200-narrator",
+   "t": "1915-04-24T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Chlorine gas. Nobody has masks. Soldiers are told to breathe through cloth soaked in water, or in urine. The Lahore Division, including the 40th Pathans and the 129th Baluchis, is rushed north to Ypres to help close the gap."
+  },
+  {
+   "id": "191504261400-narrator",
+   "t": "1915-04-26T14:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "26 April, early afternoon. The Lahore Division attacks across open fields towards the German line, straight into machine-gun fire. Then the Germans release gas again."
+  },
+  {
+   "id": "191504261415-willcocks",
+   "t": "1915-04-26T14:15:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "The 40th Pathans advanced rapidly. Lieut.-Colonel Rennick, the C.O., was mortally wounded and died the same evening.",
+   "original": "The 40th Pathans advanced rapidly. Lieut.-Colonel Rennick, the C.O., was mortally wounded and died the same evening. I had known him for many years; his military life was centred in his officers and men. How fast the old Indian \"Contemptibles\" were disappearing!",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 249",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191504261430-willcocks",
+   "t": "1915-04-26T14:30:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "…a heroic sepoy, by name Muktiara, who, scorning all danger, brought up his machine-gun over 250 yards, after all his comrades had been mown down.",
+   "original": "When the historian of future Russia describes what the Russian Medal of St. George was awarded for in the days of the now defunct Czar, he will have cause to feel that it was never better bestowed than on a heroic sepoy, by name Muktiara, who, scorning all danger, brought up his machine-gun over 250 yards, after all his comrades had been mown down.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 250",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191504261800-willcocks",
+   "t": "1915-04-26T18:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "Subadar Jahandad Khan (killed) and Jemadar Lehna Singh were awarded the I.O.M. The Pathans recorded a casualty list of 320 of all ranks.",
+   "original": "Twenty British and Indian officers in all were killed and wounded. Subadar Jahandad Khan (killed) and Jemadar Lehna Singh were awarded the I.O.M. The Pathans recorded a casualty list of 320 of all ranks.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 250",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191504261801-willcocks",
+   "t": "1915-04-26T18:01:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "Of 420 bayonets all told who started the fight but 92 unwounded remained when the carnage of second Ypres was over.",
+   "original": "The 47th Sikhs on the left of the 40th once again dyed red the banner of the Khalsa. Of 420 bayonets all told who started the fight but 92 unwounded remained when the carnage of second Ypres was over.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 250",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191504261802-narrator",
+   "t": "1915-04-26T18:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "That was the 47th Sikhs, beside the Pathans. In one afternoon, both battalions are almost destroyed."
+  },
+  {
+   "id": "191504262000-corps",
+   "t": "1915-04-26T20:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "When the French and British were thrown back in confusion by gas, Jemadar (now Subadar) Mir Dast, 55th Coke's Rifles, attached 57th, remained behind in a British trench, his officers having been killed or wounded. He collected all the men he could find… and with them he held on until he was ordered to retire after dusk.",
+   "original": "When the French and British were thrown back in confusion by gas, Jemadar (now Subadar) Mir Dast, 55th Coke's Rifles, attached 57th, remained behind in a British trench, his officers having been killed or wounded. He collected all the men he could find, amongst them many who had been only slightly gassed and were beginning to recover, and with them he held on until he was ordered to retire after dusk.",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 306",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191504262300-corps",
+   "t": "1915-04-26T23:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "During his retirement he collected a number of men from various trenches and brought them in. Subsequently he assisted in bringing in eight wounded British and Indian officers, being himself wounded in doing so.",
+   "original": "During his retirement he collected a number of men from various trenches and brought them in. Subsequently he assisted in bringing in eight wounded British and Indian officers, being himself wounded in doing so. This splendid Indian officer already possessed the 2nd Class, Indian Order of Merit, for his gallantry in the Mohmand Expedition, and now for his most conspicuous bravery was awarded the Victoria Cross, being the fourth Indian soldier to receive that honour.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 306",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191504262301-willcocks",
+   "t": "1915-04-26T23:01:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "A great friend of mine, Jemadar Mir Dast, who had won the I.O.M. with me in the Mohmand expedition of 1908… refused to leave his trench when the gas forced a retirement, and there he remained, rallying every one round him and encouraging them to hold on.",
+   "original": "A great friend of mine, Jemadar Mir Dast, who had won the I.O.M. with me in the Mohmand expedition of 1908, and was now serving with the 57th Rifles, finding that his British officers were all killed or wounded, refused to leave his trench when the gas forced a retirement, and there he remained, rallying every one round him and encouraging them to hold on.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "pp. 251–252",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191504262302-narrator",
+   "t": "1915-04-26T23:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Mir Dast is a 40-year-old Afridi Pathan from Tirah, in the hills south-west of the Khyber Pass. Seven weeks earlier, his own younger brother, Mir Mast, had crossed over to the Germans with a group of Afridi soldiers. The same war split one family."
+  },
+  {
+   "id": "191506212200-corps",
+   "t": "1915-06-21T22:00:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "On the night of the 21st June Naik Ayub Khan, 129th Baluchis, was ordered to go out with a patrol between the lines. When the patrol returned, Ayub Khan was missing.",
+   "original": "On the night of the 21st June Naik Ayub Khan, 129th Baluchis, was ordered to go out with a patrol between the lines. When the patrol returned, Ayub Khan was missing. He had last been seen close to the German wire, and it was feared that he had either been killed or taken prisoner. Failing either of these contingencies, the only remaining supposition was that he had deserted to the enemy.",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 380",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191506221000-corps",
+   "t": "1915-06-22T10:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "This, however, the officers of the regiment stoutly refused to admit as possible, for the naik in question was well known as a good and courageous soldier.",
+   "original": "This, however, the officers of the regiment stoutly refused to admit as possible, for the naik in question was well known as a good and courageous soldier.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 380",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191506232330-corps",
+   "t": "1915-06-23T23:30:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "The 22nd passed and the night of the 23rd arrived, and at 11.30 p.m. in stalked Naik Ayub Khan, none the worse for his experiences, bringing with him his rifle and ammunition.",
+   "original": "The 22nd passed and the night of the 23rd arrived, and at 11.30 p.m. in stalked Naik Ayub Khan, none the worse for his experiences, bringing with him his rifle and ammunition.",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 380",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191506232331-corps",
+   "t": "1915-06-23T23:31:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "…on nearing the German wire, Naik Ayub Khan made up his mind to visit the enemy in his trench and to pick up whatever useful information he could obtain. He concealed his rifle and ammunition, and then, taking his life in both hands, boldly walked up to the wire, where he stood calling out \"Musalman.\"",
+   "original": "It appeared that, on nearing the German wire, Naik Ayub Khan made up his mind to visit the enemy in his trench and to pick up whatever useful information he could obtain. He concealed his rifle and ammunition, and then, taking his life in both hands, boldly walked up to the wire, where he stood calling out \"Musalman.\" German heads appeared over the parapet, and for a moment his life hung in the balance. An officer came up, however, and called to him to come in, which he did.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 381",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191506232332-corps",
+   "t": "1915-06-23T23:32:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "At Marquillies he was taken before the General, and was closely interrogated by the Staff through the medium of an officer who spoke extremely bad Hindustani…",
+   "original": "At Marquillies he was taken before the General, and was closely interrogated by the Staff through the medium of an officer who spoke extremely bad Hindustani, learned doubtless during a tour in India with a view to the future discomfiture of his hosts.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 381",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191506232333-corps",
+   "t": "1915-06-23T23:33:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "To unimportant questions he sometimes replied correctly; in other cases, while giving a general appearance of truth to his answers, he nullified their value by supplying incorrect details.",
+   "original": "To unimportant questions he sometimes replied correctly; in other cases, while giving a general appearance of truth to his answers, he nullified their value by supplying incorrect details.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "pp. 381–382",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191506232334-corps",
+   "t": "1915-06-23T23:34:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "Ayub Khan was asked whether there was not considerable disaffection in his regiment, and whether a large number of men were willing to desert as he had done. To these questions he returned a vigorous affirmative, and offered to bring back with him at least 20 men.",
+   "original": "Ayub Khan was asked whether there was not considerable disaffection in his regiment, and whether a large number of men were willing to desert as he had done. To these questions he returned a vigorous affirmative, and offered to bring back with him at least 20 men. This offer was greedily accepted, and he was promised 400 marks (Rs. 300) if he brought over 20 men, i.e. at the rate of 20 marks per man.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 382",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191506232335-corps",
+   "t": "1915-06-23T23:35:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "This offer was greedily accepted, and he was promised 400 marks (Rs. 300) if he brought over 20 men…",
+   "original": "Ayub Khan was asked whether there was not considerable disaffection in his regiment, and whether a large number of men were willing to desert as he had done. To these questions he returned a vigorous affirmative, and offered to bring back with him at least 20 men. This offer was greedily accepted, and he was promised 400 marks (Rs. 300) if he brought over 20 men, i.e. at the rate of 20 marks per man.",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 382",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191506232336-corps",
+   "t": "1915-06-23T23:36:00",
+   "approx": false,
+   "from": "corps",
+   "type": "text",
+   "text": "On the night of the 23rd he was taken by a Staff officer and the interpreter in a motor car to the Bois du Biez, and thence through the trenches to the spot at which he had entered them. There he bade an affectionate farewell, and with one eye over his shoulder in case the Germans might at the last moment change their minds…",
+   "original": "On the night of the 23rd he was taken by a Staff officer and the interpreter in a motor car to the Bois du Biez, and thence through the trenches to the spot at which he had entered them. There he bade an affectionate farewell, and with one eye over his shoulder in case the Germans might at the last moment change their minds and put a bullet through the departing guest, he returned to our trench, retrieving on the way his rifle and ammunition.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "pp. 382–383",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191506240900-corps",
+   "t": "1915-06-24T09:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "Naik Ayub Khan was able to describe the paths through the Bois du Biez, and to give a good idea of the strength and the units by which the enemy's line was held. Further, he was able to report that there was no installation of asphyxiating gas in the trenches through which he had passed…",
+   "original": "Naik Ayub Khan was able to describe the paths through the Bois du Biez, and to give a good idea of the strength and the units by which the enemy's line was held. Further, he was able to report that there was no installation of asphyxiating gas in the trenches through which he had passed, a detail of no small importance to us at the time.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 383",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191506240901-corps",
+   "t": "1915-06-24T09:01:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "In order to make the enemy believe that we had discovered Ayub Khan's intention of deserting with 20 of his comrades, a notice was put up outside our trench to the effect that the traitor had been shot by us.",
+   "original": "In order to make the enemy believe that we had discovered Ayub Khan's intention of deserting with 20 of his comrades, a notice was put up outside our trench to the effect that the traitor had been shot by us. Whether the Germans credited the statement or not was never discovered.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 383",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191506240902-corps",
+   "t": "1915-06-24T09:02:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "For his great daring and skill Naik Ayub Khan was promoted to Jemadar and was awarded the 2nd Class of the Indian Order of Merit.",
+   "original": "For his great daring and skill Naik Ayub Khan was promoted to Jemadar and was awarded the 2nd Class of the Indian Order of Merit.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 383",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191507221200-narrator",
+   "t": "1915-07-22T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "July 1915. In England, Mir Dast, still leaning on a stick, meets Lord Kitchener. Later the King gives him his Victoria Cross at the Brighton Pavilion hospital.",
+   "media": {
+    "src": "/media/indian-corps-1914/mirdast-kitchener.jpg",
+    "alt": "Lord Kitchener in uniform shakes hands with Mir Dast, who wears a long coat and turban and leans on a stick",
+    "caption": "Lord Kitchener, Britain's war minister, shakes hands with Mir Dast, still recovering from gas and wounds. Daily Sketch, 22 July 1915.",
+    "credit": "Daily Sketch, 22 July 1915",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_Royal_Pavilion,_Brighton,_Mir_Dast_received_his_medal_from_King_George_V_-_1915.jpg"
+   }
+  },
+  {
+   "id": "191508091200-narrator",
+   "t": "1915-08-09T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "Summer 1915. The Corps has held its part of the line for nearly a year. The men now carry gas masks.",
+   "media": {
+    "src": "/media/indian-corps-1914/gas-trench.jpg",
+    "alt": "Indian soldiers in a trench, with cloth gas masks ready around their necks",
+    "caption": "Indian infantry in the trenches at Fauquissart, ready for a gas attack. Photograph by H. D. Girdwood, 9 August 1915.",
+    "credit": "H. D. Girdwood, 9 August 1915. British Library, Photo 24/300",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_infantry_in_the_trenches,_prepared_against_a_gas_attack_(Fauquissart,_France)._Photographer-_H._D._Girdwood._(13875485043).jpg"
+   }
+  },
+  {
+   "id": "191509021600-narrator",
+   "t": "1915-09-02T16:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "text": "2 September 1915. General Willcocks spends the whole day walking the front trenches.",
+   "media": {
+    "src": "/media/indian-corps-1914/band.jpg",
+    "alt": "A band of Indian soldiers in turbans playing pipes and drums in a French farmyard while villagers watch",
+    "caption": "The band of the 40th Pathans playing on a French farm at St Floris, 23 July 1915. Photograph by H. D. Girdwood.",
+    "credit": "H. D. Girdwood, 23 July 1915. British Library, Photo 24/47",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_infantry_band_40th_Pathans_playing_on_a_French_farm_(Photo_24-47).jpg"
+   }
+  },
+  {
+   "id": "191509021601-willcocks",
+   "t": "1915-09-02T16:01:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "One section was held by Pathans, and some of them were singing to a sitar (guitar). My knowledge of Pashtu is limited, but I had years ago learned their favourite song, \"Zakhmi Dil\" (The Wounded Heart), so I joined in and gave them a verse.",
+   "original": "One section was held by Pathans, and some of them were singing to a sitar (guitar). My knowledge of Pashtu is limited, but I had years ago learned their favourite song, \"Zakhmi Dil\" (The Wounded Heart), so I joined in and gave them a verse. Men from other parts of the trenches came running over, and presently to dance and music we were having an improvised concert. I did not know it was to be my last with my brave comrades of many campaigns.",
+   "highlight": true,
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 321",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191509021602-willcocks",
+   "t": "1915-09-02T16:02:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "Men from other parts of the trenches came running over, and presently to dance and music we were having an improvised concert. I did not know it was to be my last with my brave comrades of many campaigns.",
+   "original": "One section was held by Pathans, and some of them were singing to a sitar (guitar). My knowledge of Pashtu is limited, but I had years ago learned their favourite song, \"Zakhmi Dil\" (The Wounded Heart), so I joined in and gave them a verse. Men from other parts of the trenches came running over, and presently to dance and music we were having an improvised concert. I did not know it was to be my last with my brave comrades of many campaigns.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 321",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191509030800-willcocks",
+   "t": "1915-09-03T08:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "Early on the 3rd September there was a conference of the First Army at Hinges Chateau…",
+   "original": "Early on the 3rd September there was a conference of the First Army at Hinges Chateau; it was the first Headquarters I had been in when I took over our front in October 1914, and I found myself back in the old familiar room and seated at the same spot where we had begun our great adventure.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 321",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191509030900-willcocks",
+   "t": "1915-09-03T09:00:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "…for within an hour I was no longer Commander of the Indian Corps.",
+   "original": "My thoughts could interest nobody but myself, but to me as I look back they were the last I should ever reflect, as a fighting soldier; for within an hour I was no longer Commander of the Indian Corps.",
+   "highlight": true,
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 321",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191509030901-narrator",
+   "t": "1915-09-03T09:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Willcocks had clashed with his superior, Sir Douglas Haig, commander of the British First Army. He asked to be relieved, and Haig let him go. He never commanded troops in battle again."
+  },
+  {
+   "id": "191509030902-willcocks",
+   "t": "1915-09-03T09:02:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "The war is over, I am only one humble individual, my staying or leaving could have no bearing on events, but justice is a thing we expect in our Army.",
+   "original": "The war is over, I am only one humble individual, my staying or leaving could have no bearing on events, but justice is a thing we expect in our Army.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 320",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191509250600-narrator",
+   "t": "1915-09-25T06:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "25 September 1915. The Battle of Loos. The Indian Corps makes its last big attack in France, at Mauquissart. For the first time the British use gas themselves, released from cylinders in their own trenches."
+  },
+  {
+   "id": "191509250601-willcocks",
+   "t": "1915-09-25T06:01:00",
+   "approx": true,
+   "from": "willcocks",
+   "type": "text",
+   "text": "…the supply of gas was eventually merely a trifle of what had been planned — 160 cylinders instead of the 1100 calculated — and of the 160 in the trenches only 80 could be discharged before the wind veered.",
+   "original": "Those who may read this story will at least see that my ideas were not only not groundless, but that, as I had deemed possible, the supply of gas was eventually merely a trifle of what had been planned — 160 cylinders instead of the 1100 calculated — and of the 160 in the trenches only 80 could be discharged before the wind veered.",
+   "source": {
+    "title": "Sir James Willcocks, With the Indians in France (1920)",
+    "ref": "p. 326",
+    "url": "https://archive.org/details/withindiansinfra00will"
+   }
+  },
+  {
+   "id": "191511011200-narrator",
+   "t": "1915-11-01T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Autumn 1915. The decision is made: the Indian infantry will leave France for the war against the Ottoman Empire in Mesopotamia, today's Iraq. Before they go, the King sends them a message."
+  },
+  {
+   "id": "191511251100-corps",
+   "t": "1915-11-25T11:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "On the 25th November a parade of representatives of the Indian Corps was held at Chateau Mazinghem, at which the following message of His Majesty the King-Emperor to the British and Indian troops of the Indian Army Corps in France was read by the Prince of Wales: —",
+   "original": "On the 25th November a parade of representatives of the Indian Corps was held at Chateau Mazinghem, at which the following message of His Majesty the King-Emperor to the British and Indian troops of the Indian Army Corps in France was read by the Prince of Wales: —",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 463",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191511251101-king",
+   "t": "1915-11-25T11:01:00",
+   "approx": true,
+   "from": "king",
+   "type": "text",
+   "text": "More than a year ago I summoned you from India to fight for the safety of My Empire and the honour of My pledged word on the battlefields of Belgium and France. The confidence which I then expressed in your sense of duty, your courage and your chivalry you have since then nobly justified.",
+   "original": "Officers, Non-Commissioned Officers and men of the Indian Army Corps. More than a year ago I summoned you from India to fight for the safety of My Empire and the honour of My pledged word on the battlefields of Belgium and France. The confidence which I then expressed in your sense of duty, your courage and your chivalry you have since then nobly justified.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 463",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191511251102-king",
+   "t": "1915-11-25T11:02:00",
+   "approx": true,
+   "from": "king",
+   "type": "text",
+   "text": "British and Indian comrades-in-arms, yours has been a fellowship in toils and hardships, in courage and endurance often against great odds, in deeds nobly done and days of memorable conflict.",
+   "original": "British and Indian comrades-in-arms, yours has been a fellowship in toils and hardships, in courage and endurance often against great odds, in deeds nobly done and days of memorable conflict. In a warfare waged under new conditions and in particularly trying circumstances, you have worthily upheld the honour of the Empire and the great traditions of My Army in India.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 463",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191511251103-king",
+   "t": "1915-11-25T11:03:00",
+   "approx": true,
+   "from": "king",
+   "type": "text",
+   "text": "I mourn with you the loss of many gallant officers and men. Let it be your consolation, as it was their pride, that they freely gave their lives in a just cause for the honour of their Sovereign and the safety of My Empire. They died as gallant soldiers, and I shall ever hold their sacrifice in grateful remembrance.",
+   "original": "I have followed your fortunes with the deepest interest and watched your gallant actions with pride and satisfaction. I mourn with you the loss of many gallant officers and men. Let it be your consolation, as it was their pride, that they freely gave their lives in a just cause for the honour of their Sovereign and the safety of My Empire. They died as gallant soldiers, and I shall ever hold their sacrifice in grateful remembrance.",
+   "highlight": true,
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "pp. 463–464",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191511251104-king",
+   "t": "1915-11-25T11:04:00",
+   "approx": true,
+   "from": "king",
+   "type": "text",
+   "text": "I pray God to bless and guard you, and to bring you back safely, when the final victory is won, each to his own home — there to be welcomed with honour among his own people.",
+   "original": "I pray God to bless and guard you, and to bring you back safely, when the final victory is won, each to his own home — there to be welcomed with honour among his own people.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 464",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191512261200-corps",
+   "t": "1915-12-26T12:00:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "On the 26th December, 1915, the last transport conveying troops of the Indian Corps left Marseilles.",
+   "original": "By an order from General Head Quarters issued on the 8th December the Indian Army Corps ceased to exist as such. On the 26th December, 1915, the last transport conveying troops of the Indian Corps left Marseilles.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "p. 462",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191512261201-corps",
+   "t": "1915-12-26T12:01:00",
+   "approx": true,
+   "from": "corps",
+   "type": "text",
+   "text": "…wherever the troop trains stopped en route, the stations were crowded with warm-hearted French people who showed in the clearest manner their deep appreciation of the work performed during the past 13 months.",
+   "original": "Owing to the fact that the troops entrained by driblets and that they embarked for the most part at night, there were no demonstrations on such a scale as those which greeted the arrival of the Indians in 1914; but wherever the troop trains stopped en route, the stations were crowded with warm-hearted French people who showed in the clearest manner their deep appreciation of the work performed during the past 13 months.",
+   "source": {
+    "title": "J. W. B. Merewether and Sir Frederick Smith, The Indian Corps in France (1917)",
+    "ref": "pp. 462–463",
+    "url": "https://archive.org/details/indiancorpsinfra00ltco"
+   }
+  },
+  {
+   "id": "191512261202-narrator",
+   "t": "1915-12-26T12:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "They came to Marseilles 15 months earlier, to cheering crowds. Many thousands never left. Khudadad Khan, the sepoy from Chakwal who kept firing when everyone around him had fallen, went home to the Punjab, and lived to be 82.",
+   "highlight": true
+  }
+ ]
+}
