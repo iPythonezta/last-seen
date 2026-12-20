@@ -11,7 +11,9 @@
     "iconSrc": "/media/pakistan1947/group.jpg",
     "preview": {
       "from": "Jinnah",
-      "text": "You are free; you are free to go to your temples, you are free to go to your Mosques or to any other places of worship in this State of Pakistan. You may belong to any religion or caste or creed—that has nothing to do with the business of the State."
+      "text": "You are free; you are free to go to your temples, you are free to go to your Mosques or to any other places of worship in this State of Pakistan. You may belong to any religion or caste or creed—that has nothing to do with the business of the State.",
+      "name": "Muhammad Ali Jinnah",
+      "avatar": "/media/pakistan1947/jinnah-avatar.jpg"
     }
   },
   {
@@ -26,7 +28,8 @@
     "iconSrc": "/media/mohenjo/group.jpg",
     "preview": {
       "from": "Marshall",
-      "text": "That the finds from the two sites belonged to the same stage of culture and approximately to the same age, and that they were totally distinct from anything previously known to us in India was at once evident."
+      "text": "That the finds from the two sites belonged to the same stage of culture and approximately to the same age, and that they were totally distinct from anything previously known to us in India was at once evident.",
+      "name": "Sir John Marshall"
     }
   },
   {
@@ -41,7 +44,9 @@
     "iconSrc": "/media/league1906/group.jpg",
     "preview": {
       "from": "Minto",
-      "text": "I am entirely in accord with you; please do not misunderstand me. I make no attempt to indicate by what means the representation of communities can be obtained, but I am as firmly convinced as I believe you to be that any electoral representation in India would be doomed to mischievous failure which aimed at granting a personal enfranchisement regardless of the beliefs and traditions of the communities composing the population of this continent."
+      "text": "I am entirely in accord with you; please do not misunderstand me. I make no attempt to indicate by what means the representation of communities can be obtained, but I am as firmly convinced as I believe you to be that any electoral representation in India would be doomed to mischievous failure which aimed at granting a personal enfranchisement regardless of the beliefs and traditions of the communities composing the population of this continent.",
+      "name": "Lord Minto",
+      "avatar": "/media/league1906/minto-avatar.jpg"
     }
   },
   {
@@ -56,7 +61,9 @@
     "iconSrc": "/media/pact1939/group.jpg",
     "preview": {
       "from": "Hitler",
-      "text": "Herr Stalin, Moscow. 1) I sincerely welcome the signing of the new German-Soviet Commercial Agreement as the first step in the reordering of German-Soviet relations."
+      "text": "Herr Stalin, Moscow. 1) I sincerely welcome the signing of the new German-Soviet Commercial Agreement as the first step in the reordering of German-Soviet relations.",
+      "name": "Adolf Hitler",
+      "avatar": "/media/pact1939/hitler-avatar.jpg"
     }
   },
   {
@@ -71,7 +78,8 @@
     "iconSrc": "/media/porus/group.jpg",
     "preview": {
       "from": "Porus",
-      "text": "Treat me, O Alexander, in a kingly way!"
+      "text": "Treat me, O Alexander, in a kingly way!",
+      "name": "Porus"
     }
   },
   {
@@ -86,7 +94,9 @@
     "iconSrc": "/media/k2/group.jpg",
     "preview": {
       "from": "Godwin-Austen",
-      "text": "After another sharp push up to a point where it was impossible to mount further, there no longer remained a doubt about it. There, with not a particle of cloud to hide it, stood the great Peak K 2 on the watershed of Asia!"
+      "text": "After another sharp push up to a point where it was impossible to mount further, there no longer remained a doubt about it. There, with not a particle of cloud to hide it, stood the great Peak K 2 on the watershed of Asia!",
+      "name": "H. H. Godwin-Austen",
+      "avatar": "/media/k2/godwin-avatar.jpg"
     }
   },
   {
@@ -101,7 +111,8 @@
     "iconSrc": "/media/indian-corps-1914/group.jpg",
     "preview": {
       "from": "London Gazette",
-      "text": "4050, Sepoy Khudadad, 129th Duke of Connaught's Own Baluchis. On 31st October, 1914, at Hollebeke, Belgium, the British Officer in charge of the detachment having been wounded, and the other gun put out of action by a shell, Sepoy Khudadad, though himself wounded, remained working his gun until all the other five men of the gun detachment had been killed."
+      "text": "4050, Sepoy Khudadad, 129th Duke of Connaught's Own Baluchis. On 31st October, 1914, at Hollebeke, Belgium, the British Officer in charge of the detachment having been wounded, and the other gun put out of action by a shell, Sepoy Khudadad, though himself wounded, remained working his gun until all the other five men of the gun detachment had been killed.",
+      "name": "The London Gazette"
     }
   },
   {
@@ -116,7 +127,9 @@
     "iconSrc": "/media/titanic1912/group.jpg",
     "preview": {
       "from": "Titanic",
-      "text": "Can not read you, old man, but here my position, 41.46 N., 50.14 W. Come at once. Have struck berg."
+      "text": "Can not read you, old man, but here my position, 41.46 N., 50.14 W. Come at once. Have struck berg.",
+      "name": "Titanic (MGY)",
+      "avatar": "/media/titanic1912/titanic-avatar.jpg"
     }
   },
   {
@@ -131,7 +144,9 @@
     "iconSrc": "/media/apollo13/patch.png",
     "preview": {
       "from": "Fred",
-      "text": "There she goes, gang. The Moon."
+      "text": "There she goes, gang. The Moon.",
+      "name": "Fred Haise",
+      "avatar": "/media/apollo13/haise-avatar.jpg"
     }
   },
   {
@@ -146,7 +161,9 @@
     "iconSrc": "/media/wright1903/group.jpg",
     "preview": {
       "from": "Wilbur",
-      "text": "It is my belief that flight is possible and while I am taking up the investigation for pleasure rather than profit, I think there is a slight possibility of achieving fame and fortune from it."
+      "text": "It is my belief that flight is possible and while I am taking up the investigation for pleasure rather than profit, I think there is a slight possibility of achieving fame and fortune from it.",
+      "name": "Wilbur Wright",
+      "avatar": "/media/wright1903/wilbur-avatar.jpg"
     }
   }
 ]

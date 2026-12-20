@@ -16,7 +16,7 @@ function previewOf(e: HistoryEvent): EventSummary["preview"] {
   if (!m?.text) return undefined;
   const member = e.members.find((x) => x.id === m.from);
   const name = member ? (member.short ?? member.name.split(" ")[0]) : "Narrator";
-  return { from: name, text: m.text };
+  return { from: name, text: m.text, name: member?.name ?? "Narrator", avatar: member?.avatar?.src };
 }
 
 let failed = false;

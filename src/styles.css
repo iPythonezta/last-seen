@@ -932,111 +932,102 @@ a { color: var(--accent); }
 .web .bubble { max-width: min(65%, 560px); }
 .web .row { padding-left: 6%; padding-right: 6%; }
 .web .row-out { padding-left: calc(6% + 48px); }
+/* Desktop empty state: drawn as an open chat, on the chat wallpaper, with the chat's own dock. */
 .web-empty {
   height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  background: var(--wall);
+  position: relative;
+  isolation: isolate;
   overflow: hidden;
-  padding: 0 32px;
-  color: var(--meta);
-  border-bottom: 6px solid var(--brand);
+}
+.web-empty::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--doodle);
+  -webkit-mask: url("/wallpaper.svg") 0 0 / 240px 240px repeat;
+  mask: url("/wallpaper.svg") 0 0 / 240px 240px repeat;
 }
 .welcome {
-  flex: 1;
-  width: min(460px, 100%);
+  width: min(560px, 100% - 48px);
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  text-align: center;
+  gap: 10px;
   min-height: 0;
 }
-.welcome-art { width: 100%; display: grid; gap: 10px; margin-bottom: 36px; }
+.welcome-notice { align-self: center; max-width: 380px; margin: 0 0 14px; }
 .welcome-msg {
   display: flex;
   align-items: flex-end;
   gap: 8px;
-  width: fit-content;
-  max-width: 88%;
+  max-width: 90%;
   padding: 0;
   border: 0;
   background: none;
   font: inherit;
   text-align: left;
   cursor: pointer;
+  animation: welcome-in 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
-.welcome-msg:nth-child(2) { justify-self: end; }
-.welcome-msg:nth-child(3) { margin-left: 7%; }
-.welcome-msg img { flex: none; border-radius: 50%; object-fit: cover; }
-.welcome-msg-bubble {
+.welcome-msg:nth-of-type(2) { margin-left: 12%; animation-delay: 0.12s; }
+.welcome-msg:nth-of-type(3) { margin-left: 4%; animation-delay: 0.24s; }
+@keyframes welcome-in { from { opacity: 0; transform: translateY(8px); } }
+.welcome-msg > img { flex: none; border-radius: 50%; object-fit: cover; background: var(--in); }
+.welcome-bubble {
   min-width: 0;
   display: grid;
-  padding: 6px 9px 5px;
+  gap: 1px;
+  padding: 6px 9px 6px;
   border-radius: 8px 8px 8px 0;
   background: var(--in);
-  box-shadow: var(--shadow), 0 0 0 1px color-mix(in srgb, var(--ink) 7%, transparent);
-  transition: transform 0.2s ease;
+  box-shadow: var(--shadow);
+  transition: background-color 0.15s ease;
 }
-.welcome-msg:hover .welcome-msg-bubble { transform: translateY(-2px); }
+.welcome-msg:hover .welcome-bubble { background: color-mix(in srgb, var(--in) 92%, var(--ink)); }
 .welcome-msg:focus-visible { outline: none; }
-.welcome-msg:focus-visible .welcome-msg-bubble { outline: 2px solid var(--brand); outline-offset: 2px; }
-.welcome-msg-from { font-size: 12.5px; font-weight: 600; color: var(--c0); }
-.welcome-msg:nth-child(2) .welcome-msg-from { color: var(--c3); }
-.welcome-msg:nth-child(3) .welcome-msg-from { color: var(--c2); }
-.welcome-msg-text {
-  font-size: 13.5px;
-  line-height: 1.4;
+.welcome-msg:focus-visible .welcome-bubble { outline: 2px solid var(--brand); outline-offset: 2px; }
+.welcome-from { font-size: 13px; font-weight: 600; color: var(--c0); }
+.welcome-msg:nth-of-type(2) .welcome-from { color: var(--c3); }
+.welcome-msg:nth-of-type(3) .welcome-from { color: var(--c2); }
+.welcome-text {
+  font-size: 14.2px;
+  line-height: 1.42;
   color: var(--ink);
   display: -webkit-box;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
-.welcome-msg-meta { justify-self: end; margin-top: 1px; font-size: 11px; color: var(--meta); }
-.welcome-title { margin: 0; font-size: 32px; font-weight: 300; color: var(--ink); letter-spacing: -0.01em; }
-.welcome-lede { margin: 14px 0 0; font-size: 14px; line-height: 1.55; color: var(--meta); text-wrap: balance; }
-.welcome-start {
-  margin-top: 22px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 38px;
-  padding: 0 18px;
-  border: 1px solid color-mix(in srgb, var(--brand) 55%, transparent);
-  border-radius: 19px;
-  background: transparent;
-  color: var(--brand);
-  font: inherit;
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: background-color 0.15s ease;
-}
-.welcome-start:hover { background: color-mix(in srgb, var(--brand) 10%, transparent); }
-.welcome-start:focus-visible, .welcome-links > *:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
-.welcome-links {
-  flex: none;
+.welcome-foot {
+  margin-top: 5px;
+  padding-top: 5px;
+  border-top: 1px solid var(--line);
   display: flex;
   align-items: center;
-  gap: 6px;
-  padding: 0 0 26px;
-  font-size: 13px;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 12px;
   color: var(--meta);
 }
-.welcome-links > button, .welcome-links > a {
-  padding: 4px 6px;
-  border: 0;
-  border-radius: 6px;
-  background: none;
-  color: inherit;
-  font: inherit;
-  text-decoration: none;
-  cursor: pointer;
-}
-.welcome-links > button:hover, .welcome-links > a:hover { color: var(--ink); text-decoration: underline; }
-@media (max-height: 640px) { .welcome-art { display: none; } }
-@media (prefers-reduced-motion: reduce) { .welcome-start, .welcome-msg-bubble { transition: none; } }
+.welcome-chat { display: inline-flex; align-items: center; gap: 5px; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.welcome-chat svg { flex: none; }
+.welcome-open { flex: none; font-weight: 600; color: var(--brand); opacity: 0; transition: opacity 0.15s ease; }
+.welcome-msg:hover .welcome-open, .welcome-msg:focus-visible .welcome-open { opacity: 1; }
+
+.welcome-dock { padding: 8px 16px; align-items: center; }
+.welcome-next { border: 0; padding: 0 14px 0 6px; gap: 10px; font: inherit; color: var(--ink); cursor: pointer; text-align: left; }
+.welcome-next img { flex: none; border-radius: 50%; object-fit: cover; }
+.welcome-next:hover { background: color-mix(in srgb, var(--field) 94%, var(--ink)); }
+.welcome-icon { color: var(--meta); text-decoration: none; }
+.welcome-icon:hover { color: var(--ink); background: color-mix(in srgb, var(--meta) 14%, transparent); }
+.welcome-next:focus-visible, .welcome-icon:focus-visible, .welcome-dock .dock-play:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+@media (max-height: 600px) { .welcome-msg:nth-of-type(3) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .welcome-msg { animation: none; } .welcome-bubble, .welcome-open { transition: none; } }
 
 /* Who the reader is "logged in as" */
 .viewer-pill {

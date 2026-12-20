@@ -141,8 +141,8 @@ export interface EventSummary {
   messageCount: number;
   historySpanMinutes: number;
   iconSrc?: string;
-  /** Chat-list preview: a key line from the event. */
-  preview?: { from: string; text: string };
+  /** Chat-list preview: a key line from the event, with its sender's full name and avatar. */
+  preview?: { from: string; text: string; name?: string; avatar?: string };
 }
 
 export const NARRATOR = "narrator";

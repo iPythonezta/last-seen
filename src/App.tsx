@@ -16,45 +16,64 @@ function share() {
   else navigator.clipboard?.writeText(data.url).catch(() => {});
 }
 
-/** Three real lines from the stories, shown as the empty screen's picture. Each opens its chat. */
+/** Three real lines from the stories, shown as the empty screen's picture. Each opens its chat from the start. */
 const SAMPLES = ["titanic-1912", "alexander-porus", "pakistan-1947"];
+
+const chatIcon = (
+  <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden>
+    <path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.4 1.1 4.6 3 6.2L4 21l3.9-1.6c1.3.4 2.6.6 4.1.6 5.5 0 10-3.9 10-8.7S17.5 3 12 3z" fill="currentColor" />
+  </svg>
+);
 
 function WebEmpty() {
   const progress = useProgress();
   const next = library.find((e) => unreadOf(e.slug, e.messageCount, progress) > 0) ?? library[0];
   const started = next ? Boolean(progress[next.slug]) : false;
-  const samples = SAMPLES.map((slug) => library.find((e) => e.slug === slug)).filter((e) => e?.preview);
+  const samples = SAMPLES.flatMap((slug) => {
+    const e = library.find((x) => x.slug === slug);
+    return e?.preview ? [{ ...e, preview: e.preview }] : [];
+  });
   return (
     <div className="web-empty">
       <div className="welcome">
-        <div className="welcome-art">
-          {samples.map((e) => (
-            <button key={e!.slug} type="button" className="welcome-msg" onClick={() => navigate(`/e/${e!.slug}`)} aria-label={`Open ${e!.title}`}>
-              {e!.iconSrc && <img src={e!.iconSrc} width="28" height="28" alt="" />}
-              <span className="welcome-msg-bubble">
-                <span className="welcome-msg-from">{e!.preview!.from}</span>
-                <span className="welcome-msg-text">{e!.preview!.text}</span>
-                <span className="welcome-msg-meta">{e!.dateLabel}</span>
-              </span>
-            </button>
-          ))}
-        </div>
-        <h1 className="welcome-title">WasApp</h1>
-        <p className="welcome-lede">
-          Group chats from history, in the words of the people who were there. Pick a chat to start reading.
+        <p className="notice welcome-notice">
+          <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden><path d="M12 2a5 5 0 0 0-5 5v3H6v12h12V10h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3z" fill="currentColor" /></svg>
+          Every message is quoted word for word from the original record. Nothing is made up.
         </p>
-        {next && (
-          <button type="button" className="welcome-start" onClick={() => navigate(`/e/${next.slug}`)}>
-            {started ? "Continue" : "Start with"} {next.title}
-            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+        {samples.map((e) => (
+          <button key={e.slug} type="button" className="welcome-msg" onClick={() => navigate(`/e/${e.slug}`)} aria-label={`${e.preview.name ?? e.preview.from} in ${e.title}. Open this chat`}>
+            <img src={e.preview.avatar ?? e.iconSrc} width="32" height="32" alt="" />
+            <span className="welcome-bubble">
+              <span className="welcome-from">{e.preview.name ?? e.preview.from}</span>
+              <span className="welcome-text">{e.preview.text}</span>
+              <span className="welcome-foot">
+                <span className="welcome-chat">{chatIcon}{e.title}</span>
+                <span className="welcome-open">Open chat</span>
+              </span>
+            </span>
           </button>
-        )}
+        ))}
       </div>
-      <footer className="welcome-links">
-        <button type="button" onClick={share}>Share WasApp</button>
-        <span aria-hidden>·</span>
-        <a href={REPO} target="_blank" rel="noreferrer">Source code</a>
-      </footer>
+      {next && (
+        <footer className="dock welcome-dock">
+          <button type="button" className="dock-field welcome-next" onClick={() => navigate(`/e/${next.slug}`)}>
+            {next.iconSrc && <img src={next.iconSrc} width="36" height="36" alt="" />}
+            <span className="dock-mode">
+              <strong>{started ? "Continue" : "Start with"} {next.title}</strong>
+              <span>{next.dateLabel} · {next.memberCount} people · {next.messageCount} messages</span>
+            </span>
+          </button>
+          <button type="button" className="dock-btn welcome-icon" onClick={share} aria-label="Share WasApp" title="Share WasApp">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden><path d="M18 16a3 3 0 0 0-2.2 1l-7-4a3 3 0 0 0 0-2l7-4A3 3 0 1 0 15 5l-7 4a3 3 0 1 0 0 6l7 4a3 3 0 1 0 3-3z" fill="currentColor" /></svg>
+          </button>
+          <a className="dock-btn welcome-icon" href={REPO} target="_blank" rel="noreferrer" aria-label="Source code on GitHub" title="Source code">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden><path d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6z" fill="currentColor" /></svg>
+          </a>
+          <button type="button" className="dock-play" onClick={() => navigate(`/e/${next.slug}`)} aria-label={`${started ? "Continue" : "Start"} ${next.title}`}>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden><path d="M8 5v14l11-7z" fill="currentColor" /></svg>
+          </button>
+        </footer>
+      )}
     </div>
   );
 }
