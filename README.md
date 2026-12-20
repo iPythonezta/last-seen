@@ -18,7 +18,7 @@ Join a conversation that happened decades or centuries ago. Messages arrive when
 ---
 
 <p align="center">
-  <img src="docs/screenshots/library.png" width="19%" alt="The chat list, with Dastan the Historian pinned at the top and an Ask Historian button">
+  <img src="docs/screenshots/library.png" width="19%" alt="The chat list of ten history chats, with Dastan the Historian pinned at the top and an Ask Historian button">
   <img src="docs/screenshots/chat.png" width="19%" alt="The Birth of Pakistan chat: the Narrator introduces Jinnah's address of 11 August 1947">
   <img src="docs/screenshots/source.png" width="19%" alt="The source sheet for Jinnah's words, showing the original record and a link to it">
   <img src="docs/screenshots/highlights.png" width="19%" alt="Highlights mode in the Birth of Pakistan chat, with a mark showing five skipped messages">
@@ -66,6 +66,7 @@ Dastan is WasApp's Historian: an AI member with its own chat, pinned at the top 
 | **Hitler & Stalin: The Pact** | 1939 – 1941 | German Foreign Office files captured in 1945, published as *Nazi-Soviet Relations 1939–1941* (US State Department, 1948) |
 | **Alexander vs Porus** | 327–323 BC | Arrian's *Anabasis* (Chinnock translation, 1893) and Plutarch's *Life of Alexander* |
 | **K2: The Mountain With No Name** | 1856 – 1909 | Montgomerie's 1861 survey memo, Godwin-Austen's 1864 paper, Younghusband's *The Heart of a Continent*, De Filippi's account of the Duke of the Abruzzi's 1909 expedition, Vittorio Sella's photographs |
+| **Khudadad Khan & the Indian Corps** | 1914 – 1915 | *The Indian Corps in France* by its Recording Officers (1917), General Willcocks' *With the Indians in France* (1920), the *London Gazette* Victoria Cross citations, H. D. Girdwood's 1915 photographs |
 | **Titanic** | 10–19 April 1912 | The Mount Temple wireless log and the US Senate and British inquiries |
 | **Apollo 13** | 13–17 April 1970 | NASA's air-to-ground voice transcript and mission audio |
 | **The Wright Brothers** | 1899 – 1912 | Orville's diary, the Wrights' letters and the Chanute correspondence, the 17 December 1903 telegram, newspaper reports |
