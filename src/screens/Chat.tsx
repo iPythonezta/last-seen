@@ -328,7 +328,8 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
 
   const typingMember = pb.typing ? members.get(pb.typing) : undefined;
   const recording = !!pb.typing && nextMsg?.type === "audio";
-  const waitingLong = !pb.done && pb.playing && pb.remainingMs > 15_000;
+  // A wait of more than 10 seconds: say when the next message comes and offer to bring it now.
+  const waitingLong = !pb.done && pb.playing && (pb.steps[pb.shown]?.waitMs ?? 0) / pb.speed > 10_000 && pb.remainingMs > 1_500;
 
   let status: React.ReactNode;
   if (typingMember) status = <em>{typingMember.name} is {recording ? "recording audio" : "typing"}…</em>;
@@ -537,7 +538,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
         {waitingLong && nextMsg && (
           <div className="skip-chip" role="status">
             <span>Next message at {formatOnClock(toMs(nextMsg.t), primary)} · in {formatWait(pb.remainingMs)}</span>
-            <button type="button" onClick={pb.next}>Skip ahead</button>
+            <button type="button" onClick={pb.next}>Show it now</button>
           </div>
         )}
       </div>

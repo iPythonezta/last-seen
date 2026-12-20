@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 process.env.GROQ_API_KEY = "test-key";
-const { POST, GET, context, LIMITS } = await import("./historian");
+const { POST, GET, context, LIMITS, parse } = await import("./historian");
 
 const ask = (body: object, device = "device-aaaa1111") =>
   POST(new Request("http://x/api/historian", { method: "POST", headers: { "x-wasapp-device": device, "x-forwarded-for": "1.2.3.4" }, body: JSON.stringify(body) }));
@@ -82,5 +82,28 @@ describe("historian: replies that ignore the JSON format", () => {
     expect(r.answer).toBe("Banerji dug below the stupa and found seals.");
     expect(r.quotes).toHaveLength(3);
     expect(r.followups).toEqual(["What did he find?", "Who announced it?"]);
+  });
+
+  it("reads citations however a model writes them", () => {
+    expect(parse(JSON.stringify({ answer: "Yes.", cite: ['"r3"', "[r7]", "R 2", "record 5", 9] })).cite).toEqual([3, 7, 2, 5, 9]);
+    const inline = parse(JSON.stringify({ answer: "He said so [r4]. Then left (r2, r6).", cite: [] }));
+    expect(inline.cite).toEqual([4, 2, 6]);
+    expect(inline.answer).toBe("He said so. Then left.");
+    expect(parse("<think>hmm {x}</think>\n" + JSON.stringify({ answer: "A", cite: ["r1"] })).cite).toEqual([1]);
+    expect(parse("Plain answer 【r3】.\nSources: r5, r8").cite).toEqual([3, 5, 8]);
+  });
+
+  it("tries the provider's next model when one is rate-limited", async () => {
+    const f = vi.fn(async (_url: string, init: RequestInit) => {
+      const model = JSON.parse(String(init.body)).model as string;
+      if (model === "openai/gpt-oss-120b") return new Response("{}", { status: 429 });
+      return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ answer: "Fine.", cite: [], followups: [] }) } }] }));
+    });
+    vi.stubGlobal("fetch", f);
+    const res = await ask({ question: "Who was Khudadad Khan?", slug: "indian-corps-1914" }, "device-eeee5555");
+    const r = await res.json();
+    expect(res.status).toBe(200);
+    expect(r.answer).toBe("Fine.");
+    expect(f).toHaveBeenCalledTimes(2);
   });
 });

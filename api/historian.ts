@@ -212,29 +212,59 @@ const PROVIDERS: Provider[] = [
     name: "groq",
     key: process.env.GROQ_API_KEY,
     url: "https://api.groq.com/openai/v1/chat/completions",
-    models: ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3-32b", "llama-3.3-70b-versatile"],
+    // Free-tier limits are per model, so when one is rate-limited the next one usually still answers.
+    models: [
+      "openai/gpt-oss-120b",
+      "llama-3.3-70b-versatile",
+      "openai/gpt-oss-20b",
+      "meta-llama/llama-4-maverick-17b-128e-instruct",
+      "meta-llama/llama-4-scout-17b-16e-instruct",
+      "qwen/qwen3-32b",
+      "moonshotai/kimi-k2-instruct",
+      "llama-3.1-8b-instant",
+    ],
   },
   {
     name: "gemini",
     key: process.env.GEMINI_API_KEY,
     url: "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
-    models: ["gemini-flash-lite-latest", "gemini-flash-latest", "gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash"],
+    models: [
+      "gemini-flash-lite-latest",
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-2.5-flash-lite",
+      "gemini-flash-latest",
+      "gemini-3.5-flash",
+      "gemini-2.5-flash",
+      "gemma-4-31b-it",
+      "gemma-4-26b-a4b-it",
+    ],
   },
 ];
 const working = new Map<string, string>();
 
+/** Total time for all attempts, inside the browser's 45-second wait. */
+const BUDGET_MS = 38000;
+
 async function complete(user: string): Promise<{ text: string; model: string }> {
   const errors: string[] = [];
+  const deadline = Date.now() + BUDGET_MS;
   for (const p of PROVIDERS) {
     if (!p.key) continue;
     const order = working.has(p.name) ? [working.get(p.name)!, ...p.models.filter((m) => m !== working.get(p.name))] : p.models;
     for (const model of order) {
+      const left = deadline - Date.now();
+      if (left < 3000) throw new Error([...errors, "out of time"].join("; "));
+      // Gemma on Gemini's API takes no system message, so the rules go first in the user turn.
+      const messages = model.startsWith("gemma")
+        ? [{ role: "user", content: `${SYSTEM}\n\n${user}` }]
+        : [
+            { role: "system", content: SYSTEM },
+            { role: "user", content: user },
+          ];
       const body: Record<string, unknown> = {
         model,
-        messages: [
-          { role: "system", content: SYSTEM },
-          { role: "user", content: user },
-        ],
+        messages,
         temperature: 0.3,
         max_tokens: 900,
       };
@@ -246,11 +276,11 @@ async function complete(user: string): Promise<{ text: string; model: string }> 
           method: "POST",
           headers: { Authorization: `Bearer ${p.key}`, "Content-Type": "application/json" },
           body: JSON.stringify(body),
-          signal: AbortSignal.timeout(25000),
+          signal: AbortSignal.timeout(Math.min(20000, left)),
         });
       } catch (e) {
         errors.push(`${p.name}/${model}: ${(e as Error).name}`);
-        break; // network or timeout: try the next provider
+        continue; // timeout or network error on this model: try the next one
       }
       if (r.ok) {
         const j = (await r.json()) as { choices?: { message?: { content?: string } }[] };
@@ -263,23 +293,44 @@ async function complete(user: string): Promise<{ text: string; model: string }> 
         continue;
       }
       errors.push(`${p.name}/${model}: ${r.status}`);
-      // 400/404: this model isn't available, try the next one. 401/403/429/5xx: move to the next provider.
-      if (r.status !== 400 && r.status !== 404) break;
+      if (working.get(p.name) === model) working.delete(p.name);
+      // A bad key fails for every model: move to the next provider. Anything else (rate limit,
+      // model missing, overloaded) is per model, so try the provider's next one.
+      if (r.status === 401 || r.status === 403) break;
     }
   }
   throw new Error(errors.join("; ") || "no provider configured");
 }
 
-function parse(raw: string): { answer: string; cite: string[]; followups: string[] } {
-  const s = raw.replace(/^```(?:json)?/i, "").replace(/```$/, "");
+/** Record numbers in a citation, however a model writes them: r3, "r3", [r3], R 3, record 3, 3. */
+export function citeNumbers(cite: unknown): number[] {
+  const parts = Array.isArray(cite) ? cite : typeof cite === "string" || typeof cite === "number" ? [cite] : [];
+  return parts.flatMap((c) => [...String(c).matchAll(/(?:\br(?:ecord)?\s*#?\s*)?(\d{1,2})\b/gi)].map((m) => Number(m[1])));
+}
+
+/** Inline markers like [r4], 【r4】, (r4, r7) or [4]: their numbers, and the text without them. */
+const INLINE = /\s*[【\[(]\s*(?:r|record\s*)?\d{1,2}(?:\s*[,;]\s*(?:r|record\s*)?\d{1,2})*\s*[】\])]/gi;
+function inlineCites(answer: string) {
+  const cite = [...answer.matchAll(INLINE)].flatMap((m) => citeNumbers(m[0]));
+  return { cite, answer: answer.replace(INLINE, "").replace(/[ \t]+([.,;:!?])/g, "$1") };
+}
+
+export function parse(raw: string): { answer: string; cite: number[]; followups: string[] } {
+  const s = raw
+    .replace(/<think>[\s\S]*?<\/think>/gi, "")
+    .trim()
+    .replace(/^```(?:json)?/i, "")
+    .replace(/```$/, "");
   const a = s.indexOf("{");
   const b = s.lastIndexOf("}");
   if (a !== -1 && b > a) {
     try {
       const j = JSON.parse(s.slice(a, b + 1));
+      // Some models put the citations inline in the answer instead of (or as well as) in "cite".
+      const inline = inlineCites(String(j.answer ?? ""));
       return {
-        answer: String(j.answer ?? "").trim(),
-        cite: Array.isArray(j.cite) ? j.cite.map(String) : [],
+        answer: inline.answer.trim(),
+        cite: [...citeNumbers(j.cite ?? j.cites ?? j.citations ?? j.sources), ...inline.cite],
         followups: Array.isArray(j.followups) ? j.followups.map(String) : [],
       };
     } catch {
@@ -287,17 +338,13 @@ function parse(raw: string): { answer: string; cite: string[]; followups: string
     }
   }
   // Not JSON: recover inline citations like [r4], 【r4】 or (r4, r7) and a trailing list of follow-ups.
-  const cite = [...s.matchAll(/r(\d{1,2})\b/g)].map((m) => `r${m[1]}`);
   const [main, rest = ""] = s.split(/\n\s*(?:\*\*)?follow[- ]?ups?(?: questions)?:?(?:\*\*)?\s*\n/i);
   const followups = rest.split("\n").map((l) => l.replace(/^[-*•\d.)\s]+/, "").trim()).filter((l) => l.endsWith("?"));
-  const answer = main
-    .replace(/[【\[(]\s*r\d{1,2}(?:\s*[,;]\s*r\d{1,2})*\s*[】\])]/g, "")
-    .split("\n")
-    .filter((l) => !/^\s*(cite|citations?|sources?)\s*:/i.test(l))
-    .join("\n")
-    .replace(/[ \t]+([.,;:])/g, "$1")
-    .trim();
-  return { answer, cite, followups };
+  const lines = main.split("\n");
+  const citeLines = lines.filter((l) => /^\s*(cite|citations?|sources?)\s*:/i.test(l));
+  const inline = inlineCites(lines.filter((l) => !citeLines.includes(l)).join("\n"));
+  const cite = [...inline.cite, ...citeLines.flatMap((l) => citeNumbers(l.replace(/^[^:]*:/, "")))];
+  return { answer: inline.answer.trim(), cite, followups };
 }
 
 /** Quotation marks in the answer must not present anything as someone's words: strip them. */
@@ -348,12 +395,15 @@ function quoteOf(r: Ref) {
 export async function GET(req: Request) {
   const url = new URL(req.url);
   if (url.searchParams.has("models")) {
-    // Which Gemini models this key can use (names only), to keep the fallback list right.
-    const key = PROVIDERS[1].key;
-    if (!key) return json({ models: [] });
-    const r = await fetch("https://generativelanguage.googleapis.com/v1beta/openai/models", { headers: { Authorization: `Bearer ${key}` } });
-    const j = (await r.json().catch(() => ({}))) as { data?: { id: string }[] };
-    return json({ status: r.status, models: (j.data ?? []).map((m) => m.id).filter((id) => /flash|gemma/.test(id)) });
+    // Which models each key can use (names only), to keep the fallback lists right.
+    const out: Record<string, unknown> = {};
+    for (const p of PROVIDERS) {
+      if (!p.key) continue;
+      const r = await fetch(p.url.replace(/chat\/completions$/, "models"), { headers: { Authorization: `Bearer ${p.key}` } }).catch(() => null);
+      const j = (await r?.json().catch(() => ({}))) as { data?: { id: string }[] } | undefined;
+      out[p.name] = { status: r?.status, models: (j?.data ?? []).map((m) => m.id).filter((id) => !/whisper|tts|audio|image|guard|embed|live/.test(id)) };
+    }
+    return json(out);
   }
   if (url.searchParams.has("status")) {
     return json({
@@ -448,7 +498,6 @@ export async function POST(req: Request) {
   }
   const parsed = parse(out.text);
   const quotes = [...new Set(parsed.cite)]
-    .map((c) => Number(/^r?(\d+)$/i.exec(c.trim())?.[1] ?? 0))
     .filter((n) => n >= 1 && n <= ctx.refs.length)
     .slice(0, 3)
     .map((n) => quoteOf(ctx.refs[n - 1]));
