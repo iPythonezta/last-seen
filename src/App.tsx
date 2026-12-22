@@ -7,6 +7,10 @@ import { Chat } from "./screens/Chat";
 import { Historian } from "./screens/Historian";
 import { HISTORIAN } from "./lib/historian";
 import { ThemeToggle } from "./components/ThemeToggle";
+import { lazy, Suspense } from "react";
+
+// The owner's dashboard: not linked anywhere, behind a login, and loaded only when opened.
+const Admin = lazy(() => import("./screens/Admin").then((m) => ({ default: m.Admin })));
 
 const REPO = "https://github.com/iPythonezta/wasapp";
 
@@ -109,6 +113,13 @@ function Rail({ active }: { active: "chats" | "historian" }) {
 export function App() {
   const route = useRoute();
   const wide = useWide();
+  if (route.name === "admin") {
+    return (
+      <Suspense fallback={null}>
+        <Admin />
+      </Suspense>
+    );
+  }
   const slug = route.name === "event" ? route.slug : undefined;
   const historian = route.name === "historian" ? <Historian key={route.story ?? "all"} story={route.story} /> : null;
 

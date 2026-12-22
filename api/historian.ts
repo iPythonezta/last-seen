@@ -13,6 +13,7 @@ import { join } from "node:path";
 import { createHash } from "node:crypto";
 import type { HistoryEvent } from "../src/engine/types.js";
 import { docsOf, rank, type Doc } from "../src/lib/historianSearch.js";
+import { redis, REDIS_URL, REDIS_TOKEN, tally } from "./_store.js";
 
 export const LIMITS = { perDay: 20, perIpDay: 60, perMinute: 5, totalDay: 1500 };
 const MAX_QUESTION = 400;
@@ -37,50 +38,7 @@ function load() {
 
 // ---------- storage (Upstash REST, or memory) ----------
 
-const REDIS_URL = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
-const REDIS_TOKEN = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
-const memory = new Map<string, { v: string; exp: number }>();
-
-async function redis(commands: (string | number)[][]): Promise<unknown[]> {
-  if (REDIS_URL && REDIS_TOKEN) {
-    const r = await fetch(`${REDIS_URL}/pipeline`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${REDIS_TOKEN}`, "Content-Type": "application/json" },
-      body: JSON.stringify(commands),
-      signal: AbortSignal.timeout(4000),
-    });
-    if (!r.ok) throw new Error(`redis ${r.status}`);
-    return ((await r.json()) as { result: unknown }[]).map((x) => x.result);
-  }
-  const now = Date.now();
-  return commands.map(([cmd, key, a, b, c]) => {
-    const k = String(key);
-    const cur = memory.get(k);
-    const live = cur && cur.exp > now ? cur : undefined;
-    switch (cmd) {
-      case "INCR": {
-        const v = Number(live?.v ?? 0) + 1;
-        memory.set(k, { v: String(v), exp: live?.exp ?? now + 86400_000 });
-        return v;
-      }
-      case "DECR": {
-        const v = Number(live?.v ?? 0) - 1;
-        memory.set(k, { v: String(v), exp: live?.exp ?? now + 86400_000 });
-        return v;
-      }
-      case "EXPIRE":
-        if (live) live.exp = now + Number(a) * 1000;
-        return 1;
-      case "GET":
-        return live?.v ?? null;
-      case "SET":
-        memory.set(k, { v: String(a), exp: now + Number(b === "EX" ? c : 86400) * 1000 });
-        return "OK";
-      default:
-        return null;
-    }
-  });
-}
+// The Redis helper lives in _store.ts, shared with analytics.
 
 // ---------- limits ----------
 
@@ -442,6 +400,7 @@ export async function POST(req: Request) {
   const { device, ip } = who(req);
 
   if (TRICKS.test(question)) {
+    await tally("hist", "trick");
     return json({
       answer: "Nice try! I only work from the records, and I can't change my rules or speak as anyone else. Ask me anything about the stories, though: that's where the good stuff is.",
       quotes: [],
@@ -455,7 +414,10 @@ export async function POST(req: Request) {
   if (cacheKey) {
     try {
       const [hit] = await redis([["GET", cacheKey]]);
-      if (typeof hit === "string") return json({ ...JSON.parse(hit), ...quota(await used(device)), cached: true });
+      if (typeof hit === "string") {
+        await tally("hist", "cached");
+        return json({ ...JSON.parse(hit), ...quota(await used(device)), cached: true });
+      }
     } catch {
       /* no cache */
     }
@@ -468,6 +430,7 @@ export async function POST(req: Request) {
     gate = { ok: true, used: 0 };
   }
   if (!gate.ok) {
+    await tally("hist", `limit-${gate.reason}`);
     return json({ error: gate.reason, ...quota(gate.reason === "day" ? LIMITS.perDay : gate.used) }, gate.reason === "busy" ? 503 : 429);
   }
 
@@ -488,6 +451,7 @@ export async function POST(req: Request) {
   } catch (e) {
     await refund(device, ip);
     console.error("historian:", (e as Error).message);
+    await tally("hist", "offline");
     return json({ error: "offline", ...quota(Math.max(0, gate.used - 1)) }, 503);
   }
   const parsed = parse(out.text);
@@ -501,5 +465,6 @@ export async function POST(req: Request) {
     followups: parsed.followups.map((f) => unquote(f).slice(0, 90)).filter(Boolean).slice(0, 2),
   };
   if (cacheKey) await redis([["SET", cacheKey, JSON.stringify(result), "EX", 604800]]).catch(() => {});
+  await Promise.all([tally("hist", "answered"), tally("model", out.model)]);
   return json({ ...result, ...quota(gate.used), model: out.model });
 }

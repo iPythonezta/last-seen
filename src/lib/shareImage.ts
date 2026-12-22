@@ -1,3 +1,4 @@
+import { track } from "./analytics";
 import type { HistoryEvent, Member, Message } from "../engine/types";
 import { NARRATOR } from "../engine/types";
 import { dayKey, formatDate, formatTime } from "../engine/clocks";
@@ -391,6 +392,7 @@ export function messagesAsText(event: HistoryEvent, msgs: Message[]): string {
 
 /** Shares through the native sheet when possible, otherwise downloads the PNG. */
 export async function shareEvent(event: HistoryEvent, chosen?: Message[]): Promise<"shared" | "downloaded"> {
+  track("share");
   const blob = await renderShareImage(event, chosen);
   const file = new File([blob], `wasapp-${event.slug}${chosen ? "-messages" : ""}.png`, { type: "image/png" });
   const url = `${location.origin}/e/${event.slug}`;

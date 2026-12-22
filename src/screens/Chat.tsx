@@ -12,6 +12,7 @@ import { setWallpaperOn, wallpaperOn } from "../lib/wallpaper";
 import { messagesAsText, shareEvent } from "../lib/shareImage";
 import { Bubble, TypingBubble } from "../components/Bubble";
 import { SourceSheet } from "../components/SourceSheet";
+import { track } from "../lib/analytics";
 import { Lightbox } from "../components/Lightbox";
 import { GroupInfo } from "../components/GroupInfo";
 import { ModeSheet, modeLabel } from "../components/ModeSheet";
@@ -155,6 +156,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
   };
 
   const setMode = (m: Mode) => {
+    if (m !== mode) track(`mode-${m}`);
     setModeState(m);
     setModeMenu(false);
     const url = new URL(location.href);
@@ -215,6 +217,16 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
       mode,
     });
   }, [pb.readIndex, pb.done, mode, event]);
+
+  // Usage counts: reaching the end of a chat, and opening a message's source.
+  const wasDone = useRef(pb.done);
+  useEffect(() => {
+    if (pb.done && !wasDone.current) track("finish");
+    wasDone.current = pb.done;
+  }, [pb.done]);
+  useEffect(() => {
+    if (sheet) track("source");
+  }, [sheet]);
 
   // Where the reader left off, when we resumed part-way through. Cleared when they start over.
   const [resumeAt, setResumeAt] = useState(() => (resumeIndex >= 0 && !saved?.finished ? resumeIndex : -1));
@@ -309,6 +321,7 @@ function ChatRoom({ event }: { event: HistoryEvent }) {
     if (q) { pb.pause(); forwardToHistorian(q); }
   };
   const showAll = () => {
+    track("mode-all");
     pb.jumpTo(event.messages.length - 1);
     stick.current = true;
   };

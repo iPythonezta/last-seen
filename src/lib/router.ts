@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
 
-export type Route = { name: "library" } | { name: "event"; slug: string } | { name: "historian"; story?: string };
+export type Route = { name: "library" } | { name: "event"; slug: string } | { name: "historian"; story?: string } | { name: "admin" };
 
 function parse(path: string, search = ""): Route {
+  if (/^\/admin\/?$/.test(path)) return { name: "admin" };
   if (/^\/historian\/?$/.test(path)) {
     const story = new URLSearchParams(search).get("story");
     return { name: "historian", story: story && /^[a-z0-9-]+$/.test(story) ? story : undefined };
