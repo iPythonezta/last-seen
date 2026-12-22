@@ -70,6 +70,7 @@ Dastan is WasApp's Historian: an AI member with its own chat, pinned at the top 
 | **Titanic** | 10–19 April 1912 | The Mount Temple wireless log and the US Senate and British inquiries |
 | **Apollo 13** | 13–17 April 1970 | NASA's air-to-ground voice transcript and mission audio |
 | **The Wright Brothers** | 1899 – 1912 | Orville's diary, the Wrights' letters and the Chanute correspondence, the 17 December 1903 telegram, newspaper reports |
+| **The Cuban Missile Crisis** | Oct 1962 – 1963 | Declassified White House tape transcripts, meeting records and the Kennedy–Khrushchev letters in *Foreign Relations of the United States 1961–1963* (US State Department), the UN Security Council debate, Kennedy's speeches |
 
 Each chat ends with what happened next and a full list of its sources.
 
@@ -146,7 +147,6 @@ docs/STORY_FORMAT.md     the full story format
 **New chats we are researching**
 - **The First World War**, including Khudadad Khan, the first South Asian soldier to win the Victoria Cross, from what is now Pakistan, and the Indian Army in France.
 - **The Night Pakistan Was Born, 13–14 August 1947**: the midnight radio announcements in English, Urdu and Pashto, if recording rights can be cleared.
-- **The Cuban Missile Crisis**: two linked chats, the Kennedy–Khrushchev letters and the Washington group.
 - **The Race to the South Pole**: Scott's and Amundsen's journals, side by side.
 - **Shackleton's Endurance**: the survival story in which every man of the expedition lived.
 - **Harappa**: its own chat, from Daya Ram Sahni's excavation reports.

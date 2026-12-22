@@ -241,10 +241,11 @@ export function starters(slug?: string): string[] {
     "muslim-league-1906": ["Why did the Simla deputation matter?", "What did Lord Minto promise?", "How was the Muslim League founded?"],
     "hitler-stalin-pact": ["What was in the secret protocol?", "Why did Stalin trust Hitler?", "How did the pact end?"],
     "alexander-porus": ["How did Porus lose the battle?", "What did Porus say to Alexander?", "Why did Alexander's army turn back?"],
-  "indian-corps-1914": ["Why were Indian soldiers fighting in Europe?", "What exactly did Khudadad Khan do?", "How did Ayub Khan trick the Germans?"],
-  "k2": ["Why is K2 called K2?", "Who first saw K2 up close?", "Why did the Duke of the Abruzzi give up?"],
+    "indian-corps-1914": ["Why were Indian soldiers fighting in Europe?", "What exactly did Khudadad Khan do?", "How did Ayub Khan trick the Germans?"],
+    "k2": ["Why is K2 called K2?", "Who first saw K2 up close?", "Why did the Duke of the Abruzzi give up?"],
     "titanic-1912": ["Why didn't the Californian help?", "When did Carpathia hear the distress call?", "What was the last message from Titanic?"],
     "apollo13-1970": ["What went wrong on Apollo 13?", "How did they get home?", "Who said 'Houston, we've had a problem'?"],
+    "cuban-missile-crisis": ["Why did Khrushchev put missiles in Cuba?", "What was the secret deal over Turkey?", "How close did they come to nuclear war?"],
     "wright-1903": ["How long was the first flight?", "Why did the Wrights choose Kitty Hawk?", "Who believed in them first?"],
   };
   return slug && by[slug] ? by[slug] : ["How was Pakistan made?", "How was Mohenjo-daro discovered?", "Why didn't the Californian save Titanic's passengers?"];

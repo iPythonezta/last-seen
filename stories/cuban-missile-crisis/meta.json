@@ -1,0 +1,478 @@
+{
+ "order": 11,
+ "slug": "cuban-missile-crisis",
+ "mediaDir": "cuba1962",
+ "title": "The Cuban Missile Crisis",
+ "subtitle": "October 1962: for thirteen days, two men could have ended the world. Read the secret White House tapes, the letters Kennedy and Khrushchev sent each other, and the deal that stayed hidden for years.",
+ "dateLabel": "14 October 1962 – 1963",
+ "tone": "tense",
+ "quietFrom": "1962-10-27T12:00",
+ "icon": "group.jpg | President Kennedy and his advisers in the Cabinet Room, 29 October 1962",
+ "wallpaper": "wall.jpg | A US Navy patrol plane over a Soviet freighter near Cuba, October 1962",
+ "clocks": [
+  {
+   "id": "dc",
+   "label": "Washington"
+  },
+  {
+   "id": "msk",
+   "label": "Moscow",
+   "offsetMinutes": 420
+  }
+ ],
+ "pov": [
+  "jfk"
+ ],
+ "povLabel": "You're on President Kennedy's side of the table. His words appear on the right, as sent. The meetings come from his secret tapes and his staff's notes, and the letters from the US State Department's files. Khrushchev's letters are the official English translations.",
+ "viewer": {
+  "name": "A White House aide",
+  "detail": "Cabinet Room, Washington, October 1962",
+  "member": "jfk"
+ },
+ "members": [
+  {
+   "id": "jfk",
+   "name": "John F. Kennedy",
+   "short": "Kennedy",
+   "role": "President of the United States",
+   "initials": "JFK",
+   "avatar": "jfk-avatar.jpg | President John F. Kennedy, 1963",
+   "about": "The youngest man ever elected US president, in office for 21 months when the crisis began. He had fought in the Pacific in the Second World War. After the Bay of Pigs failure in 1961 he no longer trusted his generals’ promises.",
+   "facts": [
+    [
+     "Born",
+     "29 May 1917, Brookline, Massachusetts"
+    ],
+    [
+     "President",
+     "1961–1963"
+    ],
+    [
+     "Died",
+     "22 November 1963, Dallas"
+    ]
+   ],
+   "aboutSource": {
+    "title": "John F. Kennedy, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/John_F._Kennedy"
+   }
+  },
+  {
+   "id": "khrushchev",
+   "name": "Nikita Khrushchev",
+   "short": "Khrushchev",
+   "role": "Leader of the Soviet Union",
+   "initials": "NK",
+   "avatar": "khrushchev-avatar.jpg | Nikita Khrushchev in the 1950s",
+   "about": "A metalworker who rose under Stalin, then denounced him after his death. He sent missiles to Cuba to protect Castro and to even up a nuclear race the Soviet Union was losing.",
+   "facts": [
+    [
+     "Born",
+     "15 April 1894, Kalinovka, Russia"
+    ],
+    [
+     "Led the Soviet Union",
+     "1953–1964"
+    ],
+    [
+     "Died",
+     "11 September 1971, Moscow"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Nikita Khrushchev, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nikita_Khrushchev"
+   }
+  },
+  {
+   "id": "rfk",
+   "name": "Robert F. Kennedy",
+   "short": "Robert Kennedy",
+   "role": "Attorney General, the President’s brother",
+   "initials": "RFK",
+   "avatar": "rfk-avatar.jpg | Robert F. Kennedy in 1964",
+   "about": "The government’s chief lawyer and the person his brother trusted most. He argued against a surprise attack and carried the secret offer to the Soviet ambassador.",
+   "facts": [
+    [
+     "Born",
+     "20 November 1925, Brookline, Massachusetts"
+    ],
+    [
+     "Attorney General",
+     "1961–1964"
+    ],
+    [
+     "Died",
+     "6 June 1968, Los Angeles"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Robert F. Kennedy, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Robert_F._Kennedy"
+   }
+  },
+  {
+   "id": "mcnamara",
+   "name": "Robert McNamara",
+   "short": "McNamara",
+   "role": "Secretary of Defense",
+   "initials": "RM",
+   "avatar": "mcnamara-avatar.jpg | Robert McNamara",
+   "about": "A former head of Ford Motor Company who ran the Pentagon by numbers. During the crisis he moved from planning an air strike to backing the blockade.",
+   "facts": [
+    [
+     "Born",
+     "9 June 1916, San Francisco"
+    ],
+    [
+     "Secretary of Defense",
+     "1961–1968"
+    ],
+    [
+     "Died",
+     "6 July 2009, Washington"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Robert McNamara, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Robert_McNamara"
+   }
+  },
+  {
+   "id": "rusk",
+   "name": "Dean Rusk",
+   "short": "Rusk",
+   "role": "Secretary of State",
+   "initials": "DR",
+   "avatar": "rusk-avatar.jpg | Dean Rusk",
+   "about": "America’s foreign minister for eight years. In 1987 he revealed that Kennedy had prepared a last secret plan to trade the missiles in Turkey through the United Nations.",
+   "facts": [
+    [
+     "Born",
+     "9 February 1909, Cherokee County, Georgia"
+    ],
+    [
+     "Secretary of State",
+     "1961–1969"
+    ],
+    [
+     "Died",
+     "20 December 1994, Athens, Georgia"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Dean Rusk, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dean_Rusk"
+   }
+  },
+  {
+   "id": "bundy",
+   "name": "McGeorge Bundy",
+   "short": "Bundy",
+   "role": "National Security Adviser",
+   "initials": "MB",
+   "avatar": "bundy-avatar.jpg | McGeorge Bundy",
+   "about": "A former Harvard dean who ran the President’s foreign-policy staff. He brought Kennedy the news on the morning of 16 October.",
+   "facts": [
+    [
+     "Born",
+     "30 March 1919, Boston"
+    ],
+    [
+     "National Security Adviser",
+     "1961–1966"
+    ],
+    [
+     "Died",
+     "16 September 1996, Boston"
+    ]
+   ],
+   "aboutSource": {
+    "title": "McGeorge Bundy, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/McGeorge_Bundy"
+   }
+  },
+  {
+   "id": "taylor",
+   "name": "Maxwell D. Taylor",
+   "short": "Gen. Taylor",
+   "role": "Chairman of the Joint Chiefs of Staff",
+   "initials": "MT",
+   "avatar": "taylor-avatar.jpg | General Maxwell D. Taylor",
+   "about": "The country’s top soldier, who parachuted into Normandy on D-Day. He spoke for the heads of the army, navy and air force, who wanted to bomb and then invade.",
+   "facts": [
+    [
+     "Born",
+     "26 August 1901, Keytesville, Missouri"
+    ],
+    [
+     "Chairman of the Joint Chiefs",
+     "1962–1964"
+    ],
+    [
+     "Died",
+     "19 April 1987, Washington"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Maxwell D. Taylor, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Maxwell_D._Taylor"
+   }
+  },
+  {
+   "id": "ball",
+   "name": "George Ball",
+   "short": "Ball",
+   "role": "Under Secretary of State",
+   "initials": "GB",
+   "avatar": "ball-avatar.jpg | George Ball",
+   "about": "The number two at the State Department. He opposed a surprise attack from the first days.",
+   "facts": [
+    [
+     "Born",
+     "21 December 1909, Des Moines, Iowa"
+    ],
+    [
+     "Under Secretary of State",
+     "1961–1966"
+    ],
+    [
+     "Died",
+     "26 May 1994, New York"
+    ]
+   ],
+   "aboutSource": {
+    "title": "George Ball, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/George_Ball_(diplomat)"
+   }
+  },
+  {
+   "id": "stevenson",
+   "name": "Adlai Stevenson",
+   "short": "Stevenson",
+   "role": "US Ambassador to the United Nations",
+   "initials": "AS",
+   "avatar": "stevenson-avatar.jpg | Adlai Stevenson in 1961",
+   "about": "He ran for president twice and lost both times. Hard-liners thought him too soft, until his showdown with the Soviet ambassador on live television.",
+   "facts": [
+    [
+     "Born",
+     "5 February 1900, Los Angeles"
+    ],
+    [
+     "Ambassador to the UN",
+     "1961–1965"
+    ],
+    [
+     "Died",
+     "14 July 1965, London"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Adlai Stevenson, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adlai_Stevenson_II"
+   }
+  },
+  {
+   "id": "zorin",
+   "name": "Valerian Zorin",
+   "short": "Zorin",
+   "role": "Soviet Ambassador to the United Nations",
+   "initials": "VZ",
+   "avatar": "zorin-avatar.jpg | Valerian Zorin in 1961",
+   "about": "He told the Security Council there were no Soviet missile bases in Cuba. Like Dobrynin in Washington, he had not been told the truth by Moscow.",
+   "facts": [
+    [
+     "Born",
+     "14 January 1902, Novocherkassk, Russia"
+    ],
+    [
+     "Died",
+     "14 January 1986, Moscow"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Valerian Zorin, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Valerian_Zorin"
+   }
+  },
+  {
+   "id": "scali",
+   "name": "John Scali",
+   "short": "Scali",
+   "role": "Reporter, ABC News",
+   "initials": "JS",
+   "avatar": "scali-avatar.jpg | John Scali",
+   "about": "A television reporter who became an unofficial go-between when a Soviet embassy official invited him to lunch. He later became US ambassador to the UN himself.",
+   "facts": [
+    [
+     "Born",
+     "27 April 1918, Canton, Ohio"
+    ],
+    [
+     "Died",
+     "9 October 1995, Washington"
+    ]
+   ],
+   "aboutSource": {
+    "title": "John Scali, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/John_A._Scali"
+   }
+  },
+  {
+   "id": "minutes",
+   "name": "White House minutes",
+   "short": "Minutes",
+   "role": "Official notes of the meetings",
+   "initials": "M",
+   "about": "Notes written by officials who sat in the room, such as Bromley Smith of the National Security Council. They report what people said, not always word for word.",
+   "aboutSource": {
+    "title": "Foreign Relations of the United States, 1961–1963, Volume XI",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11"
+   }
+  }
+ ],
+ "refs": {
+  "x18": {
+   "title": "Transcript of a meeting at the White House, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 18)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d18"
+  },
+  "x21": {
+   "title": "Off-the-record meeting on Cuba, transcript, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 21)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d21"
+  },
+  "x25": {
+   "title": "Stevenson to President Kennedy, 17 October 1962 (FRUS 1961–1963, vol. XI, doc. 25)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d25"
+  },
+  "x29": {
+   "title": "Kennedy and Gromyko, memorandum of conversation, 18 October 1962 (FRUS 1961–1963, vol. XI, doc. 29)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d29"
+  },
+  "x31": {
+   "title": "Record of meeting, 19 October 1962 (FRUS 1961–1963, vol. XI, doc. 31)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d31"
+  },
+  "x36": {
+   "title": "Notes on meeting with President Kennedy, 21 October 1962 (FRUS 1961–1963, vol. XI, doc. 36)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d36"
+  },
+  "x38": {
+   "title": "Minutes of the 506th NSC meeting, 21 October 1962 (FRUS 1961–1963, vol. XI, doc. 38)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d38"
+  },
+  "x44": {
+   "title": "Kennedy to Khrushchev, 22 October 1962 (FRUS 1961–1963, vol. XI, doc. 44)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d44"
+  },
+  "x53": {
+   "title": "Robert Kennedy to President Kennedy, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 53)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d53"
+  },
+  "x61": {
+   "title": "Khrushchev to Kennedy, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 61)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d61"
+  },
+  "x63": {
+   "title": "Telephone conversation, Kennedy and Ball, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 63)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d63"
+  },
+  "x64": {
+   "title": "Telephone conversation, Kennedy and Ball, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 64)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d64"
+  },
+  "x80": {
+   "title": "Scali to Hilsman, 26 October 1962 (FRUS 1961–1963, vol. XI, doc. 80)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d80"
+  },
+  "x84": {
+   "title": "Khrushchev to Kennedy, 26 October 1962 (FRUS 1961–1963, vol. XI, doc. 84)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d84"
+  },
+  "x91": {
+   "title": "Khrushchev to Kennedy, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 91)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d91"
+  },
+  "x94": {
+   "title": "Summary record of the 8th ExComm meeting, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 94)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d94"
+  },
+  "x95": {
+   "title": "Kennedy to Khrushchev, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 95)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d95"
+  },
+  "x96": {
+   "title": "Robert Kennedy to Rusk, 30 October 1962 (FRUS 1961–1963, vol. XI, doc. 96)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96"
+  },
+  "x97": {
+   "title": "Summary record of the 9th ExComm meeting, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 97)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d97"
+  },
+  "x102": {
+   "title": "Khrushchev to Kennedy, 28 October 1962 (FRUS 1961–1963, vol. XI, doc. 102)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d102"
+  },
+  "x103": {
+   "title": "Summary record of the 10th ExComm meeting, 28 October 1962 (FRUS 1961–1963, vol. XI, doc. 103)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d103"
+  },
+  "x104": {
+   "title": "Kennedy to Khrushchev, 28 October 1962 (FRUS 1961–1963, vol. XI, doc. 104)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d104"
+  },
+  "v62": {
+   "title": "Kennedy to Khrushchev, 23 October 1962 (FRUS 1961–1963, vol. VI, doc. 62)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d62"
+  },
+  "v64": {
+   "title": "Kennedy to Khrushchev, 25 October 1962 (FRUS 1961–1963, vol. VI, doc. 64)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d64"
+  },
+  "v71": {
+   "title": "Khrushchev to Kennedy, 30 October 1962 (FRUS 1961–1963, vol. VI, doc. 71)",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d71"
+  },
+  "speech": {
+   "title": "President Kennedy’s address to the nation, 22 October 1962",
+   "url": "https://www.americanrhetoric.com/speeches/jfkcubanmissilecrisis.html"
+  },
+  "un": {
+   "title": "Stevenson and Zorin at the UN Security Council, 25 October 1962",
+   "url": "https://www.americanrhetoric.com/speeches/adlaistevensonunitednationscuba.html"
+  },
+  "au": {
+   "title": "A Strategy of Peace: Kennedy at American University, 10 June 1963",
+   "url": "https://en.wikisource.org/wiki/A_Strategy_of_Peace"
+  }
+ },
+ "sources": [
+  {
+   "title": "Foreign Relations of the United States, 1961–1963, Volume XI: Cuban Missile Crisis and Aftermath",
+   "ref": "Declassified transcripts, minutes, letters and memoranda; a US government work in the public domain",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11"
+  },
+  {
+   "title": "Foreign Relations of the United States, 1961–1963, Volume VI: Kennedy–Khrushchev Exchanges",
+   "ref": "The letters between the two leaders",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v06"
+  },
+  {
+   "title": "Speeches of 22 and 25 October 1962 and 10 June 1963",
+   "ref": "Transcripts of the recordings; US government works",
+   "url": "https://www.americanrhetoric.com/speeches/jfkcubanmissilecrisis.html"
+  },
+  {
+   "title": "Cuban Missile Crisis, Wikipedia",
+   "ref": "Background for the narrator’s lines, including submarine B-59",
+   "url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+  },
+  {
+   "title": "Photographs",
+   "ref": "White House, US Navy, US Air Force and CIA photographs, public domain; see each photo’s credit",
+   "url": "https://commons.wikimedia.org/wiki/Category:Cuban_Missile_Crisis"
+  }
+ ],
+ "whatHappenedNext": "The missiles in Turkey were taken down by April 1963, with no announcement of why. A direct line between Washington and Moscow, the “hotline”, opened that August. It was a teleprinter, not a red telephone. The two countries signed their first treaty limiting nuclear tests the same month. Kennedy was assassinated on 22 November 1963. Khrushchev was pushed out of power in October 1964, partly because his colleagues thought Cuba had humiliated him, and he never told the public about the Turkey deal. Castro ruled Cuba until 2008. The United States has not invaded Cuba. In 1992, Soviet officers revealed that nuclear warheads had already been on the island. Vasily Arkhipov died in 1998, before the world learned what he had done.",
+ "suggestedQuestions": []
+}

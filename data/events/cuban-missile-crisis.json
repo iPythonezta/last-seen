@@ -1,0 +1,2183 @@
+{
+ "order": 11,
+ "slug": "cuban-missile-crisis",
+ "title": "The Cuban Missile Crisis",
+ "subtitle": "October 1962: for thirteen days, two men could have ended the world. Read the secret White House tapes, the letters Kennedy and Khrushchev sent each other, and the deal that stayed hidden for years.",
+ "dateLabel": "14 October 1962 – 1963",
+ "tone": "tense",
+ "quietFrom": "1962-10-27T12:00",
+ "clocks": [
+  {
+   "id": "dc",
+   "label": "Washington"
+  },
+  {
+   "id": "msk",
+   "label": "Moscow",
+   "offsetMinutes": 420
+  }
+ ],
+ "pov": [
+  "jfk"
+ ],
+ "povLabel": "You're on President Kennedy's side of the table. His words appear on the right, as sent. The meetings come from his secret tapes and his staff's notes, and the letters from the US State Department's files. Khrushchev's letters are the official English translations.",
+ "sources": [
+  {
+   "title": "Foreign Relations of the United States, 1961–1963, Volume XI: Cuban Missile Crisis and Aftermath",
+   "ref": "Declassified transcripts, minutes, letters and memoranda; a US government work in the public domain",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v11"
+  },
+  {
+   "title": "Foreign Relations of the United States, 1961–1963, Volume VI: Kennedy–Khrushchev Exchanges",
+   "ref": "The letters between the two leaders",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v06"
+  },
+  {
+   "title": "Speeches of 22 and 25 October 1962 and 10 June 1963",
+   "ref": "Transcripts of the recordings; US government works",
+   "url": "https://www.americanrhetoric.com/speeches/jfkcubanmissilecrisis.html"
+  },
+  {
+   "title": "Cuban Missile Crisis, Wikipedia",
+   "ref": "Background for the narrator’s lines, including submarine B-59",
+   "url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+  },
+  {
+   "title": "Photographs",
+   "ref": "White House, US Navy, US Air Force and CIA photographs, public domain; see each photo’s credit",
+   "url": "https://commons.wikimedia.org/wiki/Category:Cuban_Missile_Crisis"
+  }
+ ],
+ "whatHappenedNext": "The missiles in Turkey were taken down by April 1963, with no announcement of why. A direct line between Washington and Moscow, the “hotline”, opened that August. It was a teleprinter, not a red telephone. The two countries signed their first treaty limiting nuclear tests the same month. Kennedy was assassinated on 22 November 1963. Khrushchev was pushed out of power in October 1964, partly because his colleagues thought Cuba had humiliated him, and he never told the public about the Turkey deal. Castro ruled Cuba until 2008. The United States has not invaded Cuba. In 1992, Soviet officers revealed that nuclear warheads had already been on the island. Vasily Arkhipov died in 1998, before the world learned what he had done.",
+ "suggestedQuestions": [],
+ "icon": {
+  "src": "/media/cuba1962/group.jpg",
+  "alt": "President Kennedy and his advisers in the Cabinet Room, 29 October 1962",
+  "credit": "Cecil Stoughton, White House, 29 October 1962; via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:EXCOMM_meeting,_Cuban_Missile_Crisis,_29_October_1962.jpg"
+ },
+ "wallpaper": {
+  "src": "/media/cuba1962/wall.jpg",
+  "alt": "A US Navy patrol plane over a Soviet freighter near Cuba, October 1962",
+  "credit": "US Navy, October 1962; via Wikimedia Commons",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:P-2H_Neptune_over_Soviet_ship_Oct_1962.jpg"
+ },
+ "members": [
+  {
+   "id": "jfk",
+   "name": "John F. Kennedy",
+   "short": "Kennedy",
+   "role": "President of the United States",
+   "initials": "JFK",
+   "avatar": {
+    "src": "/media/cuba1962/jfk-avatar.jpg",
+    "alt": "President John F. Kennedy, 1963",
+    "credit": "Cecil Stoughton, White House, 1963; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg"
+   },
+   "about": "The youngest man ever elected US president, in office for 21 months when the crisis began. He had fought in the Pacific in the Second World War. After the Bay of Pigs failure in 1961 he no longer trusted his generals’ promises.",
+   "facts": [
+    [
+     "Born",
+     "29 May 1917, Brookline, Massachusetts"
+    ],
+    [
+     "President",
+     "1961–1963"
+    ],
+    [
+     "Died",
+     "22 November 1963, Dallas"
+    ]
+   ],
+   "aboutSource": {
+    "title": "John F. Kennedy, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/John_F._Kennedy"
+   }
+  },
+  {
+   "id": "khrushchev",
+   "name": "Nikita Khrushchev",
+   "short": "Khrushchev",
+   "role": "Leader of the Soviet Union",
+   "initials": "NK",
+   "avatar": {
+    "src": "/media/cuba1962/khrushchev-avatar.jpg",
+    "alt": "Nikita Khrushchev in the 1950s",
+    "credit": "TASS press photo, 1950s; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_(cropped).jpg"
+   },
+   "about": "A metalworker who rose under Stalin, then denounced him after his death. He sent missiles to Cuba to protect Castro and to even up a nuclear race the Soviet Union was losing.",
+   "facts": [
+    [
+     "Born",
+     "15 April 1894, Kalinovka, Russia"
+    ],
+    [
+     "Led the Soviet Union",
+     "1953–1964"
+    ],
+    [
+     "Died",
+     "11 September 1971, Moscow"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Nikita Khrushchev, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nikita_Khrushchev"
+   }
+  },
+  {
+   "id": "rfk",
+   "name": "Robert F. Kennedy",
+   "short": "Robert Kennedy",
+   "role": "Attorney General, the President’s brother",
+   "initials": "RFK",
+   "avatar": {
+    "src": "/media/cuba1962/rfk-avatar.jpg",
+    "alt": "Robert F. Kennedy in 1964",
+    "credit": "US News & World Report photograph, 1964; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_F_Kennedy_crop.jpg"
+   },
+   "about": "The government’s chief lawyer and the person his brother trusted most. He argued against a surprise attack and carried the secret offer to the Soviet ambassador.",
+   "facts": [
+    [
+     "Born",
+     "20 November 1925, Brookline, Massachusetts"
+    ],
+    [
+     "Attorney General",
+     "1961–1964"
+    ],
+    [
+     "Died",
+     "6 June 1968, Los Angeles"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Robert F. Kennedy, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Robert_F._Kennedy"
+   }
+  },
+  {
+   "id": "mcnamara",
+   "name": "Robert McNamara",
+   "short": "McNamara",
+   "role": "Secretary of Defense",
+   "initials": "RM",
+   "avatar": {
+    "src": "/media/cuba1962/mcnamara-avatar.jpg",
+    "alt": "Robert McNamara",
+    "credit": "Oscar Porter, US Army; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_McNamara_official_portrait.jpg"
+   },
+   "about": "A former head of Ford Motor Company who ran the Pentagon by numbers. During the crisis he moved from planning an air strike to backing the blockade.",
+   "facts": [
+    [
+     "Born",
+     "9 June 1916, San Francisco"
+    ],
+    [
+     "Secretary of Defense",
+     "1961–1968"
+    ],
+    [
+     "Died",
+     "6 July 2009, Washington"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Robert McNamara, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Robert_McNamara"
+   }
+  },
+  {
+   "id": "rusk",
+   "name": "Dean Rusk",
+   "short": "Rusk",
+   "role": "Secretary of State",
+   "initials": "DR",
+   "avatar": {
+    "src": "/media/cuba1962/rusk-avatar.jpg",
+    "alt": "Dean Rusk",
+    "credit": "US Department of State; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dean_Rusk_(cropped)_(2).jpg"
+   },
+   "about": "America’s foreign minister for eight years. In 1987 he revealed that Kennedy had prepared a last secret plan to trade the missiles in Turkey through the United Nations.",
+   "facts": [
+    [
+     "Born",
+     "9 February 1909, Cherokee County, Georgia"
+    ],
+    [
+     "Secretary of State",
+     "1961–1969"
+    ],
+    [
+     "Died",
+     "20 December 1994, Athens, Georgia"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Dean Rusk, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dean_Rusk"
+   }
+  },
+  {
+   "id": "bundy",
+   "name": "McGeorge Bundy",
+   "short": "Bundy",
+   "role": "National Security Adviser",
+   "initials": "MB",
+   "avatar": {
+    "src": "/media/cuba1962/bundy-avatar.jpg",
+    "alt": "McGeorge Bundy",
+    "credit": "Yoichi Okamoto, White House, 1967; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Advisors,_McGeorge_Bundy_-_NARA_-_192530.tif_(cropped).jpg"
+   },
+   "about": "A former Harvard dean who ran the President’s foreign-policy staff. He brought Kennedy the news on the morning of 16 October.",
+   "facts": [
+    [
+     "Born",
+     "30 March 1919, Boston"
+    ],
+    [
+     "National Security Adviser",
+     "1961–1966"
+    ],
+    [
+     "Died",
+     "16 September 1996, Boston"
+    ]
+   ],
+   "aboutSource": {
+    "title": "McGeorge Bundy, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/McGeorge_Bundy"
+   }
+  },
+  {
+   "id": "taylor",
+   "name": "Maxwell D. Taylor",
+   "short": "Gen. Taylor",
+   "role": "Chairman of the Joint Chiefs of Staff",
+   "initials": "MT",
+   "avatar": {
+    "src": "/media/cuba1962/taylor-avatar.jpg",
+    "alt": "General Maxwell D. Taylor",
+    "credit": "US Army, 1957; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GEN_Maxwell_D._Taylor,_portrait_as_CSA_(cropped).jpg"
+   },
+   "about": "The country’s top soldier, who parachuted into Normandy on D-Day. He spoke for the heads of the army, navy and air force, who wanted to bomb and then invade.",
+   "facts": [
+    [
+     "Born",
+     "26 August 1901, Keytesville, Missouri"
+    ],
+    [
+     "Chairman of the Joint Chiefs",
+     "1962–1964"
+    ],
+    [
+     "Died",
+     "19 April 1987, Washington"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Maxwell D. Taylor, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Maxwell_D._Taylor"
+   }
+  },
+  {
+   "id": "ball",
+   "name": "George Ball",
+   "short": "Ball",
+   "role": "Under Secretary of State",
+   "initials": "GB",
+   "avatar": {
+    "src": "/media/cuba1962/ball-avatar.jpg",
+    "alt": "George Ball",
+    "credit": "Yoichi Okamoto, White House, 1966; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Advisors,_Under_Secretary_of_State_George_Ball_-_NARA_-_192528.tif_(cropped).jpg"
+   },
+   "about": "The number two at the State Department. He opposed a surprise attack from the first days.",
+   "facts": [
+    [
+     "Born",
+     "21 December 1909, Des Moines, Iowa"
+    ],
+    [
+     "Under Secretary of State",
+     "1961–1966"
+    ],
+    [
+     "Died",
+     "26 May 1994, New York"
+    ]
+   ],
+   "aboutSource": {
+    "title": "George Ball, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/George_Ball_(diplomat)"
+   }
+  },
+  {
+   "id": "stevenson",
+   "name": "Adlai Stevenson",
+   "short": "Stevenson",
+   "role": "US Ambassador to the United Nations",
+   "initials": "AS",
+   "avatar": {
+    "src": "/media/cuba1962/stevenson-avatar.jpg",
+    "alt": "Adlai Stevenson in 1961",
+    "credit": "Louis Fabian Bachrach Jr., 1961; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Ambassador_Adlai_E._Stevenson_II_(cropped).jpg"
+   },
+   "about": "He ran for president twice and lost both times. Hard-liners thought him too soft, until his showdown with the Soviet ambassador on live television.",
+   "facts": [
+    [
+     "Born",
+     "5 February 1900, Los Angeles"
+    ],
+    [
+     "Ambassador to the UN",
+     "1961–1965"
+    ],
+    [
+     "Died",
+     "14 July 1965, London"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Adlai Stevenson, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adlai_Stevenson_II"
+   }
+  },
+  {
+   "id": "zorin",
+   "name": "Valerian Zorin",
+   "short": "Zorin",
+   "role": "Soviet Ambassador to the United Nations",
+   "initials": "VZ",
+   "avatar": {
+    "src": "/media/cuba1962/zorin-avatar.jpg",
+    "alt": "Valerian Zorin in 1961",
+    "credit": "Associated Press, 1961; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valerian_Zorin_1961.jpg"
+   },
+   "about": "He told the Security Council there were no Soviet missile bases in Cuba. Like Dobrynin in Washington, he had not been told the truth by Moscow.",
+   "facts": [
+    [
+     "Born",
+     "14 January 1902, Novocherkassk, Russia"
+    ],
+    [
+     "Died",
+     "14 January 1986, Moscow"
+    ]
+   ],
+   "aboutSource": {
+    "title": "Valerian Zorin, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Valerian_Zorin"
+   }
+  },
+  {
+   "id": "scali",
+   "name": "John Scali",
+   "short": "Scali",
+   "role": "Reporter, ABC News",
+   "initials": "JS",
+   "avatar": {
+    "src": "/media/cuba1962/scali-avatar.jpg",
+    "alt": "John Scali",
+    "credit": "US Department of State; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Scali.jpg"
+   },
+   "about": "A television reporter who became an unofficial go-between when a Soviet embassy official invited him to lunch. He later became US ambassador to the UN himself.",
+   "facts": [
+    [
+     "Born",
+     "27 April 1918, Canton, Ohio"
+    ],
+    [
+     "Died",
+     "9 October 1995, Washington"
+    ]
+   ],
+   "aboutSource": {
+    "title": "John Scali, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/John_A._Scali"
+   }
+  },
+  {
+   "id": "minutes",
+   "name": "White House minutes",
+   "short": "Minutes",
+   "role": "Official notes of the meetings",
+   "initials": "M",
+   "about": "Notes written by officials who sat in the room, such as Bromley Smith of the National Security Council. They report what people said, not always word for word.",
+   "aboutSource": {
+    "title": "Foreign Relations of the United States, 1961–1963, Volume XI",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11"
+   }
+  }
+ ],
+ "viewer": {
+  "name": "A White House aide",
+  "detail": "Cabinet Room, Washington, October 1962",
+  "member": "jfk"
+ },
+ "keyMoments": [
+  "196210161851-jfk",
+  "196210191130-minutes",
+  "196210221910-jfk",
+  "196210242130-khrushchev",
+  "196210251704-stevenson",
+  "196210261810-khrushchev",
+  "196210261840-khrushchev",
+  "196210271017-khrushchev",
+  "196210271950-rfk",
+  "196210280904-khrushchev",
+  "196210301501-rfk",
+  "196306101045-jfk"
+ ],
+ "messages": [
+  {
+   "id": "196210140700-narrator",
+   "t": "1962-10-14T07:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Sunday 14 October 1962. An American U-2 spy plane crosses Cuba at 70,000 feet, higher than any airliner can fly. The pilot is over the island for about six minutes. His camera takes 928 photographs."
+  },
+  {
+   "id": "196210151200-narrator",
+   "t": "1962-10-15T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A day later, analysts in Washington bend over the film with magnifying glasses. In a field near San Cristóbal they find long shapes under canvas, trailers, and tents. The shapes match missiles the Soviet Union shows off in Moscow parades."
+  },
+  {
+   "id": "196210151201-narrator",
+   "t": "1962-10-15T12:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "media": {
+    "src": "/media/cuba1962/range.jpg",
+    "alt": "US intelligence map with circles showing how far missiles and bombers in Cuba could reach",
+    "caption": "How far weapons in Cuba could reach. The two bigger circles are the two types of missile found there. The large one covers almost every city in the United States.",
+    "credit": "US Defense Intelligence Agency; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_relative_ranges_of_the_IL-28,_SS-4,_and_SS-5,_stationed_on_Cuba.png"
+   }
+  },
+  {
+   "id": "196210160845-narrator",
+   "t": "1962-10-16T08:45:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Tuesday 16 October. President John F. Kennedy is still in his bedroom, in his dressing gown, when his security adviser brings the news. For the next thirteen days, the world comes closer to nuclear war than it has ever been. Almost nobody outside this group chat will know for the first six."
+  },
+  {
+   "id": "196210160846-narrator",
+   "t": "1962-10-16T08:46:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "How do we know what they said? Kennedy had a secret tape recorder in the Cabinet Room. Nearly everyone at the table had no idea. The \"uh\"s have been trimmed here. Tap any message for the transcript."
+  },
+  {
+   "id": "196210161150-rusk",
+   "t": "1962-10-16T11:50:00",
+   "approx": false,
+   "from": "rusk",
+   "type": "text",
+   "text": "Mr. President, this is a, of course, a serious development. It's one that we, all of us, had not really believed the Soviets could carry this far.",
+   "original": "Mr. President, this is a, of course, a [widely?] serious development. It's one that we, all of us, had not really believed the Soviets could, uh, carry this far.",
+   "highlight": true,
+   "source": {
+    "title": "Transcript of a meeting at the White House, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 18)",
+    "ref": "transcript, 16 October 1962, 11:50 a.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d18"
+   }
+  },
+  {
+   "id": "196210161151-narrator",
+   "t": "1962-10-16T11:51:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Dean Rusk is Secretary of State, America's foreign minister. Kennedy calls this circle of about fifteen advisers together in secret. It becomes known as ExComm, short for Executive Committee."
+  },
+  {
+   "id": "196210161152-rusk",
+   "t": "1962-10-16T11:52:00",
+   "approx": false,
+   "from": "rusk",
+   "type": "text",
+   "text": "I do think we have to set in motion a chain of events that will eliminate this base. I don't think we sit still.",
+   "original": "I do think we have to set in motion a chain of events that will eliminate this base. I don't think we [can?] sit still.",
+   "source": {
+    "title": "Transcript of a meeting at the White House, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 18)",
+    "ref": "transcript, 16 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d18"
+   }
+  },
+  {
+   "id": "196210161154-rusk",
+   "t": "1962-10-16T11:54:00",
+   "approx": false,
+   "from": "rusk",
+   "type": "text",
+   "text": "I think we'll be facing a situation that could well lead to general war",
+   "source": {
+    "title": "Transcript of a meeting at the White House, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 18)",
+    "ref": "transcript, 16 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d18"
+   }
+  },
+  {
+   "id": "196210161156-mcnamara",
+   "t": "1962-10-16T11:56:00",
+   "approx": false,
+   "from": "mcnamara",
+   "type": "text",
+   "text": "If they become operational before the air strike, I do not believe we can state we can knock them out before they can be launched; and if they're launched there is almost certain to be chaos in part of the east coast",
+   "original": "Because, if they become operational before the air strike, I do not believe we can state we can knock them out before they can be launched; and if they're launched there is almost certain to be, uh, chaos in part of the east coast",
+   "highlight": true,
+   "source": {
+    "title": "Transcript of a meeting at the White House, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 18)",
+    "ref": "transcript, 16 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d18"
+   }
+  },
+  {
+   "id": "196210161157-narrator",
+   "t": "1962-10-16T11:57:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Robert McNamara runs the Defense Department. \"Operational\" means fuelled, aimed and ready to fire. Nobody in the room knows how many days, or hours, they have."
+  },
+  {
+   "id": "196210161159-taylor",
+   "t": "1962-10-16T11:59:00",
+   "approx": false,
+   "from": "taylor",
+   "type": "text",
+   "text": "What we'd like to do is … get the layout of the targets in as near an optimum position as possible, and then take 'em out without any warning whatsoever.",
+   "original": "What we'd like to do is to look at this new photography, I think—and take any additional—and try to get the, the layout of the targets in as near an optimum, uh, position as possible, and then take 'em out without any warning whatsoever.",
+   "source": {
+    "title": "Transcript of a meeting at the White House, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 18)",
+    "ref": "transcript, 16 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d18"
+   }
+  },
+  {
+   "id": "196210161200-narrator",
+   "t": "1962-10-16T12:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "General Maxwell Taylor speaks for the Joint Chiefs, the heads of the armed forces. From the first hour they want to bomb."
+  },
+  {
+   "id": "196210161202-rusk",
+   "t": "1962-10-16T12:02:00",
+   "approx": false,
+   "from": "rusk",
+   "type": "text",
+   "text": "If they shoot those missiles we are in general nuclear war.",
+   "original": "because if they shoot those missiles we are in general nuclear war.",
+   "source": {
+    "title": "Transcript of a meeting at the White House, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 18)",
+    "ref": "transcript, 16 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d18"
+   }
+  },
+  {
+   "id": "196210161204-jfk",
+   "t": "1962-10-16T12:04:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "How many weapons do we have in Turkey?",
+   "source": {
+    "title": "Transcript of a meeting at the White House, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 18)",
+    "ref": "transcript, 16 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d18"
+   }
+  },
+  {
+   "id": "196210161205-mcnamara",
+   "t": "1962-10-16T12:05:00",
+   "approx": false,
+   "from": "mcnamara",
+   "type": "text",
+   "text": "About fifteen, I believe it is.",
+   "source": {
+    "title": "Transcript of a meeting at the White House, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 18)",
+    "ref": "transcript, 16 October 1962 (speaker marked \"McNamara?\")",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d18"
+   }
+  },
+  {
+   "id": "196210161206-narrator",
+   "t": "1962-10-16T12:06:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Remember those fifteen. They are American Jupiter nuclear missiles, parked in Turkey, right beside the Soviet Union. They will come back in this story, and most of it will stay secret for years."
+  },
+  {
+   "id": "196210161207-narrator",
+   "t": "1962-10-16T12:07:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "media": {
+    "src": "/media/cuba1962/jupiter.jpg",
+    "alt": "A declassified US Army slide titled Deployment (Turkey), showing one squadron of 15 missiles at Cigli",
+    "caption": "A declassified US Army slide: one squadron, 15 missiles, at Çiğli in Turkey.",
+    "credit": "US Army Missile Command, 1960s; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jupiter_missile_deployment_in_Turkey.jpg"
+   }
+  },
+  {
+   "id": "196210161220-jfk",
+   "t": "1962-10-16T12:20:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "Maybe a lot of people know about what's there, but what we're going to do about it really ought to be, you know, the tightest of all because otherwise we botch it up.",
+   "source": {
+    "title": "Transcript of a meeting at the White House, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 18)",
+    "ref": "transcript, 16 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d18"
+   }
+  },
+  {
+   "id": "196210161830-narrator",
+   "t": "1962-10-16T18:30:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "They meet again that evening. The question that bothers Kennedy most is a simple one. Why would Khrushchev, the Soviet leader, do this?"
+  },
+  {
+   "id": "196210161850-jfk",
+   "t": "1962-10-16T18:50:00",
+   "approx": true,
+   "from": "jfk",
+   "type": "text",
+   "text": "Well, it's a goddamn mystery to me.",
+   "source": {
+    "title": "Off-the-record meeting on Cuba, transcript, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 21)",
+    "ref": "transcript, 16 October 1962, 6:30–7:55 p.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d21"
+   }
+  },
+  {
+   "id": "196210161851-jfk",
+   "t": "1962-10-16T18:51:00",
+   "approx": true,
+   "from": "jfk",
+   "type": "text",
+   "text": "It's just as if we suddenly began to put a major number of MRBMs in Turkey. Now that'd be goddam dangerous, I would think.",
+   "highlight": true,
+   "source": {
+    "title": "Off-the-record meeting on Cuba, transcript, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 21)",
+    "ref": "transcript, 16 October 1962, evening",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d21"
+   }
+  },
+  {
+   "id": "196210161852-bundy",
+   "t": "1962-10-16T18:52:00",
+   "approx": true,
+   "from": "bundy",
+   "type": "text",
+   "text": "Well, we did, Mr. President.",
+   "highlight": true,
+   "source": {
+    "title": "Off-the-record meeting on Cuba, transcript, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 21)",
+    "ref": "transcript, 16 October 1962, evening (speaker marked \"Bundy?\")",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d21"
+   }
+  },
+  {
+   "id": "196210161853-jfk",
+   "t": "1962-10-16T18:53:00",
+   "approx": true,
+   "from": "jfk",
+   "type": "text",
+   "text": "Yeah, but that was five years ago.",
+   "source": {
+    "title": "Off-the-record meeting on Cuba, transcript, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 21)",
+    "ref": "transcript, 16 October 1962, evening",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d21"
+   }
+  },
+  {
+   "id": "196210161854-narrator",
+   "t": "1962-10-16T18:54:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "An MRBM is a medium-range ballistic missile. McGeorge Bundy is the President's national security adviser. He has just reminded his boss that America did it first."
+  },
+  {
+   "id": "196210161900-jfk",
+   "t": "1962-10-16T19:00:00",
+   "approx": true,
+   "from": "jfk",
+   "type": "text",
+   "text": "What difference does it make? They've got enough to blow us up now anyway.",
+   "source": {
+    "title": "Off-the-record meeting on Cuba, transcript, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 21)",
+    "ref": "transcript, 16 October 1962, evening",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d21"
+   }
+  },
+  {
+   "id": "196210161901-jfk",
+   "t": "1962-10-16T19:01:00",
+   "approx": true,
+   "from": "jfk",
+   "type": "text",
+   "text": "After all this is a political struggle as much as military.",
+   "source": {
+    "title": "Off-the-record meeting on Cuba, transcript, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 21)",
+    "ref": "transcript, 16 October 1962, evening",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d21"
+   }
+  },
+  {
+   "id": "196210161910-taylor",
+   "t": "1962-10-16T19:10:00",
+   "approx": true,
+   "from": "taylor",
+   "type": "text",
+   "text": "We have a war plan over there for you, calls for a quarter of a million Americans—soldiers, marines and airmen—to take an island we launched eighteen hundred Cubans against a year and a half ago.",
+   "original": "We have a war plan over there for you, calls for a, uh, for a quarter of a million Americans—soldiers, marines and airmen—to take an island we launched eighteen hundred Cubans against a year and a half ago.",
+   "source": {
+    "title": "Off-the-record meeting on Cuba, transcript, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 21)",
+    "ref": "transcript, 16 October 1962, evening",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d21"
+   }
+  },
+  {
+   "id": "196210161911-narrator",
+   "t": "1962-10-16T19:11:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The \"eighteen hundred Cubans\" were exiles, trained by America's spy agency, the CIA. In April 1961 they landed at the Bay of Pigs to overthrow Cuba's leader, Fidel Castro. They were beaten in three days. It was Kennedy's worst humiliation."
+  },
+  {
+   "id": "196210161920-rfk",
+   "t": "1962-10-16T19:20:00",
+   "approx": true,
+   "from": "rfk",
+   "type": "text",
+   "text": "Assume that we go in and knock these sites out, I don't know what's gonna stop them from saying, We're gonna build the sites six months from now",
+   "original": "Assume that we go in and knock these sites out, uh, I don't know what's gonna stop them from saying, We're gonna build the sites six months from now, bring 'em in …",
+   "source": {
+    "title": "Off-the-record meeting on Cuba, transcript, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 21)",
+    "ref": "transcript, 16 October 1962, evening",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d21"
+   }
+  },
+  {
+   "id": "196210161921-rfk",
+   "t": "1962-10-16T19:21:00",
+   "approx": true,
+   "from": "rfk",
+   "type": "text",
+   "text": "Then we're gonna have to sink Russian ships.",
+   "source": {
+    "title": "Off-the-record meeting on Cuba, transcript, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 21)",
+    "ref": "transcript, 16 October 1962, evening",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d21"
+   }
+  },
+  {
+   "id": "196210161922-narrator",
+   "t": "1962-10-16T19:22:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "That is Robert Kennedy: Attorney General (the government's top lawyer), and the President's younger brother. Remember his voice too. In eleven days, he will carry the most dangerous message of all."
+  },
+  {
+   "id": "196210161950-mcnamara",
+   "t": "1962-10-16T19:50:00",
+   "approx": true,
+   "from": "mcnamara",
+   "type": "text",
+   "text": "I don't believe it's primarily a military problem. It's primarily a domestic, political problem.",
+   "original": "Because, as I suggested, I don't believe it's primarily a military problem. It's primarily a, a domestic, political problem.",
+   "highlight": true,
+   "source": {
+    "title": "Off-the-record meeting on Cuba, transcript, 16 October 1962 (FRUS 1961–1963, vol. XI, doc. 21)",
+    "ref": "transcript, 16 October 1962, evening",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d21"
+   }
+  },
+  {
+   "id": "196210171000-narrator",
+   "t": "1962-10-17T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "media": {
+    "src": "/media/cuba1962/u2photo.jpg",
+    "alt": "Labelled aerial photograph of a missile launch site at Sagua la Grande, 17 October 1962",
+    "caption": "17 October. More flights, more sites. This one is at Sagua la Grande, labelled by analysts: launch pads, tents, missiles about 60 feet long.",
+    "credit": "US Air Force, 17 October 1962; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cubacrisis_17_Oct_1962.jpg"
+   }
+  },
+  {
+   "id": "196210171200-narrator",
+   "t": "1962-10-17T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Wednesday. Adlai Stevenson, America's ambassador to the United Nations, is let in on the secret. He sees where this could go and writes the President a letter."
+  },
+  {
+   "id": "196210171201-stevenson",
+   "t": "1962-10-17T12:01:00",
+   "approx": true,
+   "from": "stevenson",
+   "type": "text",
+   "text": "To start or risk starting a nuclear war is bound to be divisive at best and the judgments of history seldom coincide with the tempers of the moment.",
+   "highlight": true,
+   "source": {
+    "title": "Stevenson to President Kennedy, 17 October 1962 (FRUS 1961–1963, vol. XI, doc. 25)",
+    "ref": "letter to President Kennedy, 17 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d25"
+   }
+  },
+  {
+   "id": "196210171202-stevenson",
+   "t": "1962-10-17T12:02:00",
+   "approx": true,
+   "from": "stevenson",
+   "type": "text",
+   "text": "I feel you should have made it clear that the existence of nuclear missile bases anywhere is negotiable before we start anything.",
+   "original": "But the means adopted have such incalculable consequences that I feel you should have made it clear that the existence of nuclear missile bases anywhere is negotiable before we start anything.",
+   "source": {
+    "title": "Stevenson to President Kennedy, 17 October 1962 (FRUS 1961–1963, vol. XI, doc. 25)",
+    "ref": "letter to President Kennedy, 17 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d25"
+   }
+  },
+  {
+   "id": "196210181700-narrator",
+   "t": "1962-10-18T17:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Thursday 18 October, 5 p.m. A strange piece of theatre. The Soviet foreign minister, Andrei Gromyko, comes to the Oval Office for a visit planned weeks ago. Kennedy has already seen the photographs. Gromyko doesn't know that."
+  },
+  {
+   "id": "196210181701-narrator",
+   "t": "1962-10-18T17:01:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "image",
+   "media": {
+    "src": "/media/cuba1962/gromyko.jpg",
+    "alt": "Ambassador Dobrynin and Andrei Gromyko sit on a sofa in the Oval Office beside President Kennedy in his rocking chair",
+    "caption": "18 October. Gromyko (centre of the sofa) and Kennedy, in his rocking chair, smile for the cameras. Both know something the other hasn't said.",
+    "credit": "Abbie Rowe, White House, 18 October 1962; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CMC_Gromyko.jpg"
+   }
+  },
+  {
+   "id": "196210181730-minutes",
+   "t": "1962-10-18T17:30:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "He said he wished to reiterate that the Soviet Union had responded to appeals for assistance only because that assistance pursued the sole objective of giving bread to Cuba and preventing hunger in that country",
+   "highlight": true,
+   "source": {
+    "title": "Kennedy and Gromyko, memorandum of conversation, 18 October 1962 (FRUS 1961–1963, vol. XI, doc. 29)",
+    "ref": "memorandum of conversation, 18 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d29"
+   }
+  },
+  {
+   "id": "196210181731-minutes",
+   "t": "1962-10-18T17:31:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "Soviet specialists were training Cubans in handling certain types of armaments which were only defensive—and he wished to stress the word defensive—in character",
+   "source": {
+    "title": "Kennedy and Gromyko, memorandum of conversation, 18 October 1962 (FRUS 1961–1963, vol. XI, doc. 29)",
+    "ref": "memorandum of conversation, 18 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d29"
+   }
+  },
+  {
+   "id": "196210181740-minutes",
+   "t": "1962-10-18T17:40:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "The President said he did not know where it was taking us but it was the most dangerous situation since the end of the war.",
+   "source": {
+    "title": "Kennedy and Gromyko, memorandum of conversation, 18 October 1962 (FRUS 1961–1963, vol. XI, doc. 29)",
+    "ref": "memorandum of conversation, 18 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d29"
+   }
+  },
+  {
+   "id": "196210181741-narrator",
+   "t": "1962-10-18T17:41:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Kennedy reads his own public warning aloud, says nothing about the photographs, and shows his guest out. He isn't ready to reveal what he knows, because he hasn't decided what to do."
+  },
+  {
+   "id": "196210191100-narrator",
+   "t": "1962-10-19T11:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Friday. The advisers split. \"Hawks\" want bombs, \"doves\" want a blockade: the navy would stop ships bringing in more weapons. Robert Kennedy speaks up against a surprise attack."
+  },
+  {
+   "id": "196210191130-minutes",
+   "t": "1962-10-19T11:30:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "For 175 years we had not been that kind of country. A sneak attack was not in our traditions. Thousands of Cubans would be killed without warning, and a lot of Russians too.",
+   "highlight": true,
+   "source": {
+    "title": "Record of meeting, 19 October 1962 (FRUS 1961–1963, vol. XI, doc. 31)",
+    "ref": "record of meeting, 19 October 1962, 11 a.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d31"
+   }
+  },
+  {
+   "id": "196210191131-minutes",
+   "t": "1962-10-19T11:31:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "He thought the action should allow the Soviets some room for maneuver to pull back from their over-extended position in Cuba.",
+   "original": "but he thought the action should allow the Soviets some room for maneuver to pull back from their over-extended position in Cuba.",
+   "source": {
+    "title": "Record of meeting, 19 October 1962 (FRUS 1961–1963, vol. XI, doc. 31)",
+    "ref": "record of meeting, 19 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d31"
+   }
+  },
+  {
+   "id": "196210211130-narrator",
+   "t": "1962-10-21T11:30:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Sunday 21 October. Kennedy asks his air commanders one question. If we bomb, will we get every missile?"
+  },
+  {
+   "id": "196210211200-taylor",
+   "t": "1962-10-21T12:00:00",
+   "approx": true,
+   "from": "taylor",
+   "type": "text",
+   "text": "The best we can offer you is to destroy 90% of the known missiles.",
+   "highlight": true,
+   "source": {
+    "title": "Notes on meeting with President Kennedy, 21 October 1962 (FRUS 1961–1963, vol. XI, doc. 36)",
+    "ref": "McNamara's notes on the meeting, 21 October 1962, point 6",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d36"
+   }
+  },
+  {
+   "id": "196210211201-narrator",
+   "t": "1962-10-21T12:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Ninety per cent of the missiles they know about. A single one of the rest could destroy an American city."
+  },
+  {
+   "id": "196210211210-rfk",
+   "t": "1962-10-21T12:10:00",
+   "approx": true,
+   "from": "rfk",
+   "type": "text",
+   "text": "It would be a Pearl Harbor type of attack.",
+   "source": {
+    "title": "Notes on meeting with President Kennedy, 21 October 1962 (FRUS 1961–1963, vol. XI, doc. 36)",
+    "ref": "McNamara's notes on the meeting, 21 October 1962, point 9",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d36"
+   }
+  },
+  {
+   "id": "196210211211-narrator",
+   "t": "1962-10-21T12:11:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Pearl Harbor, 1941: Japan's surprise attack on the US Navy, the day Americans call infamous. Kennedy chooses the blockade. A blockade is legally an act of war, so they go hunting for a softer word."
+  },
+  {
+   "id": "196210211530-minutes",
+   "t": "1962-10-21T15:30:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "Secretary Rusk said he preferred \"quarantine\" for political reasons in that it avoids comparison with the Berlin blockade. The President agreed to use \"quarantine\"",
+   "original": "Although the legal meaning of the two words is identical, Secretary Rusk said he preferred \"quarantine\" for political reasons in that it avoids comparison with the Berlin blockade. The President agreed to use \"quarantine\"",
+   "source": {
+    "title": "Minutes of the 506th NSC meeting, 21 October 1962 (FRUS 1961–1963, vol. XI, doc. 38)",
+    "ref": "minutes of the 506th National Security Council meeting, 21 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d38"
+   }
+  },
+  {
+   "id": "196210221800-narrator",
+   "t": "1962-10-22T18:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Monday 22 October, 6 p.m. An hour before he goes on television, Kennedy has a letter handed to the Soviet ambassador. The secret is over. Nikita Khrushchev, leader of the Soviet Union, joins the chat."
+  },
+  {
+   "id": "196210221801-jfk",
+   "t": "1962-10-22T18:01:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "I have not assumed that you or any other sane man would, in this nuclear age, deliberately plunge the world into war which it is crystal clear no country could win",
+   "original": "I have not assumed that you or any other sane man would, in this nuclear age, deliberately plunge the world into war which it is crystal clear no country could win and which could only result in catastrophic consequences to the whole world, including the aggressor.",
+   "highlight": true,
+   "source": {
+    "title": "Kennedy to Khrushchev, 22 October 1962 (FRUS 1961–1963, vol. XI, doc. 44)",
+    "ref": "letter to Chairman Khrushchev, 22 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d44"
+   }
+  },
+  {
+   "id": "196210221802-jfk",
+   "t": "1962-10-22T18:02:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "I must tell you that the United States is determined that this threat to the security of this hemisphere be removed.",
+   "source": {
+    "title": "Kennedy to Khrushchev, 22 October 1962 (FRUS 1961–1963, vol. XI, doc. 44)",
+    "ref": "letter to Chairman Khrushchev, 22 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d44"
+   }
+  },
+  {
+   "id": "196210221900-jfk",
+   "t": "1962-10-22T19:00:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "Good evening, my fellow citizens … Within the past week, unmistakable evidence has established the fact that a series of offensive missile sites is now in preparation on that imprisoned island.",
+   "original": "Good evening, my fellow citizens: This Government, as promised, has maintained the closest surveillance of the Soviet military buildup on the island of Cuba. Within the past week, unmistakable evidence has established the fact that a series of offensive missile sites is now in preparation on that imprisoned island.",
+   "source": {
+    "title": "President Kennedy’s address to the nation, 22 October 1962",
+    "ref": "television and radio address, 22 October 1962, 7 p.m.",
+    "url": "https://www.americanrhetoric.com/speeches/jfkcubanmissilecrisis.html"
+   }
+  },
+  {
+   "id": "196210221905-jfk",
+   "t": "1962-10-22T19:05:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "We will not prematurely or unnecessarily risk the costs of worldwide nuclear war in which even the fruits of victory would be ashes in our mouth; but neither will we shrink from that risk at any time it must be faced.",
+   "source": {
+    "title": "President Kennedy’s address to the nation, 22 October 1962",
+    "ref": "television and radio address, 22 October 1962",
+    "url": "https://www.americanrhetoric.com/speeches/jfkcubanmissilecrisis.html"
+   }
+  },
+  {
+   "id": "196210221908-jfk",
+   "t": "1962-10-22T19:08:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "All ships of any kind bound for Cuba from whatever nation or port will, if found to contain cargoes of offensive weapons, be turned back.",
+   "source": {
+    "title": "President Kennedy’s address to the nation, 22 October 1962",
+    "ref": "television and radio address, 22 October 1962",
+    "url": "https://www.americanrhetoric.com/speeches/jfkcubanmissilecrisis.html"
+   }
+  },
+  {
+   "id": "196210221910-jfk",
+   "t": "1962-10-22T19:10:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "It shall be the policy of this nation to regard any nuclear missile launched from Cuba against any nation in the Western Hemisphere as an attack by the Soviet Union on the United States, requiring a full retaliatory response upon the Soviet Union.",
+   "highlight": true,
+   "source": {
+    "title": "President Kennedy’s address to the nation, 22 October 1962",
+    "ref": "television and radio address, 22 October 1962",
+    "url": "https://www.americanrhetoric.com/speeches/jfkcubanmissilecrisis.html"
+   }
+  },
+  {
+   "id": "196210221920-narrator",
+   "t": "1962-10-22T19:20:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"Full retaliatory response\" means nuclear war. Around 100 million Americans are watching or listening. Within hours, shops are stripped of tinned food, and families start planning where they would hide. In Cuba, Castro calls up 270,000 fighters."
+  },
+  {
+   "id": "196210231851-jfk",
+   "t": "1962-10-23T18:51:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "I am concerned that we both show prudence and do nothing to allow events to make the situation more difficult to control than it already is.",
+   "original": "In the meantime, I am concerned that we both show prudence and do nothing to allow events to make the situation more difficult to control than it already is.",
+   "source": {
+    "title": "Kennedy to Khrushchev, 23 October 1962 (FRUS 1961–1963, vol. VI, doc. 62)",
+    "ref": "telegram to Khrushchev, 23 October 1962, 6:51 p.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d62"
+   }
+  },
+  {
+   "id": "196210231906-narrator",
+   "t": "1962-10-23T19:06:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "image",
+   "media": {
+    "src": "/media/cuba1962/sign.jpg",
+    "alt": "President Kennedy signs the quarantine proclamation at his desk, 23 October 1962",
+    "caption": "Tuesday 23 October, just after 7 p.m. Kennedy signs the order. The line in the sea takes effect at 10 the next morning.",
+    "credit": "Cecil Stoughton, White House, 23 October 1962; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Kennedy_signs_Cuba_quarantine_proclamation,_23_October_1962.jpg"
+   }
+  },
+  {
+   "id": "196210232130-narrator",
+   "t": "1962-10-23T21:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "That night Robert Kennedy slips into the Soviet embassy to see the ambassador, Anatoly Dobrynin. Weeks ago Dobrynin had promised him there were no such missiles in Cuba."
+  },
+  {
+   "id": "196210232145-rfk",
+   "t": "1962-10-23T21:45:00",
+   "approx": true,
+   "from": "rfk",
+   "type": "text",
+   "text": "Dobrynin's only answer was that he had told me no missiles were in Cuba … and as far as he (Dobrynin) knew, there were still no missiles in Cuba.",
+   "original": "Dobrynin's only answer was that he had told me no missiles were in Cuba but that Khrushchev had also given similar assurances through TASS and as far as he (Dobrynin) knew, there were still no missiles in Cuba.",
+   "source": {
+    "title": "Robert Kennedy to President Kennedy, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 53)",
+    "ref": "memorandum to the President, 24 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d53"
+   }
+  },
+  {
+   "id": "196210232146-narrator",
+   "t": "1962-10-23T21:46:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "He was telling the truth. Moscow had not told its own ambassador."
+  },
+  {
+   "id": "196210232210-rfk",
+   "t": "1962-10-23T22:10:00",
+   "approx": true,
+   "from": "rfk",
+   "type": "text",
+   "text": "Dobrynin seemed extremely concerned. When I left I asked him if ships were going to go through to Cuba. He replied that was their instructions last month and he assumed they had the same instructions at the present time.",
+   "highlight": true,
+   "source": {
+    "title": "Robert Kennedy to President Kennedy, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 53)",
+    "ref": "memorandum to the President, 24 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d53"
+   }
+  },
+  {
+   "id": "196210241000-narrator",
+   "t": "1962-10-24T10:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Wednesday 24 October, 10 a.m. The quarantine begins. Soviet ships are steaming straight for the line. America's nuclear bombers go to DEFCON 2, one step below war. Some of them now circle in the air day and night with live bombs on board."
+  },
+  {
+   "id": "196210241025-narrator",
+   "t": "1962-10-24T10:25:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "At about 10:25 a note is passed in: some of the Soviet ships have stopped dead in the water, or turned around. People breathe again. Then Khrushchev's reply arrives."
+  },
+  {
+   "id": "196210242130-khrushchev",
+   "t": "1962-10-24T21:30:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "You, Mr. President, have flung a challenge at us. Who asked you to do this? By what right did you do this?",
+   "original": "In presenting us with these conditions, you, Mr. President, have flung a challenge at us. Who asked you to do this? By what right did you do this?",
+   "highlight": true,
+   "source": {
+    "title": "Khrushchev to Kennedy, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 61)",
+    "ref": "letter to President Kennedy, Moscow, 24 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d61"
+   }
+  },
+  {
+   "id": "196210242131-khrushchev",
+   "t": "1962-10-24T21:31:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "Consider what you are saying! And you want to persuade me to agree to this!",
+   "source": {
+    "title": "Khrushchev to Kennedy, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 61)",
+    "ref": "letter to President Kennedy, 24 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d61"
+   }
+  },
+  {
+   "id": "196210242132-khrushchev",
+   "t": "1962-10-24T21:32:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "No, Mr. President, I cannot agree to this, and I think that in your own heart you recognize that I am correct. I am convinced that in my place you would act the same way.",
+   "source": {
+    "title": "Khrushchev to Kennedy, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 61)",
+    "ref": "letter to President Kennedy, 24 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d61"
+   }
+  },
+  {
+   "id": "196210242133-khrushchev",
+   "t": "1962-10-24T21:33:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "The Soviet Government cannot instruct the captains of Soviet vessels bound for Cuba to observe the orders of American naval forces blockading that Island.",
+   "original": "Therefore, the Soviet Government cannot instruct the captains of Soviet vessels bound for Cuba to observe the orders of American naval forces blockading that Island.",
+   "highlight": true,
+   "source": {
+    "title": "Khrushchev to Kennedy, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 61)",
+    "ref": "letter to President Kennedy, 24 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d61"
+   }
+  },
+  {
+   "id": "196210242230-narrator",
+   "t": "1962-10-24T22:30:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Kennedy is on the phone with George Ball, number two at the State Department. An aide writes down the call. Newspapers are saying the Russians are backing off. Kennedy doesn't believe it."
+  },
+  {
+   "id": "196210242231-jfk",
+   "t": "1962-10-24T22:31:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "I think the impression tonight seems to be that the Russians are giving way, which is not quite accurate.",
+   "source": {
+    "title": "Telephone conversation, Kennedy and Ball, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 63)",
+    "ref": "memorandum of telephone conversation, 24 October 1962, 10:30 p.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d63"
+   }
+  },
+  {
+   "id": "196210242315-jfk",
+   "t": "1962-10-24T23:15:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "I suppose there may be a slim chance they may be, we ought to give out a message in a way that gives them enough of an out to stop their shipments without looking like they completely crawled down.",
+   "highlight": true,
+   "source": {
+    "title": "Telephone conversation, Kennedy and Ball, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 64)",
+    "ref": "memorandum of telephone conversation, 24 October 1962, 11:15 p.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d64"
+   }
+  },
+  {
+   "id": "196210242316-ball",
+   "t": "1962-10-24T23:16:00",
+   "approx": false,
+   "from": "ball",
+   "type": "text",
+   "text": "We could try something along that line.",
+   "source": {
+    "title": "Telephone conversation, Kennedy and Ball, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 64)",
+    "ref": "memorandum of telephone conversation, 24 October 1962, 11:15 p.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d64"
+   }
+  },
+  {
+   "id": "196210242318-jfk",
+   "t": "1962-10-24T23:18:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "We are saying not to send them and he is going to send them.",
+   "source": {
+    "title": "Telephone conversation, Kennedy and Ball, 24 October 1962 (FRUS 1961–1963, vol. XI, doc. 64)",
+    "ref": "memorandum of telephone conversation, 24 October 1962, 11:15 p.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d64"
+   }
+  },
+  {
+   "id": "196210250145-jfk",
+   "t": "1962-10-25T01:45:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "I regret very much that you still do not appear to understand what it is that has moved us in this matter.",
+   "original": "I have received your letter of October 24, and I regret very much that you still do not appear to understand what it is that has moved us in this matter.",
+   "source": {
+    "title": "Kennedy to Khrushchev, 25 October 1962 (FRUS 1961–1963, vol. VI, doc. 64)",
+    "ref": "letter to Khrushchev, delivered 25 October 1962, 1:45 a.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d64"
+   }
+  },
+  {
+   "id": "196210250146-jfk",
+   "t": "1962-10-25T01:46:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "I ask you to recognize clearly, Mr. Chairman, that it was not I who issued the first challenge in this case",
+   "source": {
+    "title": "Kennedy to Khrushchev, 25 October 1962 (FRUS 1961–1963, vol. VI, doc. 64)",
+    "ref": "letter to Khrushchev, 25 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d64"
+   }
+  },
+  {
+   "id": "196210250800-narrator",
+   "t": "1962-10-25T08:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "media": {
+    "src": "/media/cuba1962/wall.jpg",
+    "alt": "A US Navy P-2 Neptune patrol plane flies low over a Soviet freighter",
+    "caption": "A US Navy plane sweeps low over a Soviet freighter near Cuba, October 1962.",
+    "credit": "US Navy, October 1962; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:P-2H_Neptune_over_Soviet_ship_Oct_1962.jpg"
+   }
+  },
+  {
+   "id": "196210251630-narrator",
+   "t": "1962-10-25T16:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Thursday 25 October. The whole world is watching the UN Security Council in New York. The Soviet ambassador, Valerian Zorin, has been saying the evidence is fake. Adlai Stevenson, the quiet man who wrote that careful letter, has had enough."
+  },
+  {
+   "id": "196210251700-stevenson",
+   "t": "1962-10-25T17:00:00",
+   "approx": true,
+   "from": "stevenson",
+   "type": "text",
+   "text": "Do you, Ambassador Zorin, deny that the U.S.S.R has placed and is placing medium and intermediate range missiles and sites in Cuba? Yes or no? Don't wait for the translation: yes or no?",
+   "highlight": true,
+   "source": {
+    "title": "Stevenson and Zorin at the UN Security Council, 25 October 1962",
+    "ref": "UN Security Council, 25 October 1962",
+    "url": "https://www.americanrhetoric.com/speeches/adlaistevensonunitednationscuba.html"
+   }
+  },
+  {
+   "id": "196210251701-zorin",
+   "t": "1962-10-25T17:01:00",
+   "approx": true,
+   "from": "zorin",
+   "type": "text",
+   "text": "I am not in an American courtroom, sir, and therefore I do not wish to answer a question that is put to me in the fashion in which a prosecutor does.",
+   "source": {
+    "title": "Stevenson and Zorin at the UN Security Council, 25 October 1962",
+    "ref": "UN Security Council, 25 October 1962 (through the UN interpreter)",
+    "url": "https://www.americanrhetoric.com/speeches/adlaistevensonunitednationscuba.html"
+   }
+  },
+  {
+   "id": "196210251702-stevenson",
+   "t": "1962-10-25T17:02:00",
+   "approx": true,
+   "from": "stevenson",
+   "type": "text",
+   "text": "You are in the court of world opinion right now and you can answer yes or no.",
+   "source": {
+    "title": "Stevenson and Zorin at the UN Security Council, 25 October 1962",
+    "ref": "UN Security Council, 25 October 1962",
+    "url": "https://www.americanrhetoric.com/speeches/adlaistevensonunitednationscuba.html"
+   }
+  },
+  {
+   "id": "196210251703-zorin",
+   "t": "1962-10-25T17:03:00",
+   "approx": true,
+   "from": "zorin",
+   "type": "text",
+   "text": "Sir, will you please continue your statement. You will have your answer in due course.",
+   "source": {
+    "title": "Stevenson and Zorin at the UN Security Council, 25 October 1962",
+    "ref": "UN Security Council, 25 October 1962 (through the UN interpreter)",
+    "url": "https://www.americanrhetoric.com/speeches/adlaistevensonunitednationscuba.html"
+   }
+  },
+  {
+   "id": "196210251704-stevenson",
+   "t": "1962-10-25T17:04:00",
+   "approx": true,
+   "from": "stevenson",
+   "type": "text",
+   "text": "I am prepared to wait for my answer until hell freezes over, if that's your decision … And I'm also prepared to present the evidence in this room.",
+   "original": "I am prepared to wait for my answer until hell freezes over, if that's your decision.... And I'm also prepared to present the evidence in this room.",
+   "highlight": true,
+   "source": {
+    "title": "Stevenson and Zorin at the UN Security Council, 25 October 1962",
+    "ref": "UN Security Council, 25 October 1962",
+    "url": "https://www.americanrhetoric.com/speeches/adlaistevensonunitednationscuba.html"
+   }
+  },
+  {
+   "id": "196210251706-narrator",
+   "t": "1962-10-25T17:06:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "media": {
+    "src": "/media/cuba1962/stevenson.jpg",
+    "alt": "The UN Security Council chamber, with aerial photographs of missile sites on an easel",
+    "caption": "Easels are carried in. The spy photographs are shown to the world.",
+    "credit": "US government photograph, 25 October 1962; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adlai_Stevenson_shows_missiles_to_UN_Security_Council_with_David_Parker_standing.jpg"
+   }
+  },
+  {
+   "id": "196210261330-narrator",
+   "t": "1962-10-26T13:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Friday 26 October. The missile sites are nearly finished. Then something odd happens. John Scali, a TV reporter for ABC News, gets an urgent lunch invitation from Aleksandr Fomin of the Soviet embassy. Fomin is really the KGB's (Soviet secret police) chief spy in Washington."
+  },
+  {
+   "id": "196210261430-scali",
+   "t": "1962-10-26T14:30:00",
+   "approx": true,
+   "from": "scali",
+   "type": "text",
+   "text": "Bases would be dismantled under United Nations supervision and Castro would pledge not to accept offensive weapons of any kind, ever, in return for US pledge not to invade Cuba.",
+   "highlight": true,
+   "source": {
+    "title": "Scali to Hilsman, 26 October 1962 (FRUS 1961–1963, vol. XI, doc. 80)",
+    "ref": "memorandum to Roger Hilsman, State Department, 26 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d80"
+   }
+  },
+  {
+   "id": "196210261431-scali",
+   "t": "1962-10-26T14:31:00",
+   "approx": true,
+   "from": "scali",
+   "type": "text",
+   "text": "He gave me his home telephone number so I could call him tonight, if necessary.",
+   "source": {
+    "title": "Scali to Hilsman, 26 October 1962 (FRUS 1961–1963, vol. XI, doc. 80)",
+    "ref": "memorandum to Roger Hilsman, 26 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d80"
+   }
+  },
+  {
+   "id": "196210261800-narrator",
+   "t": "1962-10-26T18:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "At 6 p.m. a long letter starts coming in from Moscow. It takes three hours to arrive, in pieces. It doesn't sound like a government. It sounds like a frightened man who has seen war, writing to another."
+  },
+  {
+   "id": "196210261810-khrushchev",
+   "t": "1962-10-26T18:10:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "I have participated in two wars and know that war ends when it has rolled through cities and villages, everywhere sowing death and destruction.",
+   "highlight": true,
+   "source": {
+    "title": "Khrushchev to Kennedy, 26 October 1962 (FRUS 1961–1963, vol. XI, doc. 84)",
+    "ref": "letter to President Kennedy, Moscow, 26 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d84"
+   }
+  },
+  {
+   "id": "196210261820-khrushchev",
+   "t": "1962-10-26T18:20:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "You can regard us with distrust, but, in any case, you can be calm in this regard, that we are of sound mind and understand perfectly well that if we attack you, you will respond the same way. But you too will receive the same that you hurl against us.",
+   "source": {
+    "title": "Khrushchev to Kennedy, 26 October 1962 (FRUS 1961–1963, vol. XI, doc. 84)",
+    "ref": "letter to President Kennedy, 26 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d84"
+   }
+  },
+  {
+   "id": "196210261821-khrushchev",
+   "t": "1962-10-26T18:21:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "Only lunatics or suicides, who themselves want to perish and to destroy the whole world before they die, could do this.",
+   "source": {
+    "title": "Khrushchev to Kennedy, 26 October 1962 (FRUS 1961–1963, vol. XI, doc. 84)",
+    "ref": "letter to President Kennedy, 26 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d84"
+   }
+  },
+  {
+   "id": "196210261840-khrushchev",
+   "t": "1962-10-26T18:40:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "We and you ought not now to pull on the ends of the rope in which you have tied the knot of war, because the more the two of us pull, the tighter that knot will be tied.",
+   "original": "Mr. President, we and you ought not now to pull on the ends of the rope in which you have tied the knot of war, because the more the two of us pull, the tighter that knot will be tied.",
+   "highlight": true,
+   "source": {
+    "title": "Khrushchev to Kennedy, 26 October 1962 (FRUS 1961–1963, vol. XI, doc. 84)",
+    "ref": "letter to President Kennedy, 26 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d84"
+   }
+  },
+  {
+   "id": "196210261841-khrushchev",
+   "t": "1962-10-26T18:41:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "And a moment may come when that knot will be tied so tight that even he who tied it will not have the strength to untie it, and then it will be necessary to cut that knot. And what that would mean is not for me to explain to you",
+   "highlight": true,
+   "source": {
+    "title": "Khrushchev to Kennedy, 26 October 1962 (FRUS 1961–1963, vol. XI, doc. 84)",
+    "ref": "letter to President Kennedy, 26 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d84"
+   }
+  },
+  {
+   "id": "196210261845-khrushchev",
+   "t": "1962-10-26T18:45:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "If there is no intention to tighten that knot and thereby to doom the world to the catastrophe of thermonuclear war, then let us not only relax the forces pulling on the ends of the rope, let us take measures to untie that knot. We are ready for this.",
+   "original": "Consequently, if there is no intention to tighten that knot and thereby to doom the world to the catastrophe of thermonuclear war, then let us not only relax the forces pulling on the ends of the rope, let us take measures to untie that knot. We are ready for this.",
+   "source": {
+    "title": "Khrushchev to Kennedy, 26 October 1962 (FRUS 1961–1963, vol. XI, doc. 84)",
+    "ref": "letter to President Kennedy, 26 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d84"
+   }
+  },
+  {
+   "id": "196210262200-narrator",
+   "t": "1962-10-26T22:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "It's an offer: promise not to invade Cuba, and the missiles can go. In Washington, people go to bed hopeful for the first time in eleven days. They wake up to Saturday 27 October. Later they will call it Black Saturday."
+  },
+  {
+   "id": "196210271000-narrator",
+   "t": "1962-10-27T10:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "10 a.m. A second message from Khrushchev. This one is being read out on Moscow radio, for the whole world to hear. The price has gone up."
+  },
+  {
+   "id": "196210271017-khrushchev",
+   "t": "1962-10-27T10:17:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "You are disturbed over Cuba. You say that this disturbs you because it is 90 miles by sea from the coast of the United States of America. But Turkey adjoins us; our sentries patrol back and forth and see each other.",
+   "highlight": true,
+   "source": {
+    "title": "Khrushchev to Kennedy, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 91)",
+    "ref": "message to President Kennedy, broadcast 27 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d91"
+   }
+  },
+  {
+   "id": "196210271018-khrushchev",
+   "t": "1962-10-27T10:18:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "You have placed destructive missile weapons, which you call offensive, in Turkey, literally next to us.",
+   "source": {
+    "title": "Khrushchev to Kennedy, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 91)",
+    "ref": "message to President Kennedy, 27 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d91"
+   }
+  },
+  {
+   "id": "196210271019-khrushchev",
+   "t": "1962-10-27T10:19:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "I therefore make this proposal: We are willing to remove from Cuba the means which you regard as offensive. … the United States, for its part, considering the uneasiness and anxiety of the Soviet State, will remove its analogous means from Turkey.",
+   "original": "I therefore make this proposal: We are willing to remove from Cuba the means which you regard as offensive. We are willing to carry this out and to make this pledge in the United Nations. Your representatives will make a declaration to the effect that the United States, for its part, considering the uneasiness and anxiety of the Soviet State, will remove its analogous means from Turkey.",
+   "highlight": true,
+   "source": {
+    "title": "Khrushchev to Kennedy, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 91)",
+    "ref": "message to President Kennedy, 27 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d91"
+   }
+  },
+  {
+   "id": "196210271030-narrator",
+   "t": "1962-10-27T10:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "The fifteen missiles from Tuesday's meeting. Swap ours for yours. To much of the world it will sound fair, and Kennedy knows it. But his allies would say he sold out Turkey to save himself."
+  },
+  {
+   "id": "196210271200-narrator",
+   "t": "1962-10-27T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Around noon, a missile rises from the Cuban jungle and hits an American U-2 spy plane. The pilot, Major Rudolf Anderson, 35, from Greenville, South Carolina, is killed. He is the only person to die by enemy fire in the crisis. Soviet officers on the spot fired without asking Moscow."
+  },
+  {
+   "id": "196210271201-narrator",
+   "t": "1962-10-27T12:01:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "media": {
+    "src": "/media/cuba1962/anderson.jpg",
+    "alt": "Portrait of Major Rudolf Anderson in US Air Force uniform",
+    "caption": "Major Rudolf Anderson, US Air Force.",
+    "credit": "US Air Force; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rudolf_Anderson.jpg"
+   }
+  },
+  {
+   "id": "196210271330-narrator",
+   "t": "1962-10-27T13:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "On the other side of the world, another U-2, sampling the air near the North Pole, gets lost and flies into the Soviet Union. Soviet fighters scramble to shoot it down. American fighters take off to protect it, armed with nuclear missiles."
+  },
+  {
+   "id": "196210271600-narrator",
+   "t": "1962-10-27T16:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "4 p.m. ExComm meets, exhausted. The generals want to start bombing on Monday, and invade a week later."
+  },
+  {
+   "id": "196210271630-minutes",
+   "t": "1962-10-27T16:30:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "Unless the missiles are defused immediately, the Chiefs recommended implementation on Monday of OP Plan 312, i.e. a major air strike, and, seven days later, OP Plan 316, which is the invasion plan.",
+   "original": "Unless the missiles are defused immediately, the Chiefs recommended implementation on Monday of OP Plan312, i.e. a major air strike, and, seven days later, OP Plan 316, which is the invasion plan.",
+   "fixes": [
+    [
+     "Plan312",
+     "Plan 312"
+    ]
+   ],
+   "highlight": true,
+   "source": {
+    "title": "Summary record of the 8th ExComm meeting, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 94)",
+    "ref": "summary record of the eighth ExComm meeting, 27 October 1962, 4 p.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d94"
+   }
+  },
+  {
+   "id": "196210271650-minutes",
+   "t": "1962-10-27T16:50:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "General Taylor read a late report of the shooting down of the U-2 reconnaissance plane in Cuba which said that the wreckage of the U-2 was on the ground and that the pilot had been killed.",
+   "source": {
+    "title": "Summary record of the 8th ExComm meeting, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 94)",
+    "ref": "summary record of the eighth ExComm meeting, 27 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d94"
+   }
+  },
+  {
+   "id": "196210271655-minutes",
+   "t": "1962-10-27T16:55:00",
+   "approx": true,
+   "from": "minutes",
+   "type": "text",
+   "text": "Secretary McNamara said that we must now be ready to attack Cuba by launching 500 sorties on the first day. Invasion had become almost inevitable.",
+   "highlight": true,
+   "source": {
+    "title": "Summary record of the 8th ExComm meeting, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 94)",
+    "ref": "summary record of the eighth ExComm meeting, 27 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d94"
+   }
+  },
+  {
+   "id": "196210271700-narrator",
+   "t": "1962-10-27T17:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "A sortie is one flight by one plane. Here is what nobody in that room knows: the nuclear warheads are already in Cuba. So are around 42,000 Soviet soldiers, four times what the CIA believes. Some have small nuclear weapons to use against an invasion."
+  },
+  {
+   "id": "196210271710-narrator",
+   "t": "1962-10-27T17:10:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "And under the Atlantic, at about this moment, US Navy ships are dropping practice depth charges to force a Soviet submarine, B-59, to the surface. They don't know it carries a nuclear torpedo. Inside it is above 45 °C, the air is foul, and there has been no word from Moscow for days. The captain thinks war may have started."
+  },
+  {
+   "id": "196210271711-narrator",
+   "t": "1962-10-27T17:11:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "By later accounts, he orders the nuclear torpedo made ready. One officer on board, Vasily Arkhipov, says no, and talks him down. The submarine surfaces. The world will not hear about it for 40 years."
+  },
+  {
+   "id": "196210271712-narrator",
+   "t": "1962-10-27T17:12:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "media": {
+    "src": "/media/cuba1962/sub.jpg",
+    "alt": "The Soviet submarine B-59 on the surface, photographed by the US Navy",
+    "caption": "Submarine B-59 on the surface, photographed by the US Navy. The photographer had no idea what was on board.",
+    "credit": "US Navy, 28-29 October 1962; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soviet_b-59_submarine.jpg"
+   }
+  },
+  {
+   "id": "196210271930-narrator",
+   "t": "1962-10-27T19:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "In the White House they settle on a trick: answer Friday's gentle letter, and hardly mention Saturday's tough one."
+  },
+  {
+   "id": "196210271945-narrator",
+   "t": "1962-10-27T19:45:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "At a quarter to eight, Robert Kennedy sits alone in his office with ambassador Dobrynin. He has told almost nobody he is there. This is his own report."
+  },
+  {
+   "id": "196210271946-rfk",
+   "t": "1962-10-27T19:46:00",
+   "approx": false,
+   "from": "rfk",
+   "type": "text",
+   "text": "I told him that this was an extremely serious turn in events. We would have to make certain decisions within the next 12 or possibly 24 hours. There was a very little time left. If the Cubans were shooting at our planes, then we were going to shoot back.",
+   "highlight": true,
+   "source": {
+    "title": "Robert Kennedy to Rusk, 30 October 1962 (FRUS 1961–1963, vol. XI, doc. 96)",
+    "ref": "memorandum to Secretary Rusk, 30 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96"
+   }
+  },
+  {
+   "id": "196210271948-rfk",
+   "t": "1962-10-27T19:48:00",
+   "approx": false,
+   "from": "rfk",
+   "type": "text",
+   "text": "I said those missile bases had to go and they had to go right away. We had to have a commitment by at least tomorrow that those bases would be removed. This was not an ultimatum, I said, but just a statement of fact.",
+   "source": {
+    "title": "Robert Kennedy to Rusk, 30 October 1962 (FRUS 1961–1963, vol. XI, doc. 96)",
+    "ref": "memorandum to Secretary Rusk, 30 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96"
+   }
+  },
+  {
+   "id": "196210271950-rfk",
+   "t": "1962-10-27T19:50:00",
+   "approx": false,
+   "from": "rfk",
+   "type": "text",
+   "text": "He should understand that if they did not remove those bases then we would remove them. His country might take retaliatory action but he should understand that before this was over, while there might be dead Americans there would also be dead Russians.",
+   "highlight": true,
+   "source": {
+    "title": "Robert Kennedy to Rusk, 30 October 1962 (FRUS 1961–1963, vol. XI, doc. 96)",
+    "ref": "memorandum to Secretary Rusk, 30 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96"
+   }
+  },
+  {
+   "id": "196210271952-rfk",
+   "t": "1962-10-27T19:52:00",
+   "approx": false,
+   "from": "rfk",
+   "type": "text",
+   "text": "He then asked me about Khrushchev's other proposal dealing with the removal of the missiles from Turkey. I replied that there could be no quid pro quo—no deal of this kind could be made.",
+   "source": {
+    "title": "Robert Kennedy to Rusk, 30 October 1962 (FRUS 1961–1963, vol. XI, doc. 96)",
+    "ref": "memorandum to Secretary Rusk, 30 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96"
+   }
+  },
+  {
+   "id": "196210271953-narrator",
+   "t": "1962-10-27T19:53:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"Quid pro quo\" is Latin for \"this for that\". Remember this line. It is not the whole truth, and he knew it when he wrote it."
+  },
+  {
+   "id": "196210272005-jfk",
+   "t": "1962-10-27T20:05:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "I have read your letter of October 26 with great care and welcomed the statement of your desire to seek a prompt solution to the problem.",
+   "source": {
+    "title": "Kennedy to Khrushchev, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 95)",
+    "ref": "telegram to Khrushchev, 27 October 1962, 8:05 p.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d95"
+   }
+  },
+  {
+   "id": "196210272006-jfk",
+   "t": "1962-10-27T20:06:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "You would agree to remove these weapons systems from Cuba under appropriate United Nations observation and supervision",
+   "source": {
+    "title": "Kennedy to Khrushchev, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 95)",
+    "ref": "telegram to Khrushchev, 27 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d95"
+   }
+  },
+  {
+   "id": "196210272007-jfk",
+   "t": "1962-10-27T20:07:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "We, on our part, would agree … to remove promptly the quarantine measures now in effect and … to give assurances against an invasion of Cuba",
+   "original": "We, on our part, would agree — upon the establishment of adequate arrangements through the United Nations to ensure the carrying out and continuation of these commitments—(a) to remove promptly the quarantine measures now in effect and (b) to give assurances against an invasion of Cuba",
+   "source": {
+    "title": "Kennedy to Khrushchev, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 95)",
+    "ref": "telegram to Khrushchev, 27 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d95"
+   }
+  },
+  {
+   "id": "196210272100-minutes",
+   "t": "1962-10-27T21:00:00",
+   "approx": false,
+   "from": "minutes",
+   "type": "text",
+   "text": "Secretary McNamara recommended, and the President approved, the call up of twenty-four air reserve squadrons, involving 14,000 personnel and 300 troop carriers.",
+   "source": {
+    "title": "Summary record of the 9th ExComm meeting, 27 October 1962 (FRUS 1961–1963, vol. XI, doc. 97)",
+    "ref": "summary record of the ninth ExComm meeting, 27 October 1962, 9 p.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d97"
+   }
+  },
+  {
+   "id": "196210272130-narrator",
+   "t": "1962-10-27T21:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Nothing to do now but wait. McNamara later said he walked out into a beautiful autumn evening and wondered if he would live to see another Saturday."
+  },
+  {
+   "id": "196210280900-narrator",
+   "t": "1962-10-28T09:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "Sunday 28 October, 9 a.m. in Washington, 5 p.m. in Moscow. Moscow radio says it has an important announcement. The message is so urgent that it is read on air instead of waiting for the telegraph."
+  },
+  {
+   "id": "196210280904-khrushchev",
+   "t": "1962-10-28T09:04:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "The Soviet Government … has given a new order to dismantle the arms which you described as offensive, and to crate and return them to the Soviet Union.",
+   "original": "the Soviet Government, in addition to earlier instructions on the discontinuation of further work on weapons construction sites, has given a new order to dismantle the arms which you described as offensive, and to crate and return them to the Soviet Union.",
+   "highlight": true,
+   "source": {
+    "title": "Khrushchev to Kennedy, 28 October 1962 (FRUS 1961–1963, vol. XI, doc. 102)",
+    "ref": "message to President Kennedy, broadcast 28 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d102"
+   }
+  },
+  {
+   "id": "196210280905-khrushchev",
+   "t": "1962-10-28T09:05:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "I regard with respect and trust the statement you made in your message of October 27, 1962, that there would be no attack, no invasion of Cuba",
+   "source": {
+    "title": "Khrushchev to Kennedy, 28 October 1962 (FRUS 1961–1963, vol. XI, doc. 102)",
+    "ref": "message to President Kennedy, 28 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d102"
+   }
+  },
+  {
+   "id": "196210280908-khrushchev",
+   "t": "1962-10-28T09:08:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "One of your planes violates our frontier during this anxious time we are both experiencing, when everything has been put into combat readiness. Is it not a fact that an intruding American plane could be easily taken for a nuclear bomber, which might push us to a fateful step?",
+   "highlight": true,
+   "source": {
+    "title": "Khrushchev to Kennedy, 28 October 1962 (FRUS 1961–1963, vol. XI, doc. 102)",
+    "ref": "message to President Kennedy, 28 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d102"
+   }
+  },
+  {
+   "id": "196210281110-minutes",
+   "t": "1962-10-28T11:10:00",
+   "approx": false,
+   "from": "minutes",
+   "type": "text",
+   "text": "Mr. Bundy interrupted to say that everyone knew who were hawks and who were doves, but that today was the doves' day.",
+   "source": {
+    "title": "Summary record of the 10th ExComm meeting, 28 October 1962 (FRUS 1961–1963, vol. XI, doc. 103)",
+    "ref": "summary record of the tenth ExComm meeting, 28 October 1962, 11:10 a.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d103"
+   }
+  },
+  {
+   "id": "196210281111-narrator",
+   "t": "1962-10-28T11:11:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "image",
+   "media": {
+    "src": "/media/cuba1962/group.jpg",
+    "alt": "Kennedy and his advisers around the Cabinet Room table, 29 October 1962",
+    "caption": "The ExComm at work in the Cabinet Room, 29 October. The microphones are hidden in the walls.",
+    "credit": "Cecil Stoughton, White House, 29 October 1962; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EXCOMM_meeting,_Cuban_Missile_Crisis,_29_October_1962.jpg"
+   }
+  },
+  {
+   "id": "196210281635-jfk",
+   "t": "1962-10-28T16:35:00",
+   "approx": false,
+   "from": "jfk",
+   "type": "text",
+   "text": "I think that you and I, with our heavy responsibilities for the maintenance of peace, were aware that developments were approaching a point where events could have become unmanageable.",
+   "highlight": true,
+   "source": {
+    "title": "Kennedy to Khrushchev, 28 October 1962 (FRUS 1961–1963, vol. XI, doc. 104)",
+    "ref": "reply to Khrushchev, released 28 October 1962, 4:35 p.m.",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d104"
+   }
+  },
+  {
+   "id": "196210281800-narrator",
+   "t": "1962-10-28T18:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "One man is furious. Nobody asked Fidel Castro. He learns from the news that the missiles are leaving his country."
+  },
+  {
+   "id": "196210301200-khrushchev",
+   "t": "1962-10-30T12:00:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "I take the liberty to think that you evidently held to a restraining position with regard to those forces which suffered from militaristic itching.",
+   "source": {
+    "title": "Khrushchev to Kennedy, 30 October 1962 (FRUS 1961–1963, vol. VI, doc. 71)",
+    "ref": "letter to President Kennedy, 30 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d71"
+   }
+  },
+  {
+   "id": "196210301201-khrushchev",
+   "t": "1962-10-30T12:01:00",
+   "approx": true,
+   "from": "khrushchev",
+   "type": "text",
+   "text": "Our systems are different and my role was simpler than yours because there were no people around me who wanted to unleash war.",
+   "source": {
+    "title": "Khrushchev to Kennedy, 30 October 1962 (FRUS 1961–1963, vol. VI, doc. 71)",
+    "ref": "letter to President Kennedy, 30 October 1962",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d71"
+   }
+  },
+  {
+   "id": "196210301500-narrator",
+   "t": "1962-10-30T15:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "So who won? For years the story was that Khrushchev blinked. But look at Robert Kennedy's memo about that Saturday night. One typed sentence at the end had been crossed out."
+  },
+  {
+   "id": "196210301501-rfk",
+   "t": "1962-10-30T15:01:00",
+   "approx": true,
+   "from": "rfk",
+   "type": "text",
+   "text": "If some time elapsed—and per your instructions, I mentioned four or five months—I said I was sure that these matters could be resolved satisfactory.",
+   "highlight": true,
+   "source": {
+    "title": "Robert Kennedy to Rusk, 30 October 1962 (FRUS 1961–1963, vol. XI, doc. 96)",
+    "ref": "memorandum to Secretary Rusk, 30 October 1962: sentence crossed out in the typed original (footnote 3)",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96"
+   }
+  },
+  {
+   "id": "196210301502-narrator",
+   "t": "1962-10-30T15:02:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "\"These matters\" were the missiles in Turkey. He had told Dobrynin they would go, quietly, as long as Moscow never said it was a deal. Only a handful of people knew. The Vice President wasn't told. The public found out years later."
+  },
+  {
+   "id": "196211201800-narrator",
+   "t": "1962-11-20T18:00:00",
+   "approx": false,
+   "from": "narrator",
+   "type": "text",
+   "text": "20 November. The missiles and bombers are going home, counted by American planes from the air. Kennedy lifts the quarantine."
+  },
+  {
+   "id": "196212141200-narrator",
+   "t": "1962-12-14T12:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "Some of the most urgent messages in history had taken half a day to be coded, sent, decoded and translated. The two men decide that must never happen again."
+  },
+  {
+   "id": "196306101030-narrator",
+   "t": "1963-06-10T10:30:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "text",
+   "text": "10 June 1963. Eight months later, Kennedy speaks to graduating students at American University in Washington. Khrushchev lets the whole speech be printed in Soviet newspapers."
+  },
+  {
+   "id": "196306101040-jfk",
+   "t": "1963-06-10T10:40:00",
+   "approx": true,
+   "from": "jfk",
+   "type": "text",
+   "text": "One step in this direction is the proposed arrangement for a direct line between Moscow and Washington, to avoid on each side the dangerous delays, misunderstandings, and misreadings of the others' actions which might occur at a time of crisis.",
+   "highlight": true,
+   "source": {
+    "title": "A Strategy of Peace: Kennedy at American University, 10 June 1963",
+    "ref": "commencement address, American University, 10 June 1963",
+    "url": "https://en.wikisource.org/wiki/A_Strategy_of_Peace"
+   }
+  },
+  {
+   "id": "196306101045-jfk",
+   "t": "1963-06-10T10:45:00",
+   "approx": true,
+   "from": "jfk",
+   "type": "text",
+   "text": "For, in the final analysis, our most basic common link is that we all inhabit this small planet. We all breathe the same air. We all cherish our children's futures. And we are all mortal.",
+   "highlight": true,
+   "source": {
+    "title": "A Strategy of Peace: Kennedy at American University, 10 June 1963",
+    "ref": "commencement address, American University, 10 June 1963",
+    "url": "https://en.wikisource.org/wiki/A_Strategy_of_Peace"
+   }
+  },
+  {
+   "id": "196310071000-narrator",
+   "t": "1963-10-07T10:00:00",
+   "approx": true,
+   "from": "narrator",
+   "type": "image",
+   "media": {
+    "src": "/media/cuba1962/treaty.jpg",
+    "alt": "Kennedy signs the Nuclear Test Ban Treaty at a desk surrounded by officials",
+    "caption": "7 October 1963. Kennedy signs a treaty with Moscow banning nuclear tests in the air, in space and under water. Six weeks later he is shot dead in Dallas.",
+    "credit": "Robert L. Knudsen, White House, 7 October 1963; via Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Kennedy_signs_Nuclear_Test_Ban_Treaty,_07_October_1963.jpg"
+   }
+  }
+ ]
+}

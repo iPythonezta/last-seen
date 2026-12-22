@@ -165,5 +165,21 @@
       "name": "Wilbur Wright",
       "avatar": "/media/wright1903/wilbur-avatar.jpg"
     }
+  },
+  {
+    "slug": "cuban-missile-crisis",
+    "title": "The Cuban Missile Crisis",
+    "subtitle": "October 1962: for thirteen days, two men could have ended the world. Read the secret White House tapes, the letters Kennedy and Khrushchev sent each other, and the deal that stayed hidden for years.",
+    "dateLabel": "14 October 1962 – 1963",
+    "tone": "tense",
+    "memberCount": 12,
+    "messageCount": 145,
+    "historySpanMinutes": 515700,
+    "iconSrc": "/media/cuba1962/group.jpg",
+    "preview": {
+      "from": "Minutes",
+      "text": "For 175 years we had not been that kind of country. A sneak attack was not in our traditions. Thousands of Cubans would be killed without warning, and a lot of Russians too.",
+      "name": "White House minutes"
+    }
   }
 ]

@@ -1,0 +1,705 @@
+# The Cuban Missile Crisis, 14 October 1962 – 1963. Format: docs/STORY_FORMAT.md
+# Letters, minutes and White House transcripts: Foreign Relations of the United States 1961–1963, vols VI and XI (US Department of State).
+# Speeches: transcripts of the recorded broadcasts. Times are Washington time.
+
+== 1962-10-14 07:00 ~
+from: narrator
+text: Sunday 14 October 1962. An American U-2 spy plane crosses Cuba at 70,000 feet, higher than any airliner can fly. The pilot is over the island for about six minutes. His camera takes 928 photographs.
+
+== 1962-10-15 12:00 ~
+from: narrator
+text: A day later, analysts in Washington bend over the film with magnifying glasses. In a field near San Cristóbal they find long shapes under canvas, trailers, and tents. The shapes match missiles the Soviet Union shows off in Moscow parades.
+
+== 1962-10-15 12:01 ~
+from: narrator
+image: range.jpg | US intelligence map with circles showing how far missiles and bombers in Cuba could reach
+caption: How far weapons in Cuba could reach. The two bigger circles are the two types of missile found there. The large one covers almost every city in the United States.
+
+== 1962-10-16 08:45 ~
+from: narrator
+text: Tuesday 16 October. President John F. Kennedy is still in his bedroom, in his dressing gown, when his security adviser brings the news. For the next thirteen days, the world comes closer to nuclear war than it has ever been. Almost nobody outside this group chat will know for the first six.
+
+== 1962-10-16 08:46 ~
+from: narrator
+text: How do we know what they said? Kennedy had a secret tape recorder in the Cabinet Room. Nearly everyone at the table had no idea. The "uh"s have been trimmed here. Tap any message for the transcript.
+
+== 1962-10-16 11:50 *
+from: rusk
+src: x18 | transcript, 16 October 1962, 11:50 a.m.
+text: Mr. President, this is a, of course, a serious development. It's one that we, all of us, had not really believed the Soviets could carry this far.
+original: Mr. President, this is a, of course, a [widely?] serious development. It's one that we, all of us, had not really believed the Soviets could, uh, carry this far.
+
+== 1962-10-16 11:51
+from: narrator
+text: Dean Rusk is Secretary of State, America's foreign minister. Kennedy calls this circle of about fifteen advisers together in secret. It becomes known as ExComm, short for Executive Committee.
+
+== 1962-10-16 11:52
+from: rusk
+src: x18 | transcript, 16 October 1962
+text: I do think we have to set in motion a chain of events that will eliminate this base. I don't think we sit still.
+original: I do think we have to set in motion a chain of events that will eliminate this base. I don't think we [can?] sit still.
+
+== 1962-10-16 11:54
+from: rusk
+src: x18 | transcript, 16 October 1962
+text: I think we'll be facing a situation that could well lead to general war
+
+== 1962-10-16 11:56 *
+from: mcnamara
+src: x18 | transcript, 16 October 1962
+text: If they become operational before the air strike, I do not believe we can state we can knock them out before they can be launched; and if they're launched there is almost certain to be chaos in part of the east coast
+original: Because, if they become operational before the air strike, I do not believe we can state we can knock them out before they can be launched; and if they're launched there is almost certain to be, uh, chaos in part of the east coast
+
+== 1962-10-16 11:57
+from: narrator
+text: Robert McNamara runs the Defense Department. "Operational" means fuelled, aimed and ready to fire. Nobody in the room knows how many days, or hours, they have.
+
+== 1962-10-16 11:59
+from: taylor
+src: x18 | transcript, 16 October 1962
+text: What we'd like to do is … get the layout of the targets in as near an optimum position as possible, and then take 'em out without any warning whatsoever.
+original: What we'd like to do is to look at this new photography, I think—and take any additional—and try to get the, the layout of the targets in as near an optimum, uh, position as possible, and then take 'em out without any warning whatsoever.
+
+== 1962-10-16 12:00
+from: narrator
+text: General Maxwell Taylor speaks for the Joint Chiefs, the heads of the armed forces. From the first hour they want to bomb.
+
+== 1962-10-16 12:02
+from: rusk
+src: x18 | transcript, 16 October 1962
+text: If they shoot those missiles we are in general nuclear war.
+original: because if they shoot those missiles we are in general nuclear war.
+
+== 1962-10-16 12:04
+from: jfk
+src: x18 | transcript, 16 October 1962
+text: How many weapons do we have in Turkey?
+
+== 1962-10-16 12:05
+from: mcnamara
+src: x18 | transcript, 16 October 1962 (speaker marked "McNamara?")
+text: About fifteen, I believe it is.
+
+== 1962-10-16 12:06
+from: narrator
+text: Remember those fifteen. They are American Jupiter nuclear missiles, parked in Turkey, right beside the Soviet Union. They will come back in this story, and most of it will stay secret for years.
+
+== 1962-10-16 12:07 ~
+from: narrator
+image: jupiter.jpg | A declassified US Army slide titled Deployment (Turkey), showing one squadron of 15 missiles at Cigli
+caption: A declassified US Army slide: one squadron, 15 missiles, at Çiğli in Turkey.
+
+== 1962-10-16 12:20
+from: jfk
+src: x18 | transcript, 16 October 1962
+text: Maybe a lot of people know about what's there, but what we're going to do about it really ought to be, you know, the tightest of all because otherwise we botch it up.
+
+== 1962-10-16 18:30
+from: narrator
+text: They meet again that evening. The question that bothers Kennedy most is a simple one. Why would Khrushchev, the Soviet leader, do this?
+
+== 1962-10-16 18:50 ~
+from: jfk
+src: x21 | transcript, 16 October 1962, 6:30–7:55 p.m.
+text: Well, it's a goddamn mystery to me.
+
+== 1962-10-16 18:51 ~ key
+from: jfk
+src: x21 | transcript, 16 October 1962, evening
+text: It's just as if we suddenly began to put a major number of MRBMs in Turkey. Now that'd be goddam dangerous, I would think.
+
+== 1962-10-16 18:52 ~ *
+from: bundy
+src: x21 | transcript, 16 October 1962, evening (speaker marked "Bundy?")
+text: Well, we did, Mr. President.
+
+== 1962-10-16 18:53 ~
+from: jfk
+src: x21 | transcript, 16 October 1962, evening
+text: Yeah, but that was five years ago.
+
+== 1962-10-16 18:54 ~
+from: narrator
+text: An MRBM is a medium-range ballistic missile. McGeorge Bundy is the President's national security adviser. He has just reminded his boss that America did it first.
+
+== 1962-10-16 19:00 ~
+from: jfk
+src: x21 | transcript, 16 October 1962, evening
+text: What difference does it make? They've got enough to blow us up now anyway.
+
+== 1962-10-16 19:01 ~
+from: jfk
+src: x21 | transcript, 16 October 1962, evening
+text: After all this is a political struggle as much as military.
+
+== 1962-10-16 19:10 ~
+from: taylor
+src: x21 | transcript, 16 October 1962, evening
+text: We have a war plan over there for you, calls for a quarter of a million Americans—soldiers, marines and airmen—to take an island we launched eighteen hundred Cubans against a year and a half ago.
+original: We have a war plan over there for you, calls for a, uh, for a quarter of a million Americans—soldiers, marines and airmen—to take an island we launched eighteen hundred Cubans against a year and a half ago.
+
+== 1962-10-16 19:11 ~
+from: narrator
+text: The "eighteen hundred Cubans" were exiles, trained by America's spy agency, the CIA. In April 1961 they landed at the Bay of Pigs to overthrow Cuba's leader, Fidel Castro. They were beaten in three days. It was Kennedy's worst humiliation.
+
+== 1962-10-16 19:20 ~
+from: rfk
+src: x21 | transcript, 16 October 1962, evening
+text: Assume that we go in and knock these sites out, I don't know what's gonna stop them from saying, We're gonna build the sites six months from now
+original: Assume that we go in and knock these sites out, uh, I don't know what's gonna stop them from saying, We're gonna build the sites six months from now, bring 'em in …
+
+== 1962-10-16 19:21 ~
+from: rfk
+src: x21 | transcript, 16 October 1962, evening
+text: Then we're gonna have to sink Russian ships.
+
+== 1962-10-16 19:22 ~
+from: narrator
+text: That is Robert Kennedy: Attorney General (the government's top lawyer), and the President's younger brother. Remember his voice too. In eleven days, he will carry the most dangerous message of all.
+
+== 1962-10-16 19:50 ~ *
+from: mcnamara
+src: x21 | transcript, 16 October 1962, evening
+text: I don't believe it's primarily a military problem. It's primarily a domestic, political problem.
+original: Because, as I suggested, I don't believe it's primarily a military problem. It's primarily a, a domestic, political problem.
+
+== 1962-10-17 10:00 ~
+from: narrator
+image: u2photo.jpg | Labelled aerial photograph of a missile launch site at Sagua la Grande, 17 October 1962
+caption: 17 October. More flights, more sites. This one is at Sagua la Grande, labelled by analysts: launch pads, tents, missiles about 60 feet long.
+
+== 1962-10-17 12:00 ~
+from: narrator
+text: Wednesday. Adlai Stevenson, America's ambassador to the United Nations, is let in on the secret. He sees where this could go and writes the President a letter.
+
+== 1962-10-17 12:01 ~ *
+from: stevenson
+src: x25 | letter to President Kennedy, 17 October 1962
+text: To start or risk starting a nuclear war is bound to be divisive at best and the judgments of history seldom coincide with the tempers of the moment.
+
+== 1962-10-17 12:02 ~
+from: stevenson
+src: x25 | letter to President Kennedy, 17 October 1962
+text: I feel you should have made it clear that the existence of nuclear missile bases anywhere is negotiable before we start anything.
+original: But the means adopted have such incalculable consequences that I feel you should have made it clear that the existence of nuclear missile bases anywhere is negotiable before we start anything.
+
+== 1962-10-18 17:00
+from: narrator
+text: Thursday 18 October, 5 p.m. A strange piece of theatre. The Soviet foreign minister, Andrei Gromyko, comes to the Oval Office for a visit planned weeks ago. Kennedy has already seen the photographs. Gromyko doesn't know that.
+
+== 1962-10-18 17:01
+from: narrator
+image: gromyko.jpg | Ambassador Dobrynin and Andrei Gromyko sit on a sofa in the Oval Office beside President Kennedy in his rocking chair
+caption: 18 October. Gromyko (centre of the sofa) and Kennedy, in his rocking chair, smile for the cameras. Both know something the other hasn't said.
+
+== 1962-10-18 17:30 ~ *
+from: minutes
+src: x29 | memorandum of conversation, 18 October 1962
+text: He said he wished to reiterate that the Soviet Union had responded to appeals for assistance only because that assistance pursued the sole objective of giving bread to Cuba and preventing hunger in that country
+
+== 1962-10-18 17:31 ~
+from: minutes
+src: x29 | memorandum of conversation, 18 October 1962
+text: Soviet specialists were training Cubans in handling certain types of armaments which were only defensive—and he wished to stress the word defensive—in character
+
+== 1962-10-18 17:40 ~
+from: minutes
+src: x29 | memorandum of conversation, 18 October 1962
+text: The President said he did not know where it was taking us but it was the most dangerous situation since the end of the war.
+
+== 1962-10-18 17:41 ~
+from: narrator
+text: Kennedy reads his own public warning aloud, says nothing about the photographs, and shows his guest out. He isn't ready to reveal what he knows, because he hasn't decided what to do.
+
+== 1962-10-19 11:00 ~
+from: narrator
+text: Friday. The advisers split. "Hawks" want bombs, "doves" want a blockade: the navy would stop ships bringing in more weapons. Robert Kennedy speaks up against a surprise attack.
+
+== 1962-10-19 11:30 ~ key
+from: minutes
+src: x31 | record of meeting, 19 October 1962, 11 a.m.
+text: For 175 years we had not been that kind of country. A sneak attack was not in our traditions. Thousands of Cubans would be killed without warning, and a lot of Russians too.
+
+== 1962-10-19 11:31 ~
+from: minutes
+src: x31 | record of meeting, 19 October 1962
+text: He thought the action should allow the Soviets some room for maneuver to pull back from their over-extended position in Cuba.
+original: but he thought the action should allow the Soviets some room for maneuver to pull back from their over-extended position in Cuba.
+
+== 1962-10-21 11:30
+from: narrator
+text: Sunday 21 October. Kennedy asks his air commanders one question. If we bomb, will we get every missile?
+
+== 1962-10-21 12:00 ~ *
+from: taylor
+src: x36 | McNamara's notes on the meeting, 21 October 1962, point 6
+text: The best we can offer you is to destroy 90% of the known missiles.
+
+== 1962-10-21 12:01 ~
+from: narrator
+text: Ninety per cent of the missiles they know about. A single one of the rest could destroy an American city.
+
+== 1962-10-21 12:10 ~
+from: rfk
+src: x36 | McNamara's notes on the meeting, 21 October 1962, point 9
+text: It would be a Pearl Harbor type of attack.
+
+== 1962-10-21 12:11 ~
+from: narrator
+text: Pearl Harbor, 1941: Japan's surprise attack on the US Navy, the day Americans call infamous. Kennedy chooses the blockade. A blockade is legally an act of war, so they go hunting for a softer word.
+
+== 1962-10-21 15:30 ~
+from: minutes
+src: x38 | minutes of the 506th National Security Council meeting, 21 October 1962
+text: Secretary Rusk said he preferred "quarantine" for political reasons in that it avoids comparison with the Berlin blockade. The President agreed to use "quarantine"
+original: Although the legal meaning of the two words is identical, Secretary Rusk said he preferred "quarantine" for political reasons in that it avoids comparison with the Berlin blockade. The President agreed to use "quarantine"
+
+== 1962-10-22 18:00
+from: narrator
+text: Monday 22 October, 6 p.m. An hour before he goes on television, Kennedy has a letter handed to the Soviet ambassador. The secret is over. Nikita Khrushchev, leader of the Soviet Union, joins the chat.
+
+== 1962-10-22 18:01 *
+from: jfk
+src: x44 | letter to Chairman Khrushchev, 22 October 1962
+text: I have not assumed that you or any other sane man would, in this nuclear age, deliberately plunge the world into war which it is crystal clear no country could win
+original: I have not assumed that you or any other sane man would, in this nuclear age, deliberately plunge the world into war which it is crystal clear no country could win and which could only result in catastrophic consequences to the whole world, including the aggressor.
+
+== 1962-10-22 18:02
+from: jfk
+src: x44 | letter to Chairman Khrushchev, 22 October 1962
+text: I must tell you that the United States is determined that this threat to the security of this hemisphere be removed.
+
+== 1962-10-22 19:00
+from: jfk
+src: speech | television and radio address, 22 October 1962, 7 p.m.
+text: Good evening, my fellow citizens … Within the past week, unmistakable evidence has established the fact that a series of offensive missile sites is now in preparation on that imprisoned island.
+original: Good evening, my fellow citizens: This Government, as promised, has maintained the closest surveillance of the Soviet military buildup on the island of Cuba. Within the past week, unmistakable evidence has established the fact that a series of offensive missile sites is now in preparation on that imprisoned island.
+
+== 1962-10-22 19:05
+from: jfk
+src: speech | television and radio address, 22 October 1962
+text: We will not prematurely or unnecessarily risk the costs of worldwide nuclear war in which even the fruits of victory would be ashes in our mouth; but neither will we shrink from that risk at any time it must be faced.
+
+== 1962-10-22 19:08
+from: jfk
+src: speech | television and radio address, 22 October 1962
+text: All ships of any kind bound for Cuba from whatever nation or port will, if found to contain cargoes of offensive weapons, be turned back.
+
+== 1962-10-22 19:10 key
+from: jfk
+src: speech | television and radio address, 22 October 1962
+text: It shall be the policy of this nation to regard any nuclear missile launched from Cuba against any nation in the Western Hemisphere as an attack by the Soviet Union on the United States, requiring a full retaliatory response upon the Soviet Union.
+
+== 1962-10-22 19:20 ~
+from: narrator
+text: "Full retaliatory response" means nuclear war. Around 100 million Americans are watching or listening. Within hours, shops are stripped of tinned food, and families start planning where they would hide. In Cuba, Castro calls up 270,000 fighters.
+
+== 1962-10-23 18:51
+from: jfk
+src: v62 | telegram to Khrushchev, 23 October 1962, 6:51 p.m.
+text: I am concerned that we both show prudence and do nothing to allow events to make the situation more difficult to control than it already is.
+original: In the meantime, I am concerned that we both show prudence and do nothing to allow events to make the situation more difficult to control than it already is.
+
+== 1962-10-23 19:06
+from: narrator
+image: sign.jpg | President Kennedy signs the quarantine proclamation at his desk, 23 October 1962
+caption: Tuesday 23 October, just after 7 p.m. Kennedy signs the order. The line in the sea takes effect at 10 the next morning.
+
+== 1962-10-23 21:30 ~
+from: narrator
+text: That night Robert Kennedy slips into the Soviet embassy to see the ambassador, Anatoly Dobrynin. Weeks ago Dobrynin had promised him there were no such missiles in Cuba.
+
+== 1962-10-23 21:45 ~
+from: rfk
+src: x53 | memorandum to the President, 24 October 1962
+text: Dobrynin's only answer was that he had told me no missiles were in Cuba … and as far as he (Dobrynin) knew, there were still no missiles in Cuba.
+original: Dobrynin's only answer was that he had told me no missiles were in Cuba but that Khrushchev had also given similar assurances through TASS and as far as he (Dobrynin) knew, there were still no missiles in Cuba.
+
+== 1962-10-23 21:46 ~
+from: narrator
+text: He was telling the truth. Moscow had not told its own ambassador.
+
+== 1962-10-23 22:10 ~ *
+from: rfk
+src: x53 | memorandum to the President, 24 October 1962
+text: Dobrynin seemed extremely concerned. When I left I asked him if ships were going to go through to Cuba. He replied that was their instructions last month and he assumed they had the same instructions at the present time.
+
+== 1962-10-24 10:00
+from: narrator
+text: Wednesday 24 October, 10 a.m. The quarantine begins. Soviet ships are steaming straight for the line. America's nuclear bombers go to DEFCON 2, one step below war. Some of them now circle in the air day and night with live bombs on board.
+
+== 1962-10-24 10:25 ~
+from: narrator
+text: At about 10:25 a note is passed in: some of the Soviet ships have stopped dead in the water, or turned around. People breathe again. Then Khrushchev's reply arrives.
+
+== 1962-10-24 21:30 ~ key
+from: khrushchev
+src: x61 | letter to President Kennedy, Moscow, 24 October 1962
+text: You, Mr. President, have flung a challenge at us. Who asked you to do this? By what right did you do this?
+original: In presenting us with these conditions, you, Mr. President, have flung a challenge at us. Who asked you to do this? By what right did you do this?
+
+== 1962-10-24 21:31 ~
+from: khrushchev
+src: x61 | letter to President Kennedy, 24 October 1962
+text: Consider what you are saying! And you want to persuade me to agree to this!
+
+== 1962-10-24 21:32 ~
+from: khrushchev
+src: x61 | letter to President Kennedy, 24 October 1962
+text: No, Mr. President, I cannot agree to this, and I think that in your own heart you recognize that I am correct. I am convinced that in my place you would act the same way.
+
+== 1962-10-24 21:33 ~ *
+from: khrushchev
+src: x61 | letter to President Kennedy, 24 October 1962
+text: The Soviet Government cannot instruct the captains of Soviet vessels bound for Cuba to observe the orders of American naval forces blockading that Island.
+original: Therefore, the Soviet Government cannot instruct the captains of Soviet vessels bound for Cuba to observe the orders of American naval forces blockading that Island.
+
+== 1962-10-24 22:30
+from: narrator
+text: Kennedy is on the phone with George Ball, number two at the State Department. An aide writes down the call. Newspapers are saying the Russians are backing off. Kennedy doesn't believe it.
+
+== 1962-10-24 22:31
+from: jfk
+src: x63 | memorandum of telephone conversation, 24 October 1962, 10:30 p.m.
+text: I think the impression tonight seems to be that the Russians are giving way, which is not quite accurate.
+
+== 1962-10-24 23:15 *
+from: jfk
+src: x64 | memorandum of telephone conversation, 24 October 1962, 11:15 p.m.
+text: I suppose there may be a slim chance they may be, we ought to give out a message in a way that gives them enough of an out to stop their shipments without looking like they completely crawled down.
+
+== 1962-10-24 23:16
+from: ball
+src: x64 | memorandum of telephone conversation, 24 October 1962, 11:15 p.m.
+text: We could try something along that line.
+
+== 1962-10-24 23:18
+from: jfk
+src: x64 | memorandum of telephone conversation, 24 October 1962, 11:15 p.m.
+text: We are saying not to send them and he is going to send them.
+
+== 1962-10-25 01:45
+from: jfk
+src: v64 | letter to Khrushchev, delivered 25 October 1962, 1:45 a.m.
+text: I regret very much that you still do not appear to understand what it is that has moved us in this matter.
+original: I have received your letter of October 24, and I regret very much that you still do not appear to understand what it is that has moved us in this matter.
+
+== 1962-10-25 01:46
+from: jfk
+src: v64 | letter to Khrushchev, 25 October 1962
+text: I ask you to recognize clearly, Mr. Chairman, that it was not I who issued the first challenge in this case
+
+== 1962-10-25 08:00 ~
+from: narrator
+image: wall.jpg | A US Navy P-2 Neptune patrol plane flies low over a Soviet freighter
+caption: A US Navy plane sweeps low over a Soviet freighter near Cuba, October 1962.
+
+== 1962-10-25 16:30 ~
+from: narrator
+text: Thursday 25 October. The whole world is watching the UN Security Council in New York. The Soviet ambassador, Valerian Zorin, has been saying the evidence is fake. Adlai Stevenson, the quiet man who wrote that careful letter, has had enough.
+
+== 1962-10-25 17:00 ~ *
+from: stevenson
+src: un | UN Security Council, 25 October 1962
+text: Do you, Ambassador Zorin, deny that the U.S.S.R has placed and is placing medium and intermediate range missiles and sites in Cuba? Yes or no? Don't wait for the translation: yes or no?
+
+== 1962-10-25 17:01 ~
+from: zorin
+src: un | UN Security Council, 25 October 1962 (through the UN interpreter)
+text: I am not in an American courtroom, sir, and therefore I do not wish to answer a question that is put to me in the fashion in which a prosecutor does.
+
+== 1962-10-25 17:02 ~
+from: stevenson
+src: un | UN Security Council, 25 October 1962
+text: You are in the court of world opinion right now and you can answer yes or no.
+
+== 1962-10-25 17:03 ~
+from: zorin
+src: un | UN Security Council, 25 October 1962 (through the UN interpreter)
+text: Sir, will you please continue your statement. You will have your answer in due course.
+
+== 1962-10-25 17:04 ~ key
+from: stevenson
+src: un | UN Security Council, 25 October 1962
+text: I am prepared to wait for my answer until hell freezes over, if that's your decision … And I'm also prepared to present the evidence in this room.
+original: I am prepared to wait for my answer until hell freezes over, if that's your decision.... And I'm also prepared to present the evidence in this room.
+
+== 1962-10-25 17:06 ~
+from: narrator
+image: stevenson.jpg | The UN Security Council chamber, with aerial photographs of missile sites on an easel
+caption: Easels are carried in. The spy photographs are shown to the world.
+
+== 1962-10-26 13:30 ~
+from: narrator
+text: Friday 26 October. The missile sites are nearly finished. Then something odd happens. John Scali, a TV reporter for ABC News, gets an urgent lunch invitation from Aleksandr Fomin of the Soviet embassy. Fomin is really the KGB's (Soviet secret police) chief spy in Washington.
+
+== 1962-10-26 14:30 ~ *
+from: scali
+src: x80 | memorandum to Roger Hilsman, State Department, 26 October 1962
+text: Bases would be dismantled under United Nations supervision and Castro would pledge not to accept offensive weapons of any kind, ever, in return for US pledge not to invade Cuba.
+
+== 1962-10-26 14:31 ~
+from: scali
+src: x80 | memorandum to Roger Hilsman, 26 October 1962
+text: He gave me his home telephone number so I could call him tonight, if necessary.
+
+== 1962-10-26 18:00
+from: narrator
+text: At 6 p.m. a long letter starts coming in from Moscow. It takes three hours to arrive, in pieces. It doesn't sound like a government. It sounds like a frightened man who has seen war, writing to another.
+
+== 1962-10-26 18:10 ~ key
+from: khrushchev
+src: x84 | letter to President Kennedy, Moscow, 26 October 1962
+text: I have participated in two wars and know that war ends when it has rolled through cities and villages, everywhere sowing death and destruction.
+
+== 1962-10-26 18:20 ~
+from: khrushchev
+src: x84 | letter to President Kennedy, 26 October 1962
+text: You can regard us with distrust, but, in any case, you can be calm in this regard, that we are of sound mind and understand perfectly well that if we attack you, you will respond the same way. But you too will receive the same that you hurl against us.
+
+== 1962-10-26 18:21 ~
+from: khrushchev
+src: x84 | letter to President Kennedy, 26 October 1962
+text: Only lunatics or suicides, who themselves want to perish and to destroy the whole world before they die, could do this.
+
+== 1962-10-26 18:40 ~ key
+from: khrushchev
+src: x84 | letter to President Kennedy, 26 October 1962
+text: We and you ought not now to pull on the ends of the rope in which you have tied the knot of war, because the more the two of us pull, the tighter that knot will be tied.
+original: Mr. President, we and you ought not now to pull on the ends of the rope in which you have tied the knot of war, because the more the two of us pull, the tighter that knot will be tied.
+
+== 1962-10-26 18:41 ~ *
+from: khrushchev
+src: x84 | letter to President Kennedy, 26 October 1962
+text: And a moment may come when that knot will be tied so tight that even he who tied it will not have the strength to untie it, and then it will be necessary to cut that knot. And what that would mean is not for me to explain to you
+
+== 1962-10-26 18:45 ~
+from: khrushchev
+src: x84 | letter to President Kennedy, 26 October 1962
+text: If there is no intention to tighten that knot and thereby to doom the world to the catastrophe of thermonuclear war, then let us not only relax the forces pulling on the ends of the rope, let us take measures to untie that knot. We are ready for this.
+original: Consequently, if there is no intention to tighten that knot and thereby to doom the world to the catastrophe of thermonuclear war, then let us not only relax the forces pulling on the ends of the rope, let us take measures to untie that knot. We are ready for this.
+
+== 1962-10-26 22:00 ~
+from: narrator
+text: It's an offer: promise not to invade Cuba, and the missiles can go. In Washington, people go to bed hopeful for the first time in eleven days. They wake up to Saturday 27 October. Later they will call it Black Saturday.
+
+== 1962-10-27 10:00
+from: narrator
+text: 10 a.m. A second message from Khrushchev. This one is being read out on Moscow radio, for the whole world to hear. The price has gone up.
+
+== 1962-10-27 10:17 ~ key
+from: khrushchev
+src: x91 | message to President Kennedy, broadcast 27 October 1962
+text: You are disturbed over Cuba. You say that this disturbs you because it is 90 miles by sea from the coast of the United States of America. But Turkey adjoins us; our sentries patrol back and forth and see each other.
+
+== 1962-10-27 10:18 ~
+from: khrushchev
+src: x91 | message to President Kennedy, 27 October 1962
+text: You have placed destructive missile weapons, which you call offensive, in Turkey, literally next to us.
+
+== 1962-10-27 10:19 ~ *
+from: khrushchev
+src: x91 | message to President Kennedy, 27 October 1962
+text: I therefore make this proposal: We are willing to remove from Cuba the means which you regard as offensive. … the United States, for its part, considering the uneasiness and anxiety of the Soviet State, will remove its analogous means from Turkey.
+original: I therefore make this proposal: We are willing to remove from Cuba the means which you regard as offensive. We are willing to carry this out and to make this pledge in the United Nations. Your representatives will make a declaration to the effect that the United States, for its part, considering the uneasiness and anxiety of the Soviet State, will remove its analogous means from Turkey.
+
+== 1962-10-27 10:30 ~
+from: narrator
+text: The fifteen missiles from Tuesday's meeting. Swap ours for yours. To much of the world it will sound fair, and Kennedy knows it. But his allies would say he sold out Turkey to save himself.
+
+== 1962-10-27 12:00 ~
+from: narrator
+text: Around noon, a missile rises from the Cuban jungle and hits an American U-2 spy plane. The pilot, Major Rudolf Anderson, 35, from Greenville, South Carolina, is killed. He is the only person to die by enemy fire in the crisis. Soviet officers on the spot fired without asking Moscow.
+
+== 1962-10-27 12:01 ~
+from: narrator
+image: anderson.jpg | Portrait of Major Rudolf Anderson in US Air Force uniform
+caption: Major Rudolf Anderson, US Air Force.
+
+== 1962-10-27 13:30 ~
+from: narrator
+text: On the other side of the world, another U-2, sampling the air near the North Pole, gets lost and flies into the Soviet Union. Soviet fighters scramble to shoot it down. American fighters take off to protect it, armed with nuclear missiles.
+
+== 1962-10-27 16:00
+from: narrator
+text: 4 p.m. ExComm meets, exhausted. The generals want to start bombing on Monday, and invade a week later.
+
+== 1962-10-27 16:30 ~ *
+from: minutes
+src: x94 | summary record of the eighth ExComm meeting, 27 October 1962, 4 p.m.
+text: Unless the missiles are defused immediately, the Chiefs recommended implementation on Monday of OP Plan 312, i.e. a major air strike, and, seven days later, OP Plan 316, which is the invasion plan.
+original: Unless the missiles are defused immediately, the Chiefs recommended implementation on Monday of OP Plan312, i.e. a major air strike, and, seven days later, OP Plan 316, which is the invasion plan.
+fix: Plan312 -> Plan 312
+
+== 1962-10-27 16:50 ~
+from: minutes
+src: x94 | summary record of the eighth ExComm meeting, 27 October 1962
+text: General Taylor read a late report of the shooting down of the U-2 reconnaissance plane in Cuba which said that the wreckage of the U-2 was on the ground and that the pilot had been killed.
+
+== 1962-10-27 16:55 ~ *
+from: minutes
+src: x94 | summary record of the eighth ExComm meeting, 27 October 1962
+text: Secretary McNamara said that we must now be ready to attack Cuba by launching 500 sorties on the first day. Invasion had become almost inevitable.
+
+== 1962-10-27 17:00 ~
+from: narrator
+text: A sortie is one flight by one plane. Here is what nobody in that room knows: the nuclear warheads are already in Cuba. So are around 42,000 Soviet soldiers, four times what the CIA believes. Some have small nuclear weapons to use against an invasion.
+
+== 1962-10-27 17:10 ~
+from: narrator
+text: And under the Atlantic, at about this moment, US Navy ships are dropping practice depth charges to force a Soviet submarine, B-59, to the surface. They don't know it carries a nuclear torpedo. Inside it is above 45 °C, the air is foul, and there has been no word from Moscow for days. The captain thinks war may have started.
+
+== 1962-10-27 17:11 ~
+from: narrator
+text: By later accounts, he orders the nuclear torpedo made ready. One officer on board, Vasily Arkhipov, says no, and talks him down. The submarine surfaces. The world will not hear about it for 40 years.
+
+== 1962-10-27 17:12 ~
+from: narrator
+image: sub.jpg | The Soviet submarine B-59 on the surface, photographed by the US Navy
+caption: Submarine B-59 on the surface, photographed by the US Navy. The photographer had no idea what was on board.
+
+== 1962-10-27 19:30 ~
+from: narrator
+text: In the White House they settle on a trick: answer Friday's gentle letter, and hardly mention Saturday's tough one.
+
+== 1962-10-27 19:45
+from: narrator
+text: At a quarter to eight, Robert Kennedy sits alone in his office with ambassador Dobrynin. He has told almost nobody he is there. This is his own report.
+
+== 1962-10-27 19:46 *
+from: rfk
+src: x96 | memorandum to Secretary Rusk, 30 October 1962
+text: I told him that this was an extremely serious turn in events. We would have to make certain decisions within the next 12 or possibly 24 hours. There was a very little time left. If the Cubans were shooting at our planes, then we were going to shoot back.
+
+== 1962-10-27 19:48
+from: rfk
+src: x96 | memorandum to Secretary Rusk, 30 October 1962
+text: I said those missile bases had to go and they had to go right away. We had to have a commitment by at least tomorrow that those bases would be removed. This was not an ultimatum, I said, but just a statement of fact.
+
+== 1962-10-27 19:50 key
+from: rfk
+src: x96 | memorandum to Secretary Rusk, 30 October 1962
+text: He should understand that if they did not remove those bases then we would remove them. His country might take retaliatory action but he should understand that before this was over, while there might be dead Americans there would also be dead Russians.
+
+== 1962-10-27 19:52
+from: rfk
+src: x96 | memorandum to Secretary Rusk, 30 October 1962
+text: He then asked me about Khrushchev's other proposal dealing with the removal of the missiles from Turkey. I replied that there could be no quid pro quo—no deal of this kind could be made.
+
+== 1962-10-27 19:53
+from: narrator
+text: "Quid pro quo" is Latin for "this for that". Remember this line. It is not the whole truth, and he knew it when he wrote it.
+
+== 1962-10-27 20:05
+from: jfk
+src: x95 | telegram to Khrushchev, 27 October 1962, 8:05 p.m.
+text: I have read your letter of October 26 with great care and welcomed the statement of your desire to seek a prompt solution to the problem.
+
+== 1962-10-27 20:06
+from: jfk
+src: x95 | telegram to Khrushchev, 27 October 1962
+text: You would agree to remove these weapons systems from Cuba under appropriate United Nations observation and supervision
+
+== 1962-10-27 20:07
+from: jfk
+src: x95 | telegram to Khrushchev, 27 October 1962
+text: We, on our part, would agree … to remove promptly the quarantine measures now in effect and … to give assurances against an invasion of Cuba
+original: We, on our part, would agree — upon the establishment of adequate arrangements through the United Nations to ensure the carrying out and continuation of these commitments—(a) to remove promptly the quarantine measures now in effect and (b) to give assurances against an invasion of Cuba
+
+== 1962-10-27 21:00
+from: minutes
+src: x97 | summary record of the ninth ExComm meeting, 27 October 1962, 9 p.m.
+text: Secretary McNamara recommended, and the President approved, the call up of twenty-four air reserve squadrons, involving 14,000 personnel and 300 troop carriers.
+
+== 1962-10-27 21:30 ~
+from: narrator
+text: Nothing to do now but wait. McNamara later said he walked out into a beautiful autumn evening and wondered if he would live to see another Saturday.
+
+== 1962-10-28 09:00
+from: narrator
+text: Sunday 28 October, 9 a.m. in Washington, 5 p.m. in Moscow. Moscow radio says it has an important announcement. The message is so urgent that it is read on air instead of waiting for the telegraph.
+
+== 1962-10-28 09:04 ~ key
+from: khrushchev
+src: x102 | message to President Kennedy, broadcast 28 October 1962
+text: The Soviet Government … has given a new order to dismantle the arms which you described as offensive, and to crate and return them to the Soviet Union.
+original: the Soviet Government, in addition to earlier instructions on the discontinuation of further work on weapons construction sites, has given a new order to dismantle the arms which you described as offensive, and to crate and return them to the Soviet Union.
+
+== 1962-10-28 09:05 ~
+from: khrushchev
+src: x102 | message to President Kennedy, 28 October 1962
+text: I regard with respect and trust the statement you made in your message of October 27, 1962, that there would be no attack, no invasion of Cuba
+
+== 1962-10-28 09:08 ~ *
+from: khrushchev
+src: x102 | message to President Kennedy, 28 October 1962
+text: One of your planes violates our frontier during this anxious time we are both experiencing, when everything has been put into combat readiness. Is it not a fact that an intruding American plane could be easily taken for a nuclear bomber, which might push us to a fateful step?
+
+== 1962-10-28 11:10
+from: minutes
+src: x103 | summary record of the tenth ExComm meeting, 28 October 1962, 11:10 a.m.
+text: Mr. Bundy interrupted to say that everyone knew who were hawks and who were doves, but that today was the doves' day.
+
+== 1962-10-28 11:11
+from: narrator
+image: group.jpg | Kennedy and his advisers around the Cabinet Room table, 29 October 1962
+caption: The ExComm at work in the Cabinet Room, 29 October. The microphones are hidden in the walls.
+
+== 1962-10-28 16:35 *
+from: jfk
+src: x104 | reply to Khrushchev, released 28 October 1962, 4:35 p.m.
+text: I think that you and I, with our heavy responsibilities for the maintenance of peace, were aware that developments were approaching a point where events could have become unmanageable.
+
+== 1962-10-28 18:00 ~
+from: narrator
+text: One man is furious. Nobody asked Fidel Castro. He learns from the news that the missiles are leaving his country.
+
+== 1962-10-30 12:00 ~
+from: khrushchev
+src: v71 | letter to President Kennedy, 30 October 1962
+text: I take the liberty to think that you evidently held to a restraining position with regard to those forces which suffered from militaristic itching.
+
+== 1962-10-30 12:01 ~
+from: khrushchev
+src: v71 | letter to President Kennedy, 30 October 1962
+text: Our systems are different and my role was simpler than yours because there were no people around me who wanted to unleash war.
+
+== 1962-10-30 15:00 ~
+from: narrator
+text: So who won? For years the story was that Khrushchev blinked. But look at Robert Kennedy's memo about that Saturday night. One typed sentence at the end had been crossed out.
+
+== 1962-10-30 15:01 ~ key
+from: rfk
+src: x96 | memorandum to Secretary Rusk, 30 October 1962: sentence crossed out in the typed original (footnote 3)
+text: If some time elapsed—and per your instructions, I mentioned four or five months—I said I was sure that these matters could be resolved satisfactory.
+
+== 1962-10-30 15:02 ~
+from: narrator
+text: "These matters" were the missiles in Turkey. He had told Dobrynin they would go, quietly, as long as Moscow never said it was a deal. Only a handful of people knew. The Vice President wasn't told. The public found out years later.
+
+== 1962-11-20 18:00
+from: narrator
+text: 20 November. The missiles and bombers are going home, counted by American planes from the air. Kennedy lifts the quarantine.
+
+== 1962-12-14 12:00 ~
+from: narrator
+text: Some of the most urgent messages in history had taken half a day to be coded, sent, decoded and translated. The two men decide that must never happen again.
+
+== 1963-06-10 10:30 ~
+from: narrator
+text: 10 June 1963. Eight months later, Kennedy speaks to graduating students at American University in Washington. Khrushchev lets the whole speech be printed in Soviet newspapers.
+
+== 1963-06-10 10:40 ~ *
+from: jfk
+src: au | commencement address, American University, 10 June 1963
+text: One step in this direction is the proposed arrangement for a direct line between Moscow and Washington, to avoid on each side the dangerous delays, misunderstandings, and misreadings of the others' actions which might occur at a time of crisis.
+
+== 1963-06-10 10:45 ~ key
+from: jfk
+src: au | commencement address, American University, 10 June 1963
+text: For, in the final analysis, our most basic common link is that we all inhabit this small planet. We all breathe the same air. We all cherish our children's futures. And we are all mortal.
+
+== 1963-10-07 10:00 ~
+from: narrator
+image: treaty.jpg | Kennedy signs the Nuclear Test Ban Treaty at a desk surrounded by officials
+caption: 7 October 1963. Kennedy signs a treaty with Moscow banning nuclear tests in the air, in space and under water. Six weeks later he is shot dead in Dallas.
